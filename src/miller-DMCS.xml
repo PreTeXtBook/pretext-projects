@@ -182,8 +182,8 @@ interest to the individuals named above.
     <!-- choice of paths from there.                                  -->
 
     <sites
-        source="https://github.com/rbeezer/fcla"
-        html="https://icsatkcc.github.io/Discrete-Math-for-Computer-Science/"
+        source="https://github.com/ICSatKCC/DM4CS"
+        html="https://icsatkcc.github.io/DM4CS/"
         />
         <!-- landing="" -->
         <!-- pdf="" -->

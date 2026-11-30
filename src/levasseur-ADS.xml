@@ -145,11 +145,11 @@ interest to the individuals named above.
     <!-- * @ancillary2 does not yet exist, send request               -->
 
     <sites
-        landing="http://faculty.uml.edu/klevasseur/ads2/"
+        landing="https://discretemath.org/"
         source="https://github.com/klevasseur/ads"
-        html="http://faculty.uml.edu/klevasseur/ads/"
+        html="https://discretemath.org/ads/"
         pdf="http://discretemath.org/ads-latex/ads.pdf"
-        print="http://www.lulu.com/commerce/index.php?fBuyContent=12627004"
+        print="https://www.lulu.com/shop/al-doerr-and-ken-levasseur/applied-discrete-structures/paperback/product-125mzegz.html"
         ancillary1="http://faculty.uml.edu/klevasseur/webwork_ads/"
         />
 

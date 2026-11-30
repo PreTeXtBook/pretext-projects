@@ -81,10 +81,10 @@ interest to the individuals named above.
     <author url="http://faculty.gvsu.edu/boelkinm/"> <!-- or mailto: -->
         <displayname>Matthew Boelkins</displayname>
     </author>
-    <author url="http://merganser.math.gvsu.edu/david/"> <!-- or mailto: -->
+    <author url="https://davidaustinm.github.io/"> <!-- or mailto: -->
         <displayname>David Austin</displayname>
     </author>
-    <author url="http://faculty.gvsu.edu/schlicks/"> <!-- or mailto: -->
+    <author url="https://www.gvsu.edu/math/steve-schlickers-profile-91.htm"> <!-- or mailto: -->
         <displayname>Steven Schlicker</displayname>
     </author>
 
@@ -151,12 +151,12 @@ interest to the individuals named above.
     <!-- * @ancillary2 does not yet exist, send request               -->
 
     <sites
-        landing="https://activecalculus.org/APC.html"
+        landing="https://activecalculus.org/acs/"
         source="https://github.com/active-calculus/active-calculus-single-mbx/"
         html="https://activecalculus.org/single/"
-        pdf="https://scholarworks.gvsu.edu/books/18/"
-        print="https://amzn.to/2QE4f4a"
-        ancillary1="https://amzn.to/2XqtkSW"
+        pdf="https://scholarworks.gvsu.edu/books/34/"
+        print="https://www.619wreath.com/store/p45/active-calculus-second-edition.html"
+        ancillary1="https://www.619wreath.com/store/p55/active-calculus-second-edition-workbooks.html"
         />
 
     <!-- Description (Blurb) -->
@@ -195,7 +195,7 @@ interest to the individuals named above.
       Each section concludes with a short summary and exercises;
       the non-WeBWorK exercises are typically involved and challenging.
       More information on our goals and the structure of the text can be found
-      <a title="https://activecalculus.org/single/preface-2.html" href="https://activecalculus.org/single/preface-2.html">in the preface</a>.
+      <a title="https://activecalculus.org/single/frontmatter-5.html" href="https://activecalculus.org/single/frontmatter-5.html">in the preface</a>.
       </p>
       <p><em>Active Calculus - single variable</em> has been publicly available since August 2012.
       The PDF version has been downloaded over 120,000 times since August 2014 (though most users now prefer the HTML version).

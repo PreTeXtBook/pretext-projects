@@ -130,8 +130,8 @@ interest to the individuals named above.
 
     <sites
         landing="http://ulaff.net"
-        html="http://cs.utexas.edu/users/flame/laff/pfhp/LAFF-On-PfHP.html"
-        pdf="http://cs.utexas.edu/users/flame/laff/pfhp/LAFF-On-PfHP.pdf"
+        html="https://www.cs.utexas.edu/~flame/laff/pfhp/LAFF-On-PfHP.html"
+        pdf="https://www.cs.utexas.edu/~flame/laff/pfhp/LAFF-On-PfHP.pdf"
         />
 <!--        source=""-->
 <!--        print="http://linear.pugetsound.edu/physical.html"-->

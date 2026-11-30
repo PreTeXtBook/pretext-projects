@@ -146,8 +146,8 @@ interest to the individuals named above.
 
     <sites
         landing="https://juliengiol.github.io/algorithmique/"
-        source="https://juliengiol.github.io/algorithmique/"
-        html="https://juliengiol.github.io/algorithmique/accueil.html"
+        source="https://github.com/juliengiol/juliengiol.github.io/tree/master/mea/xml"
+        html="https://juliengiol.github.io/mea/"
         pdf=""
         print=""
         ancillary1=""

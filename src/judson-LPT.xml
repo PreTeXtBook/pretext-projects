@@ -84,7 +84,7 @@ interest to the individuals named above.
     <author> <!-- or mailto: -->
         <displayname>Kimberly M. Childs</displayname>
     </author>
-        <author url="http://faculty.sfasu.edu/judsontw/"> <!-- or mailto: -->
+        <author url="https://judsonbooks.org/about-the-author/"> <!-- or mailto: -->
         <displayname>Thomas W. Judson</displayname>
     </author>
         <author> <!-- or mailto: -->
@@ -155,7 +155,7 @@ interest to the individuals named above.
 
     <sites
         landing="http://faculty.sfasu.edu/judsontw/lpt/index.html"
-        source="https://github.com/twjudson/mth-300-foundations.git"
+        source="https://github.com/twjudson/lpt"
         html="http://faculty.sfasu.edu/judsontw/lpt/html/lpt.html"
         pdf="http://faculty.sfasu.edu/judsontw/lpt/lpt.pdf"
         print=""

@@ -78,7 +78,7 @@ interest to the individuals named above.
     <!--   * ALL authors at the same institution                      -->
     <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
 
-    <author url="https://www.linfield.edu/math/faculty/jennifer-nordstrom.html"> <!-- or mailto: -->
+    <author url="https://www.linfield.edu/faculty/jfirkins.html"> <!-- or mailto: -->
         <displayname>Jennifer Firkins Nordstrom</displayname>
         <affiliation>Linfield College</affiliation>
     </author>
@@ -145,11 +145,11 @@ interest to the individuals named above.
     <!-- * @ancillary2 does not yet exist, send request               -->
 
     <sites
-        landing="https://nordstromjf.github.io/"
-        source="https://github.com/nordstromjf/igt"
-        html="https://nordstromjf.github.io/IntroGameTheory/"
-        pdf="https://nordstromjf.github.io/IntroGameTheoryv4.pdf"
-        print=""
+        landing="https://nordstrommath.com/IntroGameTheoryText"
+        source="https://github.com/nordstromjf/IntroGameTheory2e"
+        html="https://nordstrommath.com/IntroGameTheory2e/"
+        pdf="https://nordstrommath.com/IGT2ndEd.pdf"
+        print="https://www.619wreath.com/store/p59/Introduction_to_Game_Theory%3A_A_Discovery_Approach.html"
         ancillary1=""
         />
 

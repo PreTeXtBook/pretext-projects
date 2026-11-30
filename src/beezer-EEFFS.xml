@@ -16,7 +16,7 @@ interest to the individuals named above.
 
 <project xml:id="beezer-EEFFS" updated="2019-11-30">
     <title>Extended Echelon Form and Four Subspaces</title>
-    <author url="http://buzzard.ups.edu">
+    <author url="https://buzzard.pugetsound.edu/">
         <displayname>Robert A. Beezer</displayname>
         <affiliation>U of Puget Sound</affiliation>
     </author>
@@ -29,8 +29,8 @@ interest to the individuals named above.
         phase="mature"
         />
     <sites
-        html="http://buzzard.ups.edu/papers/2014-extended-echelon-form/html/index.html"
-        pdf="http://buzzard.ups.edu/papers/2014-extended-echelon-form/amer.math.monthly.121.07.644-beezer.pdf"
+        html="https://buzzard.pugetsound.edu/papers/2014-extended-echelon-form/html/index.html"
+        pdf="https://buzzard.pugetsound.edu/papers/2014-extended-echelon-form/amer.math.monthly.121.07.644-beezer.pdf"
         />
     <onesentence>
         The first real PreTeXt project - an expository article on linear algebra published in the <i>American Mathematical Monthly</i>.

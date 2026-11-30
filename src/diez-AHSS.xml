@@ -65,7 +65,8 @@ interest to the individuals named above.
         />
 
     <sites
-        landing="https://www.openintro.org/stat/textbook.php?stat_book=aps"
+        landing="https://www.openintro.org/book/ahss/"
+        source="https://github.com/PCCMathSAC/AHSS"
         html="https://spot.pcc.edu/math/ahss/"
         pdf="https://leanpub.com/ahss"
         />

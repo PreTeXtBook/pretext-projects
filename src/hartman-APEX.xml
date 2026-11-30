@@ -31,7 +31,7 @@ interest to the individuals named above.
     <!-- <subtitle></subtitle> -->
 
 
-    <author url="mailto:hartmangn@vmi.edu "> <!-- or http(s):// -->
+    <author url="mailto:hartmangn@vmi.edu"> <!-- or http(s):// -->
         <displayname>Greg Hartman</displayname>
         <affiliation>Virginia Military Institute</affiliation>
     </author>
@@ -52,8 +52,10 @@ interest to the individuals named above.
 
     <sites
         landing="https://www.apexcalculus.com/"
-        html="http://www.cs.uleth.ca/~fitzpat/apex-calculus"
+        source="https://github.com/APEXCalculus/APEXCalculusPTX"
+        html="https://opentext.uleth.ca/apex-calculus/"
         pdf="https://www.apexcalculus.com/downloads"
+        print="https://www.apexcalculus.com/purchase"
         />
 
     <!-- Description (Blurb) -->

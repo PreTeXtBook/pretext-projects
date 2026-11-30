@@ -178,7 +178,8 @@ interest to the individuals named above.
     <!-- choice of paths from there.                                  -->
 
     <sites
-        html="http://sections.maa.org/epadel/organization/bylaws/"
+        source="https://github.com/ecb5/EPaDelByLaws"
+        html="https://ecb5.github.io/EPaDelByLaws/"
         />
 
     <!-- Description (Blurb) -->

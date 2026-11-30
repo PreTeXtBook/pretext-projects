@@ -79,9 +79,11 @@ interest to the individuals named above.
     <!--   * ALL authors at the same institution                      -->
     <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
 
-    <author url="www.jiblm.org/mahavier/discrete/html/index.html"> <!-- or mailto: -->
+    <author>
         <displayname>David M. Clark</displayname>
-        <affiliation>SUNY New Paltz  University</affiliation>
+        <affiliation>SUNY New Paltz</affiliation>
+    </author>
+    <author url="https://www.jiblm.org/mahavier/">
         <displayname>W. Ted Mahavier</displayname>
         <affiliation>Lamar University</affiliation>
     </author>
@@ -187,16 +189,9 @@ your wishes.  -->
     <!-- *dedicated* to your project and will give a visitor a clear  -->
     <!-- choice of paths from there.                                  -->
 
-<!--
     <sites
-        landing="http://linear.pugetsound.edu/"
-        source="https://github.com/rbeezer/fcla"
-        html="http://linear.pugetsound.edu/fcla/"
-        pdf="http://linear.pugetsound.edu/download.html"
-        print="http://linear.pugetsound.edu/physical.html"
-        ancillary1=""
+        html="https://www.jiblm.org/mahavier/discrete/html/index.html"
         />
--->
     <!-- Description (Blurb) -->
 
     <!-- N.B. Markup here (and elsewhere) is HTML, not PreTeXt!       -->

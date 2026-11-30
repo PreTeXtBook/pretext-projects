@@ -78,7 +78,7 @@ interest to the individuals named above.
     <!--   * ALL authors at the same institution                      -->
     <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
 
-    <author url="http://buzzard.ups.edu"> <!-- or mailto: -->
+    <author url="https://bob.cs.sonoma.edu/"> <!-- or mailto: -->
         <displayname>Robert G. Plantz</displayname>
         <affiliation>Sonoma State University</affiliation>
     </author>

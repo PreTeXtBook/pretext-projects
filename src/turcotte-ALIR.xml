@@ -144,9 +144,8 @@ interest to the individuals named above.
     <!-- * @ancillary2 does not yet exist, send request               -->
 
     <sites
-        landing="http://alir.jsturcotte.profweb.ca/alir.html/"
         source="https://github.com/JeanSebastienTurcotte/ALIR"
-        html="http://alir.jsturcotte.profweb.ca/alir.html/"
+        html="https://jeansebastienturcotte.github.io/ALIR/"
         />
         <!-- pdf= -->
         <!-- print= -->
