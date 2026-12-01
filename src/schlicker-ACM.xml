@@ -79,6 +79,12 @@ interest to the individuals named above.
     <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
 
 
+    <author>
+        <displayname>Nicholas Long</displayname>
+    </author>
+    <author url="https://appliedcombinatorics.org/appcomb/about-the-authors/">
+        <displayname>Mitchel T. Keller</displayname>
+    </author>
     <author url="https://www.gvsu.edu/math/steve-schlickers-profile-91.htm"> <!-- or mailto: -->
         <displayname>Steven Schlicker</displayname>
     </author>
