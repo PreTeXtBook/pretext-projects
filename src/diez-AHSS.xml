@@ -28,7 +28,7 @@ interest to the individuals named above.
 <project xml:id="diez-AHSS" updated="2019-11-27">
 
     <title>Advanced High School Statistics</title>
-    <!-- <subtitle></subtitle> -->
+    <subtitle>Third Edition</subtitle>
 
 
     <author url="mailto:david@openintro.org"> <!-- or http(s):// -->
@@ -66,8 +66,8 @@ interest to the individuals named above.
 
     <sites
         landing="https://www.openintro.org/book/ahss/"
-        source="https://github.com/PCCMathSAC/AHSS"
-        html="https://spot.pcc.edu/math/ahss/"
+        source="https://github.com/vegatron916/ahss3rd"
+        html="https://runestone.academy/ns/books/published/ahss3rd/"
         pdf="https://leanpub.com/ahss"
         />
 

@@ -47,7 +47,7 @@ interest to the individuals named above.
     <!-- title (required):                                            -->
     <!--   * complete project (book) title, capitalized               -->
     <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
-    <title>Abstract Algebra For Teachers</title>
+    <title>Abstract Algebra for Teachers</title>
     <!-- subtitle (optional):                                         -->
     <!--   * same formatting as "title"                               -->
     <!-- <subtitle></subtitle> -->
@@ -151,6 +151,7 @@ interest to the individuals named above.
 
     <sites
         source="https://github.com/twjudson/AA-Teachers-Public"
+        html="https://twjudson.github.io/AA-Teachers/"
         />
         <!-- landing="" -->
         <!-- source="" -->
