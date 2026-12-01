@@ -262,7 +262,7 @@ interest to the individuals named above.
         </xsl:if>
     </xsl:variable>
     <!-- Determine a good link for title, in preference -->
-    <!-- @landing, @html, @pdf, @print, null            -->
+    <!-- @landing, @html, @pdf, @print, @source, null   -->
     <xsl:variable name="best-project-url">
         <xsl:choose>
             <xsl:when test="not(normalize-space(sites/@landing) = '')">
@@ -276,6 +276,9 @@ interest to the individuals named above.
             </xsl:when>
             <xsl:when test="not(normalize-space(sites/@print) = '')">
                 <xsl:value-of select="normalize-space(sites/@print)"/>
+            </xsl:when>
+            <xsl:when test="not(normalize-space(sites/@source) = '')">
+                <xsl:value-of select="normalize-space(sites/@source)"/>
             </xsl:when>
             <xsl:otherwise>
                 <xsl:text/>
