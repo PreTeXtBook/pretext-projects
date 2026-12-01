@@ -109,9 +109,9 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="CC"
-        variant="BY-SA" 
+        variant="BY-SA"
         />
 
     <!-- Character of the Project -->
@@ -124,7 +124,7 @@ interest to the individuals named above.
     <!--   @level: secondary, ugld, ugud, grad, research              -->
     <!--   @phase: develop, ready, mature                             -->
 
-    <character 
+    <character
         subject="math"
         level="ugld"
         phase="develop"
@@ -155,16 +155,16 @@ interest to the individuals named above.
     <!--   * knowled, so brevity not required                         -->
 
     <onesentence>
-        A highly tailored linear algebra book to be used at the University 
+        A highly tailored linear algebra book to be used at the University
         of Manitoba for students with mathematical inclinations.
     </onesentence>
 
-    <!-- 
+    <!--
     <description>
         <p></p>
     </description>
      -->
-    
+
     <!-- Features (Binary) -->
 
     <!--   List of features, present or absent                        -->

@@ -110,10 +110,10 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="all-rights"
-        variant="" 
-        version="" 
+        variant=""
+        version=""
         pub-year="2016"
         price=""
         />
@@ -128,7 +128,7 @@ interest to the individuals named above.
     <!--   @level: secondary, ugld, ugud, grad, research              -->
     <!--   @phase: develop, ready, mature                             -->
 
-    <character 
+    <character
         subject="cs"
         level="ugld"
         phase="mature"

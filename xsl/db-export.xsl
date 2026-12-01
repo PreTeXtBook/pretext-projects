@@ -91,7 +91,7 @@ Robert A. Beezer
             <xsl:text>&#xa;</xsl:text>
         </xsl:for-each>
         <xsl:text>)&#xa;</xsl:text>
-    
+
         <!-- list/tuple of values -->
         <xsl:text>VALUES&#xa;</xsl:text>
         <xsl:text>(&#xa;</xsl:text>

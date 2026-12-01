@@ -25,14 +25,14 @@ interest to the individuals named above.
         <displayname>Mark MacLean</displayname>
         <affiliation>University of British Columbia</affiliation>
     </author>
-    <license 
+    <license
         code="CC"
         variant="BY-NC-SA"
-        version="4.0" 
+        version="4.0"
         pub-year="2020"
         price=""
         />
-    <character 
+    <character
         subject="math"
         level="primary"
         phase="ready"

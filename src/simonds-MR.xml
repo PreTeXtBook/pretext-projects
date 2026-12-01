@@ -36,14 +36,14 @@ interest to the individuals named above.
         <affiliation>Portland Community College</affiliation>
     </author>
 
-    <license 
+    <license
         code="CC"
-        variant="BY" 
-        version="4.0" 
+        variant="BY"
+        version="4.0"
         pub-year="2019"
         />
 
-    <character 
+    <character
         subject="math"
         level="ugld"
         phase="ready"

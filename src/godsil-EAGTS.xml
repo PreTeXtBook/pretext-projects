@@ -114,10 +114,10 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="GFDL"
-        variant="" 
-        version="" 
+        variant=""
+        version=""
         pub-year="2011"
         />
         <!-- price="$30.19" -->
@@ -132,7 +132,7 @@ interest to the individuals named above.
     <!--   @level: secondary, ugld, ugud, grad, research              -->
     <!--   @phase: develop, ready, mature                             -->
 
-    <character 
+    <character
         subject="math"
         level="grad"
         phase="mature"
@@ -171,7 +171,7 @@ interest to the individuals named above.
         A monograph on algebraic graph theory illustrated with many embedded Sage cells.
     </onesentence>
 
-    <!-- 
+    <!--
     <description>
         <p></p>
     </description>
@@ -226,7 +226,7 @@ interest to the individuals named above.
     <!-- * a sequence of HTML "p" elements, lists should be OK        -->
     <!-- * can contain simple markup, additional URLs                 -->
     <!-- * a narrative description of any awards received             -->
-<!-- 
+<!--
     <awards>
         <p>Full details of some <em>award</em> received!</p>
         <p>Second paragraph for second award.</p>

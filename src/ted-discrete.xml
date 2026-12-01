@@ -161,9 +161,9 @@ your wishes.  -->
     <!--        for PreTeXt versions                                  -->
 
 <!-- ROB, I guessed since I don't know  what ugld, ugud, etc. mean. -->
-    <character 
+    <character
         subject="math"
-        level="ugld"  
+        level="ugld"
         phase="mature"
         />
 
@@ -219,8 +219,8 @@ your wishes.  -->
     </onesentence>
 
     <description>
-        <p>This course constitutes a mathematically rigorous introduction to sets, 
-        functions, counting, induction, equivalence relations, recursion, 
+        <p>This course constitutes a mathematically rigorous introduction to sets,
+        functions, counting, induction, equivalence relations, recursion,
         elementary graph theory, finite state machines, and languages.</p>
     </description>
 

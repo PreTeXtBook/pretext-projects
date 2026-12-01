@@ -41,14 +41,14 @@ interest to the individuals named above.
         <affiliation>Mt.&#xa0;Hood Community College</affiliation>
     </author>
 
-    <license 
+    <license
         code="CC"
-        variant="BY-SA" 
-        version="4.0" 
+        variant="BY-SA"
+        version="4.0"
         pub-year="2018"
         />
 
-    <character 
+    <character
         subject="math"
         level="ugld"
         phase="ready"

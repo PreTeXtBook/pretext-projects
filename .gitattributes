@@ -1,0 +1,4 @@
+# Keep every text file with Unix line endings (LF), in the repository and
+# in each checkout, whatever the contributor's system or Git settings.
+# Git recognises binary files itself and leaves them alone.
+* text=auto eol=lf

@@ -26,14 +26,14 @@ interest to the individuals named above.
         <displayname>Jeremy Sylvestre</displayname>
         <affiliation>U of Alberta (Augustana Campus)</affiliation>
     </author>
-    <license 
+    <license
         code="GFDL"
-        variant="" 
-        version="" 
+        variant=""
+        version=""
         pub-year="2010"
         price=""
         />
-    <character 
+    <character
         subject="math"
         level="ugld"
         phase="converting"

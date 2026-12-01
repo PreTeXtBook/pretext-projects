@@ -37,14 +37,14 @@ interest to the individuals named above.
     </author>
 
 
-    <license 
+    <license
         code="CC"
-        variant="BY-ND" 
-        version="" 
+        variant="BY-ND"
+        version=""
         pub-year="2011"
         />
 
-    <character 
+    <character
         subject="math"
         level="ugud"
         phase="ready"

@@ -124,9 +124,9 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="CC"
-        variant="BY-SA" 
+        variant="BY-SA"
         pub-year="2018"
         />
 
@@ -151,7 +151,7 @@ interest to the individuals named above.
     <!--        for PreTeXt versions                                  -->
 
 
-    <character 
+    <character
         subject="doc"
         phase="mature"
         />
@@ -207,12 +207,12 @@ interest to the individuals named above.
     <!--   * HTML respected, do use elements like <p>                 -->
 
     <onesentence>
-        This is a help manual for using <i>CalcPlot3D</i>, an interactive 
-        JavaScript app for visualizing multivariable calculus, 
+        This is a help manual for using <i>CalcPlot3D</i>, an interactive
+        JavaScript app for visualizing multivariable calculus,
         differential equations, physics, and more!
     </onesentence>
 
-    <!-- 
+    <!--
     <description>
         <p></p>
     </description>

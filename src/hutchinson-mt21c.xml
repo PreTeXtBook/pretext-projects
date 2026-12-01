@@ -110,10 +110,10 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="GFDL"
-        variant="" 
-        version="" 
+        variant=""
+        version=""
         pub-year="2017"
         />
         <!-- price="$30.19" -->
@@ -128,7 +128,7 @@ interest to the individuals named above.
     <!--   @level: secondary, ugld, ugud, grad, research              -->
     <!--   @phase: develop, ready, mature                             -->
 
-    <character 
+    <character
         subject="music"
         level="ugld"
         phase="develop"
@@ -223,7 +223,7 @@ interest to the individuals named above.
     <!-- * can contain simple markup, additional URLs                 -->
     <!-- * a narrative description of any awards received             -->
 
-<!-- 
+<!--
     <awards>
         <p>Full details of some <em>award</em> received!</p>
         <p>Second paragraph for second award.</p>

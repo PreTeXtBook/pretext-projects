@@ -110,10 +110,10 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="CC"
-        variant="BY-SA" 
-        version="" 
+        variant="BY-SA"
+        version=""
         pub-year="2019"
         price="$16.95"
         />
@@ -139,7 +139,7 @@ interest to the individuals named above.
     <!--        for PreTeXt versions                                  -->
 
 
-    <character 
+    <character
         subject="math"
         level="ugld"
         phase="mature"
@@ -241,11 +241,11 @@ interest to the individuals named above.
     <!-- * can contain simple markup, additional URLs                 -->
     <!-- * a narrative description of any awards received             -->
 
-<!-- 
+<!--
     <awards>
         <p>Full details of some <em>award</em> received!</p>
         <p>Second paragraph for second award.</p>
     </awards>
--->    
+-->
 
 </project>

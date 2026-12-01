@@ -114,10 +114,10 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="GFDL"
-        variant="" 
-        version="" 
+        variant=""
+        version=""
         pub-year="2019"
         price="$11.50"
         />
@@ -132,7 +132,7 @@ interest to the individuals named above.
     <!--   @level: secondary, ugld, ugud, grad, research              -->
     <!--   @phase: develop, ready, mature                             -->
 
-    <character 
+    <character
         subject="math"
         level="ugud"
         phase="ready"
@@ -168,7 +168,7 @@ interest to the individuals named above.
 
     <description>
         <p>
-          <em>Exploring Combinatorial Mathematics</em> is a free and open source textbook suitable for an upper level undergraduate or Master's level discrete math or combinatorics course, especially if the intended audience is pre-service or in-service secondary teachers.  The text borrows material from Bogart's <em><a href="http://bogart.openmathbooks.org/">Combinatorics through Guided Discovery</a></em> and Levin's <em><a href="http://discrete.openmathbooks.org/">Discrete Mathematics: an Open Introduction</a></em>, falling somewhere between these in terms of difficulty. 
+          <em>Exploring Combinatorial Mathematics</em> is a free and open source textbook suitable for an upper level undergraduate or Master's level discrete math or combinatorics course, especially if the intended audience is pre-service or in-service secondary teachers.  The text borrows material from Bogart's <em><a href="http://bogart.openmathbooks.org/">Combinatorics through Guided Discovery</a></em> and Levin's <em><a href="http://discrete.openmathbooks.org/">Discrete Mathematics: an Open Introduction</a></em>, falling somewhere between these in terms of difficulty.
         </p>
         <p>
           This book was written specifically to be used as the textbook for the Master's level Discrete Mathematics course at

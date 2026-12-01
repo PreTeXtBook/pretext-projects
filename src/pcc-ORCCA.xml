@@ -21,14 +21,14 @@ interest to the individuals named above.
         <displayname>Portland Community College Faculty</displayname>
     </author>
     <affiliation>Portland Community College</affiliation>
-    <license 
+    <license
         code="CC"
         variant="BY"
-        version="4.0" 
+        version="4.0"
         pub-year="2018"
         price="$15.40"
         />
-    <character 
+    <character
         subject="math"
         level="ugld"
         phase="ready"

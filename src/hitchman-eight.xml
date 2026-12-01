@@ -109,10 +109,10 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="CC"
-        variant="BY-SA" 
-        version="" 
+        variant="BY-SA"
+        version=""
         pub-year="2017"
         price=""
         />
@@ -127,7 +127,7 @@ interest to the individuals named above.
     <!--   @level: secondary, ugld, ugud, grad, research              -->
     <!--   @phase: develop, ready, mature                             -->
 
-    <character 
+    <character
         subject="expository"
         level="ugld"
         phase="mature"
@@ -166,7 +166,7 @@ interest to the individuals named above.
         A humorous work of mathematical historical fiction aimed at celebrating the greatness of the number 8, while showcasing a variety of features in PreTeXt publishing.
     </onesentence>
 
-    <!-- 
+    <!--
     <description>
         <p></p>
     </description>
