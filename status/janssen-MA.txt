@@ -1,0 +1,19 @@
+# Catalog status of janssen-MA
+
+entry: janssen-MA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://ringswithinquiry.org/rwi/
+html-built: 2024-05-13
+html-pages-read: 29
+source: https://github.com/mkjanssen/IBL-modernalgebra
+source-branch: master
+source-commit: c1e952c6bee9af56b9a8eeef86f0ac59bf52d530
+source-commit-date: 2023-07-19
+source-main: ptx/index.ptx
+document-id: none in the source
+licence: CC BY-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2024-05-13; source at c1e952c; status OK

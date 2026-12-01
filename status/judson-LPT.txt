@@ -1,0 +1,20 @@
+# Catalog status of judson-LPT
+
+entry: judson-LPT
+kind: book
+status: Archived
+checked: 2026-12-01
+html: https://web.archive.org/web/20240310010711/https://faculty.sfasu.edu/judsontw/lpt/html/
+html-built: 2019-10-24
+html-pages-read: 33
+source: https://github.com/twjudson/lpt
+source-branch: master
+source-commit: 0e9059f72790483905df847ced9849ee926f3c3b
+source-commit-date: 2019-12-12
+source-main: mth-300-book.xml
+document-id: none in the source
+licence: GFDL 1.2
+features-note: features not evaluated in pull request #76 (the archived copy was read after it)
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2019-10-24; source at 0e9059f; status Archived

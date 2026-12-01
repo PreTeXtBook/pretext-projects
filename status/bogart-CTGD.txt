@@ -1,0 +1,19 @@
+# Catalog status of bogart-CTGD
+
+entry: bogart-CTGD
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://bogart.openmathbooks.org/ctgd/ctgd.html
+html-built: 2018-08-13
+html-pages-read: 51
+source: https://github.com/OpenDiscreteMath/ibl-combinatorics
+source-branch: update-bogart
+source-commit: 227b52cc2a3f6d1a37904c6323c176ddd928e5e8
+source-commit-date: 2023-03-08
+source-main: source/main.ptx
+document-id: none in the source
+licence: GFDL 1.3
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2018-08-13; source at 227b52c; status OK

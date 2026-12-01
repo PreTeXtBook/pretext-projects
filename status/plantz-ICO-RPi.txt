@@ -1,0 +1,15 @@
+# Catalog status of plantz-ICO-RPi
+
+entry: plantz-ICO-RPi
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://bob.cs.sonoma.edu/IntroCompOrg-RPi/intro-co-rpi.html
+html-built: 2021-06-15
+html-pages-read: 143
+source: none listed
+document-id: unknown (no source)
+licence: all-rights
+
+history:
+2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2021-06-15; status OK

@@ -1,0 +1,17 @@
+# Catalog status of bartlett-W214
+
+entry: bartlett-W214
+kind: book
+status: Source only
+checked: 2026-12-01
+html: none
+source: https://github.com/aluminum1/w214-la
+source-branch: master
+source-commit: c652e36993817d8ec981cb68e04aed919258db4c
+source-commit-date: 2019-05-29
+source-main: ptx/W214-Lin-Alg.ptx
+document-id: none in the source
+licence: undecided (the book states no licence; entry left as it was)
+
+history:
+2026-12-01  licence, features and phase checked against the source (pull request #76); source at c652e36; status Source only

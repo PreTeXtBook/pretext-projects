@@ -1,0 +1,19 @@
+# Catalog status of yoshiwara-trig
+
+entry: yoshiwara-trig
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://yoshiwarabooks.org/trig/
+html-built: 2026-08-01
+html-pages-read: 63
+source: https://github.com/byoshiwara/trig
+source-branch: master
+source-commit: c3b9ef6249019bcc0eb87b5574feb7266ebbd641
+source-commit-date: 2026-11-04
+source-main: ptx/trig.xml
+document-id: trig
+licence: GFDL 1.2
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2026-08-01; source at c3b9ef6; status OK

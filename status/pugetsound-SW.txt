@@ -1,0 +1,19 @@
+# Catalog status of pugetsound-SW
+
+entry: pugetsound-SW
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://soundwriting.pugetsound.edu/universal/
+html-built: 2025-03-04
+html-pages-read: 199
+source: https://github.com/UPS-CWLT/soundwriting
+source-branch: master
+source-commit: 54d443ed5fede213bf3646bfe9712e5dffc58e26
+source-commit-date: 2025-03-09
+source-main: source/SoundWriting.ptx
+document-id: pugetsound-SW
+licence: CC BY-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2025-03-04; source at 54d443e; status OK

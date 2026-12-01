@@ -1,0 +1,19 @@
+# Catalog status of seeburger-CP3D
+
+entry: seeburger-CP3D
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://c3d.libretexts.org/CalcPlot3D/CalcPlot3D-Help/index.html
+html-built: 2022-06-10
+html-pages-read: 67
+source: https://github.com/pseeburger/calcplot3d-help
+source-branch: master
+source-commit: 0dd9c9e1b55f2a968bef7a3cf19c829327a19163
+source-commit-date: 2026-03-17
+source-main: source/calcplot3d-help.ptx
+document-id: none in the source
+licence: CC BY-SA (the book states no licence; entry left as it was)
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2022-06-10; source at 0dd9c9e; status OK

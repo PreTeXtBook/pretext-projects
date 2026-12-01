@@ -1,0 +1,19 @@
+# Catalog status of hammond-M321
+
+entry: hammond-M321
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://mathsquirrel.com/discretebook/
+html-built: 2026-08-25
+html-pages-read: 36
+source: https://github.com/jmhammond/class-notes
+source-branch: main
+source-commit: 98fffd4c538e05bcc205103d4842f0dd96eb619f
+source-commit-date: 2026-08-26
+source-main: source/main.ptx
+document-id: none in the source
+licence: CC BY-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2026-08-25; source at 98fffd4; status OK

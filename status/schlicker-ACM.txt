@@ -1,0 +1,19 @@
+# Catalog status of schlicker-ACM
+
+entry: schlicker-ACM
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://activecalculus.org/multi/
+html-built: 2026-10-22
+html-pages-read: 257
+source: https://github.com/active-calculus/active-calculus-vector
+source-branch: main
+source-commit: bc990b39c9f4884d4400de67c0a361d3fa2dac36
+source-commit-date: 2026-11-25
+source-main: source/main.ptx
+document-id: acmulti
+licence: CC BY-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2026-10-22; source at bc990b3; status OK

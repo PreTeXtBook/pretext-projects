@@ -1,0 +1,19 @@
+# Catalog status of levin-DMOI
+
+entry: levin-DMOI
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://discrete.openmathbooks.org/dmoi4/
+html-built: 2026-10-15
+html-pages-read: 64
+source: https://github.com/oscarlevin/discrete-book/
+source-branch: main
+source-commit: 1a2005c6797bec10289f09e706f81c6c4b809a52
+source-commit-date: 2026-11-05
+source-main: source/dmoi.ptx
+document-id: dmoi-4
+licence: CC BY-NC-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2026-10-15; source at 1a2005c; status OK

@@ -1,0 +1,19 @@
+# Catalog status of FRY-CLP1
+
+entry: FRY-CLP1
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://personal.math.ubc.ca/~CLP/CLP1/clp_1_dc/index.html
+html-built: 2024-08-16
+html-pages-read: 83
+source: https://github.com/arechnitzer/CLP1
+source-branch: master
+source-commit: 9f0295936d395bec68dab7915057135a2c7f0414
+source-commit-date: 2024-08-15
+source-main: pretext/clp_1_dc.xml
+document-id: none in the source
+licence: CC BY-NC-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2024-08-16; source at 9f02959; status OK

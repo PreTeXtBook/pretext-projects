@@ -1,0 +1,19 @@
+# Catalog status of yoshiwara-mfg
+
+entry: yoshiwara-mfg
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://yoshiwarabooks.org/mfg/
+html-built: 2026-11-27
+html-pages-read: 128
+source: https://github.com/byoshiwara/mfg
+source-branch: master
+source-commit: 4464b033ad89974cd01b2854fba21385c534432b
+source-commit-date: 2026-11-29
+source-main: ptx/mfg.xml
+document-id: mfg
+licence: GFDL 1.2
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2026-11-27; source at 4464b03; status OK

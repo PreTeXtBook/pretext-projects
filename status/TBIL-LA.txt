@@ -1,0 +1,19 @@
+# Catalog status of TBIL-LA
+
+entry: TBIL-LA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://library.tbil.org/2026/linear-algebra/
+html-built: 2026-07-28
+html-pages-read: 44
+source: https://github.com/TeamBasedInquiryLearning/library
+source-branch: main
+source-commit: 72a7a9429273b382deceeab24801a951a074e659
+source-commit-date: 2026-11-13
+source-main: source/linear-algebra/source/main.ptx
+document-id: tbilla
+licence: CC BY-NC-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2026-07-28; source at 72a7a94; status OK

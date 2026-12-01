@@ -1,0 +1,19 @@
+# Catalog status of FRY-CLP4
+
+entry: FRY-CLP4
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://personal.math.ubc.ca/~CLP/CLP4/clp_4_vc/index.html
+html-built: 2024-08-16
+html-pages-read: 56
+source: https://github.com/arechnitzer/CLP4
+source-branch: master
+source-commit: 6743bab1648c442c4efdf06f4b05be1bfc83db72
+source-commit-date: 2024-08-15
+source-main: pretext/clp_4_vc.ptx
+document-id: none in the source
+licence: CC BY-NC-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2024-08-16; source at 6743bab; status OK

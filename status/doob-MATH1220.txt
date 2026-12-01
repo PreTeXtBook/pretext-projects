@@ -1,0 +1,15 @@
+# Catalog status of doob-MATH1220
+
+entry: doob-MATH1220
+kind: book
+status: OK
+checked: 2026-12-01
+html: http://linearalgebra.math.umanitoba.ca/math1220
+html-built: 2021-01-26
+html-pages-read: 64
+source: none listed
+document-id: unknown (no source)
+licence: CC BY-SA (the book states no licence; entry left as it was)
+
+history:
+2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2021-01-26; status OK

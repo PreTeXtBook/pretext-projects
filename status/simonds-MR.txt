@@ -1,0 +1,16 @@
+# Catalog status of simonds-MR
+
+entry: simonds-MR
+kind: book
+status: Archived
+checked: 2026-12-01
+html: https://web.archive.org/web/20260911184033/https://spot.pcc.edu/slc/mathresources/output/html/
+html-built: 2021-04-26
+html-pages-read: front matter only
+source: none listed
+document-id: unknown (no source)
+licence: CC BY 4.0
+features-note: features not evaluated in pull request #76 (the archived copy was read after it)
+
+history:
+2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2021-04-26; status Archived

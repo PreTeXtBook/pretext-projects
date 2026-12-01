@@ -1,0 +1,19 @@
+# Catalog status of lee-MIS
+
+entry: lee-MIS
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://spot.pcc.edu/math/mathinsociety
+html-built: 2024-07-19
+html-pages-read: 46
+source: https://github.com/vegatron916/MathInSocietyPCC
+source-branch: master
+source-commit: 6efe54f3c90852314cd08a3d3eeee80888d63a8b
+source-commit-date: 2024-02-05
+source-main: src/index.ptx
+document-id: none in the source
+licence: CC BY-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2024-07-19; source at 6efe54f; status OK
