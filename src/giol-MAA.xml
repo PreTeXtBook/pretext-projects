@@ -40,7 +40,7 @@ interest to the individuals named above.
 <!-- project/@updated (required):                                     -->
 <!--   * date of most recent review for correctness YYYY-MM-DD        -->
 
-<project xml:id="giol-MAA" updated="2019-11-25">
+<project xml:id="giol-MAA" updated="2019-11-25" xml:lang="fr-FR">
 
     <!-- Project Title -->
 

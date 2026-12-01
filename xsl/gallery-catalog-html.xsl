@@ -352,6 +352,15 @@ interest to the individuals named above.
             <span class="authors">
                 <xsl:apply-templates select="author"/>
             </span>
+            <!-- a book not in English says which language it is in -->
+            <xsl:if test="@xml:lang and not(starts-with(@xml:lang, 'en'))">
+                <xsl:text> </xsl:text>
+                <span class="language">
+                    <xsl:text>(in </xsl:text>
+                    <xsl:apply-templates select="." mode="language-name"/>
+                    <xsl:text>)</xsl:text>
+                </span>
+            </xsl:if>
         </div>
         <!-- "onesentence" is required, once enforced can drop test on "description" -->
         <xsl:if test="onesentence|description">
@@ -371,6 +380,26 @@ interest to the individuals named above.
             <xsl:apply-templates select="license"/>
         </div>
     </div>
+</xsl:template>
+
+<!-- English name of a project's language, from its xml:lang -->
+<xsl:template match="project" mode="language-name">
+    <xsl:variable name="code" select="substring-before(concat(@xml:lang, '-'), '-')"/>
+    <xsl:choose>
+        <xsl:when test="$code = 'fr'">French</xsl:when>
+        <xsl:when test="$code = 'es'">Spanish</xsl:when>
+        <xsl:when test="$code = 'pt'">Portuguese</xsl:when>
+        <xsl:when test="$code = 'de'">German</xsl:when>
+        <xsl:when test="$code = 'it'">Italian</xsl:when>
+        <xsl:when test="$code = 'vi'">Vietnamese</xsl:when>
+        <xsl:when test="$code = 'id'">Indonesian</xsl:when>
+        <xsl:when test="$code = 'ja'">Japanese</xsl:when>
+        <xsl:when test="$code = 'ko'">Korean</xsl:when>
+        <xsl:when test="$code = 'zh'">Chinese</xsl:when>
+        <xsl:otherwise>
+            <xsl:value-of select="@xml:lang"/>
+        </xsl:otherwise>
+    </xsl:choose>
 </xsl:template>
 
 <xsl:template match="author">
