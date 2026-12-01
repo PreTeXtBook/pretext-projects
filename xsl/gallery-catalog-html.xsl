@@ -170,13 +170,10 @@ interest to the individuals named above.
                         <xsl:with-param name="heading" select="'Miscellaneous'"/>
                         <xsl:with-param name="subject" select="'misc'"/>
                     </xsl:apply-templates>
-                    <!-- all "music" are under development -->
-                    <!--
                     <xsl:apply-templates select="." mode="subject-level">
                         <xsl:with-param name="heading" select="'Music'"/>
                         <xsl:with-param name="subject" select="'music'"/>
                     </xsl:apply-templates>
-                     -->
                     <xsl:apply-templates select="." mode="subject-level">
                         <xsl:with-param name="heading" select="'Writing'"/>
                         <xsl:with-param name="subject" select="'writing'"/>
