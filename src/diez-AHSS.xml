@@ -31,22 +31,22 @@ interest to the individuals named above.
     <!-- <subtitle></subtitle> -->
 
 
-    <author url="mailto:david@openintro.org "> <!-- or http(s):// -->
+    <author url="mailto:david@openintro.org"> <!-- or http(s):// -->
         <displayname>David Diez</displayname>
         <!-- <affiliation></affiliation> -->
     </author>
 
-    <author url="mailto:mine@openintro.org ">
+    <author url="mailto:mine@openintro.org">
         <displayname>Mine Çetinkaya-Rundel</displayname>
         <affiliation>Duke University</affiliation>
     </author>
 
-    <author url="mailto:leah@openintro.org ">
+    <author url="mailto:leah@openintro.org">
         <displayname>Leah Dorazio</displayname>
         <affiliation>San Francisco University High School</affiliation>
     </author>
 
-    <author url="mailto:chris@openintro.org ">
+    <author url="mailto:chris@openintro.org">
         <displayname>Chris Barr</displayname>
         <!-- <affiliation></affiliation> -->
     </author>
