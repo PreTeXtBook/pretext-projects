@@ -46,7 +46,7 @@ interest to the individuals named above.
         <onesentence>Comprehensive treatment of college algebra organized around modeling, functions, and graphs.</onesentence>
     </exemplar>
     <!--  -->
-   <exemplar ref="pcc-ORCAA" best-url="landing" poster="https://spot.pcc.edu/math/orcca/ed2/html/images/ORCCAbrandlogo.png">
+   <exemplar ref="pcc-ORCCA" best-url="landing" poster="https://spot.pcc.edu/math/orcca/ed2/html/images/ORCCAbrandlogo.png">
         <onesentence>7,000 exercises, with 5,600 implemented in WeBWorK.</onesentence>
     </exemplar>
     <!--  -->

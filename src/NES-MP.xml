@@ -40,7 +40,7 @@ interest to the individuals named above.
 <!-- project/@updated (required):                                     -->
 <!--   * date of most recent review for correctness YYYY-MM-DD        -->
 
-<project xml:id="NES-MP.xml" updated="2019-12-01">
+<project xml:id="NES-MP" updated="2019-12-01">
 
     <!-- Project Title -->
 
