@@ -99,7 +99,9 @@ interest to the individuals named above.
     <!--   * include a currency symbol                                -->
 
     <license
-	code="undecided"
+	code="GFDL"
+	version="1.2"
+	pub-year="2018"
 	/>
 
     <!-- Character of the Project -->

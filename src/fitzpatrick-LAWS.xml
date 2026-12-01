@@ -126,9 +126,11 @@ interest to the individuals named above.
     <!--   * include a currency symbol                                -->
 
     <license
-        code="undecided"
+        code="CC"
         pub-year="2019"
         price=""
+        variant="BY-SA"
+        version="4.0"
         />
 
     <!-- Character of the Project -->
