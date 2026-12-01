@@ -14,7 +14,7 @@ interest to the individuals named above.
 <!-- Version   2 -->
 <!-- ########### -->
 
-<project xml:id="pcc-ORCAA" updated="2019-05-22">
+<project xml:id="pcc-ORCCA" updated="2019-05-22">
     <title>ORCCA</title>
     <subtitle>Open Resources for Community College Algebra</subtitle>
     <author>
@@ -77,7 +77,7 @@ interest to the individuals named above.
         />
     <awards>
         <p>
-            ORCAA was awarded a 2018 Digital Learning Innovation Award, with a $10,000 prize, from the Online Learning Consortium.
+            ORCCA was awarded a 2018 Digital Learning Innovation Award, with a $10,000 prize, from the Online Learning Consortium.
         </p>
         <p>
             <a href="https://www.pcc.edu/news/2019/02/pcc-math-faculty-earn-2018-olc-digital-learning-innovation-award-for-open-resource-textbook/">Details</a>
