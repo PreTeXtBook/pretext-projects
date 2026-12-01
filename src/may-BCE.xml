@@ -83,6 +83,10 @@ interest to the individuals named above.
         <displayname>Mike May</displayname>
         <affiliation>Saint Louis University</affiliation>
     </author>
+    <author>
+        <displayname>Anneke Bart</displayname>
+        <affiliation>Saint Louis University</affiliation>
+    </author>
     <!-- multiple authors, all colleagues  -->
     <affiliation></affiliation>
 
@@ -126,8 +130,8 @@ interest to the individuals named above.
 
     <license 
         code="CC"
-        variant="BY-SA-NC" 
-        version="" 
+        variant="BY-NC-SA"
+        version="4.0"
         pub-year="2011"
         />
 

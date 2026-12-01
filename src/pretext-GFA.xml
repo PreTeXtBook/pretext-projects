@@ -147,8 +147,8 @@ interest to the individuals named above.
     <sites
         landing="https://pretextbook.org/documentation.html"
         source="https://github.com/BooksHTML/gfa"
-        html="https://pretextbook.org/gfa/html/"
-        pdf="https://pretextbook.org/gfa/git-for-authors.pdf"
+        html="https://pretextbook.org/doc/gfa/html/"
+        pdf="https://pretextbook.org/doc/gfa/gfa.pdf"
         />
 
     <!-- Description (Blurb) -->

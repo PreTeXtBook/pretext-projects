@@ -47,7 +47,8 @@ interest to the individuals named above.
     <!-- title (required):                                            -->
     <!--   * complete project (book) title, capitalized               -->
     <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
-    <title>Lecture Notes for Math 3410, with Computational Examples</title>
+    <title>Linear Algebra</title>
+    <subtitle>A second course, featuring proofs and Python</subtitle>
     <!-- subtitle (optional):                                         -->
     <!--   * same formatting as "title"                               -->
     <!--   * uncomment next line to employ                            -->

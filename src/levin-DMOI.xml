@@ -50,7 +50,7 @@ interest to the individuals named above.
     <title>Discrete Mathematics</title>
     <!-- subtitle (optional):                                         -->
     <!--   * same formatting as "title"                               -->
-    <subtitle>an Open Introduction</subtitle>
+    <subtitle>An Open Introduction</subtitle>
 
     <!-- Authors   -->
 
@@ -145,10 +145,10 @@ interest to the individuals named above.
     <!-- * @ancillary2 does not yet exist, send request               -->
 
     <sites
-        landing="http://discrete.openmathbooks.org/dmoi3.html"
+        landing="https://discrete.openmathbooks.org/dmoi4.html"
         source="https://github.com/oscarlevin/discrete-book/"
-        html="http://discrete.openmathbooks.org/dmoi3/dmoi.html"
-        pdf="http://discrete.openmathbooks.org/pdfs/dmoi3-tablet.pdf"
+        html="https://discrete.openmathbooks.org/dmoi4/"
+        pdf="https://discrete.openmathbooks.org/pdfs/dmoi4.pdf"
         print="https://amzn.to/2BTlcR7"
         ancillary1=""
         />

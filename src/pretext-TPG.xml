@@ -89,6 +89,9 @@ interest to the individuals named above.
     <author url="https://appliedcombinatorics.org/appcomb/about-the-authors/"> <!-- or mailto: -->
         <displayname>Mitchel T. Keller</displayname>
     </author>
+    <author url="https://math.oscarlevin.com/">
+        <displayname>Oscar Levin</displayname>
+    </author>
     <!-- multiple authors, all colleagues  -->
     <affiliation>PreTeXt</affiliation>
 
