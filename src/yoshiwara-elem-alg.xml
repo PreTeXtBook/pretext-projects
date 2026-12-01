@@ -109,7 +109,7 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="GFDL"
         pub-year="2018"
         price="$45.00"
@@ -125,7 +125,7 @@ interest to the individuals named above.
     <!--   @level: secondary, ugld, ugud, grad, research              -->
     <!--   @phase: develop, ready, mature                             -->
 
-    <character 
+    <character
         subject="math"
         level="ugld"
         phase="mature"
@@ -167,7 +167,7 @@ interest to the individuals named above.
 
         <ul>
             <li>The reading is broken into small segments by using boxes around Examples, definitions, and rules, and flags including Caution, Look Closer, and Look Ahead.</li>
-            <li>We want students to learn how to read a math book, so we have included Reading Questions that mirror the content of the lesson. For example, the first Reading Question is <q>A numerical quantity that changes over time or in different situations is called a  
+            <li>We want students to learn how to read a math book, so we have included Reading Questions that mirror the content of the lesson. For example, the first Reading Question is <q>A numerical quantity that changes over time or in different situations is called a
             __________ .</q> Ideally, students would answer these questions before class, perhaps through an on-line homework system.</li>
             <li>Each section ends with a Skills Warm-Up (with answers) for students to complete on their own. The Skills Warm-Up problems review an arithmetic or algebraic technique needed for the Lesson that follows.</li>
             <li>Because choosing appropriate scales for the axes is a time-consuming task for beginning students, the text includes labeled grids for most of the graphing exercises. Ready-made grids allow students to consider a wider range of examples (with <q>harder</q> numbers) and to focus on the properties of the graphs, such as intercepts and slope, and on interpreting the information given by the graph. If students are using technology to create graphs, the grids can help them choose an appropriate window.</li>

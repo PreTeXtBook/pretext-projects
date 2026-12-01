@@ -48,12 +48,12 @@ interest to the individuals named above.
         <affiliation>Western Connecticut State University</affiliation>
     </author>
 
-    <license 
+    <license
         code="GFDL"
         pub-year="2017"
     />
 
-    <character 
+    <character
         subject="math"
         level="ugld"
         phase="develop"
@@ -69,7 +69,7 @@ interest to the individuals named above.
         A hands-on, original source, look at the evolution of cryptology.
     </onesentence>
 
-    <!-- 
+    <!--
     <description>
         <p></p>
     </description>

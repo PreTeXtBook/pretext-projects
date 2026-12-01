@@ -46,14 +46,14 @@ interest to the individuals named above.
     </author>
 
 
-    <license 
+    <license
         code="CC"
-        variant="BY-NC" 
-        version="4.0" 
+        variant="BY-NC"
+        version="4.0"
         pub-year="2018"
         />
 
-    <character 
+    <character
         subject="math"
         level="ugld"
         phase="converting"

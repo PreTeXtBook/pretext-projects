@@ -82,7 +82,7 @@ interest to the individuals named above.
         <displayname>Michael K. Janssen</displayname>
         <affiliation>Dordt University</affiliation>
     </author>
-    
+
     <author> <!-- or mailto: -->
         <displayname>Melissa Lindsey</displayname>
         <affiliation>University of Wisconsin-Madison</affiliation>
@@ -129,10 +129,10 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="CC"
-        variant="" 
-        version="" 
+        variant=""
+        version=""
         pub-year="2019"
         price=""
         />
@@ -158,7 +158,7 @@ interest to the individuals named above.
     <!--        for PreTeXt versions                                  -->
 
 
-    <character 
+    <character
         subject="math"
         level="ugud"
         phase="ready"

@@ -125,7 +125,7 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="undecided"
         pub-year="2019"
     />
@@ -151,7 +151,7 @@ interest to the individuals named above.
     <!--        for PreTeXt versions                                  -->
 
 
-    <character 
+    <character
         subject="engr"
         level="ugld"
         phase="develop"
@@ -181,7 +181,7 @@ interest to the individuals named above.
 
     <sites
         />
-    <!--   
+    <!--
         landing=""
         source=""
         html=""

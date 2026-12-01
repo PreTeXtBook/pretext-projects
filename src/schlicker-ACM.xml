@@ -123,10 +123,10 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="CC"
-        variant="BY-SA" 
-        version="2.0" 
+        variant="BY-SA"
+        version="2.0"
         pub-year="2015"
         price="$15.95"
         />
@@ -141,7 +141,7 @@ interest to the individuals named above.
     <!--   @level: secondary, ugld, ugud, grad, research              -->
     <!--   @phase: develop, ready, mature                             -->
 
-    <character 
+    <character
         subject="math"
         level="ugld"
         phase="mature"

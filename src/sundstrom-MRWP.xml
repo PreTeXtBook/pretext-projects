@@ -127,11 +127,11 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="CC"
-        variant="BY-NC-SA" 
-        version="3.0" 
-        pub-year="2013" 
+        variant="BY-NC-SA"
+        version="3.0"
+        pub-year="2013"
         price="$22.00"
         />
 
@@ -159,7 +159,7 @@ interest to the individuals named above.
     <!--        for PreTeXt versions                                  -->
 
 
-    <character 
+    <character
         subject="math"
         level="ugld"
         phase="mature"
@@ -221,20 +221,20 @@ interest to the individuals named above.
     <!--   * HTML respected, do use elements like <p>                 -->
 
     <onesentence>
-        <i>Mathematical Reasoning: Writing and Proof</i> is a text for the ﬁrst college 
-        mathematics course that introduces students to the processes of constructing 
+        <i>Mathematical Reasoning: Writing and Proof</i> is a text for the ﬁrst college
+        mathematics course that introduces students to the processes of constructing
         and writing proofs and focuses on the formal development of mathematics.
     </onesentence>
 
     <description>
         <p>
-          <i>Mathematical Reasoning: Writing and Proof</i> is a text for the ﬁrst college 
-          mathematics course that introduces students to the processes of constructing 
-          and writing proofs and focuses on the formal development of mathematics. Version 3 of 
-          this book is almost identical to Version 2.1. The main change is that the preview 
-          activities in Version 2.1 have been renamed to beginning activities in Version 3. 
-          This was done to emphasize that these activities are meant to be completed before 
-          starting the rest of the section and are not just a short preview of what is to 
+          <i>Mathematical Reasoning: Writing and Proof</i> is a text for the ﬁrst college
+          mathematics course that introduces students to the processes of constructing
+          and writing proofs and focuses on the formal development of mathematics. Version 3 of
+          this book is almost identical to Version 2.1. The main change is that the preview
+          activities in Version 2.1 have been renamed to beginning activities in Version 3.
+          This was done to emphasize that these activities are meant to be completed before
+          starting the rest of the section and are not just a short preview of what is to
           come in the rest of the section.
         </p>
         <p>
@@ -252,8 +252,8 @@ interest to the individuals named above.
             </li>
             <li>
               <p>
-                develop the ability to construct and write mathematical proofs using 
-                standard methods of mathematical proof including direct proofs, proof by 
+                develop the ability to construct and write mathematical proofs using
+                standard methods of mathematical proof including direct proofs, proof by
                 contradiction, mathematical induction, case analysis, and counterexamples;
               </p>
             </li>
@@ -269,8 +269,8 @@ interest to the individuals named above.
             </li>
             <li>
               <p>
-                improve their quality of communication in mathematics, which includes 
-                improving writing techniques, reading comprehension, and oral communication 
+                improve their quality of communication in mathematics, which includes
+                improving writing techniques, reading comprehension, and oral communication
                 in mathematics;
               </p>
             </li>
@@ -281,27 +281,27 @@ interest to the individuals named above.
             </li>
             <li>
               <p>
-                Another important goal of this text is to provide students with material 
+                Another important goal of this text is to provide students with material
                 that will be needed for their further study of mathematics.
               </p>
             </li>
           </ul>
         </p>
         <p>
-          Important features of the book include: Emphasis on writing in mathematics; 
+          Important features of the book include: Emphasis on writing in mathematics;
           instruction in the process of constructing proofs; and an emphasis on active learning.
         </p>
         <p>
-          Screencasts designed for use with the book can be found on 
+          Screencasts designed for use with the book can be found on
           <a href="http://www.youtube.com/playlist?list=PL2419488168AE7001">YouTube</a>.
         </p>
         <p>
-          Note to Instructors: Please contact Ted Sundstrom at 
-          <a href="mailto:mathreasoning@gmail.com">mathreasoning@gmail.com</a> for 
-          information about instructor resources such as solutions to the preview activities 
-          and solutions to the exercises. In your email, please include the name of your 
-          institution (school, college, or university), the course for which you are 
-          considering using the text, and a link to a website that can be used to verify 
+          Note to Instructors: Please contact Ted Sundstrom at
+          <a href="mailto:mathreasoning@gmail.com">mathreasoning@gmail.com</a> for
+          information about instructor resources such as solutions to the preview activities
+          and solutions to the exercises. In your email, please include the name of your
+          institution (school, college, or university), the course for which you are
+          considering using the text, and a link to a website that can be used to verify
           your position at your institution.
         </p>
     </description>
@@ -372,9 +372,9 @@ interest to the individuals named above.
 
     <awards>
         <p>
-          Version 2.1 was the recipient of the inaugural 
+          Version 2.1 was the recipient of the inaugural
           <a href="https://maa.org/daniel-solow-authors-award/">Daniel Solow Author's Award</a>
-          in 2017 from the Mathematical Association of America. 
+          in 2017 from the Mathematical Association of America.
         </p>
         <p>
           <a href="https://web.archive.org/web/20220114125609/https://www.gvsu.edu/clas/clas-acts-february-2017-850.htm">Click here for an article that appeared in CLAS Acts</a>,

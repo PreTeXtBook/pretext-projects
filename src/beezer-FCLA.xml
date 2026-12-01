@@ -20,13 +20,13 @@ interest to the individuals named above.
         <displayname>Robert A. Beezer</displayname>
         <affiliation>U of Puget Sound</affiliation>
     </author>
-    <license 
+    <license
         code="GFDL"
-        version="1.3" 
+        version="1.3"
         pub-year="2004"
         price="$30.19"
         />
-    <character 
+    <character
         subject="math"
         level="ugld"
         phase="mature"

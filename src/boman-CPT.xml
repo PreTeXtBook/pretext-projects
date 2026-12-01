@@ -128,9 +128,9 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="CC"
-        variant="BY-NC-SA" 
+        variant="BY-NC-SA"
         pub-year="2014"
         />
         <!-- version=""  -->
@@ -157,7 +157,7 @@ interest to the individuals named above.
     <!--        for PreTeXt versions                                  -->
 
 
-    <character 
+    <character
         subject="math"
         level="ugld"
         phase="converting"

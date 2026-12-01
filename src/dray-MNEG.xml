@@ -127,10 +127,10 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="CC"
-        variant="BY-NC-ND" 
-        version="" 
+        variant="BY-NC-ND"
+        version=""
         pub-year="2022"
         price=""
         />
@@ -156,7 +156,7 @@ interest to the individuals named above.
     <!--        for PreTeXt versions                                  -->
 
 
-    <character 
+    <character
         subject="math"
         level="ugud"
         phase="mature"

@@ -110,10 +110,10 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="CC"
-        variant="A-NC-SA" 
-        version="" 
+        variant="A-NC-SA"
+        version=""
         pub-year="2010"
         price="$36.00"
         />
@@ -128,7 +128,7 @@ interest to the individuals named above.
     <!--   @level: secondary, ugld, ugud, grad, research              -->
     <!--   @phase: develop, ready, mature                             -->
 
-    <character 
+    <character
         subject="math"
         level="ugud"
         phase="mature"
@@ -164,10 +164,10 @@ interest to the individuals named above.
     <!--   * knowled, so brevity not required                         -->
 
     <onesentence>
-        A discrete mathematics text for a two-semester sequence that includes 
+        A discrete mathematics text for a two-semester sequence that includes
         applied abstract algebra.
      </onesentence>
-    <!-- 
+    <!--
         <description>
             <p></p>
          </description>
@@ -221,7 +221,7 @@ interest to the individuals named above.
     <!-- * "awards" element is optional                               -->
     <!-- * a sequence of HTML "p" elements, lists should be OK        -->
     <!-- * can contain simple markup, additional URLs                 -->
-    <!-- * a narrative description of any awards received            
+    <!-- * a narrative description of any awards received
 
     <awards>
         <p>Full details of some <em>award</em> received!</p>

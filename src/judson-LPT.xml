@@ -120,10 +120,10 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="GFDL"
-        variant="" 
-        version="" 
+        variant=""
+        version=""
         pub-year="2019"
         />
 
@@ -137,7 +137,7 @@ interest to the individuals named above.
     <!--   @level: secondary, ugld, ugud, grad, research              -->
     <!--   @phase: develop, ready, mature                             -->
 
-    <character 
+    <character
         subject="math"
         level="ugud"
         phase="ready"
@@ -171,13 +171,13 @@ interest to the individuals named above.
     <!--   * knowled, so brevity not required                         -->
 
     <onesentence>
-        <i>Logic and Proof for Teachers</i> (<em>LPT</em>) is an open source textbook designed to teach logic and proof to middle and high school teachers. 
+        <i>Logic and Proof for Teachers</i> (<em>LPT</em>) is an open source textbook designed to teach logic and proof to middle and high school teachers.
     </onesentence>
-    <!-- 
+    <!--
     <description>
         <p></p>
     </description>
-     -->    
+     -->
 
     <!-- Features (Binary) -->
 

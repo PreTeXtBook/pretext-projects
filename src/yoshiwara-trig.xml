@@ -84,7 +84,7 @@ interest to the individuals named above.
         <displayname>Bruce Yoshiwara</displayname>
     </author>
     <!-- multiple authors, all colleagues  -->
-    
+
     <!-- License/Terms of Distribution -->
 
     <!-- * license refers to the status of editable source, not       -->
@@ -110,7 +110,7 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="GFDL"
         pub-year="2018"
         price="$42.00"
@@ -126,7 +126,7 @@ interest to the individuals named above.
     <!--   @level: secondary, ugld, ugud, grad, research              -->
     <!--   @phase: develop, ready, mature                             -->
 
-    <character 
+    <character
         subject="math"
         level="ugld"
         phase="mature"

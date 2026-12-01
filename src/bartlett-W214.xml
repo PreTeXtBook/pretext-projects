@@ -111,11 +111,11 @@ interest to the individuals named above.
 
     <!-- Still thinking about license - commented out originally      -->
 
-    <license 
+    <license
         code="undecided"
-        variant="" 
-        version="" 
-        /> 
+        variant=""
+        version=""
+        />
         <!-- pub-year="2006" -->
         <!-- price="$30.19" -->
 
@@ -129,7 +129,7 @@ interest to the individuals named above.
     <!--   @level: secondary, ugld, ugud, grad, research              -->
     <!--   @phase: develop, ready, mature                             -->
 
-    <character 
+    <character
         subject="math"
         level="ugld"
         phase="ready"

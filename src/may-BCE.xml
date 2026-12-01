@@ -128,7 +128,7 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="CC"
         variant="BY-NC-SA"
         version="4.0"
@@ -156,7 +156,7 @@ interest to the individuals named above.
     <!--        for PreTeXt versions                                  -->
 
 
-    <character 
+    <character
         subject="math"
         level="ugld"
         phase="mature"
@@ -225,7 +225,7 @@ interest to the individuals named above.
         <p>The order of the topics has been tweaked to match the preferences of business faculty. (Partial derivatives are before integrals.)</p>
         <p>Numerical methods get a heavier emphasis than in a traditional book.</p>
         <p>Homework problems are in the process of being converted to WeBWorK</p>
-        
+
     </description>
 
     <!-- Features (Binary) -->

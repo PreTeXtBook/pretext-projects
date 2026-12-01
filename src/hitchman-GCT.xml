@@ -109,10 +109,10 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
         code="CC"
-        variant="BY-SA" 
-        version="" 
+        variant="BY-SA"
+        version=""
         pub-year="2018"
         price="$10.80"
         />
@@ -127,7 +127,7 @@ interest to the individuals named above.
     <!--   @level: secondary, ugld, ugud, grad, research              -->
     <!--   @phase: develop, ready, mature                             -->
 
-    <character 
+    <character
         subject="math"
         level="ugud"
         phase="mature"
@@ -224,7 +224,7 @@ interest to the individuals named above.
 
      <awards>
         <p>The Mathematical Association of America has added the text to its <a href="https://web.archive.org/web/20240427093744/https://maa.org/press/maa-reviews/geometry-with-an-introduction-to-cosmic-topology">Basic Library List</a>. </p>
-        
-    </awards>  
+
+    </awards>
 
 </project>

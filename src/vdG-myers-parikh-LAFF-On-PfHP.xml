@@ -70,7 +70,7 @@ interest to the individuals named above.
     </author>
     <author url="http://ulaff.net">
       <displayname>Devangi N. Parikh</displayname>
-    </author>    
+    </author>
       <affiliation>The University of Texas at Austin</affiliation>
 
     <!-- License/Terms of Distribution -->
@@ -87,7 +87,7 @@ interest to the individuals named above.
     <!--   * request additional                                       -->
     <!-- license/@variant (CC only)                                   -->
     <!--   * just for CC, e.g. "BY-SA", no leading dash               -->
-    
+
     <!-- license/@version (optional)                                  -->
     <!--   * the version of the *license*, if applicable/important    -->
 
@@ -98,7 +98,7 @@ interest to the individuals named above.
     <!--   * if availabe in physical form, the least expensive format -->
     <!--   * include a currency symbol                                -->
 
-    <license 
+    <license
 	code="undecided"
 	/>
 
@@ -112,7 +112,7 @@ interest to the individuals named above.
     <!--   @level: secondary, ugld, ugud, grad, research              -->
     <!--   @phase: develop, ready, mature                             -->
 
-    <character 
+    <character
         subject="cs"
         level="ugud,grad,research"
         phase="develop"

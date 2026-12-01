@@ -128,7 +128,7 @@ interest to the individuals named above.
 <!-- ROB I've read a bit on these and don't care to read more; if you have
 a recommendation other than CC which you believe to be better, I'll follow
 your wishes.  -->
-    <license 
+    <license
         code="CC"
         variant=""
         version=""
@@ -157,7 +157,7 @@ your wishes.  -->
     <!--        for PreTeXt versions                                  -->
 
 <!-- ROB, I guessed since I don't know  what ugld, ugud, etc. mean. -->
-    <character 
+    <character
         subject="math"
         level="ugud"
         phase="mature"
