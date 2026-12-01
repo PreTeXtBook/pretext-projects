@@ -130,8 +130,8 @@ interest to the individuals named above.
 
     <character
         subject="math"
-        level="secondary ugld"
-        phase="develop"
+        level="ugld"
+        phase="ready"
         />
 
     <!-- Pointers to Project Resources Online -->
