@@ -1,19 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<!--**********************************************************
-Copyright 2019  All Rights Reserved
-Robert A. Beezer, David W. Farmer, Alex Jordan
-
-This file is used by the PreTeXt project to track projects
-authored and distributed with PreTeXt.  By contributing edits,
-or new project files, you agree to transfer your copyright
-interest to the individuals named above.
-***********************************************************-->
-
-<!-- ########### -->
-<!-- Version   2 -->
-<!-- ########### -->
-
 <project xml:id="pcc-ORCCA" updated="2019-05-22">
     <title>ORCCA</title>
     <subtitle>Open Resources for Community College Algebra</subtitle>
@@ -46,17 +31,14 @@ interest to the individuals named above.
             openly-licensed textbook package (eBook, print, and online homework) for basic and intermediate algebra.
             At Portland Community College, Part 1 is used in MTH 60, Part 2 is used in MTH 65, and Part 3 is used in MTH 95.
         </p>
-
         <p>
             ORCCA is available as an interactive eBook, as a downloadable PDF (in B/W or color), and as a printed/bound copy.
         </p>
     </description>
-
     <onesentence>
         A textbook package for basic and intermediate algebra,
         suitable for a three-term course at a community college.
     </onesentence>
-
     <features
         hints="no"
         answers="yes"

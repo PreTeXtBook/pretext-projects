@@ -1,19 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<!--**********************************************************
-Copyright 2019  All Rights Reserved
-Robert A. Beezer, David W. Farmer, Alex Jordan
-
-This file is used by the PreTeXt project to track projects
-authored and distributed with PreTeXt.  By contributing edits,
-or new project files, you agree to transfer your copyright
-interest to the individuals named above.
-***********************************************************-->
-
-<!-- ########### -->
-<!-- Version   2 -->
-<!-- ########### -->
-
 <project xml:id="beezer-EEFFS" updated="2019-11-30">
     <title>Extended Echelon Form and Four Subspaces</title>
     <author url="https://buzzard.pugetsound.edu/">
@@ -35,13 +20,10 @@ interest to the individuals named above.
     <onesentence>
         The first real PreTeXt project - an expository article on linear algebra published in the <i>American Mathematical Monthly</i>.
     </onesentence>
-
     <description>
         <p>This short expository note was authored in PreTeXt early in the development of PreTeXt itself (Summer&#xa0;2013).  The LaTeX output required very few adjustments to be acceptable to the journal's editorial processes.</p>
-
         <p>The XML source has been updated to reflect early changes in PreTeXt, and the HTML output was last built in March&#xa0;2015.  As of early 2020 the online version seems to still be rendering just fine, a testimony to certain fundamental technical decisions.</p>
     </description>
-
     <features
         hints="no"
         answers="no"

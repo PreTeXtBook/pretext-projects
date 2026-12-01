@@ -1,19 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<!--**********************************************************
-Copyright 2021  All Rights Reserved
-Robert A. Beezer, David W. Farmer, Alex Jordan
-
-This file is used by the PreTeXt project to track projects
-authored and distributed with PreTeXt.  By contributing edits,
-or new project files, you agree to transfer your copyright
-interest to the individuals named above.
-***********************************************************-->
-
-<!-- ########### -->
-<!-- Version   2 -->
-<!-- ########### -->
-
 <project xml:id="lee-MIS" updated="2021-02-27">
     <title>Math in Society</title>
     <subtitle>Mathematics for Liberal Arts Majors</subtitle>
@@ -29,7 +14,6 @@ interest to the individuals named above.
     <author>
         <displayname>Cindy Rochester-Gefre</displayname>
     </author>
-
     <affiliation>Portland Community College</affiliation>
     <license
         code="CC"
@@ -61,11 +45,9 @@ interest to the individuals named above.
             The culturally responsive features are diverse names, gender pronouns and sexual orientations throughout the book. Each chapter begins with the biography of an underrepresented mathematician or economist who contributed to that subject. In the apportionment section we include the racial context of the formation of the United States, including race-based chattel slavery and the genocide of Native Americans. A timeline of major events runs parallel to the apportionment method timeline. Hamilton, Jefferson and Webster's relationship to slavery is discussed. The names in the examples for this section are the names of civil rights leaders and Black victims of police brutality.
         </p>
     </description>
-
     <onesentence>
         A textbook for a 100-level math for liberal art majors course, emphasizing technology and culturally responsive features. This book is a derivative of David Lippman's Math in Society.
     </onesentence>
-
     <features
         hints="no"
         answers="no"
