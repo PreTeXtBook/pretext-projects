@@ -68,13 +68,13 @@ interest to the individuals named above.
 
     <features
         hints="no"
-        answers="yes"
-        solutions="no"
+        answers="no"
+        solutions="yes"
         reading-questions="no"
         webwork="no"
         videos="yes"
-        worksheets="yes"
-        projects="yes"
+        worksheets="no"
+        projects="no"
         accessible="yes"
         self-study="no"
         instructor-solutions="yes"

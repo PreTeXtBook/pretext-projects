@@ -230,12 +230,12 @@ interest to the individuals named above.
     <!--   @test-bank                                                 -->
 
     <features
-        hints="yes"
+        hints="no"
         answers="yes"
         solutions="no"
-        reading-questions="yes"
+        reading-questions="no"
         webwork="yes"
-        worksheets="no"
+        worksheets="yes"
         projects="no"
         instructor-solutions="yes"
         instructor-guide="no"

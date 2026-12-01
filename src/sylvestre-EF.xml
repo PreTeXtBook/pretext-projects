@@ -53,9 +53,9 @@ interest to the individuals named above.
         with a focus on developing mathematical logic skills.
     </onesentence>
     <features
-        hints="no"
+        hints="yes"
         answers="no"
-        solutions="no"
+        solutions="yes"
         reading-questions="no"
         webwork="no"
         worksheets="yes"

@@ -196,7 +196,7 @@ interest to the individuals named above.
         hints="yes"
         answers="no"
         solutions="no"
-        reading-questions="no"
+        reading-questions="yes"
         webwork="no"
         worksheets="no"
         projects="no"

@@ -52,10 +52,10 @@ interest to the individuals named above.
         Textbook for a discovery-based approach to linear algebra.
     </onesentence>
     <features
-        hints="no"
-        answers="no"
-        solutions="no"
-        reading-questions="no"
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        reading-questions="yes"
         webwork="no"
         worksheets="yes"
         projects="no"

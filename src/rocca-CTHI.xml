@@ -97,7 +97,7 @@ interest to the individuals named above.
         hints="yes"
         answers="yes"
         solutions="yes"
-        reading-questions="yes"
+        reading-questions="no"
         webwork="no"
         worksheets="no"
         projects="no"

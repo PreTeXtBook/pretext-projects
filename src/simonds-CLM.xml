@@ -201,7 +201,7 @@ interest to the individuals named above.
 
     <features
         hints="no"
-        answers="yes"
+        answers="no"
         solutions="yes"
         reading-questions="no"
         webwork="no"

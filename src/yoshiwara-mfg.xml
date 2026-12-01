@@ -200,7 +200,7 @@ interest to the individuals named above.
     <features
         hints="yes"
         answers="yes"
-        solutions="no"
+        solutions="yes"
         reading-questions="yes"
         webwork="yes"
         worksheets="no"

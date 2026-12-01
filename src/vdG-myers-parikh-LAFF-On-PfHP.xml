@@ -183,6 +183,8 @@ interest to the individuals named above.
     <!--   @test-bank                                                 -->
 
     <features
+        solutions="yes"
+        videos="yes"
         />
 <!--        hints="no"
         answers="no"

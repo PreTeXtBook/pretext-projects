@@ -260,7 +260,7 @@ your wishes.  -->
         webwork="no"
         videos="no"
         worksheets="no"
-        projects="yes"
+        projects="no"
         accessible="no"
         self-study="yes"
         instructor-solutions="no"

@@ -200,11 +200,11 @@ interest to the individuals named above.
 
     <features
         hints="no"
-        answers="yes"
-        solutions="yes"
-        reading-questions="yes"
+        answers="no"
+        solutions="no"
+        reading-questions="no"
         webwork="no"
-        worksheets="yes"
+        worksheets="no"
         projects="no"
         instructor-solutions="yes"
         instructor-guide="no"

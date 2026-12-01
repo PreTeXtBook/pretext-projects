@@ -210,7 +210,7 @@ interest to the individuals named above.
     <!--   @test-bank                                                 -->
 
     <features
-        hints="no"
+        hints="yes"
         answers="no"
         solutions="no"
         reading-questions="no"
