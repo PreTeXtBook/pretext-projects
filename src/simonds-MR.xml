@@ -31,7 +31,7 @@ interest to the individuals named above.
     <!-- <subtitle></subtitle> -->
 
 
-    <author url="mailto:ssimonds@pcc.edu "> <!-- or http(s):// -->
+    <author url="mailto:ssimonds@pcc.edu"> <!-- or http(s):// -->
         <displayname>Steve Simonds</displayname>
         <affiliation>Portland Community College</affiliation>
     </author>
@@ -50,7 +50,7 @@ interest to the individuals named above.
         />
 
     <sites
-        html="https://spot.pcc.edu/slc/mathresources/output/html/"
+        html="https://web.archive.org/web/20260911184033/https://spot.pcc.edu/slc/mathresources/output/html/"
         />
 
     <!-- Description (Blurb) -->

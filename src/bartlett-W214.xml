@@ -146,9 +146,6 @@ interest to the individuals named above.
     <!-- * @ancillary2 does not yet exist, send request               -->
 
     <sites
-        landing="https://math.sun.ac.za/bbartlett/"
-        html="https://math.sun.ac.za/bbartlett/w214-lin-alg/html/w214-lin-alg.html"
-        pdf="https://math.sun.ac.za/bbartlett/w214-lin-alg/pdf/w214-lin-alg.pdf"
         source="https://github.com/aluminum1/w214-la"
         ancillary1=""
         />

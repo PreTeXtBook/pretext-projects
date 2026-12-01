@@ -154,10 +154,7 @@ interest to the individuals named above.
     <!-- * @ancillary2 does not yet exist, send request               -->
 
     <sites
-        landing="http://faculty.sfasu.edu/judsontw/lpt/index.html"
         source="https://github.com/twjudson/lpt"
-        html="http://faculty.sfasu.edu/judsontw/lpt/html/lpt.html"
-        pdf="http://faculty.sfasu.edu/judsontw/lpt/lpt.pdf"
         print=""
         ancillary1=""
         />
