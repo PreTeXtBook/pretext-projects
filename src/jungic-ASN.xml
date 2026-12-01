@@ -1,19 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<!--**********************************************************
-Copyright 2021  All Rights Reserved
-Robert A. Beezer, David W. Farmer, Alex Jordan
-
-This file is used by the PreTeXt project to track projects
-authored and distributed with PreTeXt.  By contributing edits,
-or new project files, you agree to transfer your copyright
-interest to the individuals named above.
-***********************************************************-->
-
-<!-- ########### -->
-<!-- Version   2 -->
-<!-- ########### -->
-
 <project xml:id="jungic-ASN" updated="2021-03-02">
     <title>Adventures of Small Number</title>
     <subtitle>A collection of Short Stories</subtitle>
@@ -59,12 +44,10 @@ interest to the individuals named above.
             modular addition, or an idea of number systems with a base different than <m>10</m>.
         </p>
     </description>
-
     <onesentence>
         To promote mathematics among Indigenous learners, we have created a series of stories with mathematical themes.
         These stories are based on the storytelling tradition of Indigenous peoples.
     </onesentence>
-
     <features
         hints="no"
         answers="no"

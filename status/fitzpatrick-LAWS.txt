@@ -1,0 +1,19 @@
+# Catalog status of fitzpatrick-LAWS
+
+entry: fitzpatrick-LAWS
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://opentext.uleth.ca/Math3410/
+html-built: 2026-06-11
+html-pages-read: 51
+source: https://github.com/sean-fitzpatrick/math3410
+source-branch: main
+source-commit: 6d503fa03d41715db290f4d184c946fb3143b159
+source-commit-date: 2026-06-10
+source-main: ptx/3410notes.ptx
+document-id: linearpython
+licence: CC BY-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2026-06-11; source at 6d503fa; status OK

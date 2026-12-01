@@ -1,0 +1,19 @@
+# Catalog status of turcotte-ALIR
+
+entry: turcotte-ALIR
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://jeansebastienturcotte.github.io/ALIR/
+html-built: 2026-11-16
+html-pages-read: 140
+source: https://github.com/JeanSebastienTurcotte/ALIR
+source-branch: master
+source-commit: 71aece2dbc85046329a0bb9b12c90ef72c9705c7
+source-commit-date: 2026-11-16
+source-main: source/main.ptx
+document-id: none in the source
+licence: CC BY-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2026-11-16; source at 71aece2; status OK

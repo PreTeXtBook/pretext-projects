@@ -1,0 +1,15 @@
+# Catalog status of hutchinson-mt21c
+
+entry: hutchinson-mt21c
+kind: book
+status: OK
+checked: 2026-12-01
+html: http://musictheory.pugetsound.edu/mt21c/MusicTheory.html
+html-built: unknown
+html-pages-read: 276
+source: none listed
+document-id: unknown (no source)
+licence: GFDL 1.2
+
+history:
+2026-12-01  licence, features and phase checked against the live book (pull request #76); html built unknown; status OK

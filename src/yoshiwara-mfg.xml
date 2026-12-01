@@ -1,202 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- This first line needs to be here, without explanation            -->
-
-<!-- Copyright Notice:                                                -->
-<!--   do not remove or alter                                         -->
-
-<!--**********************************************************
-Copyright 2019  All Rights Reserved
-Robert A. Beezer, David W. Farmer, Alex Jordan
-
-This file is used by the PreTeXt project to track projects
-authored and distributed with PreTeXt.  By contributing edits,
-or new project files, you agree to transfer your copyright
-interest to the individuals named above.
-***********************************************************-->
-
-<!-- Version Marker:                                                 -->
-<!--   do not remove or alter, it is necessary for maintenance       -->
-
-<!-- ########### -->
-<!-- Version   2 -->
-<!-- ########### -->
-
-<!-- File:                                                            -->
-<!--   * name this file identically to the @xml:id below              -->
-<!--   * add the file to the  src  directory for a pull request,      -->
-<!--     and add an entry to the master file  src/projects.xml        -->
-
-<!-- N.B. Comment out, or remove, empty elements and                  -->
-<!-- empty attributes included here as examples                       -->
-
-<!-- project/@xml-id (highly recommended):                            -->
-<!--   *  This should match the docinfo/document-id element           -->
-<!--      of your project                                             -->
-<!--   *  A single lower-case name of the primary author              -->
-<!--      ("beezer") or the organization ("pretext")                  -->
-<!--   *  Then a single dash                                          -->
-<!--   *  Then an upper-case initialism, resembling the title (FCLA)  -->
-
-<!-- project/@updated (required):                                     -->
-<!--   * date of most recent review for correctness YYYY-MM-DD        -->
-
 <project xml:id="yoshiwara-mfg" updated="2019-03-03">
-
-    <!-- Project Title -->
-
-    <!-- title (required):                                            -->
-    <!--   * complete project (book) title, capitalized               -->
-    <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
     <title>Modeling, Functions, and Graphs</title>
-    <!-- subtitle (optional):                                         -->
-    <!--   * same formatting as "title"                               -->
     <subtitle>Algebra for College Students</subtitle>
-
-    <!-- Authors   -->
-
-    <!--   * there may be multiple authors, order here will           -->
-    <!--     be respected                                             -->
-    <!--   * each author may have an affiliation, or a group of       -->
-    <!--     colleagues may specify a single overall affiliation.     -->
-    <!--     Do not mix these mechanisms, one or the other            -->
-
-    <!-- author (at least one required)                               -->
-
-    <!-- author/@url (optional)                                       -->
-    <!--   * include protocol (i.e. https://)                         -->
-    <!--   * can be a "mailto:" (e.g. mailto:beezer@ips.edu)          -->
-
-    <!-- author/displayname (required)                                -->
-    <!--   * as suggested, full name in order as written              -->
-    <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
-
-    <!-- author/affiliation (optional)                                -->
-    <!--   * use "U" for university, "C" for college, etc             -->
-    <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
-
-    <!-- affiliation (optional)                                       -->
-    <!--   * ALL authors at the same institution                      -->
-    <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
-
-    <author url="https://yoshiwarabooks.org/"> <!-- or mailto: -->
+    <author url="https://yoshiwarabooks.org/">
         <displayname>Katherine Yoshiwara</displayname>
     </author>
-    <author> <!-- or mailto: -->
+    <author>
         <displayname>Bruce Yoshiwara</displayname>
     </author>
-    <!-- multiple authors, all colleagues  -->
-
-    <!-- License/Terms of Distribution -->
-
-    <!-- * license refers to the status of editable source, not       -->
-    <!--   derived products.  Source could be a Word document, but    -->
-    <!--   a PDF is not an editable source                            -->
-
-    <!-- license/@code (required)                                     -->
-    <!--   * CC = Creative Commons                                    -->
-    <!--   * GFDL = GNU Free Documentation License                    -->
-    <!--   * all-rights = "All Rights Reserved", regular copyright    -->
-    <!--   * public = Public Domain, no copyright                     -->
-    <!--   * request additional                                       -->
-    <!-- license/@variant (CC only)                                   -->
-    <!--   * just for CC, e.g. "BY-SA", no leading dash               -->
-
-    <!-- license/@version (optional)                                  -->
-    <!--   * the version of the *license*, if applicable/important    -->
-
-    <!-- license/pub-year (optional)                                  -->
-    <!--   * first year copyright asserted, in any format             -->
-
-    <!-- license/price (optional)                                     -->
-    <!--   * if availabe in physical form, the least expensive format -->
-    <!--   * include a currency symbol                                -->
-
     <license
         code="GFDL"
         pub-year="2018"
         price="$42.00"
         version="1.2"
         />
-
-    <!-- Character of the Project -->
-
-    <!-- * these are all codes, use literally                         -->
-    <!-- * send requests to enable new ones                           -->
-    <!--                                                              -->
-    <!--   @subject: math, cs, physics, engr,                         -->
-    <!--             writing, music, doc, misc                        -->
-    <!--   @level: secondary, ugld, ugud, grad, research              -->
-    <!--   @phase: develop, ready, mature                             -->
-
     <character
         subject="math"
         level="ugld"
         phase="mature"
         />
-
-    <!-- Pointers to Project Resources Online -->
-
-    <!-- * optional, may choose to have all, some, or none            -->
-    <!-- * these are all URLs, include the protocol (e.g., https://)  -->
-    <!-- * @landing is an overall project page                        -->
-    <!-- * @pdf may be the actual PDF or a page with download links   -->
-    <!-- * @print is a page with info, or link to a bookseller's page -->
-    <!-- * @ancillary1 is a workbook or WW problem sets or ...        -->
-    <!-- * @ancillary2 does not yet exist, send request               -->
-
     <sites
         landing="https://yoshiwarabooks.org/"
         source="https://github.com/byoshiwara/mfg"
         html="https://yoshiwarabooks.org/mfg/"
         print="https://yoshiwarabooks.org/"
         />
-
-    <!-- Description (Blurb) -->
-
-    <!-- description (optional, but highly encouraged) -->
-    <!--   * optional                                                 -->
-    <!--   * a sequence of HTML "p" elements, lists should be OK      -->
-    <!--   * can contain simple markup, additional URLs               -->
-    <!--   * a narrative description of the project's aims            -->
-    <!--   * include distinctive features not possible above/below    -->
-    <!--   * knowled, so brevity not required                         -->
-
     <onesentence>A textbook that covers the content of a typical college algebra course with an emphasis on functions and modeling; when combined with a trigonometry text or supplement, this text can be used in a precalculus course.</onesentence>
-
     <description>
         <p>The text employs a variety of applications to motivate mathematical thinking.  Each chapter opens with a problem of historical or contemporary significance highlighting the material in the chapter.  We have also provided a set of more challenging Projects at the end of each chapter.</p>
-
         <p>Function notation is introduced in Chapter 1 and is used consistently in subsequent chapters treating the various families of functions.  We study functions using algebraic, numerical, graphical, and verbal methods, and work to establish the connections between these approaches. We want students to learn to write an algebraic expression from a verbal description, recognize trends in a table of data, and extract and interpret information from the graph of a function.  Many students have trouble progressing from a point-wise understanding of graphs to a more global view. By taking advantage of graphing utilities, we can examine a large number of examples and study them in detail, and we can consider more realistic models.</p>
-
         <p>An in-text Exercise or <q>Checkpoint,</q> with answers, follows each Example, allowing students to try out new concepts and skills as they are presented.  Each Section Summary includes a list of new Vocabulary words that can be found in the Glossary, a brief review of new Concepts introduced in the section, a short set of Study Questions for students to test their understanding of the material, and a list of mastery Skills and the appropriate Homework Problems for practicing each skill.</p>
-
         <p>The text frequently refers students to the appropriate section of Appendix A, Algebra Skills Refresher.  We hope that this Appendix will be useful both to individual students and to instructors who want to provide <q>just-in-time</q> parallel support for their classes.</p>
-
         <p>An Activities Workbook is available from xyztextbooks.  The Workbook provides a Lesson for each section in the book, consisting of Activities for students to complete in groups or with guidance from the instructor; or they can be used as support for a lecture format. Each Lesson ends with a Wrap-Up and a set of questions for discussion.</p>
-
         <p>An Instructor's Manual for the text is also available. The Manual contains objectives and teaching notes for each section of the text, as well as suggested concept questions and topics for writing or discussion. The teaching notes include suggestions for using the Activities booklet and how to structure class time.</p>
-
         <p>A computer homework system for the text is also available through xyzhomework.</p>
     </description>
-
-    <!-- Features (Binary) -->
-
-    <!--   List of features, present or absent                        -->
-    <!--   * "feature" element is optional                            -->
-    <!--   * Attribute value is 'yes' if present                      -->
-    <!--   * Attribute can be absent, or value can be 'no'            -->
-    <!--                                                              -->
-    <!--   @hints (to exercises)                                      -->
-    <!--   @answers (to exercises)                                    -->
-    <!--   @solutions (to exercises)                                  -->
-    <!--   @reading-questions                                         -->
-    <!--   @webwork                                                   -->
-    <!--   @worksheets                                                -->
-    <!--   @projects                                                  -->
-    <!--   @instructor-solutions                                      -->
-    <!--   @instructor-guide                                          -->
-    <!--   @test-bank                                                 -->
-
     <features
         hints="yes"
         answers="yes"
@@ -209,26 +47,7 @@ interest to the individuals named above.
         instructor-guide="no"
         test-bank="no"
         />
-
-    <!-- Recognition -->
-
-    <!-- Binary approvals, etc,                                       -->
-    <!-- * "recognition" element is optional                          -->
-    <!-- * attributes are nature of approvals                         -->
-    <!-- * value is 'yes', else 'no' or absent                        -->
-    <!-- * @aim is American Inst. of Mathematics Approved Textbooks   -->
-    <!--                                                              -->
-
     <recognition
         aim="yes"
         />
-
-    <!-- Awards -->
-
-    <!-- * "awards" element is optional                               -->
-    <!-- * a sequence of HTML "p" elements, lists should be OK        -->
-    <!-- * can contain simple markup, additional URLs                 -->
-    <!-- * a narrative description of any awards received             -->
-
-
 </project>

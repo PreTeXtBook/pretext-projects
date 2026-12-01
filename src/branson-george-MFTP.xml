@@ -1,19 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<!--**********************************************************
-Copyright 2021  All Rights Reserved
-Robert A. Beezer, David W. Farmer, Alex Jordan
-
-This file is used by the PreTeXt project to track projects
-authored and distributed with PreTeXt.  By contributing edits,
-or new project files, you agree to transfer your copyright
-interest to the individuals named above.
-***********************************************************-->
-
-<!-- ########### -->
-<!-- Version   2 -->
-<!-- ########### -->
-
 <project xml:id="branson-george-MFTP" updated="2021-03-02">
     <title>Math for the People</title>
     <author>
@@ -66,11 +51,9 @@ interest to the individuals named above.
             and reflection questions to encourage students to consider what they’ve learned.
         </p>
     </description>
-
     <onesentence>
         <pubtitle>Math for the People</pubtitle>is a revolutionary new textbook<mdash/>with an emphasis on the revolution<mdash/>which teaches quantitative reasoning skills through social justice topics.
     </onesentence>
-
     <features
         hints="no"
         answers="no"

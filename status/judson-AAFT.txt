@@ -1,0 +1,19 @@
+# Catalog status of judson-AAFT
+
+entry: judson-AAFT
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://twjudson.github.io/AA-Teachers/
+html-built: 2023-07-31
+html-pages-read: 93
+source: https://github.com/twjudson/AA-Teachers-Public
+source-branch: master
+source-commit: c1b500338573800275872588f35bd382dd6317c0
+source-commit-date: 2019-12-06
+source-main: src/aa-teachers.xml
+document-id: none in the source
+licence: GFDL 1.2
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2023-07-31; source at c1b5003; status OK

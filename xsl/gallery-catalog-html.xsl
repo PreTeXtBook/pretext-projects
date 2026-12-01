@@ -136,6 +136,11 @@ interest to the individuals named above.
                         <xsl:with-param name="level"   select="'primary'"/>
                     </xsl:apply-templates>
                     <xsl:apply-templates select="." mode="subject-level">
+                        <xsl:with-param name="heading" select="'Mathematics, Secondary'"/>
+                        <xsl:with-param name="subject" select="'math'"/>
+                        <xsl:with-param name="level"   select="'secondary'"/>
+                    </xsl:apply-templates>
+                    <xsl:apply-templates select="." mode="subject-level">
                         <xsl:with-param name="heading" select="'Mathematics, Lower Division'"/>
                         <xsl:with-param name="subject" select="'math'"/>
                         <xsl:with-param name="level"   select="'ugld'"/>
@@ -159,6 +164,14 @@ interest to the individuals named above.
                         <xsl:with-param name="subject" select="'engr'"/>
                     </xsl:apply-templates>
                     <xsl:apply-templates select="." mode="subject-level">
+                        <xsl:with-param name="heading" select="'Physics'"/>
+                        <xsl:with-param name="subject" select="'physics'"/>
+                    </xsl:apply-templates>
+                    <xsl:apply-templates select="." mode="subject-level">
+                        <xsl:with-param name="heading" select="'Science'"/>
+                        <xsl:with-param name="subject" select="'science'"/>
+                    </xsl:apply-templates>
+                    <xsl:apply-templates select="." mode="subject-level">
                         <xsl:with-param name="heading" select="'Expository'"/>
                         <xsl:with-param name="subject" select="'expository'"/>
                     </xsl:apply-templates>
@@ -178,6 +191,8 @@ interest to the individuals named above.
                         <xsl:with-param name="heading" select="'Writing'"/>
                         <xsl:with-param name="subject" select="'writing'"/>
                     </xsl:apply-templates>
+                    <!-- Anything no section above takes, so no entry can vanish -->
+                    <xsl:apply-templates select="." mode="unplaced"/>
                     <!-- All texts being converted, lumped together -->
                      <xsl:apply-templates select="." mode="phase">
                         <xsl:with-param name="heading" select="'Mature, Converting to PreTeXt'"/>
@@ -209,18 +224,49 @@ interest to the individuals named above.
     <xsl:param name="subject"/>
     <xsl:param name="level" select="''"/>
 
-    <div class="category">
-        <span class="title">
-            <xsl:value-of select="$heading"/>
-        </span>
-        <xsl:for-each select="project[(character/@subject = $subject) and
+    <xsl:variable name="these" select="project[(character/@subject = $subject) and
                                       ((character/@level = $level) or ($level = '')) and
                                       ((character/@phase = 'ready') or (character/@phase = 'mature'))
-                                      ]">
-            <xsl:sort select="title"/>
-            <xsl:apply-templates select="."/>
-        </xsl:for-each>
-    </div>
+                                      ]"/>
+    <!-- a section with no projects is left out -->
+    <xsl:if test="$these">
+        <div class="category">
+            <span class="title">
+                <xsl:value-of select="$heading"/>
+            </span>
+            <xsl:for-each select="$these">
+                <xsl:sort select="title"/>
+                <xsl:apply-templates select="."/>
+            </xsl:for-each>
+        </div>
+    </xsl:if>
+</xsl:template>
+
+<!-- Projects that no section takes: a phase other than develop or   -->
+<!-- converting, and no section for their subject and level.  This    -->
+<!-- list must match the sections in the main template.               -->
+<xsl:template match="register" mode="unplaced">
+    <xsl:variable name="unplaced" select="project[
+        not(character/@phase = 'develop' or character/@phase = 'converting')
+        and not((character/@phase = 'ready' or character/@phase = 'mature')
+                and ((character/@subject = 'math'
+                      and (character/@level = 'primary' or character/@level = 'secondary'
+                           or character/@level = 'ugld' or character/@level = 'ugud'
+                           or character/@level = 'grad'))
+                     or character/@subject = 'cs' or character/@subject = 'engr'
+                     or character/@subject = 'physics' or character/@subject = 'science'
+                     or character/@subject = 'expository' or character/@subject = 'doc'
+                     or character/@subject = 'misc' or character/@subject = 'music'
+                     or character/@subject = 'writing'))]"/>
+    <xsl:if test="$unplaced">
+        <div class="category">
+            <span class="title">Other</span>
+            <xsl:for-each select="$unplaced">
+                <xsl:sort select="title"/>
+                <xsl:apply-templates select="."/>
+            </xsl:for-each>
+        </div>
+    </xsl:if>
 </xsl:template>
 
 <!-- *Everything* with character/@phase = $phase -->
@@ -230,15 +276,18 @@ interest to the individuals named above.
     <xsl:param name="heading"/>
     <xsl:param name="phase"/>
 
-    <div class="category">
-        <span class="title">
-            <xsl:value-of select="$heading"/>
-        </span>
-        <xsl:for-each select="project[character/@phase = $phase]">
-            <xsl:sort select="title"/>
-            <xsl:apply-templates select="."/>
-        </xsl:for-each>
-    </div>
+    <!-- a section with no projects is left out -->
+    <xsl:if test="project[character/@phase = $phase]">
+        <div class="category">
+            <span class="title">
+                <xsl:value-of select="$heading"/>
+            </span>
+            <xsl:for-each select="project[character/@phase = $phase]">
+                <xsl:sort select="title"/>
+                <xsl:apply-templates select="."/>
+            </xsl:for-each>
+        </div>
+    </xsl:if>
 </xsl:template>
 
 
@@ -303,6 +352,15 @@ interest to the individuals named above.
             <span class="authors">
                 <xsl:apply-templates select="author"/>
             </span>
+            <!-- a book not in English says which language it is in -->
+            <xsl:if test="@xml:lang and not(starts-with(@xml:lang, 'en'))">
+                <xsl:text> </xsl:text>
+                <span class="language">
+                    <xsl:text>(in </xsl:text>
+                    <xsl:apply-templates select="." mode="language-name"/>
+                    <xsl:text>)</xsl:text>
+                </span>
+            </xsl:if>
         </div>
         <!-- "onesentence" is required, once enforced can drop test on "description" -->
         <xsl:if test="onesentence|description">
@@ -322,6 +380,26 @@ interest to the individuals named above.
             <xsl:apply-templates select="license"/>
         </div>
     </div>
+</xsl:template>
+
+<!-- English name of a project's language, from its xml:lang -->
+<xsl:template match="project" mode="language-name">
+    <xsl:variable name="code" select="substring-before(concat(@xml:lang, '-'), '-')"/>
+    <xsl:choose>
+        <xsl:when test="$code = 'fr'">French</xsl:when>
+        <xsl:when test="$code = 'es'">Spanish</xsl:when>
+        <xsl:when test="$code = 'pt'">Portuguese</xsl:when>
+        <xsl:when test="$code = 'de'">German</xsl:when>
+        <xsl:when test="$code = 'it'">Italian</xsl:when>
+        <xsl:when test="$code = 'vi'">Vietnamese</xsl:when>
+        <xsl:when test="$code = 'id'">Indonesian</xsl:when>
+        <xsl:when test="$code = 'ja'">Japanese</xsl:when>
+        <xsl:when test="$code = 'ko'">Korean</xsl:when>
+        <xsl:when test="$code = 'zh'">Chinese</xsl:when>
+        <xsl:otherwise>
+            <xsl:value-of select="@xml:lang"/>
+        </xsl:otherwise>
+    </xsl:choose>
 </xsl:template>
 
 <xsl:template match="author">
@@ -524,6 +602,12 @@ interest to the individuals named above.
                 <br/>
                 <xsl:text>Engineering: </xsl:text>
                 <xsl:value-of select="count(project/character[@subject='engr'])"/>
+                <br/>
+                <xsl:text>Physics: </xsl:text>
+                <xsl:value-of select="count(project/character[@subject='physics'])"/>
+                <br/>
+                <xsl:text>Science: </xsl:text>
+                <xsl:value-of select="count(project/character[@subject='science'])"/>
                 <br/>
                 <xsl:text>Music: </xsl:text>
                 <xsl:value-of select="count(project/character[@subject='music'])"/>

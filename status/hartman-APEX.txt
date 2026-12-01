@@ -1,0 +1,19 @@
+# Catalog status of hartman-APEX
+
+entry: hartman-APEX
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://opentext.uleth.ca/apex-calculus/
+html-built: 2026-08-25
+html-pages-read: 442
+source: https://github.com/APEXCalculus/APEXCalculusPTX
+source-branch: main
+source-commit: 34a586965b0f50e36942d78fd688881a171eef90
+source-commit-date: 2026-11-26
+source-main: ptx/apex.ptx
+document-id: APEXPROTEUS
+licence: CC BY-NC 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2026-08-25; source at 34a5869; status OK

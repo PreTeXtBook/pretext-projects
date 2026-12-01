@@ -1,92 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<!--**********************************************************
-Copyright 2019  All Rights Reserved
-Robert A. Beezer, David W. Farmer, Alex Jordan
-
-This file is used by the PreTeXt project to track projects
-authored and distributed with PreTeXt.  By contributing edits,
-or new project files, you agree to transfer your copyright
-interest to the individuals named above.
-***********************************************************-->
-
-<!-- Add new files in reverse chronological (new files at the top),     -->
-<!-- with dates.  Output will be sorted, so order here is not relevant. -->
-
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
-    <xi:include href="dray-MNEG.xml"/>                     <!-- 2022-03-30 -->
-    <xi:include href="rodman-IBLA.xml"/>                   <!-- 2022-03-30 -->
-    <xi:include href="TBIL-LA.xml"/>                       <!-- 2022-02-21 -->
-    <xi:include href="sundstrom-MRWP.xml"/>                <!-- 2022-02-18 -->
-    <xi:include href="lee-MIS.xml"/>                       <!-- 2021-03-02 -->
-    <xi:include href="branson-george-MFTP.xml"/>           <!-- 2021-03-02 -->
-    <xi:include href="jungic-ASN.xml"/>                    <!-- 2021-03-02 -->
-    <xi:include href="lyonsdw-algeom.xml"/>                <!-- 2020-11-07 -->
-    <xi:include href="FRY-CLP4.xml"/>                      <!-- 2020-08-12 -->
-    <xi:include href="FRY-CLP3.xml"/>                      <!-- 2020-08-12 -->
-    <xi:include href="hammond-M321.xml"/>                  <!-- 2020-07-01 -->
-    <xi:include href="ted-discrete.xml"/>                  <!-- 2020-02-12 -->
-    <xi:include href="ted-calculus.xml"/>                  <!-- 2020-02-12 -->
-    <xi:include href="ted-analysis.xml"/>                  <!-- 2020-02-12 -->
-    <xi:include href="janssen-MA.xml"/>                    <!-- 2019-12-06 -->
-    <xi:include href="judson-AAFT.xml"/>                   <!-- 2019-12-02 -->
-    <xi:include href="hansen-DLD.xml"/>                    <!-- 2019-12-02 -->
-    <xi:include href="boman-CPT.xml"/>                     <!-- 2019-12-01 -->
-    <xi:include href="NES-MP.xml"/>                        <!-- 2019-12-01 -->
-    <xi:include href="EPADEL-BL.xml"/>                     <!-- 2019-12-01 -->
-    <xi:include href="fitch-GIBL.xml"/>                    <!-- 2019-11-25 -->
-    <xi:include href="fitch-DMCS.xml"/>                    <!-- 2019-11-25 -->
-    <xi:include href="may-BCE.xml"/>                       <!-- 2019-12-01 -->
-    <xi:include href="baker-statics.xml"/>                 <!-- 2019-12-01 -->
-    <xi:include href="schlicker-ACM.xml"/>                 <!-- 2019-12-01 -->
-    <xi:include href="fitzpatrick-LAWS.xml"/>              <!-- 2019-11-30 -->
-    <xi:include href="miller-DMCS.xml"/>                   <!-- 2019-11-30 -->
-    <xi:include href="boman-ASORA.xml"/>                   <!-- 2019-11-30 -->
-    <xi:include href="levin-ECM.xml"/>                     <!-- 2019-11-30 -->
-    <xi:include href="seeburger-CP3D.xml"/>                <!-- 2019-11-30 -->
-    <xi:include href="beezer-EEFFS.xml"/>                  <!-- 2019-11-30 -->
-    <xi:include href="sklar-FSAA.xml"/>                    <!-- 2019-11-30 -->
-    <xi:include href="sylvestre-EF.xml"/>                  <!-- 2019-11-29 -->
-    <xi:include href="green-MHPC.xml"/>                    <!-- 2019-11-29 -->
-    <xi:include href="beezer-SCLA.xml"/>                   <!-- 2019-11-28 -->
-    <xi:include href="boelkins-APC.xml"/>                  <!-- 2019-11-28 -->
-    <xi:include href="simonds-MR.xml"/>                    <!-- 2019-11-27 -->
-    <xi:include href="diez-AHSS.xml"/>                     <!-- 2019-11-27 -->
-    <xi:include href="hartman-APEX.xml"/>                  <!-- 2019-11-27 -->
-    <xi:include href="crisman-NTIC.xml"/>                  <!-- 2019-11-27 -->
-    <xi:include href="giol-MAA.xml"/>                      <!-- 2019-11-25 -->
-    <xi:include href="turcotte-ALIR.xml"/>                 <!-- 2019-11-25 -->
-    <xi:include href="clontz-ITT.xml"/>                    <!-- 2019-11-25 -->
-    <xi:include href="yoshiwara-elem-alg.xml"/>            <!-- 2019-09-13 -->
-    <xi:include href="judson-LPT.xml"/>                    <!-- 2019-08-25 -->
-    <xi:include href="pretext-GFA.xml"/>                   <!-- 2019-07-25 -->
-    <xi:include href="pretext-TPG.xml"/>                   <!-- 2019-06-28 -->
-    <xi:include href="doob-MATH1220.xml"/>                 <!-- 2019-06-20 -->
-    <xi:include href="lebl-DIFFYQS.xml"/>                  <!-- 2019-06-12 -->
-    <xi:include href="judson-odeproject.xml"/>             <!-- 2019-06-06 -->
-    <xi:include href="boelkins-ACS.xml"/>                  <!-- 2019-06-03 -->
-    <xi:include href="keller-AC.xml"/>                     <!-- 2019-06-03 -->
-    <xi:include href="rocca-CTHI.xml"/>                    <!-- 2019-05-30 -->
-    <xi:include href="FRY-CLP2.xml"/>                      <!-- 2019-05-29 -->
-    <xi:include href="FRY-CLP1.xml"/>                      <!-- 2019-05-29 -->
-    <xi:include href="austin-ula.xml"/>                    <!-- 2019-05-27 -->
-    <xi:include href="sylvestre-DLA.xml"/>                 <!-- 2019-05-27 -->
-    <xi:include href="simonds-CLM.xml"/>                   <!-- 2019-05-22 -->
-    <xi:include href="godsil-EAGTS.xml"/>                  <!-- 2019-04-26 -->
-    <xi:include href="bogart-CTGD.xml"/>                   <!-- 2019-04-26 -->
-    <xi:include href="levin-DMOI.xml"/>                    <!-- 2019-04-26 -->
-    <xi:include href="pugetsound-SW.xml"/>                 <!-- 2019-04-25 -->
-    <xi:include href="hutchinson-mt21c.xml"/>              <!-- 2019-04-25 -->
-    <xi:include href="yoshiwara-trig.xml"/>                <!-- 2019-04-25 -->
-    <xi:include href="yoshiwara-mfg.xml"/>                 <!-- 2019-04-25 -->
-    <xi:include href="bartlett-W214.xml"/>                 <!-- 2019-04-24 -->
-    <xi:include href="levasseur-ADS.xml"/>                 <!-- 2019-04-23 -->
-    <xi:include href="plantz-ICO-RPi.xml"/>                <!-- 2019-04-19 -->
-    <xi:include href="judson-AATA.xml"/>                   <!-- 2019-04-19 -->
-    <xi:include href="vdG-myers-parikh-LAFF-On-PfHP.xml"/> <!-- 2019-04-18 -->
-    <xi:include href="hitchman-GCT.xml"/>                  <!-- 2019-04-16 -->
-    <xi:include href="hitchman-eight.xml"/>                <!-- 2019-04-16 -->
-    <xi:include href="nordstrom-IGT.xml"/>                 <!-- 2019-04-16 -->
-    <xi:include href="pcc-ORCCA.xml"/>                     <!-- 2019-03-31 -->
-    <xi:include href="beezer-FCLA.xml"/>                   <!-- 2019-03-03 -->
+    <xi:include href="dray-MNEG.xml"/>
+    <xi:include href="rodman-IBLA.xml"/>
+    <xi:include href="TBIL-LA.xml"/>
+    <xi:include href="sundstrom-MRWP.xml"/>
+    <xi:include href="lee-MIS.xml"/>
+    <xi:include href="branson-george-MFTP.xml"/>
+    <xi:include href="jungic-ASN.xml"/>
+    <xi:include href="lyonsdw-algeom.xml"/>
+    <xi:include href="FRY-CLP4.xml"/>
+    <xi:include href="FRY-CLP3.xml"/>
+    <xi:include href="hammond-M321.xml"/>
+    <xi:include href="ted-discrete.xml"/>
+    <xi:include href="ted-calculus.xml"/>
+    <xi:include href="ted-analysis.xml"/>
+    <xi:include href="janssen-MA.xml"/>
+    <xi:include href="judson-AAFT.xml"/>
+    <xi:include href="hansen-DLD.xml"/>
+    <xi:include href="boman-CPT.xml"/>
+    <xi:include href="NES-MP.xml"/>
+    <xi:include href="EPADEL-BL.xml"/>
+    <xi:include href="fitch-GIBL.xml"/>
+    <xi:include href="fitch-DMCS.xml"/>
+    <xi:include href="may-BCE.xml"/>
+    <xi:include href="baker-statics.xml"/>
+    <xi:include href="schlicker-ACM.xml"/>
+    <xi:include href="fitzpatrick-LAWS.xml"/>
+    <xi:include href="miller-DMCS.xml"/>
+    <xi:include href="boman-ASORA.xml"/>
+    <xi:include href="levin-ECM.xml"/>
+    <xi:include href="seeburger-CP3D.xml"/>
+    <xi:include href="beezer-EEFFS.xml"/>
+    <xi:include href="sklar-FSAA.xml"/>
+    <xi:include href="sylvestre-EF.xml"/>
+    <xi:include href="green-MHPC.xml"/>
+    <xi:include href="beezer-SCLA.xml"/>
+    <xi:include href="boelkins-APC.xml"/>
+    <xi:include href="simonds-MR.xml"/>
+    <xi:include href="diez-AHSS.xml"/>
+    <xi:include href="hartman-APEX.xml"/>
+    <xi:include href="crisman-NTIC.xml"/>
+    <xi:include href="giol-MAA.xml"/>
+    <xi:include href="turcotte-ALIR.xml"/>
+    <xi:include href="clontz-ITT.xml"/>
+    <xi:include href="yoshiwara-elem-alg.xml"/>
+    <xi:include href="judson-LPT.xml"/>
+    <xi:include href="pretext-GFA.xml"/>
+    <xi:include href="pretext-TPG.xml"/>
+    <xi:include href="doob-MATH1220.xml"/>
+    <xi:include href="lebl-DIFFYQS.xml"/>
+    <xi:include href="judson-odeproject.xml"/>
+    <xi:include href="boelkins-ACS.xml"/>
+    <xi:include href="keller-AC.xml"/>
+    <xi:include href="rocca-CTHI.xml"/>
+    <xi:include href="FRY-CLP2.xml"/>
+    <xi:include href="FRY-CLP1.xml"/>
+    <xi:include href="austin-ula.xml"/>
+    <xi:include href="sylvestre-DLA.xml"/>
+    <xi:include href="simonds-CLM.xml"/>
+    <xi:include href="godsil-EAGTS.xml"/>
+    <xi:include href="bogart-CTGD.xml"/>
+    <xi:include href="levin-DMOI.xml"/>
+    <xi:include href="pugetsound-SW.xml"/>
+    <xi:include href="hutchinson-mt21c.xml"/>
+    <xi:include href="yoshiwara-trig.xml"/>
+    <xi:include href="yoshiwara-mfg.xml"/>
+    <xi:include href="bartlett-W214.xml"/>
+    <xi:include href="levasseur-ADS.xml"/>
+    <xi:include href="plantz-ICO-RPi.xml"/>
+    <xi:include href="judson-AATA.xml"/>
+    <xi:include href="vdG-myers-parikh-LAFF-On-PfHP.xml"/>
+    <xi:include href="hitchman-GCT.xml"/>
+    <xi:include href="hitchman-eight.xml"/>
+    <xi:include href="nordstrom-IGT.xml"/>
+    <xi:include href="pcc-ORCCA.xml"/>
+    <xi:include href="beezer-FCLA.xml"/>
 </register>

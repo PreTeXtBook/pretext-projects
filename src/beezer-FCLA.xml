@@ -1,19 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<!--**********************************************************
-Copyright 2019  All Rights Reserved
-Robert A. Beezer, David W. Farmer, Alex Jordan
-
-This file is used by the PreTeXt project to track projects
-authored and distributed with PreTeXt.  By contributing edits,
-or new project files, you agree to transfer your copyright
-interest to the individuals named above.
-***********************************************************-->
-
-<!-- ########### -->
-<!-- Version   2 -->
-<!-- ########### -->
-
 <project xml:id="beezer-FCLA" updated="2019-03-31">
     <title>A First Course in Linear Algebra</title>
     <author url="https://buzzard.pugetsound.edu/">
@@ -42,12 +27,10 @@ interest to the individuals named above.
         <p>The book that started it all, now converted to PreTeXt (its third source format).</p>
         <p>This book is aimed at mathematics majors, seeing their first course after calculus that stresses theorems and their proofs.  It contains a very thorough introduction to the use of the open source system, <a href="http://sagemath.org">Sage</a>, for linear algebra.  Besides an extensive collection of traditional exercises, there are also reading questions for each of the thirty-seven (daily) sections.</p>
     </description>
-
     <onesentence>
         A textbook for an introductory linear algebra course with an algebraic approach
         that serves as a transition course for math majors, emphasizing definitions, theorems, and proofs.
     </onesentence>
-
     <features
         hints="no"
         answers="no"

@@ -1,0 +1,19 @@
+# Catalog status of diez-AHSS
+
+entry: diez-AHSS
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://runestone.academy/ns/books/published/ahss3rd/
+html-built: 2024-09-02
+html-pages-read: 64
+source: https://github.com/vegatron916/ahss3rd
+source-branch: main
+source-commit: a881354cdcd1dd409420d95834f1d3aeb3b2e522
+source-commit-date: 2024-09-02
+source-main: source/main.ptx
+document-id: changeme
+licence: CC BY-SA 3.0 (the book states no licence; entry left as it was)
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2024-09-02; source at a881354; status OK

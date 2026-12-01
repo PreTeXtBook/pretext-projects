@@ -1,0 +1,19 @@
+# Catalog status of judson-odeproject
+
+entry: judson-odeproject
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://judsonbooks.org/odeproject/odeproject-html/odeproject.html
+html-built: unknown
+html-pages-read: 59
+source: https://github.com/twjudson/odeproject-public
+source-branch: master
+source-commit: a0320ea4319355ee15beba73450269d04a36aa98
+source-commit-date: 2026-11-08
+source-main: source/main.ptx
+document-id: odeproject
+licence: CC BY-NC-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built unknown; source at a0320ea; status OK

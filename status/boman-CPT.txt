@@ -1,0 +1,19 @@
+# Catalog status of boman-CPT
+
+entry: boman-CPT
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://calculus.budboman.com/
+html-built: 2025-10-03
+html-pages-read: 113
+source: https://github.com/ecb5/DiffCalc
+source-branch: main
+source-commit: 0bb0a6d10cf52e10e619d3908736582488277c61
+source-commit-date: 2025-01-29
+source-main: source/main.ptx
+document-id: none in the source
+licence: CC BY-NC-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2025-10-03; source at 0bb0a6d; status OK

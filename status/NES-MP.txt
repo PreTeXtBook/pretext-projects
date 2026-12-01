@@ -1,0 +1,15 @@
+# Catalog status of NES-MP
+
+entry: NES-MP
+kind: book
+status: Archived
+checked: 2026-12-01
+html: https://web.archive.org/web/20220817012750/http://sections.maa.org/northeastern/fa18/
+html-built: 2018-11-14
+html-pages-read: 1
+source: none listed
+document-id: unknown (no source)
+licence: all-rights (the book states no licence; entry left as it was)
+
+history:
+2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2018-11-14; status Archived

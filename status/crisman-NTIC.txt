@@ -1,0 +1,15 @@
+# Catalog status of crisman-NTIC
+
+entry: crisman-NTIC
+kind: book
+status: OK
+checked: 2026-12-01
+html: http://math.gordon.edu/ntic/ntic
+html-built: 2024-06-26
+html-pages-read: 204
+source: none listed
+document-id: unknown (no source)
+licence: CC BY-ND 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2024-06-26; status OK

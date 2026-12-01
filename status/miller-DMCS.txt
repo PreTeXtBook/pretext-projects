@@ -1,0 +1,19 @@
+# Catalog status of miller-DMCS
+
+entry: miller-DMCS
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://icsatkcc.github.io/DM4CS/
+html-built: 2025-05-06
+html-pages-read: 109
+source: https://github.com/ICSatKCC/DM4CS
+source-branch: main
+source-commit: fe9e411b0250e9df82ee988afbeecb511cd9f870
+source-commit-date: 2025-05-06
+source-main: source/main.ptx
+document-id: none in the source
+licence: CC BY-NC-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2025-05-06; source at fe9e411; status OK

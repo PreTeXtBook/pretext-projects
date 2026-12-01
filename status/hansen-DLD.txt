@@ -1,0 +1,13 @@
+# Catalog status of hansen-DLD
+
+entry: hansen-DLD
+kind: book
+status: Missing
+checked: 2026-12-01
+html: none
+source: none listed
+document-id: unknown (no source)
+licence: undecided (the book states no licence; entry left as it was)
+
+history:
+2026-12-01  licence, features and phase pass (pull request #76): no copy of the book found online; status Missing

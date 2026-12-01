@@ -23,15 +23,22 @@ interest to the individuals named above.
 
 <!-- File:                                                            -->
 <!--   * name this file identically to the @xml:id below              -->
-<!--   * add the file to the  src  directory for a pull request,      -->
-<!--     and add an entry to the master file  src/projects.xml        -->
+<!--   * add the file to the  src  directory, and a line for it to    -->
+<!--     src/projects.xml (books) or src/materials.xml (course notes, -->
+<!--     lab manuals and other materials for a particular course)     -->
+<!--   * entries in  src  carry no comments: this file holds the      -->
+<!--     documentation, and git holds the history                     -->
 
 <!-- N.B. Comment out, or remove, empty elements and                  -->
 <!-- empty attributes included here as examples                       -->
 
-<!-- project/@xml-id (highly recommended):                            -->
-<!--   *  This should match the docinfo/document-id element           -->
-<!--      of your project                                             -->
+<!-- project/@xml-id (required):                                     -->
+<!--   *  The catalog's name for the project, in the form below.  It  -->
+<!--      is separate from the docinfo/document-id of the project's   -->
+<!--      source, which the catalog records exactly as the author     -->
+<!--      gives it (or that there is none) in the project's status    -->
+<!--      file, status/<xml:id>.txt, checking that no two projects    -->
+<!--      share one                                                   -->
 <!--   *  A single lower-case name of the primary author              -->
 <!--      ("beezer") or the organization ("pretext")                  -->
 <!--      When absolutely ncessary, a dash-separated list of names,   -->
@@ -41,6 +48,10 @@ interest to the individuals named above.
 
 <!-- project/@updated (required):                                     -->
 <!--   * date of most recent review for correctness YYYY-MM-DD        -->
+
+<!-- project/@xml:lang (optional):                                    -->
+<!--   * the language of a project not in English, as in its source   -->
+<!--     (for example "fr-CA"); the page names the language           -->
 
 <project xml:id="beezer-FCLA" updated="2019-03-03">
 
@@ -138,12 +149,14 @@ interest to the individuals named above.
     <!-- Character of the Project -->
 
     <!-- * these are all codes, use literally                         -->
-    <!-- * send requests to enable new ones                           -->
+    <!-- * new codes are added when a project needs one               -->
     <!--                                                              -->
-    <!--   @subject: math, cs, physics, engr,                         -->
+    <!--   @subject: math, cs, physics, science, engr,                -->
     <!--             writing, music, doc, expository, misc            -->
     <!--   @level: primary, secondary, ugld, ugud, grad, research     -->
-    <!--   @phase: develop, ready, mature, converting                 -->
+    <!--   @kind (course materials only): notes, lab-manual,          -->
+    <!--         worksheets, course-site                              -->
+    <!--   @phase (books only): develop, ready, mature, converting    -->
     <!--     'develop'                                                -->
     <!--        in-progress, not ready for other instructors          -->
     <!--     'ready'                                                  -->

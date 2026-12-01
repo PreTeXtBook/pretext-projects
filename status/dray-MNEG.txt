@@ -1,0 +1,15 @@
+# Catalog status of dray-MNEG
+
+entry: dray-MNEG
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://math.geometryof.org/books/MNEG/
+html-built: 2022-06-06
+html-pages-read: 76
+source: none listed
+document-id: unknown (no source)
+licence: CC BY-NC-ND 3.0
+
+history:
+2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2022-06-06; status OK

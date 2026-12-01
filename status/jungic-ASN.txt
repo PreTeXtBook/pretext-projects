@@ -1,0 +1,15 @@
+# Catalog status of jungic-ASN
+
+entry: jungic-ASN
+kind: book
+status: OK
+checked: 2026-12-01
+html: http://www.sfu.ca/~vjungic/Small-Number
+html-built: 2026-06-02
+html-pages-read: 144
+source: none listed
+document-id: unknown (no source)
+licence: CC BY-NC-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2026-06-02; status OK

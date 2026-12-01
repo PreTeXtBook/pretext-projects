@@ -1,0 +1,19 @@
+# Catalog status of giol-MAA
+
+entry: giol-MAA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://juliengiol.github.io/mea/
+html-built: 2021-11-25
+html-pages-read: 83
+source: https://github.com/juliengiol/juliengiol.github.io/tree/master/mea/xml
+source-branch: master
+source-commit: 03241eb14e555f726e66d1ac96c9ef703c8ace98
+source-commit-date: 2024-12-19
+source-main: mea/xml/principal.xml
+document-id: none in the source
+licence: CC BY-NC-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2021-11-25; source at 03241eb; status OK

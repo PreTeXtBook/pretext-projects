@@ -1,0 +1,19 @@
+# Catalog status of FRY-CLP2
+
+entry: FRY-CLP2
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://personal.math.ubc.ca/~CLP/CLP2/clp_2_ic/index.html
+html-built: 2024-08-16
+html-pages-read: 68
+source: https://github.com/arechnitzer/CLP2
+source-branch: master
+source-commit: d84ac1a86f71a7cac4946c53df9ed19e32a8c28e
+source-commit-date: 2024-08-15
+source-main: pretext/clp_2_ic.xml
+document-id: none in the source
+licence: CC BY-NC-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2024-08-16; source at d84ac1a; status OK

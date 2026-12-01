@@ -1,0 +1,19 @@
+# Catalog status of boelkins-ACS
+
+entry: boelkins-ACS
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://activecalculus.org/single/
+html-built: 2026-08-13
+html-pages-read: 71
+source: https://github.com/active-calculus/active-calculus-single-mbx/
+source-branch: main
+source-commit: 7a1df88a01aee7e55922bff1513ca2019c0e5af5
+source-commit-date: 2026-11-19
+source-main: source/main.ptx
+document-id: ac-single
+licence: CC BY-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2026-08-13; source at 7a1df88; status OK

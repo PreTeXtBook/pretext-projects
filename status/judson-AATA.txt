@@ -1,0 +1,19 @@
+# Catalog status of judson-AATA
+
+entry: judson-AATA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://judsonbooks.org/aata-files/aata-html/aata.html
+html-built: unknown
+html-pages-read: 170
+source: https://github.com/twjudson/aata
+source-branch: master
+source-commit: 3069910e3ded72ff5e18837a97a0e810c92790e2
+source-commit-date: 2026-09-06
+source-main: src/aata.xml
+document-id: AATA
+licence: GFDL 1.2
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built unknown; source at 3069910; status OK

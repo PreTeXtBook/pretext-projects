@@ -1,0 +1,19 @@
+# Catalog status of baker-statics
+
+entry: baker-statics
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://engineeringstatics.org/Chapter_01.html
+html-built: unknown
+html-pages-read: 206
+source: https://github.com/dantheboatman/EngineeringStatics
+source-branch: master
+source-commit: f0cc21ab49836cd1f26b1030e5d6076c5f2b3980
+source-commit-date: 2026-11-29
+source-main: source/ptx/main.ptx
+document-id: none in the source
+licence: CC BY-NC-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built unknown; source at f0cc21a; status OK

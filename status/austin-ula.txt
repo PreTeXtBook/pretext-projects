@@ -1,0 +1,19 @@
+# Catalog status of austin-ula
+
+entry: austin-ula
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://understandinglinearalgebra.org/ula.html
+html-built: unknown
+html-pages-read: 69
+source: https://github.com/davidaustinm/ula
+source-branch: master
+source-commit: b6ea263ef23703072b7007485bb7a2d89c5f399b
+source-commit-date: 2026-09-18
+source-main: src/ula.xml
+document-id: ula
+licence: CC BY 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built unknown; source at b6ea263; status OK

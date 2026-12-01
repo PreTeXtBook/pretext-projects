@@ -1,0 +1,19 @@
+# Catalog status of may-BCE
+
+entry: may-BCE
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://excelcalculus.org/ExcelCalculus.html
+html-built: unknown
+html-pages-read: 67
+source: https://github.com/maymk/ExcelCalculus
+source-branch: main
+source-commit: 0d52230d578adbd36b9d794bb832ae159a41ad4b
+source-commit-date: 2025-09-13
+source-main: source/main.ptx
+document-id: ExcelCalculus
+licence: CC BY-NC-SA 4.0
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built unknown; source at 0d52230; status OK

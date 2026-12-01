@@ -1,0 +1,19 @@
+# Catalog status of EPADEL-BL
+
+entry: EPADEL-BL
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://ecb5.github.io/EPaDelByLaws/
+html-built: 2026-09-14
+html-pages-read: 10
+source: https://github.com/ecb5/EPaDelByLaws
+source-branch: main
+source-commit: f8001c5e63a7ef66a501c37fbb03d762385b1263
+source-commit-date: 2022-09-27
+source-main: none found
+document-id: none in the source
+licence: all-rights (the book states no licence; entry left as it was)
+
+history:
+2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2026-09-14; source at f8001c5; status OK

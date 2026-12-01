@@ -1,0 +1,15 @@
+# Catalog status of ted-analysis
+
+entry: ted-analysis
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://www.jiblm.org/mahavier/analysis/html/index.html
+html-built: 2019-02-28
+html-pages-read: 13
+source: none listed
+document-id: unknown (no source)
+licence: CC (the book states no licence; entry left as it was)
+
+history:
+2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2019-02-28; status OK

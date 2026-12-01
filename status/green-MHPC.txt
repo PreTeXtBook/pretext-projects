@@ -1,0 +1,16 @@
+# Catalog status of green-MHPC
+
+entry: green-MHPC
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://www.mhcc.edu/student-resources/textbook-affordability/archived-oer/precalculus/
+html-built: 2019-09-17
+html-pages-read: 48
+source: none listed
+document-id: unknown (no source)
+licence: CC BY-SA 4.0
+features-note: features not evaluated in pull request #76 (the archived copy was read after it)
+
+history:
+2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2019-09-17; status OK
