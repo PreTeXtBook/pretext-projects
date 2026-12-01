@@ -74,7 +74,7 @@ interest to the individuals named above.
     <!--   * ALL authors at the same institution                      -->
     <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
 
-    <author url="http://math.uaa.alaska.edu/~afmaf"> <!-- or mailto: -->
+    <author url="https://www.uaa.alaska.edu/academics/college-of-arts-and-sciences/departments/mathematics-and-statistics/faculty/fitch.cshtml"> <!-- or mailto: -->
         <displayname>Mark Fitch</displayname>
         <affiliation>U of Alaska Anchorage</affiliation>
     </author>
@@ -158,9 +158,9 @@ interest to the individuals named above.
     <!-- hyperlinks.  (But note that the "sites" element is the       -->
     <!-- best place to put links pointing to parts of  your project.  -->
     <sites
-        landing="http://www.math.uaa.alaska.edu/~afmaf/classes/math305/text"
-        source="https://github.com/mafitch/geometries-ibl.git"
-        html="http://www.math.uaa.alaska.edu/~afmaf/classes/math305/text"
+        landing="https://mafitch.github.io/geometries_ibl/"
+        source="https://github.com/mafitch/geometries_ibl"
+        html="https://mafitch.github.io/geometries_ibl/"
         />
     <!-- onesentence (required) -->
     <!--   * Likely visible, so short and succinct                    -->

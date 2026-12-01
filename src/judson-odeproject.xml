@@ -78,7 +78,7 @@ interest to the individuals named above.
     <!--   * ALL authors at the same institution                      -->
     <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
 
-    <author url="http://buzzard.ups.edu"> <!-- or mailto: -->
+    <author url="https://judsonbooks.org/about-the-author/"> <!-- or mailto: -->
         <displayname>Thomas W. Judson</displayname>
         <affiliation>Stephen F. Austin State University</affiliation>
     </author>
@@ -144,10 +144,10 @@ interest to the individuals named above.
     <!-- * @ancillary2 does not yet exist, send request               -->
 
     <sites
-        landing="http://faculty.sfasu.edu/judsontw/ode/"
+        landing="https://judsonbooks.org/the-ordinary-differential-equations-project/"
         source="https://github.com/twjudson/odeproject-public"
-        html="http://faculty.sfasu.edu/judsontw/ode/html-20180819/odeproject.html"
-        pdf="http://faculty.sfasu.edu/judsontw/ode/odeproject-electronic-20180819.pdf"
+        html="https://judsonbooks.org/odeproject/odeproject-html/odeproject.html"
+        pdf="https://judsonbooks.org/the-ordinary-differential-equations-project/"
         print=""
         ancillary1=""
         />

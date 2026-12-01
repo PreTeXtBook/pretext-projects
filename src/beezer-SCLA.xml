@@ -16,7 +16,7 @@ interest to the individuals named above.
 
 <project xml:id="beezer-SCLA" updated="2019-11-28">
     <title>A Second Course in Linear Algebra</title>
-    <author url="http://buzzard.ups.edu">
+    <author url="https://buzzard.pugetsound.edu/">
         <displayname>Robert A. Beezer</displayname>
         <affiliation>U of Puget Sound</affiliation>
     </author>
@@ -32,7 +32,7 @@ interest to the individuals named above.
         phase="develop"
         />
     <sites
-        html="http://linear.ups.edu/scla/html/"
+        html="https://linear.pugetsound.edu/scla/html/"
         />
         <!-- landing="" -->
         <!-- source="" -->
@@ -46,7 +46,7 @@ interest to the individuals named above.
     <description>
         <p>The text begins with fundamentals such as invariant subspaces, refelctors, projectors, and positive semi-definite matrics.  A chapter on matrix decompositions includes LU, QR, SVD, and Cholesky, with Schur planned.  Canonical forms is mostly about Jordan canonical form, with plans for rational form.  The final two chapters are applications and further topics.</p>
 
-        <p>Notation agrees with, and cross-references point to, the author's <a href="http://linear.ups.edu/"><i>A First Course in Linear Algebra</i></a>.</p>
+        <p>Notation agrees with, and cross-references point to, the author's <a href="https://linear.pugetsound.edu/"><i>A First Course in Linear Algebra</i></a>.</p>
     </description>
 
     <features

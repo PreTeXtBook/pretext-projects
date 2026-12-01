@@ -79,7 +79,7 @@ interest to the individuals named above.
     <!--   * ALL authors at the same institution                      -->
     <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
 
-    <author url="https://community.plu.edu/~sklarjk/"> <!-- or mailto: -->
+    <author url="https://sites.google.com/view/jessica-k-sklar/"> <!-- or mailto: -->
         <displayname>Jessica Sklar</displayname>
         <affiliation>Pacific Lutheran U</affiliation>
     </author>
@@ -183,7 +183,8 @@ interest to the individuals named above.
 
     <sites
         source="https://github.com/sklarjk/aaptx"
-        html="https://community.plu.edu/~sklarjk/fsaa/fsaa.html"
+        html="https://sklarjk.github.io/fsaa/fsaa.html"
+        print="https://www.lulu.com/shop/jessica-k-sklar/first-semester-abstract-algebra/paperback/product-23435093.html"
         />
         <!-- landing="" -->
         <!-- pdf="" -->

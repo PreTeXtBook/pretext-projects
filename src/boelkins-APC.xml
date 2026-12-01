@@ -156,12 +156,12 @@ interest to the individuals named above.
     <!-- * @ancillary2 does not yet exist, send request               -->
 
     <sites
-        landing="https://activecalculus.org//"
+        landing="https://activecalculus.org/apc/"
         source="https://github.com/active-calculus/prep"
         html="https://activecalculus.org/prelude/"
         pdf="https://scholarworks.gvsu.edu/books/20/"
         print="https://www.amazon.com/dp/1085940853"
-        ancillary1="https://activecalculus.org/APC.html"
+        ancillary1="https://activecalculus.org/wp-content/uploads/2024/08/apc-activity-workbook-2024.pdf"
         />
 
     <!-- Description (Blurb) -->
@@ -186,7 +186,7 @@ interest to the individuals named above.
     </onesentence>
 
     <description>
-        <p><em>Active Prelude to Calculus</em> is designed as a college-level preparatory text for students who aspire to take calculus and who either need to take a course to prepare them for calculus or want to do some additional self-study. In particular, the text is intended as an appropriate prerequisite base for students who will go on to study from <em>Active Calculus</em> while also encouraging and promoting an active learning approach. The HTML version of the text includes about 150 anonymous, interactive exercises; static versions of those problems are included in PDF and print. In addition, the text offers about 120 activities designed for student engagement in and out of class.  Learn more at <a href="https://activecalculus.org/APC.html"><tt>activecalculus.org/APC.html</tt></a>.</p>
+        <p><em>Active Prelude to Calculus</em> is designed as a college-level preparatory text for students who aspire to take calculus and who either need to take a course to prepare them for calculus or want to do some additional self-study. In particular, the text is intended as an appropriate prerequisite base for students who will go on to study from <em>Active Calculus</em> while also encouraging and promoting an active learning approach. The HTML version of the text includes about 150 anonymous, interactive exercises; static versions of those problems are included in PDF and print. In addition, the text offers about 120 activities designed for student engagement in and out of class.  Learn more at <a href="https://activecalculus.org/apc/"><tt>activecalculus.org/apc</tt></a>.</p>
     </description>
 
     <!-- Features (Binary) -->

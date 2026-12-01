@@ -79,10 +79,10 @@ interest to the individuals named above.
     <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
 
 
-    <author url="http://faculty.gvsu.edu/schlicks/"> <!-- or mailto: -->
+    <author url="https://www.gvsu.edu/math/steve-schlickers-profile-91.htm"> <!-- or mailto: -->
         <displayname>Steven Schlicker</displayname>
     </author>
-    <author url="http://merganser.math.gvsu.edu/david/"> <!-- or mailto: -->
+    <author url="https://davidaustinm.github.io/"> <!-- or mailto: -->
         <displayname>David Austin</displayname>
     </author>
     <author url="http://faculty.gvsu.edu/boelkinm/"> <!-- or mailto: -->
@@ -152,10 +152,10 @@ interest to the individuals named above.
     <!-- * @ancillary2 does not yet exist, send request               -->
 
     <sites
-        landing="https://activecalculus.org/ACM.html"
-        source="https://github.com/StevenSchlicker/AC3"
+        landing="https://activecalculus.org/acm/"
+        source="https://github.com/active-calculus/active-calculus-vector"
         html="https://activecalculus.org/multi/"
-        pdf="https://scholarworks.gvsu.edu/books/19/"
+        pdf="https://activecalculus.org/wp-content/uploads/2026/08/acm2e.pdf"
         print="https://www.amazon.com/Active-Calculus-Multivariable-Steven-Schlicker/dp/1724366858/"
         />
 
@@ -177,7 +177,7 @@ interest to the individuals named above.
       including approximately 100 activities and 300 exercises. </p>
 
       <p>Each section of the text has  at least 3 in-class activities to engage students in active learning.  More information on our goals and the structure of the text can be found at
-      <a title="https://activecalculus.org/ACM.html" href="https://activecalculus.org/ACM.html"></a>.
+      <a href="https://activecalculus.org/acm/">activecalculus.org/acm</a>.
       </p>
 
     </description>

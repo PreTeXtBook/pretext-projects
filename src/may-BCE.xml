@@ -181,8 +181,10 @@ interest to the individuals named above.
     <!-- choice of paths from there.                                  -->
 
     <sites
-        html="https://mathstat.slu.edu/~may/ExcelCalculus/"
-        pdf="https://mathstat.slu.edu/~may/ExcelCalculus/index.pdf"
+        landing="https://excelcalculus.org/LandingPage.html"
+        source="https://github.com/maymk/ExcelCalculus"
+        html="https://excelcalculus.org/ExcelCalculus.html"
+        pdf="https://excelcalculus.org/ExcelCalculusLandingPage/excelcalculus.pdf"
         />
 
     <!-- Description (Blurb) -->

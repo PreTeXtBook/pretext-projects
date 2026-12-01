@@ -79,11 +79,11 @@ interest to the individuals named above.
     <!--   * ALL authors at the same institution                      -->
     <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
 
-    <author url="http://personal.psu.edu/ecb5/"> <!-- or mailto: -->
+    <author url="https://budboman.com/"> <!-- or mailto: -->
         <displayname>Eugene C. Boman</displayname>
         <affiliation>Penn State U (Harrisburg Campus)</affiliation>
     </author>
-    <author url="https://sites.google.com/a/fredonia.edu/rcubed/home"> <!-- or mailto: -->
+    <author url="https://milneopentextbooks.org/author/robertrogers/"> <!-- or mailto: -->
         <displayname>Robert Rogers</displayname>
         <affiliation>SUNY, Fredonia</affiliation>
     </author>
@@ -186,7 +186,11 @@ interest to the individuals named above.
     <!-- choice of paths from there.                                  -->
 
     <sites
-        pdf="http://personal.psu.edu/ecb5/DiffCalc.pdf"
+        landing="https://milneopentextbooks.org/differential-calculus-from-practice-to-theory/"
+        source="https://github.com/ecb5/DiffCalc"
+        html="https://calculus.budboman.com/"
+        pdf="https://knightscholar.geneseo.edu/oer-ost/32/"
+        print="https://www.amazon.com/dp/1942341954"
         />
         <!-- landing="" -->
         <!-- source="" -->

@@ -79,11 +79,11 @@ interest to the individuals named above.
     <!--   * ALL authors at the same institution                      -->
     <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
 
-    <author url="https://sites.google.com/a/fredonia.edu/rcubed/home"> <!-- or mailto: -->
+    <author url="https://milneopentextbooks.org/author/robertrogers/"> <!-- or mailto: -->
         <displayname>Robert Rogers</displayname>
         <affiliation>SUNY, Fredonia</affiliation>
     </author>
-    <author url="http://personal.psu.edu/ecb5/"> <!-- or mailto: -->
+    <author url="https://budboman.com/"> <!-- or mailto: -->
         <displayname>Eugene C. Boman</displayname>
         <affiliation>Penn State U (Harrisburg Campus)</affiliation>
     </author>
@@ -186,7 +186,11 @@ interest to the individuals named above.
     <!-- choice of paths from there.                                  -->
 
     <sites
-        html="http://personal.psu.edu/ecb5/ASORA/"
+        landing="https://milneopentextbooks.org/how-we-got-from-there-to-here-a-story-of-real-analysis/"
+        source="https://github.com/ecb5/ASORA"
+        html="https://asora.budboman.com/"
+        pdf="https://knightscholar.geneseo.edu/oer-ost/20/"
+        print="https://www.amazon.com/dp/195686203X"
         />
         <!-- landing="" -->
         <!-- source="" -->

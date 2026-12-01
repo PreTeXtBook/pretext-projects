@@ -77,7 +77,7 @@ interest to the individuals named above.
     <!--   * ALL authors at the same institution                      -->
     <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
 
-    <author url="https://www.linfield.edu/math/faculty/mike-hitchman.html"> <!-- or mailto: -->
+    <author url="https://www.linfield.edu/faculty/mhitchm.html"> <!-- or mailto: -->
         <displayname>Michael P. Hitchman</displayname>
         <affiliation>Linfield College</affiliation>
     </author>
@@ -144,11 +144,11 @@ interest to the individuals named above.
     <!-- * @ancillary2 does not yet exist, send request               -->
 
     <sites
-        landing="http://mphitchman.com/eight/"
+        landing="https://mphitchman.com/eight/"
         source="https://github.com/mphitchman/eight"
         html="https://mphitchman.com/eight/"
-        pdf="http://mphitchman.com/eight/eight.pdf"
-        print="http://mphitchman.com/eight/eight.pdf"
+        pdf="https://mphitchman.com/eight/eight.pdf"
+        print=""
         ancillary1=""
         />
 

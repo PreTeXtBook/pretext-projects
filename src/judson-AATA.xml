@@ -78,7 +78,7 @@ interest to the individuals named above.
     <!--   * ALL authors at the same institution                      -->
     <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
 
-    <author url="http://buzzard.ups.edu"> <!-- or mailto: -->
+    <author url="https://judsonbooks.org/about-the-author/"> <!-- or mailto: -->
         <displayname>Thomas W. Judson</displayname>
         <affiliation>Stephen F. Austin State University</affiliation>
     </author>

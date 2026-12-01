@@ -183,9 +183,9 @@ interest to the individuals named above.
     <!-- choice of paths from there.                                  -->
 
     <sites
-        landing="http://wichita.edu/discretebook"
+        landing=""
         source="https://github.com/jmhammond/class-notes"
-        html=""
+        html="https://mathsquirrel.com/discretebook/"
         pdf=""
         print=""
         ancillary1=""

@@ -77,7 +77,7 @@ interest to the individuals named above.
     <!--   * ALL authors at the same institution                      -->
     <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
 
-    <author url="https://www.linfield.edu/math/faculty/mike-hitchman.html"> <!-- or mailto: -->
+    <author url="https://www.linfield.edu/faculty/mhitchm.html"> <!-- or mailto: -->
         <displayname>Michael P. Hitchman</displayname>
         <affiliation>Linfield College</affiliation>
     </author>
@@ -144,12 +144,11 @@ interest to the individuals named above.
     <!-- * @ancillary2 does not yet exist, send request               -->
 
     <sites
-        landing="http://mphitchman.com/"
-        source="https://github.com/mphitchman/eight"
+        landing="https://mphitchman.com/gct/"
         html="https://mphitchman.com/geometry/"
-        pdf="http://mphitchman.com/geometry/download.html"
+        pdf="https://mphitchman.com/gct/download.html"
         print="https://www.amazon.com/Geometry-Introduction-Topology-Michael-Hitchman/dp/1717134815/"
-        ancillary1="https://mphitchman.com/sketchpad.html"
+        ancillary1="https://mphitchman.com/gct/sketchpad.html"
         />
 
     <!-- Description (Blurb) -->
@@ -224,7 +223,7 @@ interest to the individuals named above.
     <!-- * a narrative description of any awards received             -->
 
      <awards>
-        <p>The Mathematical Association of America has added the text to its <url href="https://www.maa.org/press/maa-reviews/geometry-with-an-introduction-to-cosmic-topology">Basic Library List</url>. </p>
+        <p>The Mathematical Association of America has added the text to its <a href="https://web.archive.org/web/20240427093744/https://maa.org/press/maa-reviews/geometry-with-an-introduction-to-cosmic-topology">Basic Library List</a>. </p>
         
     </awards>  
 

@@ -36,8 +36,8 @@ interest to the individuals named above.
     <sites
         landing="https://pcc.edu/ORCCA"
         source="https://github.com/PCCMathSAC/orcca"
-        html="http://spot.pcc.edu/math/orcca/"
-        pdf="http://spot.pcc.edu/math/orcca/pdf/ORCCA-Edition1-color.pdf"
+        html="https://spot.pcc.edu/math/orcca/ed2/html/"
+        pdf="https://spot.pcc.edu/math/orcca/ed2/pdf/orcca-edition2.pdf"
         print="https://www.amazon.com/s?k=orcca+portland"
         />
     <description>
@@ -80,7 +80,7 @@ interest to the individuals named above.
             ORCAA was awarded a 2018 Digital Learning Innovation Award, with a $10,000 prize, from the Online Learning Consortium.
         </p>
         <p>
-            <a href="https://onlinelearningconsortium.org/about/olc-awards/2018-dliaward-winner-portland-community-college/">Details</a>
+            <a href="https://www.pcc.edu/news/2019/02/pcc-math-faculty-earn-2018-olc-digital-learning-innovation-award-for-open-resource-textbook/">Details</a>
         </p>
     </awards>
 </project>

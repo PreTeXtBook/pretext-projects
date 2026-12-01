@@ -77,16 +77,16 @@ interest to the individuals named above.
     <!-- affiliation (optional)                                       -->
     <!--   * ALL authors at the same institution                      -->
     <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
-    <author url="http://buzzard.ups.edu"> <!-- or mailto: -->
+    <author url="https://buzzard.pugetsound.edu/"> <!-- or mailto: -->
         <displayname>Robert A. Beezer</displayname>
     </author>
-    <author url="https://aimath.org/about/staff/"> <!-- or mailto: -->
+    <author url="https://joyfulmath.org/about"> <!-- or mailto: -->
         <displayname>David Farmer</displayname>
     </author>
     <author> <!-- or mailto: -->
         <displayname>Alex Jordan</displayname>
     </author>
-    <author url="http://rellek.net/home/"> <!-- or mailto: -->
+    <author url="https://appliedcombinatorics.org/appcomb/about-the-authors/"> <!-- or mailto: -->
         <displayname>Mitchel T. Keller</displayname>
     </author>
     <!-- multiple authors, all colleagues  -->
@@ -152,7 +152,7 @@ interest to the individuals named above.
 
     <sites
         landing="https://pretextbook.org/documentation.html"
-        source="https://github.com/rbeezer/mathbook/tree/dev/doc/guide"
+        source="https://github.com/PreTeXtBook/pretext/tree/master/doc/guide"
         html="https://pretextbook.org/doc/guide/html/"
         pdf="https://pretextbook.org/doc/guide/pretext-guide.pdf"
         />

@@ -181,7 +181,8 @@ interest to the individuals named above.
 
     <sites
         source="https://github.com/sean-fitzpatrick/math3410"
-        html="http://www.cs.uleth.ca/~fitzpat/math3410/"
+        html="https://opentext.uleth.ca/Math3410/"
+        pdf="https://opentext.uleth.ca/PDF/3410notes-ebook.pdf"
         />
 
     <!-- Description (Blurb) -->

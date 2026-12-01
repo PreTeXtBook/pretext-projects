@@ -78,13 +78,13 @@ interest to the individuals named above.
     <!--   * ALL authors at the same institution                      -->
     <!--   * no extra whitespace (tight), no markup, Unicode OK       -->
 
-    <author url="http://www.math.ubc.ca/~feldman/"> <!-- or mailto: -->
+    <author url="https://personal.math.ubc.ca/~feldman/"> <!-- or mailto: -->
         <displayname>Joel Feldman</displayname>
     </author>
-    <author url="http://www.math.ubc.ca/~andrewr/"> <!-- or mailto: -->
+    <author url="https://personal.math.ubc.ca/~andrewr/"> <!-- or mailto: -->
         <displayname>Andrew Rechnitzer</displayname>
     </author>
-    <author url="http://www.math.ubc.ca/~elyse/"> <!-- or mailto: -->
+    <author url="https://personal.math.ubc.ca/~elyse/"> <!-- or mailto: -->
         <displayname>Elyse Yeager</displayname>
     </author>
     <!-- multiple authors, all colleagues  -->
@@ -150,10 +150,10 @@ interest to the individuals named above.
     <!-- * @ancillary2 does not yet exist, send request               -->
 
     <sites
-        landing="http://www.math.ubc.ca/~CLP/CLP2/"
+        landing="https://personal.math.ubc.ca/~CLP/CLP2/"
         source="https://github.com/arechnitzer/CLP2"
-        html="http://www.math.ubc.ca/~CLP/CLP2/clp_2_ic/index.html"
-        pdf="http://www.math.ubc.ca/~CLP/CLP2/"
+        html="https://personal.math.ubc.ca/~CLP/CLP2/clp_2_ic/index.html"
+        pdf="https://personal.math.ubc.ca/~CLP/CLP2/"
         ancillary1=""
         />
 

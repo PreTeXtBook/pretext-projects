@@ -37,9 +37,9 @@ interest to the individuals named above.
         phase="develop"
         />
     <sites
-        landing=""
-        source="https://web.stevenson.edu/mbranson/math-for-the-people.xml"
-        html="https://web.stevenson.edu/mbranson/math-for-the-people.html"
+        landing="https://web.stevenson.edu/mbranson/m4tp/"
+        source="https://github.com/electrichobbit/math4thepeople"
+        html="https://electrichobbit.github.io/math4thepeople/"
         pdf=""
         print=""
         />
