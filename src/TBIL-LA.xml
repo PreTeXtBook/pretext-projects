@@ -116,7 +116,7 @@ interest to the individuals named above.
         code="CC"
         variant="BY-NC-SA"
         version="4.0"
-        pub-year=""
+        pub-year="2021"
         price=""
         />
 
@@ -209,6 +209,7 @@ interest to the individuals named above.
         instructor-solutions="no"
         instructor-guide="no"
         test-bank="no"
+        videos="yes"
         />
 
     <!-- Recognition -->

@@ -25,16 +25,16 @@ interest to the individuals named above.
         <affiliation>University of Wisconsin La Crosse</affiliation>
     </author>
     <license
-        code="undecided"
-        variant=""
-        version=""
-        pub-year=""
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2020"
         price=""
         />
     <character
         subject="math"
         level="ugld"
-        phase="develop"
+        phase="ready"
         />
     <sites
         landing="https://web.stevenson.edu/mbranson/m4tp/"
@@ -75,7 +75,7 @@ interest to the individuals named above.
         hints="no"
         answers="no"
         solutions="no"
-        reading-questions="no"
+        reading-questions="yes"
         webwork="no"
         videos="no"
         worksheets="no"

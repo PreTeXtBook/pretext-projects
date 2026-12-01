@@ -111,9 +111,9 @@ interest to the individuals named above.
     <!--   * include a currency symbol                                -->
 
     <license
-        code="GFDL"
-        variant=""
-        version=""
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
         pub-year="2018"
         />
 
@@ -190,7 +190,7 @@ interest to the individuals named above.
 
     <features
         hints="yes"
-        answers="yes"
+        answers="no"
         solutions="no"
         reading-questions="yes"
         webwork="no"

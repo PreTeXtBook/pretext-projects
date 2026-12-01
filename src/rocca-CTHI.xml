@@ -50,13 +50,14 @@ interest to the individuals named above.
 
     <license
         code="GFDL"
-        pub-year="2017"
+        pub-year="2016"
+        version="1.3"
     />
 
     <character
         subject="math"
         level="ugld"
-        phase="develop"
+        phase="ready"
     />
 
     <sites
@@ -96,7 +97,7 @@ interest to the individuals named above.
         hints="yes"
         answers="yes"
         solutions="yes"
-        reading-questions="yes"
+        reading-questions="no"
         webwork="no"
         worksheets="no"
         projects="no"

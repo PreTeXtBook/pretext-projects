@@ -129,7 +129,7 @@ interest to the individuals named above.
 
     <license
         code="CC"
-        variant="SA"
+        variant="BY-SA"
         version="4.0"
         pub-year=""
         price=""
@@ -254,7 +254,7 @@ interest to the individuals named above.
         answers="no"
         solutions="no"
         reading-questions="no"
-        webwork="yes"
+        webwork="no"
         videos="no"
         worksheets="no"
         projects="no"

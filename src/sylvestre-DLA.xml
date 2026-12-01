@@ -29,8 +29,8 @@ interest to the individuals named above.
     <license
         code="GFDL"
         variant=""
-        version=""
-        pub-year="2017"
+        version="1.3"
+        pub-year="2016"
         price=""
         />
     <character
@@ -52,10 +52,10 @@ interest to the individuals named above.
         Textbook for a discovery-based approach to linear algebra.
     </onesentence>
     <features
-        hints="no"
-        answers="no"
-        solutions="no"
-        reading-questions="no"
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        reading-questions="yes"
         webwork="no"
         worksheets="yes"
         projects="no"

@@ -132,6 +132,7 @@ interest to the individuals named above.
         code="CC"
         variant="BY-NC-SA"
         pub-year="2014"
+        version="4.0"
         />
         <!-- version=""  -->
         <!-- price="" -->
@@ -160,7 +161,7 @@ interest to the individuals named above.
     <character
         subject="math"
         level="ugld"
-        phase="converting"
+        phase="mature"
         />
 
     <!-- Pointers to Project Resources Online -->
@@ -260,7 +261,7 @@ interest to the individuals named above.
     <!--   @test-bank                                                 -->
 
     <features
-        hints="no"
+        hints="yes"
         answers="no"
         solutions="no"
         reading-questions="no"

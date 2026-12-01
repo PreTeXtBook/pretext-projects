@@ -29,14 +29,14 @@ interest to the individuals named above.
     <license
         code="GFDL"
         variant=""
-        version=""
+        version="1.3"
         pub-year="2010"
         price=""
         />
     <character
         subject="math"
         level="ugld"
-        phase="converting"
+        phase="mature"
         />
     <sites
         landing="https://sites.ualberta.ca/~jsylvest/books/ef.html"
@@ -53,9 +53,9 @@ interest to the individuals named above.
         with a focus on developing mathematical logic skills.
     </onesentence>
     <features
-        hints="no"
+        hints="yes"
         answers="no"
-        solutions="no"
+        solutions="yes"
         reading-questions="no"
         webwork="no"
         worksheets="yes"

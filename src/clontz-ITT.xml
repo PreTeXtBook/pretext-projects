@@ -110,10 +110,10 @@ interest to the individuals named above.
     <!--   * include a currency symbol                                -->
 
     <license
-        code="undecided"
-        variant=""
-        version=""
-        pub-year=""
+        code="CC"
+        variant="BY"
+        version="4.0"
+        pub-year="2022"
         price=""
         />
 
@@ -130,7 +130,7 @@ interest to the individuals named above.
     <character
         subject="math"
         level="ugud"
-        phase="develop"
+        phase="ready"
         />
 
     <!-- Pointers to Project Resources Online -->

@@ -190,9 +190,9 @@ interest to the individuals named above.
     <!--   @test-bank                                                 -->
 
     <features
-        hints="no"
-        answers="no"
-        solutions="no"
+        hints="yes"
+        answers="yes"
+        solutions="yes"
         reading-questions="no"
         webwork="no"
         worksheets="no"

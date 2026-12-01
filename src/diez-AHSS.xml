@@ -61,7 +61,7 @@ interest to the individuals named above.
     <character
         subject="math"
         level="ugld"
-        phase="converting"
+        phase="mature"
         />
 
     <sites
@@ -100,7 +100,7 @@ interest to the individuals named above.
     <features
         hints="no"
         answers="no"
-        solutions="no"
+        solutions="yes"
         reading-questions="no"
         webwork="no"
         worksheets="no"
@@ -108,6 +108,7 @@ interest to the individuals named above.
         instructor-solutions="no"
         instructor-guide="no"
         test-bank="no"
+        videos="yes"
         />
 
     <recognition

@@ -112,8 +112,8 @@ interest to the individuals named above.
 
     <license
         code="CC"
-        variant="A-NC-SA"
-        version=""
+        variant="BY-NC-SA"
+        version="3.0"
         pub-year="2010"
         price="$36.00"
         />
@@ -191,11 +191,11 @@ interest to the individuals named above.
     <!--   @test-bank                                                 -->
 
     <features
-        hints="no"
+        hints="yes"
         answers="yes"
         solutions="yes"
         reading-questions="no"
-        webwork="yes"
+        webwork="no"
         worksheets="no"
         projects="no"
         instructor-solutions="no"

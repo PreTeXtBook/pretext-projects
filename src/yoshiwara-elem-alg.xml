@@ -113,6 +113,7 @@ interest to the individuals named above.
         code="GFDL"
         pub-year="2018"
         price="$45.00"
+        version="1.2"
         />
 
     <!-- Character of the Project -->
@@ -201,13 +202,13 @@ interest to the individuals named above.
     <!--   @test-bank                                                 -->
 
     <features
-        hints="yes"
+        hints="no"
         answers="yes"
         solutions="no"
-        reading-questions="yes"
+        reading-questions="no"
         webwork="no"
         worksheets="no"
-        projects="yes"
+        projects="no"
         instructor-solutions="no"
         instructor-guide="no"
         test-bank="no"

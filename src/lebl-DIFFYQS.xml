@@ -113,7 +113,7 @@ interest to the individuals named above.
     <license
         code="CC"
         variant="BY-SA"
-        version=""
+        version="4.0"
         pub-year="2008"
         price="$18.80"
         />
@@ -204,7 +204,7 @@ interest to the individuals named above.
         answers="yes"
         solutions="no"
         reading-questions="no"
-        webwork="yes"
+        webwork="no"
         worksheets="no"
         projects="no"
         instructor-solutions="no"
