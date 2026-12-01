@@ -84,8 +84,14 @@ interest to the individuals named above.
     <author url="https://davidaustinm.github.io/"> <!-- or mailto: -->
         <displayname>David Austin</displayname>
     </author>
+    <author>
+        <displayname>Christina Safranski</displayname>
+    </author>
     <author url="https://www.gvsu.edu/math/steve-schlickers-profile-91.htm"> <!-- or mailto: -->
         <displayname>Steven Schlicker</displayname>
+    </author>
+    <author url="https://appliedcombinatorics.org/appcomb/about-the-authors/">
+        <displayname>Mitchel T. Keller</displayname>
     </author>
 
     <!-- multiple authors, all colleagues  -->
