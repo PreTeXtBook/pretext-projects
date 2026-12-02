@@ -418,6 +418,9 @@ interest to the individuals named above.
         <xsl:when test="$code = 'ja'">Japanese</xsl:when>
         <xsl:when test="$code = 'ko'">Korean</xsl:when>
         <xsl:when test="$code = 'zh'">Chinese</xsl:when>
+        <xsl:when test="$code = 'mn'">Mongolian</xsl:when>
+        <xsl:when test="$code = 'hu'">Hungarian</xsl:when>
+        <xsl:when test="$code = 'ru'">Russian</xsl:when>
         <xsl:otherwise>
             <xsl:value-of select="@xml:lang"/>
         </xsl:otherwise>
