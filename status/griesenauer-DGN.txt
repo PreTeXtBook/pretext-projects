@@ -1,0 +1,21 @@
+# Catalog status of griesenauer-DGN
+
+entry: griesenauer-DGN
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://egriesenauer.github.io/DrG-Notes/
+html-built: 2026-06-25
+html-pages-read: 23
+source: https://github.com/egriesenauer/DrG-Notes
+source-branch: main
+source-commit: 171345d654ee5960eccc62fb37fa64e3a2e4c305
+source-commit-date: 2026-06-25
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (colophon, 2026 Erin Griesenauer)
+document-id-note: the source has the template's placeholder changeme
+phase-note: several sections still hold the template's "Text of section."
+
+history:
+2026-12-02  added to the catalog from the live book (23 pages) and source at 171345d; html built 2026-06-25; status OK
