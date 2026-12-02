@@ -2,7 +2,7 @@
 <project xml:id="wong-PMA" updated="2026-12-01">
     <title>Physics of Media Arts</title>
     <subtitle>Conceptual Physics for Students of the Media Arts</subtitle>
-    <author>
+    <author url="mailto:aaron.wong@nevadastate.edu">
         <displayname>Aaron Wong</displayname>
         <affiliation>Nevada State University</affiliation>
     </author>

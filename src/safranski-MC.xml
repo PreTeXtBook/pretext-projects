@@ -2,7 +2,7 @@
 <project xml:id="safranski-MC" updated="2026-12-01">
     <title>Matrix Calculations</title>
     <subtitle>A subspace of linear algebra</subtitle>
-    <author>
+    <author url="mailto:csafranski@franciscan.edu">
         <displayname>Christina Safranski</displayname>
         <affiliation>Franciscan University of Steubenville</affiliation>
     </author>

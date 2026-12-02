@@ -2,7 +2,7 @@
 <project xml:id="laverty-AA" updated="2026-12-01">
     <title>Applied Algebra</title>
     <subtitle>Modeling and functions</subtitle>
-    <author>
+    <author url="https://seanteachesmath.github.io">
         <displayname>Sean Laverty</displayname>
         <affiliation>University of Central Oklahoma</affiliation>
     </author>

@@ -2,7 +2,7 @@
 <project xml:id="austin-ula" updated="2019-05-25">
     <title>Understanding Linear Algebra</title>
     <subtitle></subtitle>
-    <author url="https://davidaustinm.github.io/index.html">
+    <author url="https://davidaustinm.github.io/">
         <displayname>David Austin</displayname>
         <affiliation>Grand Valley State University</affiliation>
     </author>

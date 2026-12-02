@@ -2,7 +2,7 @@
 <project xml:id="lapp-DLA" updated="2026-12-01">
     <title>Discovering Linear Algebra</title>
     <subtitle>An Active Learning Approach</subtitle>
-    <author url="mailto:lapp1da@cmich.edu">
+    <author url="http://people.se.cmich.edu/lapp1da/">
         <displayname>Douglas A. Lapp</displayname>
         <affiliation>Central Michigan University</affiliation>
     </author>

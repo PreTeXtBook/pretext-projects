@@ -2,7 +2,7 @@
 <project xml:id="giol-STA" updated="2026-12-01" xml:lang="fr-FR">
     <title>Statistiques</title>
     <subtitle>pour le Collège Ahuntsic</subtitle>
-    <author>
+    <author url="https://juliengiol.github.io/">
         <displayname>Julien Giol</displayname>
         <affiliation>Collège Ahuntsic</affiliation>
     </author>

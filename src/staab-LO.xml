@@ -2,7 +2,7 @@
 <project xml:id="staab-LO" updated="2026-12-01">
     <title>Linear Optimization</title>
     <subtitle>Modeling and Solving Linear problems with Julia and WebCAS</subtitle>
-    <author>
+    <author url="mailto:pstaab@fitchburgstate.edu">
         <displayname>Peter Staab</displayname>
         <affiliation>Fitchburg State University</affiliation>
     </author>

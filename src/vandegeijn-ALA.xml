@@ -2,11 +2,11 @@
 <project xml:id="vandegeijn-ALA" updated="2026-12-01">
     <title>Advanced Linear Algebra</title>
     <subtitle>Foundations to Frontiers</subtitle>
-    <author>
+    <author url="http://ulaff.net">
         <displayname>Robert A. van de Geijn</displayname>
         <affiliation>The University of Texas at Austin</affiliation>
     </author>
-    <author>
+    <author url="http://ulaff.net">
         <displayname>Margaret E. Myers</displayname>
         <affiliation>The University of Texas at Austin</affiliation>
     </author>

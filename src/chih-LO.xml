@@ -2,7 +2,7 @@
 <project xml:id="chih-LO" updated="2026-12-01">
     <title>Linear Optimization</title>
     <subtitle>A Geometric Inquiry Course</subtitle>
-    <author>
+    <author url="https://tienchih.github.io">
         <displayname>Tien Chih</displayname>
         <affiliation>Oxford College of Emory University</affiliation>
     </author>

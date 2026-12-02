@@ -2,7 +2,7 @@
 <project xml:id="moynihan-CI" updated="2026-12-01">
     <title>Calculus I</title>
     <subtitle>MATH 219 Fall 2026</subtitle>
-    <author>
+    <author url="mailto:mmoynihan5@framingham.edu">
         <displayname>Matthew Moynihan</displayname>
         <affiliation>Framingham State University</affiliation>
     </author>

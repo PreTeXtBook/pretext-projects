@@ -2,7 +2,7 @@
 <project xml:id="hartman-ELA" updated="2026-12-01">
     <title>Elementary Linear Algebra</title>
     <subtitle>For University of Lethbridge Math 1410</subtitle>
-    <author>
+    <author url="mailto:hartmangn@vmi.edu">
         <displayname>Gregory Hartman</displayname>
         <affiliation>Virginia Military Institute</affiliation>
     </author>
@@ -14,7 +14,7 @@
         <displayname>Jeff Zeager</displayname>
         <affiliation>Lorain County Community College</affiliation>
     </author>
-    <author>
+    <author url="http://www.cs.uleth.ca/~fitzpat">
         <displayname>Sean Fitzpatrick</displayname>
         <affiliation>University of Lethbridge</affiliation>
     </author>

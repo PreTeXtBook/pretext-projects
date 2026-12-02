@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="turcotte-MD" updated="2026-12-01" xml:lang="fr-CA">
     <title>Mathématiques discrètes</title>
-    <author>
+    <author url="mailto:js.turcotte@cgodin.qc.ca">
         <displayname>Jean-Sébastien Turcotte</displayname>
     </author>
     <license
