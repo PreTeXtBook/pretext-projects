@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="geisendorfer-ISA" updated="2026-12-01">
+    <title>Introduction to Statistical Analysis</title>
+    <subtitle>An interactive approach to analyzing data.</subtitle>
+    <author>
+        <displayname>Nancy Geisendorfer</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <author>
+        <displayname>Kristin Kang</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <author>
+        <displayname>Robert Powers</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/ngeisen/Intro-Stats"
+        html="https://ngeisen.github.io/Intro-Stats/"
+        />
+    <onesentence>An interactive approach to analyzing data: statistical basics, organizing data, descriptive statistics, probability, distributions, hypothesis testing and comparison tests.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

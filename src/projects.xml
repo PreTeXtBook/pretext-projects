@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="geisendorfer-ISA.xml"/>
     <xi:include href="pearce-IDSUR.xml"/>
     <xi:include href="blumenthal-IDS.xml"/>
     <xi:include href="kurzweil-IDS.xml"/>
