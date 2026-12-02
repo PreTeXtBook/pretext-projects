@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="levin-SC" updated="2026-12-01">
+    <title>Supplemental Calculus</title>
+    <subtitle>MATH 130 Fall 2025</subtitle>
+    <author url="http://math.oscarlevin.com">
+        <displayname>Oscar Levin</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        html="https://math.oscarlevin.com/math130-fall25/"
+        />
+    <onesentence>The course site of MATH 130, Supplemental Calculus, at the University of Northern Colorado, Fall 2025: a one-credit course reviewing the prerequisites of Calculus I, with its syllabus, an activity and derivative practice.</onesentence>
+</project>
