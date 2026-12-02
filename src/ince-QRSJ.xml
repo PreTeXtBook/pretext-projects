@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ince-QRSJ" updated="2026-12-01">
+    <title>Quantitative Reasoning for Social Justice</title>
+    <subtitle>An Active Learning Workbook</subtitle>
+    <author url="https://cs.westminstercollege.edu/~kince">
+        <displayname>Kenan Ince</displayname>
+        <affiliation>Westminster University, Salt Lake City</affiliation>
+    </author>
+    <author>
+        <displayname>Bianca Thompson</displayname>
+        <affiliation>Westminster University, Salt Lake City</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/mathforsocialjusticeoer/QR4SJ"
+        html="https://mathforsocialjusticeoer.github.io/QR4SJ/"
+        />
+    <onesentence>An active learning workbook of quantitative reasoning for social justice: student loans, codes and the NSA, climate change, and anti-trans legislation, with notes on teaching mathematics for social justice.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>
