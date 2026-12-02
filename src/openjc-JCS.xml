@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="openjc-JCS" updated="2026-12-01">
+    <title>JC Science</title>
+    <subtitle>Understand it. Use it. Think like a scientist.</subtitle>
+    <author>
+        <displayname>Open JC Science Project</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="science"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/ronandownes/jcscience"
+        html="https://ronandownes.github.io/jcscience/"
+        />
+    <onesentence>Science for Ireland's Junior Cycle as a learning system with three reading routes: the nature of science, the biological, chemical and physical worlds, earth and space, and classroom-based assessment projects.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
