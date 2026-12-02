@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="machado-C" updated="2026-12-01" xml:lang="pt-BR">
+    <title>Combinatória</title>
+    <subtitle>notas de aula (PTOM/POTI)</subtitle>
+    <author url="mailto:ricardo.machadojunior@ufrpe.br">
+        <displayname>Ricardo Machado</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        kind="notes"
+        />
+    <sites
+        html="https://prof-ricardomachado.github.io/notas-comb-poti/"
+        />
+    <onesentence>Notas de aula de combinatória para o treinamento olímpico (PTOM/POTI), do Departamento de Matemática da Universidade Federal Rural de Pernambuco.</onesentence>
+</project>

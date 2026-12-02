@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="machado-C.xml"/>
     <xi:include href="wilson-ODE.xml"/>
     <xi:include href="froemke-MTH256.xml"/>
     <xi:include href="sing-MATH2305.xml"/>
