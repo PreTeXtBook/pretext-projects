@@ -1,0 +1,16 @@
+# Catalog status of lemesurier-C3
+
+entry: lemesurier-C3
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://lemesurierb.people.charleston.edu/math221-notes-and-study-guide/
+html-built: 2025-04-28
+html-pages-read: 61
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-SA 4.0 (colophon, 1998-2025 Brenton LeMesurier, College of Charleston)
+edition: Spring 2025
+
+history:
+2026-12-01  added to the catalog from the live book (61 pages); html built 2025-04-28; status OK

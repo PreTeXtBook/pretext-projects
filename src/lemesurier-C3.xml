@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="lemesurier-C3" updated="2026-12-01">
+    <title>Calculus 3 (Math 221) Notes and Study Guide</title>
+    <author url="https://lemesurierb.people.charleston.edu/">
+        <displayname>Brenton LeMesurier</displayname>
+        <affiliation>College of Charleston</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="1998"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://lemesurierb.people.charleston.edu/math221-notes-and-study-guide/"
+        />
+    <onesentence>Notes and a study guide for Math 221, Calculus 3, at the College of Charleston: parametric and polar curves, vectors in space, vector-valued functions, partial derivatives, multiple integrals and vector calculus.</onesentence>
+</project>

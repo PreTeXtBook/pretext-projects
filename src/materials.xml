@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="lemesurier-C3.xml"/>
     <xi:include href="safranski-CIIEM.xml"/>
     <xi:include href="magyar-C2.xml"/>
     <xi:include href="maccombs-C1.xml"/>
