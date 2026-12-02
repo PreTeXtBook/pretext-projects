@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="wilson-FMW" updated="2026-12-02">
+    <title>Functions and Modeling Workbook</title>
+    <author url="mailto:cory.g.wilson@occc.edu">
+        <displayname>Cory Wilson</displayname>
+        <affiliation>Oklahoma City Community College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/cg2wilson/functions-workbook"
+        html="https://cg2wilson.github.io/functions-workbook/"
+        />
+    <onesentence>A workbook on functions and modeling, in modules: relations and functions, and the families of functions used in modeling.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>
