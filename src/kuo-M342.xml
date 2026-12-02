@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kuo-M342" updated="2026-12-01">
+    <title>Spring 2026 MATH 342</title>
+    <subtitle>Advanced Mathematics for Applications</subtitle>
+    <author url="mailto:yjkuo@iup.edu">
+        <displayname>Yuju Kuo</displayname>
+        <affiliation>Indiana University of Pennsylvania</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/lkk324437-jpg/MATH-342-Spring-2026"
+        html="https://lkk324437-jpg.github.io/MATH-342-Spring-2026/course/"
+        />
+    <onesentence>The course site of MATH 342, Advanced Mathematics for Applications, at Indiana University of Pennsylvania, Spring 2026: the syllabus, homework, and weekly handouts on the Laplace transform, vector calculus and series solutions.</onesentence>
+</project>
