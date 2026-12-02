@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="margalit-ILAUBC" updated="2026-12-01">
+    <title>Interactive Linear Algebra</title>
+    <subtitle>UBC edition</subtitle>
+    <author>
+        <displayname>Dan Margalit</displayname>
+        <affiliation>Georgia Institute of Technology</affiliation>
+    </author>
+    <author>
+        <displayname>Joseph Rabinoff</displayname>
+        <affiliation>Duke University</affiliation>
+    </author>
+    <author>
+        <displayname>Ben Williams</displayname>
+        <affiliation>University of British Columbia</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.2"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/tbjw/ILAUBC"
+        html="https://personal.math.ubc.ca/~tbjw/ila/"
+        />
+    <onesentence>The University of British Columbia's edition of Interactive Linear Algebra, adapted by Ben Williams from the 2017 Georgia Tech edition.</onesentence>
+</project>
