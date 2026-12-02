@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="karna-GP1" updated="2026-12-01">
+    <title>General Physics I</title>
+    <author>
+        <displayname>Sunil Karna</displayname>
+        <affiliation>UCU, Barbourville, KY</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="physics"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/sklkarn/calphysi"
+        html="https://sklkarn.github.io/calphysi/"
+        />
+    <onesentence>Calculus-based introductory physics, volume one, from the author's lecture notes: units and vectors, motion, forces and equilibrium, energy and collisions, gravitation, rigid bodies, elasticity, fluids, and heat and thermodynamics.</onesentence>
+</project>
