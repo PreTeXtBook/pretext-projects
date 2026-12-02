@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="soman-AII" updated="2026-12-01">
+    <title>Algebra-II</title>
+    <subtitle>Companion notes</subtitle>
+    <author>
+        <displayname>Abhay Soman</displayname>
+        <affiliation>University of Hyderabad</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2022"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/suohyd/Algebra-II"
+        html="https://suohyd.github.io/Algebra-II/"
+        />
+    <onesentence>Companion notes for a second course in algebra at the University of Hyderabad: rings, homomorphisms and quotients, rings of fractions, UFDs, PIDs and Euclidean domains, and polynomial rings.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>
