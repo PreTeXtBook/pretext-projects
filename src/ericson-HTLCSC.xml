@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ericson-HTLCSC" updated="2026-12-01">
+    <title>How To Think Like a Computer Scientist C++ Edition</title>
+    <subtitle>The Pretext Interactive Version</subtitle>
+    <author url="mailto:barbarer@umich.edu">
+        <displayname>Barbara Ericson</displayname>
+    </author>
+    <author>
+        <displayname>Allen B. Downey</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC"
+        version="4.0"
+        pub-year="2012"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        html="https://runestone.academy/ns/books/published/thinkcpp2/"
+        />
+    <onesentence>The interactive version of Allen Downey's How to Think Like a Computer Scientist, C++ edition.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        reading-questions="yes"
+        />
+</project>
