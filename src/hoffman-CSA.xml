@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hoffman-CSA" updated="2026-12-01">
+    <title>CSAwesome2</title>
+    <subtitle>AP CSA Java 2026+</subtitle>
+    <author url="mailto:hoffmanb@elms.edu">
+        <displayname>Beryl Hoffman</displayname>
+        <affiliation>Elms College</affiliation>
+    </author>
+    <author url="mailto:barbarer@umich.edu">
+        <displayname>Barbara Ericson</displayname>
+        <affiliation>University of Michigan</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2014"
+        />
+    <character
+        subject="cs"
+        level="secondary"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/bhoffman0/CSAwesome2"
+        html="https://runestone.academy/ns/books/published/csawesome2/"
+        />
+    <onesentence>The second edition of CSAwesome, a free curriculum for AP Computer Science A in Java, endorsed by the College Board.</onesentence>
+    <features
+        projects="yes"
+        />
+</project>
