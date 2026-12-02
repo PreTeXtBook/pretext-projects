@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hindeleh-MTH304" updated="2026-12-01">
+    <title>Analysis of Differential Equations</title>
+    <subtitle>MTH 304-01 Fall 2026</subtitle>
+    <author>
+        <displayname>Firas Hindeleh</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/hindelef-gv/Firas3"
+        html="https://hindelef-gv.github.io/Firas3/course/"
+        />
+    <onesentence>The course site of MTH 304, Analysis of Differential Equations, at Grand Valley State University, Fall 2026: course documents and notes, in-class activities, projects, homework and learning target assessments.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
