@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="eisworth-MST" updated="2026-12-01">
+    <title>Models of Set Theory</title>
+    <subtitle>An Introduction to Forcing and Independence Proofs</subtitle>
+    <author>
+        <displayname>Todd Eisworth</displayname>
+        <affiliation>Ohio University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="grad"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/toddeisworth/Forcing-Notes"
+        html="https://toddeisworth.github.io/Forcing-Notes/"
+        />
+    <onesentence>Notes toward an introduction to forcing and independence proofs, so far through the logical prerequisites and the well-founded sets.</onesentence>
+</project>
