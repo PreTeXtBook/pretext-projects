@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="matthews-DS.xml"/>
     <xi:include href="hoffman-CSA.xml"/>
     <xi:include href="pearce-CSS.xml"/>
     <xi:include href="dyrlandweaver-CG.xml"/>
