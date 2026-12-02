@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="morningstar-RF" updated="2026-12-01">
+    <title>Rings First</title>
+    <subtitle>An Introduction to Abstract Algebra</subtitle>
+    <author>
+        <displayname>Bronson Morningstar</displayname>
+        <affiliation>California State University San Bernardino</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/bronson-cade/ringsFirst"
+        html="https://rf-tawny.vercel.app/"
+        />
+    <onesentence>A rings-first introduction to abstract algebra for a traditional course: the integers and modular arithmetic, fields, rings and integral domains, homomorphisms and ideals, and factorization.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
