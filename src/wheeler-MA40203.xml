@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="wheeler-MA40203" updated="2026-12-01">
+    <title>MA40203</title>
+    <subtitle>Theory of Partial Differential Equations</subtitle>
+    <author url="https://www.mileshwheeler.com/">
+        <displayname>Miles Wheeler</displayname>
+        <affiliation>University of Bath</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        html="https://www.mileshwheeler.com/ma40203/"
+        />
+    <onesentence>Notes for MA40203, Theory of Partial Differential Equations, at the University of Bath: maximum principles for ordinary, elliptic and parabolic equations, the Dirichlet problem and radial symmetry, with a weekly schedule and problems.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        />
+</project>

@@ -1,0 +1,19 @@
+# Catalog status of clark-MTH210
+
+entry: clark-MTH210
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://dccmath.github.io/mth-210-communicating-in-math-f26/course/
+html-built: 2026-11-10
+html-pages-read: 19
+source: https://github.com/dccmath/mth-210-communicating-in-math-f26
+source-branch: main
+source-commit: 91017bf0374cdc19f9e965ab9e3d9efcd27ebb10
+source-commit-date: 2026-11-10
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (19 pages) and source at 91017bf; html built 2026-11-10; status OK

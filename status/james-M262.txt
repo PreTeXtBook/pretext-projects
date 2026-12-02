@@ -1,0 +1,20 @@
+# Catalog status of james-M262
+
+entry: james-M262
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://kjamesxyz.github.io/KJDiffEqPtx/
+html-built: 2026-08-12
+html-pages-read: 6
+source: https://github.com/kjamesxyz/KJDiffEqPtx
+source-branch: main
+source-commit: 7ae5fca4e7235ea2e6414cfe574323ea34b94e0c
+source-commit-date: 2026-08-12
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+course-note: found as its Exams part; the site's front page, which lists Course and Exams, is entered (decision 139)
+
+history:
+2026-12-01  added to the catalog from the live book (6 pages) and source at 7ae5fca; html built 2026-08-12; status OK

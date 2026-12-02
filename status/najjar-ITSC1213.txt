@@ -1,0 +1,17 @@
+# Catalog status of najjar-ITSC1213
+
+entry: najjar-ITSC1213
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://runestone.academy/ns/books/published/uncc_cs2/
+html-built: unknown
+html-pages-read: 160
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY 4.0 (link on the pages)
+source-note: the source found, ram8647/javajavajava, is another book's; this one's source was not found
+credits: a PreTeXt adaptation of Java for Python Programmers by Brad Miller, CS Awesome by Beryl Hoffman and others (preface)
+
+history:
+2026-12-01  added to the catalog from the live book (160 pages); html built date unknown; status OK

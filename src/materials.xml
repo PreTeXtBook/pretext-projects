@@ -1,5 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="hoehn-DMII.xml"/>
+    <xi:include href="clark-MTH210.xml"/>
+    <xi:include href="machado-C.xml"/>
+    <xi:include href="wilson-ODE.xml"/>
+    <xi:include href="froemke-MTH256.xml"/>
+    <xi:include href="sing-MATH2305.xml"/>
+    <xi:include href="sulyok-MAT2705.xml"/>
+    <xi:include href="wheeler-MA40203.xml"/>
+    <xi:include href="poodiack-MA224.xml"/>
+    <xi:include href="cox-MA311.xml"/>
+    <xi:include href="bazett-IDE.xml"/>
+    <xi:include href="shriner-PDE.xml"/>
+    <xi:include href="boujaida-EDL.xml"/>
+    <xi:include href="vanblargan-DE.xml"/>
+    <xi:include href="james-M262.xml"/>
+    <xi:include href="hindeleh-MTH304.xml"/>
+    <xi:include href="skiadas-OSCG.xml"/>
+    <xi:include href="najjar-ITSC1213.xml"/>
     <xi:include href="skiadas-IR.xml"/>
     <xi:include href="najjar-HTTLC.xml"/>
     <xi:include href="gao-DS.xml"/>

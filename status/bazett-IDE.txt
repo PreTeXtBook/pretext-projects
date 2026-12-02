@@ -1,0 +1,21 @@
+# Catalog status of bazett-IDE
+
+entry: bazett-IDE
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://web.uvic.ca/~tbazett/diffyqs/
+html-built: unknown
+html-pages-read: 71
+source: https://github.com/tbazett/diffyqs
+source-branch: master
+source-commit: c4be459e1aa308d97843b8c0241f38dff62be311
+source-commit-date: 2026-12-01
+source-main: none found
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 or CC BY-NC-SA 4.0 (colophon, 2008-2021 Jiří Lebl); the first is entered
+source-note: the source found first, jirilebl/diffyqs, is the original's; Bazett's fork tbazett/diffyqs is LaTeX converted to PreTeXt, with no PreTeXt main file
+author-note: the title page names no author; the colophon says the book is Lebl's, forked and adapted by Bazett, most of it Lebl's
+
+history:
+2026-12-01  added to the catalog from the live book (71 pages) and source at c4be459; html built date unknown; status OK

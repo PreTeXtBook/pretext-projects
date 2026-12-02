@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="wilson-ODE" updated="2026-12-01">
+    <title>Ordinary Differential Equations</title>
+    <subtitle>Spring 2027</subtitle>
+    <author url="mailto:cory.g.wilson@occc.edu">
+        <displayname>Cory Wilson</displayname>
+        <affiliation>Oklahoma City Community College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/cg2wilson/odes"
+        html="https://cg2wilson.github.io/odes/course/"
+        />
+    <onesentence>The course site of Ordinary Differential Equations at Oklahoma City Community College, Spring 2027: course information and modules on first-order and second-order equations and on systems.</onesentence>
+</project>

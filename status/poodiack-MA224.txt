@@ -1,0 +1,20 @@
+# Catalog status of poodiack-MA224
+
+entry: poodiack-MA224
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://poodiack.github.io/NUDiffEq/
+html-built: 2026-11-27
+html-pages-read: 12
+source: https://github.com/poodiack/NUDiffEq
+source-branch: main
+source-commit: b2f6fc86a3bcae3e3e67c57e49f0f563f0e30268
+source-commit-date: 2026-11-29
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+document-id-note: the source has the template's placeholder changeme
+
+history:
+2026-12-01  added to the catalog from the live book (12 pages) and source at b2f6fc8; html built 2026-11-27; status OK

@@ -1,0 +1,22 @@
+# Catalog status of sulyok-MAT2705
+
+entry: sulyok-MAT2705
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://carasulyok.github.io/MAT2705-DEs-with-Linear-Algebra/syllabus/
+html-built: 2026-01-10
+html-pages-read: 2
+source: https://github.com/carasulyok/MAT2705-DEs-with-Linear-Algebra
+source-branch: main
+source-commit: 903075bdcf58e28a09946d1bf000ce226639c112
+source-commit-date: 2026-01-10
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none on the page; the source keeps the template's colophon ("You"), not entered
+document-id-note: the source has the template's placeholder changeme
+author-note: the syllabus names the professor; the title page names none
+source-note: the source's title misspells Algebra and gives Fall 2025; the live syllabus's title and term are entered
+
+history:
+2026-12-01  added to the catalog from the live book (2 pages) and source at 903075b; html built 2026-01-10; status OK

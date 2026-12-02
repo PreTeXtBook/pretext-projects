@@ -1,0 +1,19 @@
+# Catalog status of wilson-ODE
+
+entry: wilson-ODE
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://cg2wilson.github.io/odes/course/
+html-built: 2026-10-29
+html-pages-read: 31
+source: https://github.com/cg2wilson/odes
+source-branch: main
+source-commit: 11192dd9c69ace04715243063f482d3853294ebf
+source-commit-date: 2026-11-24
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (31 pages) and source at 11192dd; html built 2026-10-29; status OK

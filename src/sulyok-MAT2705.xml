@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="sulyok-MAT2705" updated="2026-12-01">
+    <title>MAT 2705 - Differential Equations with Linear Algebra</title>
+    <subtitle>Spring 2026</subtitle>
+    <author>
+        <displayname>Cara Sulyok</displayname>
+        <affiliation>Villanova University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/carasulyok/MAT2705-DEs-with-Linear-Algebra"
+        html="https://carasulyok.github.io/MAT2705-DEs-with-Linear-Algebra/syllabus/"
+        />
+    <onesentence>The syllabus of MAT 2705, Differential Equations with Linear Algebra, at Villanova University, Spring 2026.</onesentence>
+</project>

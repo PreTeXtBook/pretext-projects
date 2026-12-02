@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hoehn-DMII" updated="2026-12-01">
+    <title>Discrete Mathematics II</title>
+    <author>
+        <displayname>Stacy Hoehn</displayname>
+        <affiliation>Franklin College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/stacyxu04/MAT-182"
+        html="https://stacyxu04.github.io/MAT-182/course/"
+        />
+    <onesentence>The course site of Discrete Mathematics II at Franklin College: notes and an activity on induction and recursion.</onesentence>
+</project>

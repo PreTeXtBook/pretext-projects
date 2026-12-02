@@ -1,0 +1,19 @@
+# Catalog status of hoehn-DMII
+
+entry: hoehn-DMII
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://stacyxu04.github.io/MAT-182/course/
+html-built: 2026-02-02
+html-pages-read: 7
+source: https://github.com/stacyxu04/MAT-182
+source-branch: main
+source-commit: 232859b38f325bbdbe384e423d4912dee63d731a
+source-commit-date: 2026-02-02
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (7 pages) and source at 232859b; html built 2026-02-02; status OK

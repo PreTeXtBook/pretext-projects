@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="clark-MTH210" updated="2026-12-01">
+    <title>Communicating in Mathematics course materials</title>
+    <subtitle>MTH 210 Fall 2026</subtitle>
+    <author>
+        <displayname>David Clark</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/dccmath/mth-210-communicating-in-math-f26"
+        html="https://dccmath.github.io/mth-210-communicating-in-math-f26/course/"
+        />
+    <onesentence>Course materials for MTH 210, Communicating in Mathematics, at Grand Valley State University, Fall 2026: writing conventions, portfolio problems, and notes and reminders.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="skiadas-OSCG" updated="2026-12-01">
+    <title>Operating Systems course guide</title>
+    <subtitle>To follow along with "Three Easy Pieces"</subtitle>
+    <author>
+        <displayname>Haris Skiadas</displayname>
+        <affiliation>Hanover College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="cs"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/skiadas/OperatingSystemsCourse"
+        html="https://skiadas.github.io/OperatingSystemsCourse/"
+        />
+    <onesentence>A guide to the Operating Systems course at Hanover College, following Operating Systems: Three Easy Pieces: process and memory virtualization, concurrency, persistence and security, with study guides.</onesentence>
+</project>
