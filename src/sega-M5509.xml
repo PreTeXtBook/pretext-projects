@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="sega-M5509" updated="2026-12-01">
+    <title>MATH 5509</title>
+    <subtitle>Algebra I</subtitle>
+    <author>
+        <displayname>Liana Sega</displayname>
+        <affiliation>UMKC</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="grad"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/slianam-debug/learn3"
+        html="https://slianam-debug.github.io/learn3/"
+        />
+    <onesentence>Homework assignments and exam reviews for MATH 5509, Algebra I, at the University of Missouri-Kansas City.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        />
+</project>
