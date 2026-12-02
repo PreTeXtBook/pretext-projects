@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ma-IA" updated="2026-12-01">
+    <title>An Introduction to Algebra</title>
+    <subtitle>Year 10 and Year 11 Algebra</subtitle>
+    <author>
+        <displayname>Dalton Ma</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/bohrium2b/Alg1Textbook"
+        html="https://bohrium2b.github.io/Alg1Textbook/"
+        />
+    <onesentence>An introduction to algebra for years 10 and 11: algebraic expressions, terms and factors, combining terms, and the rules of exponents.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        />
+</project>
