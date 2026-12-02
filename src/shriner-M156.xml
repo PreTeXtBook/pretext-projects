@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="shriner-M156" updated="2026-12-01">
+    <title>Mathematics for Computational Science 1</title>
+    <subtitle>Math 156 Fall 2026</subtitle>
+    <author url="mailto:jeffrey.shriner@colostate.edu">
+        <displayname>Jeff Shriner</displayname>
+        <affiliation>Colorado State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/jshriner6/math156-FA2026"
+        html="https://jshriner6.github.io/math156-FA2026/course/"
+        />
+    <onesentence>The course site of Math 156, Mathematics for Computational Science 1, at Colorado State University, Fall 2026: the syllabus, and notes and activities on sets and logic, relations and modular arithmetic, functions, and sequences and recursion.</onesentence>
+    <features
+        solutions="yes"
+        worksheets="yes"
+        />
+</project>
