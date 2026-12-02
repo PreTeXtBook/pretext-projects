@@ -1,0 +1,19 @@
+# Catalog status of yoshiwara-CM
+
+entry: yoshiwara-CM
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://byoshiwara.github.io/core-math/
+html-built: 2025-02-19
+html-pages-read: 50
+source: https://github.com/byoshiwara/core-math
+source-branch: main
+source-commit: 6d25f8d13960a241200d6e7758b3785baa35b426
+source-commit-date: 2026-11-14
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: GFDL 1.2 or any later version (colophon)
+
+history:
+2026-12-01  added to the catalog from the live book (50 pages) and source at 6d25f8d; html built 2025-02-19; status OK

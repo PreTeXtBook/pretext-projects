@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="yoshiwara-CM.xml"/>
     <xi:include href="wallace-CPM.xml"/>
     <xi:include href="fisher-CAFH.xml"/>
     <xi:include href="farman-CA.xml"/>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="yoshiwara-CM" updated="2026-12-01">
+    <title>Core Mathematics</title>
+    <author url="https://yoshiwarabooks.org/">
+        <displayname>Katherine Yoshiwara</displayname>
+        <affiliation>Los Angeles Pierce College</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.2"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/byoshiwara/core-math"
+        html="https://byoshiwara.github.io/core-math/"
+        />
+    <onesentence>A refresher of basic mathematics and the principles behind it: numbers and variables, measurement, calculation, using variables, core concepts, and signed numbers.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>
