@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="behn-AATA" updated="2026-12-02" xml:lang="es-ES">
+    <title>Algebra Abstracta</title>
+    <subtitle>Teoría y Aplicaciones</subtitle>
+    <author url="https://judsonbooks.org/about-the-author/">
+        <displayname>Thomas W. Judson</displayname>
+        <affiliation>Stephen F. Austin State University</affiliation>
+    </author>
+    <translation of="judson-AATA">
+        <translator>
+            <displayname>Antonio Behn</displayname>
+            <affiliation>Pontificia Universidad Católica de Chile</affiliation>
+        </translator>
+    </translation>
+    <license
+        code="GFDL"
+        version="1.2"
+        pub-year="1997"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/afbehn/aata-es"
+        html="https://afbehn.github.io/aata-es/"
+        />
+    <onesentence>Un curso introductorio de álgebra abstracta de dos semestres: grupos, anillos y cuerpos, y otros temas como la teoría de Galois, con cálculos y aplicaciones no triviales. ("Abstract Algebra: Theory and Applications")</onesentence>
+    <features
+        hints="yes"
+        reading-questions="yes"
+        />
+</project>
