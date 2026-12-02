@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="contreras-CE" updated="2026-12-01" xml:lang="es">
+    <title>Curvas Elípticas</title>
+    <subtitle>Base criptográfica de las monedas electrónicas</subtitle>
+    <author url="mailto:rommel@udo.edu.ve">
+        <displayname>Rommel J. Contreras G.</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        html="https://rommeljose.github.io/Curvas_Elipticas/"
+        />
+    <onesentence>Elliptic curves as the cryptographic basis of electronic currencies, in Spanish: the new algebra, elliptic curves and elliptic cryptography, with a SageMath tutorial.</onesentence>
+</project>
