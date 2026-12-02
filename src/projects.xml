@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="mani-MAAAPL.xml"/>
     <xi:include href="morelli-JJJ.xml"/>
     <xi:include href="curtis-BGS.xml"/>
     <xi:include href="staab-MEE.xml"/>

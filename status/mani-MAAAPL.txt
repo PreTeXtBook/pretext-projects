@@ -1,0 +1,20 @@
+# Catalog status of mani-MAAAPL
+
+entry: mani-MAAAPL
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://umresearcher.github.io/DataStructuresBook/
+html-built: 2025-08-10
+html-pages-read: 14
+source: https://github.com/umresearcher/DataStructuresBook
+source-branch: main
+source-commit: 54fe150f8e6365d0f419d0bc4fd7bf38f00c7861
+source-commit-date: 2025-08-10
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (source; the live book shows no colophon; copyright 2020-2024 Murali Mani, the start year the template's, so no year)
+phase-note: two chapters, seven sections
+
+history:
+2026-12-01  added to the catalog from the live book (14 pages) and source at 54fe150; html built 2025-08-10; status OK

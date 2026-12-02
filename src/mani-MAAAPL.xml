@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="mani-MAAAPL" updated="2026-12-01">
+    <title>Memory Allocation and Access Across Programming Languages</title>
+    <subtitle>Key Concepts A Computing Student Must Know</subtitle>
+    <author>
+        <displayname>Murali Mani</displayname>
+        <affiliation>University of Michigan, Flint</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/umresearcher/DataStructuresBook"
+        html="https://umresearcher.github.io/DataStructuresBook/"
+        />
+    <onesentence>Key concepts of memory allocation and access across programming languages, beginning with C++.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>
