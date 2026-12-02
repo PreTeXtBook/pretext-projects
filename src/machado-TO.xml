@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="machado-TO" updated="2026-12-02" xml:lang="pt-BR">
+    <title>Tópicos Olímpicos</title>
+    <author url="mailto:ricardo.machadojunior@ufrpe.br">
+        <displayname>Ricardo Machado</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        phase="develop"
+        />
+    <sites
+        html="https://prof-ricardomachado.github.io/notas-topicos-olimpicos/"
+        />
+    <onesentence>Tópicos de olimpíadas de matemática: raciocínio por contagem e o princípio da casa dos pombos, com problemas resolvidos.</onesentence>
+</project>
