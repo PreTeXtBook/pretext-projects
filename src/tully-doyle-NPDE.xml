@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="tully-doyle-NPDE" updated="2026-12-01">
+    <title>Notes on PDE</title>
+    <author>
+        <displayname>Ryan Tully-Doyle</displayname>
+        <affiliation>Cal Poly, San Luis Obispo</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/rtullydo/pde"
+        html="https://rtullydo.github.io/pde/"
+        />
+    <onesentence>Notes on partial differential equations in three units, the second on all things Fourier and the third on advanced ideas.</onesentence>
+</project>
