@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="acosta-MIM" updated="2026-12-01" xml:lang="es-ES">
+    <title>Matemáticas IM®</title>
+    <subtitle>Grado 3 - Unidad 4</subtitle>
+    <author url="https://enriqueacosta.github.io">
+        <displayname>Enrique Acosta</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="primary"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/enriqueacosta/IllustrativeMath-GrupoLEMA"
+        html="https://enriqueacosta.github.io/IllustrativeMath-GrupoLEMA/estudiante/gra3-uni4/"
+        />
+    <onesentence>La versión para estudiantes de una unidad de tercer grado de Matemáticas IM, la adaptación al español del Grupo LEMA: lecciones, actividades, resúmenes y problemas de práctica.</onesentence>
+    <features
+        reading-questions="yes"
+        projects="yes"
+        />
+</project>
