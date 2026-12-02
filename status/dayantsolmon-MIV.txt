@@ -1,0 +1,19 @@
+# Catalog status of dayantsolmon-MIV
+
+entry: dayantsolmon-MIV
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://dayan2781.github.io/Math1/
+html-built: 2026-12-01
+html-pages-read: 151
+source: https://github.com/dayan2781/Math1
+source-branch: main
+source-commit: d25296ea19dc52f0c8871758da55e901d6ea28a0
+source-commit-date: 2026-11-26
+source-main: source/main.ptx
+document-id: math-anal-1
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (151 pages) and source at d25296e; html built 2026-12-01; status OK
