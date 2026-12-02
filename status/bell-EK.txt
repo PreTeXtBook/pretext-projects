@@ -1,0 +1,15 @@
+# Catalog status of bell-EK
+
+entry: bell-EK
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://www.ece.tufts.edu/en/1EK/textbook/
+html-built: 2025-11-10
+html-pages-read: 45
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-SA 4.0 (colophon)
+
+history:
+2026-12-01  added to the catalog from the live book (45 pages); html built 2025-11-10; status OK
