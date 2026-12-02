@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="charnley-M1070.xml"/>
     <xi:include href="hardin-MA190.xml"/>
     <xi:include href="hardin-MA180.xml"/>
     <xi:include href="pcc-MTH112.xml"/>

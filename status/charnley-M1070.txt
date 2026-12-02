@@ -1,0 +1,19 @@
+# Catalog status of charnley-M1070
+
+entry: charnley-M1070
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://mpcharnley.github.io/MAT1070-F26-CourseBook/blank/
+html-built: 2026-12-01
+html-pages-read: 36
+source: https://github.com/mpcharnley/MAT1070-F26-CourseBook
+source-branch: main
+source-commit: 63ad645c3efdff30d1edd85e39a4a17dd2a012cd
+source-commit-date: 2026-12-01
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (36 pages) and source at 63ad645; html built 2026-12-01; status OK
