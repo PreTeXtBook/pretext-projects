@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="bonferttaylor-ES.xml"/>
     <xi:include href="mo-MEST.xml"/>
     <xi:include href="faria-GT.xml"/>
     <xi:include href="rooney-LADE.xml"/>
