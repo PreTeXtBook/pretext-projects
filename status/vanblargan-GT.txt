@@ -1,0 +1,19 @@
+# Catalog status of vanblargan-GT
+
+entry: vanblargan-GT
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://cgvanblargan.github.io/math486/
+html-built: 2026-11-25
+html-pages-read: 129
+source: https://github.com/cgvanblargan/math486
+source-branch: main
+source-commit: b27497049226c5aa82cca021024da4465a1733d7
+source-commit-date: 2026-11-25
+source-main: source/main.ptx
+document-id: deforest-gametheory-math486
+licence-as-read: none stated (colophon, 2026 Caroline VanBlargan)
+
+history:
+2026-12-01  added to the catalog from the live book (129 pages) and source at b274970; html built 2026-11-25; status OK
