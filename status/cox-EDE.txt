@@ -1,0 +1,20 @@
+# Catalog status of cox-EDE
+
+entry: cox-EDE
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://geoff-cox.github.io/debookrs/interactive/
+html-built: 2026-05-13
+html-pages-read: 139
+source: https://github.com/geoff-cox/debookrs
+source-branch: main
+source-commit: 72c6bc967bc06c1b701b6608084b9606f8647f01
+source-commit-date: 2026-10-13
+source-main: source/main.ptx
+document-id: debookrs
+licence-as-read: none stated (copyright 2025-2026 Geoffrey W. Cox, no licence)
+edition: 1st Edition
+
+history:
+2026-12-01  added to the catalog from the live book (139 pages) and source at 72c6bc9; html built 2026-05-13; status OK

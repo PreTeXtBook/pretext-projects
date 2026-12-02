@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="cox-EDE.xml"/>
     <xi:include href="adhikari-EODE.xml"/>
     <xi:include href="miller-JPP.xml"/>
     <xi:include href="burke-JCS.xml"/>
