@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="morris-COM" updated="2026-12-01">
+    <title>Combinatorics</title>
+    <author>
+        <displayname>Joy Morris</displayname>
+        <affiliation>University of Lethbridge</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="2.0"
+        pub-year="2014"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        html="https://opentext.uleth.ca/Combinatorics/"
+        />
+    <onesentence>An upper-level introductory course in enumeration, graph theory and design theory.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        />
+</project>
