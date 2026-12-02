@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="innodems-G10M" updated="2026-12-01">
+    <title>Grade 10 Mathematics</title>
+    <subtitle>Learners’ Book</subtitle>
+    <author url="mailto:contact@innodems.org">
+        <displayname>INNODEMS</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        html="https://innodems.github.io/CBC-Grade-10-Maths/student/"
+        source="https://github.com/innodems/CBC-Grade-10-Maths"
+        />
+    <onesentence>A grade 10 mathematics learners' book for Kenya's competency-based curriculum: numbers and algebra, measurements and geometry, and statistics and probability.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        />
+</project>
