@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="magyar-C2" updated="2026-12-01">
+    <title>Calculus 2</title>
+    <subtitle>MSU MTH133</subtitle>
+    <author>
+        <displayname>Peter Magyar</displayname>
+        <affiliation>Michigan State University</affiliation>
+    </author>
+    <author>
+        <displayname>Everett Meekins</displayname>
+        <affiliation>Michigan State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/maccomb1/MTH133"
+        html="https://maccomb1.github.io/MTH133/"
+        />
+    <onesentence>Notes for MTH 133, Calculus II, at Michigan State University: integration techniques, length, area and volume, parametric and polar curves, sequences and series, and differential equations.</onesentence>
+</project>
