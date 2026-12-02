@@ -1,0 +1,17 @@
+# Catalog status of poulsen-PP
+
+entry: poulsen-PP
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://dylanpoulsen.com/probproj/
+html-built: 2023-10-24
+html-pages-read: 17
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-SA 4.0 (colophon, 2022-2023 Dylan Poulsen)
+credits: Dylan Poulsen, editor and director (title page)
+phase-note: three chapters, ten sections, last built 2023-10
+
+history:
+2026-12-01  added to the catalog from the live book (17 pages); html built 2023-10-24; status OK
