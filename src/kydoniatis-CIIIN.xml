@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kydoniatis-CIIIN" updated="2026-12-01">
+    <title>Calculus III Notes</title>
+    <subtitle>These notes are meant for use by students enrolled in my Calculus III course.</subtitle>
+    <author>
+        <displayname>Konstantinos (Kostas) Kydoniatis</displayname>
+        <affiliation>University of Wyoming</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/kostaskydoniatis-lang/PreText-Calculus-III--test"
+        html="https://kostaskydoniatis-lang.github.io/PreText-Calculus-III--test/"
+        />
+    <onesentence>Notes for students in a Calculus III course at the University of Wyoming: vectors, vector and scalar valued functions, their derivatives, integration, and vector fields and line integrals, with practice problems.</onesentence>
+</project>

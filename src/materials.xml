@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="kydoniatis-CIIIN.xml"/>
     <xi:include href="epstein-CIII.xml"/>
     <xi:include href="fitch-CIA.xml"/>
     <xi:include href="moynihan-CI.xml"/>
