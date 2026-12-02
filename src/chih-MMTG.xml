@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="chih-MMTG" updated="2026-12-01">
+    <title>Modern Math through Games</title>
+    <subtitle>Notes for Discovery Seminar</subtitle>
+    <author url="https://tienchih.github.io">
+        <displayname>Tien Chih</displayname>
+        <affiliation>Oxford College of Emory University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/tienchih/MMTG"
+        html="https://tienchih.github.io/MMTG/"
+        />
+    <onesentence>Notes for a Discovery Seminar at Oxford College of Emory University on modern mathematics through games: where definitions come from, geometry in a card game (affine and projective planes), and algebra.</onesentence>
+</project>

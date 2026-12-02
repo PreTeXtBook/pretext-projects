@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="chih-MMTG.xml"/>
     <xi:include href="sega-M314.xml"/>
     <xi:include href="machado-MD.xml"/>
     <xi:include href="forghani-L.xml"/>
