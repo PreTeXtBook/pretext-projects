@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="vranish-AC2" updated="2026-12-01">
+    <title>Active Chemistry 2</title>
+    <subtitle>An Active Approach to Introductory Organic and Biochemistry</subtitle>
+    <author>
+        <displayname>James Vranish</displayname>
+        <affiliation>Franciscan University of Steubenville</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="science"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/irishaggiebaron/Active-chemistry2"
+        html="https://irishaggiebaron.github.io/Active-chemistry2/"
+        />
+    <onesentence>An active-learning introduction to organic chemistry and biochemistry, from hydrocarbons through proteins, nucleic acids and metabolism.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>
