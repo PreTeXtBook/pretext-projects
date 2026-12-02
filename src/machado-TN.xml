@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="machado-TN" updated="2026-12-01" xml:lang="pt-BR">
+    <title>Teoria dos Números</title>
+    <subtitle>notas de aula (PTOM/POTI)</subtitle>
+    <author url="mailto:ricardo.machadojunior@ufrpe.br">
+        <displayname>Ricardo Machado</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        kind="notes"
+        />
+    <sites
+        html="https://prof-ricardomachado.github.io/notas-tn-poti/"
+        />
+    <onesentence>Notas de aula de teoria dos números para o PTOM/POTI na Universidade Federal Rural de Pernambuco: divisibilidade, máximo divisor comum, números primos, congruência e equações diofantinas, com ferramentas computacionais.</onesentence>
+</project>

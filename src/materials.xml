@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="machado-TN.xml"/>
     <xi:include href="tully-doyle-MC.xml"/>
     <xi:include href="breuer-M3170.xml"/>
     <xi:include href="tengely-LNC.xml"/>
