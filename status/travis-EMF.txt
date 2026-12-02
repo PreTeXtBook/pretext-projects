@@ -1,0 +1,16 @@
+# Catalog status of travis-EMF
+
+entry: travis-EMF
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://math.mc.edu/travis/mathbook/AppliedCollegeAlgebra/
+html-built: 2020-11-06
+html-pages-read: 33
+source: none found
+document-id: unknown (no source)
+licence-as-read: GFDL 1.2 or any later version (colophon, 2015-today)
+address-note: the preface names FinancialMath/FinancialMath.html, a directory that now also holds a build of the probability book; the complete finance build at AppliedCollegeAlgebra/ is entered
+
+history:
+2026-12-01  added to the catalog from the live book (33 pages); html built 2020-11-06; status OK
