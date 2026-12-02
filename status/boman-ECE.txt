@@ -1,0 +1,20 @@
+# Catalog status of boman-ECE
+
+entry: boman-ECE
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://ecb5.github.io/EPADEL-Centennial/
+html-built: 2025-10-24
+html-pages-read: 23
+source: https://github.com/ecb5/EPADEL-Centennial
+source-branch: main
+source-commit: f0a65d5b6b8e6d7f55dc3597f5db86951e75a3ff
+source-commit-date: 2025-08-13
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: the colophon's words say CC BY-SA 4.0, its link is CC BY-NC 4.0; the conditions of both kept, BY-NC-SA 4.0
+edition: First
+
+history:
+2026-12-01  added to the catalog from the live book (23 pages) and source at f0a65d5; html built 2025-10-24; status OK
