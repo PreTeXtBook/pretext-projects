@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="keough-MAI" updated="2026-12-01">
+    <title>MTH 350: Modern Algebra I</title>
+    <subtitle>Class notes, weekly practice, and portfolio problems</subtitle>
+    <author>
+        <displayname>Lauren Keough</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/dccmath/mth-350-modern-algebra-notes"
+        html="https://dccmath.github.io/mth-350-modern-algebra-notes/course/"
+        />
+    <onesentence>Class notes, weekly practice and portfolio problems for MTH 350, Modern Algebra I, at Grand Valley State University.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
