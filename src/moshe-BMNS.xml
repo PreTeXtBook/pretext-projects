@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="moshe-BMNS" updated="2026-12-01">
+    <title>BASIC MATHEMATICS FOR NATURAL SCIENCES</title>
+    <subtitle>INTERACTIVE UNDERGRADUATE STUDENT TEXTBOOK</subtitle>
+    <author>
+        <displayname>Ministry of Science and Higher Education (MOSHE-Ethiopia)</displayname>
+    </author>
+    <license
+        code="all-rights"
+        pub-year="2019"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/innodems/Ethiopia-University-Basic-Maths"
+        html="https://innodems.github.io/Ethiopia-University-Basic-Maths/"
+        />
+    <onesentence>An interactive edition of the first-year university course text Basic Mathematics for Natural Sciences, used at Ethiopian universities: propositional logic and sets, the real and complex numbers, functions, and analytic geometry.</onesentence>
+</project>
