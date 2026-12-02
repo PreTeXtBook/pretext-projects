@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hou-CH" updated="2026-12-01">
+    <title>Chemistry in the Home</title>
+    <author>
+        <displayname>Entong Hou</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="science"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/0tickpulse/chemistry-in-the-home"
+        html="https://0tickpulse.github.io/chemistry-in-the-home/"
+        />
+    <onesentence>The chemistry of everyday life at home: handwashing, the bathroom, the kitchen and the laundry.</onesentence>
+</project>
