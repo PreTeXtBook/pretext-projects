@@ -1,0 +1,19 @@
+# Catalog status of hardin-MA132
+
+entry: hardin-MA132
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://jasonahardin.github.io/MA-132-Spring-2026/course/
+html-built: 2026-03-01
+html-pages-read: 23
+source: https://github.com/jasonahardin/MA-132-Spring-2026
+source-branch: main
+source-commit: 6695a4dbe3fb8123fdb039316c63e8a0d1f7225c
+source-commit-date: 2026-03-01
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (23 pages) and source at 6695a4d; html built 2026-03-01; status OK

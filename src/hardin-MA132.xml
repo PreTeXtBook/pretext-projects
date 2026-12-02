@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hardin-MA132" updated="2026-12-01">
+    <title>Geometry, Measurement, Probability, and Statistics for Teachers</title>
+    <subtitle>MA-132, Spring 2026</subtitle>
+    <author>
+        <displayname>Jason A. Hardin</displayname>
+        <affiliation>Worcester State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/jasonahardin/MA-132-Spring-2026"
+        html="https://jasonahardin.github.io/MA-132-Spring-2026/course/"
+        />
+    <onesentence>The course site of MA-132, Geometry, Measurement, Probability, and Statistics for Teachers, at Worcester State University, Spring 2026: course documents, notes, in-class activities, practice problems by learning target, and homework.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
