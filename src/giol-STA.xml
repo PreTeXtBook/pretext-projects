@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="giol-STA" updated="2026-12-01" xml:lang="fr-FR">
+    <title>Statistiques</title>
+    <subtitle>pour le Collège Ahuntsic</subtitle>
+    <author>
+        <displayname>Julien Giol</displayname>
+        <affiliation>Collège Ahuntsic</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/gj026621/stats"
+        html="https://gj026621.github.io/stats/"
+        />
+    <onesentence>Statistiques pour le Collège Ahuntsic, commencées avec les statistiques descriptives et un formulaire.</onesentence>
+</project>
