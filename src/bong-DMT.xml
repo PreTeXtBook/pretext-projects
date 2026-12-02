@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bong-DMT" updated="2026-12-01">
+    <title>A Discrete Mathematics Text</title>
+    <subtitle>An attempt to write a book</subtitle>
+    <author>
+        <displayname>Novi H. Bong</displayname>
+        <affiliation>University of Delaware</affiliation>
+    </author>
+    <author>
+        <displayname>Sebastian M. Cioaba</displayname>
+        <affiliation>University of Delaware</affiliation>
+    </author>
+    <author>
+        <displayname>Robert S. Coulter</displayname>
+        <affiliation>University of Delaware</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/nhbong-udel/NRS"
+        html="https://nhbong-udel.github.io/NRS/"
+        />
+    <onesentence>A discrete mathematics text in progress: logic, proofs, sets, relations, functions and complexity, induction, number theory, counting and graph theory.</onesentence>
+</project>
