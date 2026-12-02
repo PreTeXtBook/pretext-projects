@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="wesslen-PR" updated="2026-12-02">
+    <title>Precalculus review for UTM students</title>
+    <author url="mailto:maria.wesslen@utoronto.ca">
+        <displayname>Maria Wesslen</displayname>
+        <affiliation>University of Toronto Mississauga</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/wesslenm/precalculus"
+        html="https://wesslenm.github.io/precalculus/"
+        />
+    <onesentence>A precalculus review for students at the University of Toronto Mississauga: algebra, exponential and logarithmic functions, trigonometry and additional topics, with WeBWorK exercises.</onesentence>
+    <features
+        webwork="yes"
+        />
+</project>
