@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bustamante-ALGV" updated="2026-12-01" xml:lang="fr-CA">
+    <title>Algèbre linéaire et géométrie vectorielle</title>
+    <author>
+        <displayname>Juan Carlos Bustamante</displayname>
+        <affiliation>Université de Sherbrooke</affiliation>
+    </author>
+    <author>
+        <displayname>Sylvain Bérubé</displayname>
+        <affiliation>Cégep de Sherbrooke</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://rel-math.communaute.usherbrooke.ca/rel-al/"
+        />
+    <onesentence>Linear algebra and vector geometry, in French: vectors and geometry, linear systems, matrix algebra, vector spaces and coordinates, and determinants, with worksheets.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        webwork="yes"
+        />
+</project>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="seaders-IMCP" updated="2026-12-01">
+    <title>An Introduction to Matrix Computations in Python</title>
+    <subtitle>Just the basics</subtitle>
+    <author>
+        <displayname>Nicole Seaders</displayname>
+        <affiliation>Linn Benton Community College</affiliation>
+    </author>
+    <author>
+        <displayname>Claire Burke</displayname>
+        <affiliation>Linn Benton Community College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/clb314/MTH-264b-textbook-temp"
+        html="https://clb314.github.io/MTH-264b-textbook-temp/"
+        />
+    <onesentence>Just the basics of matrix computations in Python.</onesentence>
+</project>

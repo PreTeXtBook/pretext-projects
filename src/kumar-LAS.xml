@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kumar-LAS" updated="2026-12-01">
+    <title>Linear Algebra with SageMath</title>
+    <subtitle>A Gentle Introduction</subtitle>
+    <author url="mailto:a.kumar@ictmumbai.edu.in">
+        <displayname>Ajit Kumar</displayname>
+        <affiliation>Institute of Chemical Technology, Mumbai (INDIA)</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/ajitbkp/LinAlg-SageBook"
+        html="https://ajitbkp.github.io/LinAlg-SageBook/"
+        />
+    <onesentence>A gentle introduction to linear algebra with SageMath, from linear systems through vector spaces, eigenvalues, orthogonality and least squares to the singular value decomposition and principal component analysis.</onesentence>
+</project>

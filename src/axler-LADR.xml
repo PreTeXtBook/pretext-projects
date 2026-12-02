@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="axler-LADR" updated="2026-12-01">
+    <title>Linear algebra done right</title>
+    <author>
+        <displayname>Sheldon Axler</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        html="http://ladr.pretext.plus/"
+        />
+    <onesentence>The fourth edition of Axler's operator-centred linear algebra text, in an HTML version of the open-access Springer book: vector spaces, linear maps, eigenvalues, inner product spaces, operators and multilinear algebra.</onesentence>
+</project>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="lapp-DLA" updated="2026-12-01">
+    <title>Discovering Linear Algebra</title>
+    <subtitle>An Active Learning Approach</subtitle>
+    <author url="mailto:lapp1da@cmich.edu">
+        <displayname>Douglas A. Lapp</displayname>
+        <affiliation>Central Michigan University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/lapp1da/discover-linear-algebra"
+        html="https://lapp1da.github.io/discover-linear-algebra/"
+        />
+    <onesentence>An active-learning approach to discovering linear algebra: coordinates and vectors, linear combinations and spanning, and bases, invertibility and the gridding of space.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        />
+</project>

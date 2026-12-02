@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="lyons-LMAMC" updated="2026-12-01">
+    <title>Linear and Matrix Algebra for Multivariable Calculus</title>
+    <author url="mailto:lyons@lvc.edu">
+        <displayname>David W. Lyons</displayname>
+        <affiliation>Lebanon Valley College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2021"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://mathvista.org/linmatalg/"
+        />
+    <onesentence>The linear and matrix algebra needed for multivariable calculus: vectors in R^n, matrices, linear maps, and linear algebra in calculus III.</onesentence>
+</project>

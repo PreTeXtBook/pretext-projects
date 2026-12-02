@@ -1,0 +1,20 @@
+# Catalog status of kumar-LAS
+
+entry: kumar-LAS
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://ajitbkp.github.io/LinAlg-SageBook/
+html-built: 2026-07-11
+html-pages-read: 67
+source: https://github.com/ajitbkp/LinAlg-SageBook
+source-branch: main
+source-commit: 3bc5599aba4ea0aa6b3c14fd0df18db7b69dae7d
+source-commit-date: 2026-07-11
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated (the colophon is empty)
+document-id-note: the source has the template's placeholder changeme
+
+history:
+2026-12-01  added to the catalog from the live book (67 pages) and source at 3bc5599; html built 2026-07-11; status OK

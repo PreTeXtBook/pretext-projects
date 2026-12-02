@@ -1,0 +1,20 @@
+# Catalog status of seaders-IMCP
+
+entry: seaders-IMCP
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://clb314.github.io/MTH-264b-textbook-temp/
+html-built: 2023-08-30
+html-pages-read: 13
+source: https://github.com/clb314/MTH-264b-textbook-temp
+source-branch: main
+source-commit: 4415ff701ecce6073b0896e68a966a5d074f03ae
+source-commit-date: 2024-06-13
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (colophon; the copyright holder is given as ??, so no year)
+phase-note: the repository is named MTH-264b-textbook-temp and the copyright holder is ??
+
+history:
+2026-12-01  added to the catalog from the live book (13 pages) and source at 4415ff7; html built 2023-08-30; status OK

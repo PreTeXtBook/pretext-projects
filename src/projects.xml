@@ -1,5 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="lyons-LMAMC.xml"/>
+    <xi:include href="greicius-LA.xml"/>
+    <xi:include href="boughrira-LAS.xml"/>
+    <xi:include href="kumar-LAS.xml"/>
+    <xi:include href="axler-LADR.xml"/>
+    <xi:include href="macdonald-LA.xml"/>
+    <xi:include href="higginbottom-LA.xml"/>
+    <xi:include href="basilio-LA.xml"/>
+    <xi:include href="buske-LA.xml"/>
+    <xi:include href="margalit-ILAUBC.xml"/>
+    <xi:include href="margalit-ILA.xml"/>
+    <xi:include href="greicius-EVS.xml"/>
+    <xi:include href="lapp-DLA.xml"/>
+    <xi:include href="davis-CLA.xml"/>
+    <xi:include href="meyer-CLA.xml"/>
+    <xi:include href="meyer-COLA.xml"/>
+    <xi:include href="seaders-IMCP.xml"/>
+    <xi:include href="alayont-IBILAA.xml"/>
+    <xi:include href="bustamante-ALGV.xml"/>
+    <xi:include href="vandegeijn-ALA.xml"/>
     <xi:include href="fields-GILA.xml"/>
     <xi:include href="vycegripz-KV.xml"/>
     <xi:include href="frisbie-EFAHC.xml"/>

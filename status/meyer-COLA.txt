@@ -1,0 +1,20 @@
+# Catalog status of meyer-COLA
+
+entry: meyer-COLA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://drjeffreysmeyer.github.io/COLA/
+html-built: 2026-09-20
+html-pages-read: 91
+source: https://github.com/drjeffreysmeyer/COLA
+source-branch: main
+source-commit: 7a336960a9aa0def682da37e5fe009b7586615a8
+source-commit-date: 2026-09-20
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated (copyright 2016-2026 Jeffrey S. Meyer in the source)
+name-note: COLA, as the book's own address, so that it differs from meyer-CLA
+
+history:
+2026-12-01  added to the catalog from the live book (91 pages) and source at 7a33696; html built 2026-09-20; status OK
