@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="chih-FMT.xml"/>
     <xi:include href="karna-CM.xml"/>
     <xi:include href="wong-CMTGP.xml"/>
     <xi:include href="moshe-BMNS.xml"/>
