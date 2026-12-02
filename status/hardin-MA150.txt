@@ -1,0 +1,19 @@
+# Catalog status of hardin-MA150
+
+entry: hardin-MA150
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://jasonahardin.github.io/MA-150-Statistics-Summer2026/course/
+html-built: 2026-05-17
+html-pages-read: 5
+source: https://github.com/jasonahardin/MA-150-Statistics-Summer2026
+source-branch: main
+source-commit: f8ee2254ea672e5ea2651b68ded38c53c8ec4f9b
+source-commit-date: 2026-05-17
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (5 pages) and source at f8ee225; html built 2026-05-17; status OK

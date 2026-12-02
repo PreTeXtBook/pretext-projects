@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kis-METR3113" updated="2026-12-01">
+    <title>METR 3113</title>
+    <subtitle>Atmospheric Dynamics I</subtitle>
+    <author>
+        <displayname>Amanda Kis</displayname>
+        <affiliation>University of Oklahoma</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="science"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/somet-code/dynamics-pretext"
+        html="https://somet-code.github.io/dynamics-pretext/"
+        />
+    <onesentence>Notes for METR 3113, Atmospheric Dynamics I, in the School of Meteorology at the University of Oklahoma: the continuum approximation, coordinate systems, fundamental and apparent forces, mass and energy conservation, scale analysis, isobaric coordinates, the thermal wind and the ageostrophic wind.</onesentence>
+</project>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="msu-CMSE381" updated="2026-12-01">
+    <title>CMSE 381: Fundamentals of Data Science Methods</title>
+    <subtitle>Fall 2026</subtitle>
+    <author>
+        <displayname>CMSE faculty</displayname>
+        <affiliation>Michigan State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/msu-cmse-courses/CMSE381-F26"
+        html="https://msu-cmse-courses.github.io/CMSE381-F26/course/"
+        />
+    <onesentence>The course site of CMSE 381, Fundamentals of Data Science Methods, at Michigan State University, Fall 2026: course information, syllabus and schedule, lectures and in-class worksheets on regression, classification, resampling, splines and neural networks, with homework, data sets and exam study guides.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        />
+</project>

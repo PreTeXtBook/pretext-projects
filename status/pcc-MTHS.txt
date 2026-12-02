@@ -1,0 +1,16 @@
+# Catalog status of pcc-MTHS
+
+entry: pcc-MTHS
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://spot.pcc.edu/math/supplement111-112/html/
+html-built: 2023-12-15
+html-pages-read: 15
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+credits: Greta Swanson and Alex Jordan, editors (title page)
+
+history:
+2026-12-01  added to the catalog from the live book (15 pages); html built 2023-12-15; status OK

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="pcc-MTHS" updated="2026-12-01">
+    <title>MTH 111–112 Supplement</title>
+    <author>
+        <displayname>Mathematics Faculty</displayname>
+        <affiliation>Portland Community College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://spot.pcc.edu/math/supplement111-112/html/"
+        />
+    <onesentence>A supplement for MTH 111 and MTH 112, the precalculus courses at Portland Community College: graph transformations, inverse, exponential and logarithmic functions, angles and non-unit circles, sinusoidal functions, and complex numbers and polar coordinates.</onesentence>
+</project>

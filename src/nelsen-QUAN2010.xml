@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="nelsen-QUAN2010" updated="2026-12-01">
+    <title>QUAN 2010 Notes</title>
+    <subtitle>Introduction to Business Statistics</subtitle>
+    <author url="https://sites.google.com/view/laurennelsen">
+        <displayname>Lauren M. Nelsen</displayname>
+        <affiliation>University of Colorado Colorado Springs</affiliation>
+    </author>
+    <author>
+        <displayname>Kimberly Swetz</displayname>
+        <affiliation>University of Colorado Colorado Springs</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/laurennelsen/QUAN2010"
+        html="https://laurennelsen.github.io/QUAN2010/"
+        />
+    <onesentence>Notes for QUAN 2010, Introduction to Business Statistics, in the College of Business at the University of Colorado Colorado Springs: displaying data, descriptive statistics, probability and distributions, sampling, confidence intervals, hypothesis tests and regression modeling.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>

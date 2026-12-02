@@ -1,0 +1,20 @@
+# Catalog status of kuo-M105
+
+entry: kuo-M105
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://lkk324437-jpg.github.io/MATH-105-SP2026/course/
+html-built: 2026-04-17
+html-pages-read: 6
+source: https://github.com/lkk324437-jpg/MATH-105-SP2026
+source-branch: main
+source-commit: 8df92eea20ee942f7a24970069371ee478cdf0ef
+source-commit-date: 2026-04-17
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: named as instructor in the syllabus; the title page names nobody; published from another account (lkk324437-jpg)
+
+history:
+2026-12-01  added to the catalog from the live book (6 pages) and source at 8df92ee; html built 2026-04-17; status OK

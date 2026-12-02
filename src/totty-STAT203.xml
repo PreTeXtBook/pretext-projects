@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="totty-STAT203" updated="2026-12-01">
+    <title>Statistics for the Natural Sciences</title>
+    <subtitle>STAT 203</subtitle>
+    <author url="mailto:ntotty@framingham.edu">
+        <displayname>Njesa Totty</displayname>
+        <affiliation>Framingham State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/tottyn/pretext-demo-book"
+        html="https://tottyn.github.io/pretext-demo-book/course/"
+        />
+    <onesentence>The syllabus of STAT 203, Statistics for the Natural Sciences, at Framingham State University.</onesentence>
+</project>

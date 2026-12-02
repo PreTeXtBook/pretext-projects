@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kuo-M105" updated="2026-12-01">
+    <title>Spring 2026 MATH 105 College Algebra</title>
+    <subtitle>(Section 001 and Section 002)</subtitle>
+    <author url="mailto:yjkuo@iup.edu">
+        <displayname>Yuju Kuo</displayname>
+        <affiliation>Indiana University of Pennsylvania</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/lkk324437-jpg/MATH-105-SP2026"
+        html="https://lkk324437-jpg.github.io/MATH-105-SP2026/course/"
+        />
+    <onesentence>The syllabus of MATH 105, College Algebra, sections 001 and 002, at Indiana University of Pennsylvania, Spring 2026.</onesentence>
+</project>

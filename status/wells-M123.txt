@@ -1,0 +1,19 @@
+# Catalog status of wells-M123
+
+entry: wells-M123
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://wellsc.github.io/123course/course/
+html-built: 2026-12-01
+html-pages-read: 101
+source: https://github.com/wellsc/123course
+source-branch: main
+source-commit: 6cf52050a59b326add0e08c270601c81e2251161
+source-commit-date: 2026-12-01
+source-main: source/course.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (101 pages) and source at 6cf5205; html built 2026-12-01; status OK

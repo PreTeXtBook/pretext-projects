@@ -1,5 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="totty-STAT203.xml"/>
+    <xi:include href="geisendorfer-STAT250.xml"/>
+    <xi:include href="nelsen-QUAN2010.xml"/>
+    <xi:include href="mathison-PEC.xml"/>
+    <xi:include href="eisenberg-M1044.xml"/>
+    <xi:include href="hardin-MA150.xml"/>
+    <xi:include href="tawfik-LSAN.xml"/>
+    <xi:include href="msu-CMSE381.xml"/>
+    <xi:include href="kis-METR3113.xml"/>
+    <xi:include href="wells-M123.xml"/>
+    <xi:include href="kuo-M105.xml"/>
+    <xi:include href="fsu-PAF.xml"/>
+    <xi:include href="moynihan-M180.xml"/>
+    <xi:include href="bowman-F156X.xml"/>
+    <xi:include href="bailey-MTH124.xml"/>
+    <xi:include href="pcc-MTHS.xml"/>
     <xi:include href="charnley-M1070.xml"/>
     <xi:include href="hardin-MA190.xml"/>
     <xi:include href="hardin-MA180.xml"/>
