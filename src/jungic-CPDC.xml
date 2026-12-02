@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="jungic-CPDC" updated="2026-12-01">
+    <title>A Collection of Problems in Differential Calculus</title>
+    <subtitle>Problems from Calculus I Final Examinations, 2000–2020, Department of Mathematics, Simon Fraser University</subtitle>
+    <author>
+        <displayname>Veselin Jungic</displayname>
+        <affiliation>Simon Fraser University</affiliation>
+    </author>
+    <author>
+        <displayname>Petra Menz</displayname>
+        <affiliation>Simon Fraser University</affiliation>
+    </author>
+    <author>
+        <displayname>Randall Pyke</displayname>
+        <affiliation>Simon Fraser University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2010"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        html="https://www.sfu.ca/~vjungic/Zbornik2020/"
+        />
+    <onesentence>Twenty years of Calculus I final examination problems from Simon Fraser University, on limits, derivatives and their applications, with hints, answers and solutions.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        />
+</project>

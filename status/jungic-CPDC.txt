@@ -1,0 +1,16 @@
+# Catalog status of jungic-CPDC
+
+entry: jungic-CPDC
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://www.sfu.ca/~vjungic/Zbornik2020/
+html-built: 2021-01-13
+html-pages-read: 43
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-NC-SA 4.0 (colophon)
+edition: Second Edition
+
+history:
+2026-12-01  added to the catalog from the live book (43 pages); html built 2021-01-13; status OK
