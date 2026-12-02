@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="lahn-RA" updated="2026-12-01">
+    <title>Real Analysis</title>
+    <subtitle>An Undergraduate Notebook</subtitle>
+    <author url="https://sites.google.com/view/maxlahn">
+        <displayname>Max Lahn</displayname>
+        <affiliation>University of Wisconsin-Madison</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/maxlahn/real-analysis-an-undergraduate-notebook"
+        html="https://maxlahn.github.io/real-analysis-an-undergraduate-notebook/"
+        />
+    <onesentence>Undergraduate real analysis built up from set theory and the construction of the number systems, through metric and topological spaces, to differentiation, Riemann integration and infinite series.</onesentence>
+    <features
+        hints="yes"
+        reading-questions="yes"
+        />
+</project>
