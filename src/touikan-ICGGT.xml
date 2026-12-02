@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="touikan-ICGGT" updated="2026-12-01">
+    <title>An introduction to combinatorial and geometric group theory</title>
+    <author>
+        <displayname>Nicholas Touikan</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="grad"
+        kind="notes"
+        />
+    <sites
+        html="https://ntouikan.ext.unb.ca/MATH6022/IntroCGGT/html_output/"
+        />
+    <onesentence>A self-contained introduction to combinatorial and geometric group theory, from the axioms of group theory, for a graduate course at the University of New Brunswick (MATH 6022).</onesentence>
+</project>

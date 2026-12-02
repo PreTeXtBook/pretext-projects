@@ -1,0 +1,16 @@
+# Catalog status of hartman-ELA
+
+entry: hartman-ELA
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://opentext.uleth.ca/Math1410/
+html-built: 2026-05-23
+html-pages-read: 53
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-NC 4.0 (colophon words, 2024 Authors as indicated above)
+credits: Sean Fitzpatrick, editor; from Stitz and Zeager's Precalculus, Hartman's APEX Calculus and Fundamentals of Matrix Algebra (colophon)
+
+history:
+2026-12-01  added to the catalog from the live book (53 pages); html built 2026-05-23; status OK

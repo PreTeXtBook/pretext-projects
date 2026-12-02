@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="dray-GELG" updated="2026-12-01">
+    <title>The Geometry of the Exceptional Lie Groups</title>
+    <author>
+        <displayname>Tevian Dray</displayname>
+        <affiliation>Oregon State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-ND"
+        version="3.0"
+        pub-year="2016"
+        />
+    <character
+        subject="math"
+        level="grad"
+        kind="notes"
+        />
+    <sites
+        html="https://books.physics.oregonstate.edu/GELG/"
+        />
+    <onesentence>Notes from a topics course at Oregon State University on the geometry of the exceptional Lie groups.</onesentence>
+</project>

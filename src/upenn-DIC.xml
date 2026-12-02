@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="upenn-DIC" updated="2026-12-01">
+    <title>Differential and Integral Calculus</title>
+    <author url="mailto:ancoop@math.upenn.edu">
+        <displayname>Calculus Group</displayname>
+        <affiliation>University of Pennsylvania</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://www2.math.upenn.edu/~ancoop/103/"
+        />
+    <onesentence>Differential and integral calculus for Math 103 at the University of Pennsylvania, in fifteen sections each with a project and WeBWorK exercises.</onesentence>
+    <features
+        answers="yes"
+        projects="yes"
+        webwork="yes"
+        />
+</project>

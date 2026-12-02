@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="judson-CDE" updated="2026-12-01">
+    <title>Coordinated Differential Equations</title>
+    <author>
+        <displayname>Thomas W. Judson</displayname>
+        <affiliation>Stephen F. Austin State University</affiliation>
+    </author>
+    <author>
+        <displayname>Austin Eide</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <author>
+        <displayname>Adam Larios</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.2"
+        pub-year="2019"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://mathbooks.unl.edu/DifferentialEquations/"
+        />
+    <onesentence>Judson's Ordinary Differential Equations Project adapted for MATH 221 at the University of Nebraska-Lincoln: first-order equations, second-order linear equations, the Laplace transform, systems, and linearization.</onesentence>
+    <features
+        hints="yes"
+        reading-questions="yes"
+        />
+</project>

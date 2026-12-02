@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="giol-CA" updated="2026-12-01" xml:lang="fr-FR">
+    <title>Calcul avancé</title>
+    <author>
+        <displayname>Julien Giol</displayname>
+        <affiliation>Collège Ahuntsic</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        html="https://juliengiol.github.io/ca/"
+        />
+    <onesentence>Le site du cours de calcul avancé (201-303-AH) du Collège Ahuntsic : échéanciers, exercices suggérés, errata et anciennes évaluations, puis notes de cours.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        />
+</project>

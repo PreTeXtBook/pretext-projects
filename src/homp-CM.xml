@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="homp-CM" updated="2026-12-01">
+    <title>Contemporary Mathematics</title>
+    <subtitle>Contemporary Mathematics at Nebraska</subtitle>
+    <author>
+        <displayname>Michelle Homp</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <author>
+        <displayname>Alyssa Seideman</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <author>
+        <displayname>Sean Gravelle</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <author>
+        <displayname>Andrew Hayes</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="3.0"
+        pub-year="2018"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://mathbooks.unl.edu/Contemporary/"
+        />
+    <onesentence>Contemporary mathematics for MATH 203 at the University of Nebraska-Lincoln: statistics and data, probability, the normal distribution, data science, voting theory, representation and fair division.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

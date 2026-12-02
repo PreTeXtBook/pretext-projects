@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bonferttaylor-ES" updated="2026-12-01">
+    <title>Embedded Systems</title>
+    <subtitle>An Interactive Textbook for ENGS 28</subtitle>
+    <author url="mailto:petra.bonfert-taylor@dartmouth.edu">
+        <displayname>Petra Bonfert-Taylor</displayname>
+        <affiliation>Dartmouth College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="engr"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://engs28book.thayer.dartmouth.edu/"
+        />
+    <onesentence>An interactive textbook for Dartmouth's ENGS 28, Embedded Systems: GPIO, switches and debouncing, serial communication, datasheets, transistors, analog-to-digital conversion, debugging, timers and interrupts.</onesentence>
+    <features
+        reading-questions="yes"
+        />
+</project>

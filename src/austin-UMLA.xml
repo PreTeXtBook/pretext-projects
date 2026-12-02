@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="austin-UMLA" updated="2026-12-01">
+    <title>Understanding More Linear Algebra</title>
+    <author>
+        <displayname>David Austin</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/davidaustinm/mla"
+        html="https://davidaustinm.github.io/mla/"
+        />
+    <onesentence>Notes for MTH 406 at Grand Valley State University: vector spaces, standard forms, and numerical linear algebra.</onesentence>
+</project>
