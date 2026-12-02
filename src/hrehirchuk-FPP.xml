@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hrehirchuk-FPP" updated="2026-12-01">
+    <title>Foundations of Python Programming</title>
+    <subtitle>Functions First</subtitle>
+    <author>
+        <displayname>Matthew Hrehirchuk</displayname>
+        <affiliation>Mount Royal University</affiliation>
+    </author>
+    <author>
+        <displayname>Eric Chalmers</displayname>
+        <affiliation>Mount Royal University</affiliation>
+    </author>
+    <author>
+        <displayname>Charlotte Curtis</displayname>
+        <affiliation>Mount Royal University</affiliation>
+    </author>
+    <author>
+        <displayname>Patrick Perri</displayname>
+        <affiliation>Mount Royal University</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.3"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/MRU-COMP1701-dev/fopp-pretext"
+        html="https://runestone.academy/ns/books/published/foppff/"
+        />
+    <onesentence>The functions-first edition of Foundations of Python Programming, which puts learning to program ahead of learning Python.</onesentence>
+</project>
