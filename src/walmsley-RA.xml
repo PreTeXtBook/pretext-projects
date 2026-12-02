@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="walmsley-RA" updated="2026-12-01">
+    <title>Real Analysis</title>
+    <subtitle>An Open Primer</subtitle>
+    <author>
+        <displayname>David Walmsley</displayname>
+        <affiliation>St. Olaf College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/walmsl1/analysis-book"
+        html="https://walmsl1.github.io/analysis-book/"
+        />
+    <onesentence>The opening chapter of a primer in real analysis, teaching proofs with quantifiers, epsilon–delta arguments and uniform continuity through guided practice.</onesentence>
+</project>
