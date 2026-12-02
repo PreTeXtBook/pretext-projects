@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="shriner-LA1.xml"/>
     <xi:include href="gibbons-LA.xml"/>
     <xi:include href="sobieska-ELA.xml"/>
     <xi:include href="long-CLA.xml"/>

@@ -1,0 +1,20 @@
+# Catalog status of shriner-LA1
+
+entry: shriner-LA1
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://jshriner6.github.io/math369-FA2025/
+html-built: 2025-11-21
+html-pages-read: 14
+source: https://github.com/jshriner6/math369-FA2025
+source-branch: main
+source-commit: 60e1055697766208e94c18253a536945a216a2bc
+source-commit-date: 2025-12-18
+source-main: source/syllabus.ptx
+document-id: none in the source
+licence-as-read: none stated
+course-note: found as its Labs part; the site's front page is entered (decision 139), as shriner-ACOV and shriner-PDE
+
+history:
+2026-12-01  added to the catalog from the live book (14 pages) and source at 60e1055; html built 2025-11-21; status OK
