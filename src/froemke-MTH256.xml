@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="froemke-MTH256" updated="2026-12-01">
+    <title>MTH 256 Supplement to Judson's “The Ordinary Differential Equations Project”</title>
+    <author>
+        <displayname>David Froemke</displayname>
+        <affiliation>Portland Community College</affiliation>
+    </author>
+    <author>
+        <displayname>Heiko Spoddeck</displayname>
+        <affiliation>Portland Community College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://spot.pcc.edu/~hspoddec/MTH_256/256-Supplement/"
+        />
+    <onesentence>A supplement for MTH 256 at Portland Community College to Judson's The Ordinary Differential Equations Project.</onesentence>
+</project>

@@ -1,0 +1,16 @@
+# Catalog status of froemke-MTH256
+
+entry: froemke-MTH256
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://spot.pcc.edu/~hspoddec/MTH_256/256-Supplement/
+html-built: 2023-08-06
+html-pages-read: 36
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-SA 4.0 (colophon; copyright Portland Community College Math Department, no year)
+edition: 1.0
+
+history:
+2026-12-01  added to the catalog from the live book (36 pages); html built 2023-08-06; status OK
