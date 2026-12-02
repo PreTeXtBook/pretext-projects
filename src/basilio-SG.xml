@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="basilio-SG" updated="2026-12-02">
+    <title>Some Geometry</title>
+    <author url="https://jorgemathbasilio.github.io/">
+        <displayname>Jorge Eduardo Basilio</displayname>
+        <affiliation>Mount San Antonio College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/jorgemathbasilio/geometry"
+        html="https://jorgemathbasilio.github.io/geometry/"
+        />
+    <onesentence>An introduction to geometry: a brief history, the Pythagorean theorems, geometry versus trigonometry, and the first theorems.</onesentence>
+</project>
