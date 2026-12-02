@@ -1,0 +1,16 @@
+# Catalog status of oldroyd-AEMLN
+
+entry: oldroyd-AEMLN
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://j-oldroyd.github.io/wvwc-advanced-engineering-math/output/html/
+html-built: 2023-01-24
+html-pages-read: 39
+source: none found
+document-id: unknown (no source)
+licence-as-read: GFDL 1.2 or any later version (colophon, 2017-2022 Jesse Oldroyd)
+edition: Annual Edition 2022
+
+history:
+2026-12-01  added to the catalog from the live book (39 pages); html built 2023-01-24; status OK
