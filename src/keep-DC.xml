@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="keep-DC" updated="2026-12-01">
+    <title>Discover Calculus</title>
+    <subtitle>Single-Variable Calculus Topics with Motivating Activities</subtitle>
+    <author>
+        <displayname>Peter Keep</displayname>
+        <affiliation>Moraine Valley Community College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        landing="https://www.discovercalculus.com/"
+        html="https://www.discovercalculus.com/web/"
+        />
+    <onesentence>Single-variable calculus organized around motivating activities, from limits through power series and parametric and polar curves.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        />
+</project>
