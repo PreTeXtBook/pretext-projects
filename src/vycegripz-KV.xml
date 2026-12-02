@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="vycegripz-KV" updated="2026-12-01">
+    <title>Kouri Vini</title>
+    <subtitle>An Interactive Workbook</subtitle>
+    <author>
+        <displayname>Vycegripz</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="language"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/vycegripz/KV"
+        html="https://vycegripz.github.io/KV/"
+        />
+    <onesentence>An interactive workbook for learning Kouri Vini, the Louisiana Creole language: reading, writing and speaking, and grammar.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>
