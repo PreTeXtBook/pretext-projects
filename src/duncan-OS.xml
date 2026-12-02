@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="duncan-OS" updated="2026-12-01">
+    <title>OPTIMA Statistics</title>
+    <author url="mailto:jonathan.duncan@wallawalla.edu">
+        <displayname>Jonathan Duncan</displayname>
+        <affiliation>Walla Walla University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC"
+        version="4.0"
+        pub-year="2008"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        html="http://stats.optimabooks.org/"
+        />
+    <onesentence>Introductory statistics with answers, solutions, WeBWorK exercises and videos throughout.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        webwork="yes"
+        videos="yes"
+        />
+</project>
