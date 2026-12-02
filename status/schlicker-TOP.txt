@@ -1,0 +1,19 @@
+# Catalog status of schlicker-TOP
+
+entry: schlicker-TOP
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://gvsuoer.github.io/topology/
+html-built: 2023-08-08
+html-pages-read: 156
+source: https://github.com/gvsuoer/topology
+source-branch: main
+source-commit: 0c2d8f614ef87aa00de373f3418146c2f1d13bb9
+source-commit-date: 2023-08-15
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: the preface says CC BY-NC-SA 4.0 International and links to version 3.0; no colophon; recorded as BY-NC-SA 4.0
+
+history:
+2026-12-01  added to the catalog from the live book (156 pages) and source at 0c2d8f6; html built 2023-08-08; status OK
