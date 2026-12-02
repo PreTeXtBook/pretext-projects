@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="lapp-AST" updated="2026-12-01">
+    <title>Algebra for Secondary Teachers</title>
+    <subtitle>Engaging Students to Develop Symbolic Meaning</subtitle>
+    <author url="http://people.se.cmich.edu/lapp1da/">
+        <displayname>Douglas A. Lapp</displayname>
+        <affiliation>Central Michigan University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/lapp1da/algebra-for-secondary-teachers"
+        html="https://lapp1da.github.io/algebra-for-secondary-teachers/"
+        />
+    <onesentence>Algebra for future secondary teachers, engaging students to develop symbolic meaning: standards, number and quantity, ratio and proportion, and algebraic structure.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>

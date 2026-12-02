@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="lapp-AST.xml"/>
     <xi:include href="ezzat-ULUN.xml"/>
     <xi:include href="vanzee-SDPPP.xml"/>
     <xi:include href="dahma-BM.xml"/>
