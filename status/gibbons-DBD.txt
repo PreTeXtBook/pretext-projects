@@ -1,0 +1,20 @@
+# Catalog status of gibbons-DBD
+
+entry: gibbons-DBD
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://crgibbons.github.io/DecisionsByDesign-S26/
+html-built: 2026-02-03
+html-pages-read: 5
+source: https://github.com/crgibbons/DecisionsByDesign-S26
+source-branch: main
+source-commit: 53cb53b49e5b2e8933897a1ac367514816fafe55
+source-commit-date: 2026-02-03
+source-main: source/syllabus.ptx
+document-id: none in the source
+licence-as-read: none stated
+course-note: found as its Notes part; the site's front page, which lists the parts, is entered (decision 139)
+
+history:
+2026-12-01  added to the catalog from the live book (5 pages) and source at 53cb53b; html built 2026-02-03; status OK

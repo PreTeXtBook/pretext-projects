@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="gibbons-DBD" updated="2026-12-01">
+    <title>Decisions by Design</title>
+    <subtitle>Applied Mathematics in Society</subtitle>
+    <author>
+        <displayname>Courtney Gibbons</displayname>
+        <affiliation>Hamilton College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        html="https://crgibbons.github.io/DecisionsByDesign-S26/"
+        source="https://github.com/crgibbons/DecisionsByDesign-S26"
+        />
+    <onesentence>The course site of Decisions by Design: Applied Mathematics in Society at Hamilton College, Spring 2026: syllabus, activities and weekly notes, beginning with apportionment.</onesentence>
+</project>
