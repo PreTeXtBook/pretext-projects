@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="hamidi-DMALAP.xml"/>
     <xi:include href="caples-DMC.xml"/>
     <xi:include href="nordstrom-DM.xml"/>
     <xi:include href="ahmed-DMS.xml"/>
