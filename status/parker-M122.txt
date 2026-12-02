@@ -1,0 +1,20 @@
+# Catalog status of parker-M122
+
+entry: parker-M122
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://dbparker47.github.io/math-122/course/
+html-built: 2026-11-02
+html-pages-read: 115
+source: https://github.com/dbparker47/math-122
+source-branch: main
+source-commit: 2896b17eb764f3e8c66da2c8380fbc5a3fa093a5
+source-commit-date: 2026-11-02
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: the title page writes "Instructor: Darren Parker"
+
+history:
+2026-12-01  added to the catalog from the live book (115 pages) and source at 2896b17; html built 2026-11-02; status OK
