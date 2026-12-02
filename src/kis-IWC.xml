@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kis-IWC" updated="2026-12-01">
+    <title>Introduction to Weather and Climate</title>
+    <author>
+        <displayname>Amanda Kis</displayname>
+        <affiliation>University of Oklahoma</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="science"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/somet-code/introduction-to-weather-and-climate"
+        html="https://somet-code.github.io/introduction-to-weather-and-climate/"
+        />
+    <onesentence>An introduction to weather and climate, begun with the composition of the atmosphere.</onesentence>
+</project>

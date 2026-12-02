@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="kis-IWC.xml"/>
     <xi:include href="mcalister-UAC.xml"/>
     <xi:include href="clontz-PTBIL.xml"/>
     <xi:include href="brummer-PMN.xml"/>
