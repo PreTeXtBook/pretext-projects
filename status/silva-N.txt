@@ -1,0 +1,15 @@
+# Catalog status of silva-N
+
+entry: silva-N
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://prof-ricardomachado.github.io/notas-numeros/
+html-built: 2022-04-04
+html-pages-read: 43
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+
+history:
+2026-12-02  added to the catalog from the live book (43 pages); html built 2022-04-04; status OK

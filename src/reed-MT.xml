@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="reed-MT" updated="2026-12-02">
+    <title>Math Trailhead</title>
+    <author>
+        <displayname>Department of Mathematics &amp; Statistics</displayname>
+        <affiliation>Reed College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://e-infinity.space/math-th/"
+        />
+    <onesentence>Reed College's review of the mathematics before calculus, built from WeBWorK problems: quantitative reasoning, algebra, inequalities and absolute value, functions, polynomial and rational functions, exponents and logarithms, and trigonometry.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        worksheets="yes"
+        webwork="yes"
+        />
+</project>

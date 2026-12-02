@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="nordstrom-TBIL" updated="2026-12-02">
+    <title>TBIL Activities for Understanding Linear Algebra</title>
+    <author url="https://www.linfield.edu/faculty/jfirkins.html">
+        <displayname>Jennifer Firkins Nordstrom</displayname>
+        <affiliation>Linfield University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2022"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://nordstrommath.com/TBIL_ULA/"
+        />
+    <onesentence>Team-based inquiry learning activities to accompany Understanding Linear Algebra: systems of equations; vectors, matrices and linear combinations; invertibility, bases and coordinate systems; and eigenvalues and eigenvectors.</onesentence>
+</project>

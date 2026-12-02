@@ -1,5 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="kang-PTPP.xml"/>
+    <xi:include href="wesslen-PR.xml"/>
+    <xi:include href="fortlewis-ICA.xml"/>
+    <xi:include href="borba-FQ.xml"/>
+    <xi:include href="wilson-FMW.xml"/>
+    <xi:include href="griesenauer-DGN.xml"/>
+    <xi:include href="msoe-CPW.xml"/>
+    <xi:include href="silva-N.xml"/>
+    <xi:include href="machado-TO.xml"/>
+    <xi:include href="patnott-QSR.xml"/>
+    <xi:include href="reed-MT.xml"/>
+    <xi:include href="clontz-EMDST.xml"/>
+    <xi:include href="nordstrom-TBIL.xml"/>
+    <xi:include href="soman-LA.xml"/>
+    <xi:include href="fitch-LLA.xml"/>
+    <xi:include href="basilio-SG.xml"/>
     <xi:include href="haynes-TSPS.xml"/>
     <xi:include href="hou-SS.xml"/>
     <xi:include href="farman-SP.xml"/>

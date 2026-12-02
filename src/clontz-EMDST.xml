@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="clontz-EMDST" updated="2026-12-02">
+    <title>Exploring Mathematics and Data Science with Technology</title>
+    <author url="https://clontz.org">
+        <displayname>Steven Clontz</displayname>
+        <affiliation>University of South Alabama</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/stevenclontz/exploring-math-technology"
+        html="https://stevenclontz.github.io/exploring-math-technology/"
+        />
+    <onesentence>Mathematics and data science explored with technology, in Python and SageMath: data and its visualization, measures of center and spread, correlation and regression, probability and combinatorics, vectors and matrices, and complex numbers.</onesentence>
+</project>

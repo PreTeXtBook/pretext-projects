@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="silva-N" updated="2026-12-02" xml:lang="pt-BR">
+    <title>Números</title>
+    <subtitle>notas de aula</subtitle>
+    <author url="mailto:clessius.silva@ufrpe.br">
+        <displayname>Clessius Silva</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <author url="mailto:ricardo.machadojunior@ufrpe.br">
+        <displayname>Ricardo Machado</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://prof-ricardomachado.github.io/notas-numeros/"
+        />
+    <onesentence>Notas de aula sobre os números: axiomas de Peano, o corpo ordenado completo dos números reais, a não enumerabilidade de ℝ, trigonometria e números complexos.</onesentence>
+</project>

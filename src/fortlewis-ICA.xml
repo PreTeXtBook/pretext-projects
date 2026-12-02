@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fortlewis-ICA" updated="2026-12-02">
+    <title>In-Class Activities</title>
+    <author>
+        <displayname>Mathematics Department</displayname>
+        <affiliation>Fort Lewis College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/eamcalister/Math121DailyWorksheets"
+        html="https://eamcalister.github.io/Math121DailyWorksheets/worksheets/"
+        />
+    <onesentence>Daily in-class activities for precalculus at Fort Lewis College, week by week: transformations of functions, the unit circle and radian measure, trigonometric functions and identities, polar coordinates, inverse functions, and polynomial and rational functions.</onesentence>
+</project>

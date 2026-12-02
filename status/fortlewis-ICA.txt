@@ -1,0 +1,21 @@
+# Catalog status of fortlewis-ICA
+
+entry: fortlewis-ICA
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://eamcalister.github.io/Math121DailyWorksheets/worksheets/
+html-built: 2026-11-02
+html-pages-read: 89
+source: https://github.com/eamcalister/Math121DailyWorksheets
+source-branch: main
+source-commit: 0e77460c4f03762ff5cf4de30fd8a7b93dd5d9ef
+source-commit-date: 2026-11-02
+source-main: source/activities.ptx
+document-id: none in the source
+licence-as-read: none stated
+course-note: Math121 only in the address (decision 55)
+author-note: the title page names the department and no person
+
+history:
+2026-12-02  added to the catalog from the live book (89 pages) and source at 0e77460; html built 2026-11-02; status OK

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="griesenauer-DGN" updated="2026-12-02">
+    <title>Dr. G's Notes</title>
+    <subtitle>Precalculus</subtitle>
+    <author>
+        <displayname>Erin Griesenauer</displayname>
+        <affiliation>Eckerd College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/egriesenauer/DrG-Notes"
+        html="https://egriesenauer.github.io/DrG-Notes/"
+        />
+    <onesentence>Precalculus notes: review, functions, polynomial and rational functions, exponential and logarithmic functions, and trigonometric functions.</onesentence>
+</project>

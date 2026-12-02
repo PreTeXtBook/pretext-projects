@@ -1,0 +1,21 @@
+# Catalog status of basilio-SG
+
+entry: basilio-SG
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://jorgemathbasilio.github.io/geometry/
+html-built: 2026-02-18
+html-pages-read: 12
+source: https://github.com/jorgemathbasilio/geometry
+source-branch: main
+source-commit: 17000515713c1c0e085f06c1dfb457f95ef1497e
+source-commit-date: 2026-02-18
+source-main: source/main.ptx
+document-id: geometry
+licence-as-read: CC BY-SA 4.0 (colophon, 2026 Jorge Eduardo Basilio)
+author-note: the title page writes "Jorge Eduardo Basilio, Ph.D."
+phase-note: five short chapters so far
+
+history:
+2026-12-02  added to the catalog from the live book (12 pages) and source at 1700051; html built 2026-02-18; status OK

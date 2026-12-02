@@ -1,0 +1,19 @@
+# Catalog status of clontz-EMDST
+
+entry: clontz-EMDST
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://stevenclontz.github.io/exploring-math-technology/
+html-built: 2022-06-15
+html-pages-read: 36
+source: https://github.com/stevenclontz/exploring-math-technology
+source-branch: main
+source-commit: dd35724cafd4f7581ade5358828332f7e9fcb6b3
+source-commit-date: 2022-06-15
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-02  added to the catalog from the live book (36 pages) and source at dd35724; html built 2022-06-15; status OK
