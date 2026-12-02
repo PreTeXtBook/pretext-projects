@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="magnus-PPP" updated="2026-12-01">
+    <title>Polyominoes, Polygons, and Polyhedra</title>
+    <subtitle>Discovering Geometry through Exploration</subtitle>
+    <author>
+        <displayname>Teresa D. Magnus</displayname>
+        <affiliation>Rivier University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2023"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        landing="https://tjmagnus.github.io/polyomino/"
+        html="https://tjmagnus.github.io/polyomino/frontmatter.html"
+        source="https://github.com/tjmagnus/polyomino"
+        />
+    <onesentence>Discovering geometry through exploration with polyominoes, polygons and polyhedra, with many activities, hints and answers.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        />
+</project>
