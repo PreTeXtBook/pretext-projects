@@ -1,0 +1,16 @@
+# Catalog status of judsonbooks-AATA
+
+entry: judsonbooks-AATA
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://judsonbooks.org/aata-files/aata-fr/
+html-built: 2026-06-30
+html-pages-read: 172
+source: none found
+document-id: unknown (no source)
+licence-as-read: GFDL 1.2 or any later version (colophon)
+translation-note: French edition on judsonbooks.org, built 2026-06-30, a machine-assisted translation by Thomas W. Judson; the title page names no French translator (it names Judson, Beezer for the Sage exercises, and "Traduction en espagnol Antonio Behn", the Spanish edition's credit); entry named for judsonbooks.org, since judson-AATA is the original's entry; authors as in judson-AATA
+
+history:
+2026-12-02  added to the catalog from the live book (172 pages); html built 2026-06-30; status OK

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="judsonbooks-AATA" updated="2026-12-02" xml:lang="fr-FR">
+    <title>Algèbre abstraite</title>
+    <subtitle>Théorie et applications</subtitle>
+    <author url="https://judsonbooks.org/about-the-author/">
+        <displayname>Thomas W. Judson</displayname>
+        <affiliation>Stephen F. Austin State University</affiliation>
+    </author>
+    <translation of="judson-AATA" method="machine-assisted">
+        <translator url="https://judsonbooks.org/about-the-author/">
+            <displayname>Thomas W. Judson</displayname>
+            <affiliation>Stephen F. Austin State University</affiliation>
+        </translator>
+    </translation>
+    <license
+        code="GFDL"
+        version="1.2"
+        pub-year="1997"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        html="https://judsonbooks.org/aata-files/aata-fr/"
+        />
+    <onesentence>Un cours d'introduction à l'algèbre abstraite sur deux semestres : groupes, anneaux et corps, et d'autres sujets dont la théorie de Galois, avec des calculs et des applications non triviales. ("Abstract Algebra: Theory and Applications")</onesentence>
+    <features
+        hints="yes"
+        reading-questions="yes"
+        />
+</project>
