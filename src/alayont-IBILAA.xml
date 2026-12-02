@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="alayont-IBILAA" updated="2026-12-01">
+    <title>An Inquiry-Based Introduction to Linear Algebra and Applications</title>
+    <author>
+        <displayname>Feryal Alayont</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <author>
+        <displayname>Steven Schlicker</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="3.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/gvsuoer/linalg-applications"
+        html="https://gvsuoer.github.io/linalg-applications/"
+        />
+    <onesentence>An inquiry-based introduction to linear algebra with applications, through activities, explorations and application projects.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        projects="yes"
+        />
+</project>

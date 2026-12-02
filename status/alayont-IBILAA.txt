@@ -1,0 +1,19 @@
+# Catalog status of alayont-IBILAA
+
+entry: alayont-IBILAA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://gvsuoer.github.io/linalg-applications/
+html-built: 2022-11-28
+html-pages-read: 56
+source: https://github.com/gvsuoer/linalg-applications
+source-branch: main
+source-commit: 9f740e5f905aee9ba9a0ca828a4c624b1e5a2830
+source-commit-date: 2022-11-21
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-NC-SA 3.0 (link; no year stated)
+
+history:
+2026-12-01  added to the catalog from the live book (56 pages) and source at 9f740e5; html built 2022-11-28; status OK
