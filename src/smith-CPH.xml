@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="smith-CPH" updated="2026-12-01">
+    <title>Calculus</title>
+    <subtitle>For People in a Hurry</subtitle>
+    <author>
+        <displayname>Ethan A. Smith</displayname>
+        <affiliation>Mitchell Community College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/smithea3/calculus-in-a-hurry"
+        html="https://smithea3.github.io/calculus-in-a-hurry/"
+        />
+    <onesentence>The second semester of calculus in brief: integrals, differential equations, sequences and series, power series and the calculus of polar curves, with review exercises.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        />
+</project>
