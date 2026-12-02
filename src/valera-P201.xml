@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="valera-P201" updated="2026-12-01">
+    <title>Elements of Physics I Notes</title>
+    <subtitle>Lecture Notes for Phys 201</subtitle>
+    <author>
+        <displayname>Manuel Valera</displayname>
+        <affiliation>Slippery Rock University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="physics"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/valeraml/phys201notes"
+        html="https://valeraml.github.io/phys201notes/"
+        />
+    <onesentence>Lecture notes for Phys 201, Elements of Physics I, at Slippery Rock University: kinematics in one and two dimensions, forces and Newton's laws, momentum, rotational motion and equilibrium, energy and fluids, with a review of algebra, trigonometry and graphs.</onesentence>
+</project>

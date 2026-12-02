@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="valera-P201.xml"/>
     <xi:include href="minenkova-M350.xml"/>
     <xi:include href="chih-M346.xml"/>
     <xi:include href="gazda-UM4MA234.xml"/>
