@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="parker-M325" updated="2026-12-01">
+    <title>Math 325</title>
+    <subtitle>Winter 2027</subtitle>
+    <author>
+        <displayname>Darren Parker</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/dbparker47/math-325"
+        html="https://dbparker47.github.io/math-325/course/"
+        />
+    <onesentence>The course site of Math 325 at Grand Valley State University, Winter 2027: course documents, exams, homework and coding assignments, class preparation, supplemental readings and in-class activities.</onesentence>
+    <features
+        worksheets="yes"
+        videos="yes"
+        />
+</project>

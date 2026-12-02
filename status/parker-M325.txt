@@ -1,0 +1,20 @@
+# Catalog status of parker-M325
+
+entry: parker-M325
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://dbparker47.github.io/math-325/course/
+html-built: 2026-08-30
+html-pages-read: 131
+source: https://github.com/dbparker47/math-325
+source-branch: main
+source-commit: 79569c2caee486bcc7e479e59597e7ab9401386a
+source-commit-date: 2026-09-13
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: the title page writes "Instructor: Darren Parker"
+
+history:
+2026-12-01  added to the catalog from the live book (131 pages) and source at 79569c2; html built 2026-08-30; status OK
