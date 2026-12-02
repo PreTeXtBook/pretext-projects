@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="braun-MA601" updated="2026-12-01">
+    <title>MA 601 Course Notes</title>
+    <author>
+        <displayname>Benjamin Braun</displayname>
+        <affiliation>University of Kentucky</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="grad"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/braunmath/MA601"
+        html="https://braunmath.github.io/MA601/"
+        />
+    <onesentence>Course notes for MA 601 at the University of Kentucky, Fall 2026, on teaching mathematics: responding to student questions, grading, classroom management, policies and syllabi, assessment, and creating homework and exam problems.</onesentence>
+</project>
