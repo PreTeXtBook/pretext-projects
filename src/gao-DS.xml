@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="gao-DS" updated="2026-12-01">
+    <title>Data Structures</title>
+    <subtitle>CSCI 271 Spring 2026</subtitle>
+    <author>
+        <displayname>Zhenguang Gao</displayname>
+        <affiliation>Framingham State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/zhengao00/fsu-pretext"
+        html="https://zhengao00.github.io/fsu-pretext/course/"
+        />
+    <onesentence>The course site of CSCI 271, Data Structures, at Framingham State University, Spring 2026: syllabus, course notes, in-class activities, handouts and homework.</onesentence>
+</project>

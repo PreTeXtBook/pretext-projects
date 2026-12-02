@@ -1,0 +1,19 @@
+# Catalog status of skiadas-IR
+
+entry: skiadas-IR
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://skiadas.github.io/robotics-course-site/
+html-built: 2026-05-19
+html-pages-read: 43
+source: https://github.com/skiadas/robotics-course-site
+source-branch: main
+source-commit: 826892de026a82464d9ca8df846b8e4c33e1aad2
+source-commit-date: 2026-05-19
+source-main: source/main.ptx
+document-id: robotics-hc
+licence-as-read: CC BY-SA 4.0 (colophon, 2026 Charilaos Skiadas)
+
+history:
+2026-12-01  added to the catalog from the live book (43 pages) and source at 826892d; html built 2026-05-19; status OK

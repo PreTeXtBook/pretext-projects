@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="lemesurier-M220" updated="2026-12-01">
+    <title>Notes for Math 220, Calculus 2</title>
+    <author url="https://lemesurierb.people.charleston.edu/">
+        <displayname>Brenton LeMesurier</displayname>
+        <affiliation>College of Charleston</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="1998"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://lemesurierb.people.charleston.edu/math220-notes/"
+        />
+    <onesentence>Notes for Math 220, Calculus 2, at the College of Charleston: integration and its applications and techniques, differential equations, sequences and series, power series, and parametric and polar curves, with appendices of formulas.</onesentence>
+</project>

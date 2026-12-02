@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="skiadas-IR.xml"/>
+    <xi:include href="najjar-HTTLC.xml"/>
+    <xi:include href="gao-DS.xml"/>
+    <xi:include href="azhar-CSC101.xml"/>
+    <xi:include href="wabash-CFL.xml"/>
+    <xi:include href="lynn-ACN.xml"/>
+    <xi:include href="dayantsolmon-MIV.xml"/>
+    <xi:include href="leingang-M122.xml"/>
+    <xi:include href="levin-SC.xml"/>
+    <xi:include href="wilson-NTC.xml"/>
+    <xi:include href="lemesurier-M220.xml"/>
+    <xi:include href="lemesurier-M120.xml"/>
+    <xi:include href="bowman-MC.xml"/>
+    <xi:include href="semple-MC.xml"/>
+    <xi:include href="zhao-MTH254.xml"/>
+    <xi:include href="zhao-MTH252.xml"/>
+    <xi:include href="usp-MAT2453.xml"/>
     <xi:include href="kerr-MSC4.xml"/>
     <xi:include href="kerr-MSC3.xml"/>
     <xi:include href="mcalister-M222W.xml"/>

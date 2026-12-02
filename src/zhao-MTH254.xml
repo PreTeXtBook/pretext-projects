@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="zhao-MTH254" updated="2026-12-01">
+    <title>MTH 254 Calculus IV</title>
+    <subtitle>Winter 2026</subtitle>
+    <author>
+        <displayname>Richard Zhao</displayname>
+        <affiliation>Portland State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/richardzhao-math/MTH254-Winter26"
+        html="https://richardzhao-math.github.io/MTH254-Winter26/"
+        />
+    <onesentence>Notes for MTH 254, Calculus IV, at Portland State University, Winter 2026: vector geometry, vector-valued functions, differentiation in several variables and multiple integration.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        worksheets="yes"
+        />
+</project>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="skiadas-IR" updated="2026-12-01">
+    <title>Introduction to Robotics</title>
+    <author>
+        <displayname>Charilaos Skiadas</displayname>
+        <affiliation>Hanover College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/skiadas/robotics-course-site"
+        html="https://skiadas.github.io/robotics-course-site/"
+        />
+    <onesentence>The course site of Introduction to Robotics at Hanover College: an introduction, the course week by week, and labs.</onesentence>
+</project>

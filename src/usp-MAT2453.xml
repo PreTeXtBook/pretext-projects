@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="usp-MAT2453" updated="2026-12-01" xml:lang="pt-BR">
+    <title>MAT–2453</title>
+    <subtitle>Soluções de Exercícios das Provas</subtitle>
+    <author>
+        <displayname>Equipes de Professores da Disciplina</displayname>
+        <affiliation>Instituto de Matemática e Estatística, Universidade de São Paulo</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2023"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="worksheets"
+        />
+    <sites
+        html="https://users.ime.usp.br/~lymber/teaching/2453-gabaritos/"
+        />
+    <onesentence>Soluções de exercícios das provas de MAT-2453 no IME-USP: provas de 2024, de 2023 e anteriores, com os principais resultados.</onesentence>
+</project>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="wilson-NTC" updated="2026-12-01">
+    <title>Notes for TBIL Calculus</title>
+    <subtitle>Oklahoma City Community College</subtitle>
+    <author url="mailto:cory.g.wilson@occc.edu">
+        <displayname>Cory Wilson</displayname>
+        <affiliation>Oklahoma City Community College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/cg2wilson/calc-tbil"
+        html="https://cg2wilson.github.io/calc-tbil/"
+        />
+    <onesentence>Notes for team-based inquiry learning calculus at Oklahoma City Community College: limits, derivatives and their applications, integrals and their applications, techniques of integration, vectors, and sequences and series.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>

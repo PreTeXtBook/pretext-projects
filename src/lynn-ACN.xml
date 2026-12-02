@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="lynn-ACN" updated="2026-12-01">
+    <title>Algorithms</title>
+    <subtitle>Course Notes</subtitle>
+    <author>
+        <displayname>Melissa Lynn</displayname>
+        <affiliation>St. Olaf College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-ND"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="cs"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/melissa-lynn/algorithms"
+        html="https://melissa-lynn.github.io/algorithms/"
+        />
+    <onesentence>Course notes for Algorithms at St. Olaf College: asymptotics, sorting algorithms and graphs.</onesentence>
+</project>

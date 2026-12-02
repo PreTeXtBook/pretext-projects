@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="semple-MC" updated="2026-12-01">
+    <title>Multivariable Calculus</title>
+    <subtitle>Homework and Feedback</subtitle>
+    <author url="mailto:has65@bath.ac.uk">
+        <displayname>Harry Semple</displayname>
+        <affiliation>University of Bath</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/harrysemple/Tutorials"
+        html="https://harrysemple.github.io/Tutorials/"
+        />
+    <onesentence>Homework with feedback and derivations for students in Multivariable Calculus at the University of Bath, Autumn 2024.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        />
+</project>

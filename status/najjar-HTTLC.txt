@@ -1,0 +1,17 @@
+# Catalog status of najjar-HTTLC
+
+entry: najjar-HTTLC
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://runestone.academy/ns/books/published/fopp-ff-itsc1212/
+html-built: unknown
+html-pages-read: 226
+source: none found
+document-id: unknown (no source)
+licence-as-read: GFDL 1.3 (appendix; copyright Brad Miller, Paul Resnick and others)
+source-note: the source found, MRU-COMP1701-dev/fopp-pretext, is another adaptation's; this one's source was not found
+credits: adapted from Foundations of Python Programming by Brad Miller, Paul Resnick and others (title page, copyright notice)
+
+history:
+2026-12-01  added to the catalog from the live book (226 pages); html built date unknown; status OK
