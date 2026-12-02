@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="braught-GK" updated="2026-12-01">
+    <title>GitKit (2nd ed.)</title>
+    <subtitle>Learn Git and GitHub in Context</subtitle>
+    <author>
+        <displayname>Grant Braught</displayname>
+        <affiliation>Dickinson College</affiliation>
+    </author>
+    <author>
+        <displayname>Lori Postner</displayname>
+        <affiliation>Nassau Community College</affiliation>
+    </author>
+    <author>
+        <displayname>Darci Burdge</displayname>
+        <affiliation>Nassau Community College</affiliation>
+    </author>
+    <author>
+        <displayname>Ruth Lamprecht</displayname>
+        <affiliation>Mount St. Mary’s University</affiliation>
+    </author>
+    <author>
+        <displayname>Stoney Jackson</displayname>
+        <affiliation>Western New England University</affiliation>
+    </author>
+    <author>
+        <displayname>Karl R. Wurst</displayname>
+        <affiliation>Worcester State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/HFOSSedu/GitKit-Codespace"
+        html="https://runestone.academy/ns/books/published/gitkit2ed/"
+        />
+    <onesentence>Git and GitHub, and the forking workflow, learned inside an authentic free and open source software project.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>
