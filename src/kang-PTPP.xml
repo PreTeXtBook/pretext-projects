@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kang-PTPP" updated="2026-12-02">
+    <title>Probability Theory</title>
+    <subtitle>Practice Problems</subtitle>
+    <author url="mailto:kristin.kang@unco.edu">
+        <displayname>Kristin Kang</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/unc-stats/ProbabilityPracticeProblems"
+        html="https://unc-stats.github.io/ProbabilityPracticeProblems/"
+        />
+    <onesentence>Practice problems in probability theory: probability concepts and combinatorics, set theory, conditional probability, and discrete random variables.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>
