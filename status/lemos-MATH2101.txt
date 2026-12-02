@@ -1,0 +1,20 @@
+# Catalog status of lemos-MATH2101
+
+entry: lemos-MATH2101
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://lemospj.github.io/linear-algebra/
+html-built: 2026-04-22
+html-pages-read: 22
+source: https://github.com/lemospj/linear-algebra
+source-branch: main
+source-commit: 210a7462b173922f30a0fd151325313c32c1a03d
+source-commit-date: 2026-04-22
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+document-id-note: the source has the template's placeholder changeme
+
+history:
+2026-12-01  added to the catalog from the live book (22 pages) and source at 210a746; html built 2026-04-22; status OK

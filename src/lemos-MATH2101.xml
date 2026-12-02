@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="lemos-MATH2101" updated="2026-12-01">
+    <title>MATH2101: Linear Algebra</title>
+    <subtitle>Lecture Notes</subtitle>
+    <author>
+        <displayname>Pedro Lemos</displayname>
+        <affiliation>Temple University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/lemospj/linear-algebra"
+        html="https://lemospj.github.io/linear-algebra/"
+        />
+    <onesentence>Partially written lecture notes for MATH2101, Linear Algebra, at Temple University: systems of linear equations, Euclidean spaces and general vector spaces.</onesentence>
+</project>
