@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="doree-ADM.xml"/>
     <xi:include href="fields-GIAM.xml"/>
     <xi:include href="bong-DMT.xml"/>
     <xi:include href="vandermolen-BME.xml"/>

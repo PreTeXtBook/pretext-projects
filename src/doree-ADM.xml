@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="doree-ADM" updated="2026-12-01">
+    <title>Active Discrete Mathematics: Patterns, Structures, and Proof</title>
+    <author url="https://activediscretemath.com/author.html">
+        <displayname>Suzanne Dorée</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        landing="https://activediscretemath.com/"
+        source="https://github.com/suzannedoree/activediscreteTEST0312826"
+        html="https://suzannedoree.github.io/activediscreteTEST0312826/"
+        />
+    <onesentence>Discrete mathematics through active learning in one semester: counting, graphs, number theory, logic and proof, functions, sets and relations, recursion and induction, sums and products.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>
