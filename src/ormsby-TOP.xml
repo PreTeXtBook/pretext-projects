@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ormsby-TOP" updated="2026-12-01">
+    <title>Topology</title>
+    <subtitle>MATH 342 Spring 2026</subtitle>
+    <author>
+        <displayname>Kyle Ormsby</displayname>
+        <affiliation>Reed College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="course-site"
+        />
+    <sites
+        html="https://e-infinity.space/math342spring26/course/"
+        />
+    <onesentence>The course site of MATH 342, Topology, at Reed College, Spring 2026: course documents, notes and homework.</onesentence>
+</project>
