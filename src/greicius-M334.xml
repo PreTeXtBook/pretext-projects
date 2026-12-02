@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="greicius-M334" updated="2026-12-01">
+    <title>Linear algebra: second course</title>
+    <subtitle>Math 334-0</subtitle>
+    <author>
+        <displayname>Aaron Greicius</displayname>
+        <affiliation>Northwestern University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/agreicius/334-0"
+        html="https://agreicius.github.io/334-0/"
+        />
+    <onesentence>A second course in linear algebra, Math 334-0 at Northwestern University: foundations and linear algebra, with notation, definitions, theory, examples, and mantras and fiats.</onesentence>
+</project>

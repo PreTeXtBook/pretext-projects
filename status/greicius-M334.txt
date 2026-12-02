@@ -1,0 +1,19 @@
+# Catalog status of greicius-M334
+
+entry: greicius-M334
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://agreicius.github.io/334-0/
+html-built: 2026-11-09
+html-pages-read: 41
+source: https://github.com/agreicius/334-0
+source-branch: main
+source-commit: 2987d49b3ab814f2616c94aefb3383167cc8c783
+source-commit-date: 2025-06-09
+source-main: source/main.ptx
+document-id: nuadvlinalg
+licence-as-read: CC BY-SA 4.0 (colophon, 2020-2025 Aaron Greicius)
+
+history:
+2026-12-01  added to the catalog from the live book (41 pages) and source at 2987d49; html built 2026-11-09; status OK
