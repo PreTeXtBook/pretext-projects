@@ -1,0 +1,20 @@
+# Catalog status of totty-STAT203
+
+entry: totty-STAT203
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://tottyn.github.io/pretext-demo-book/course/
+html-built: 2026-04-24
+html-pages-read: 5
+source: https://github.com/tottyn/pretext-demo-book
+source-branch: main
+source-commit: 8459dd2aacec16e3d8f5e48e1c82b31da9481663
+source-commit-date: 2026-04-24
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+source-note: the repository is named pretext-demo-book; its pages hold the course's syllabus
+
+history:
+2026-12-01  added to the catalog from the live book (5 pages) and source at 8459dd2; html built 2026-04-24; status OK
