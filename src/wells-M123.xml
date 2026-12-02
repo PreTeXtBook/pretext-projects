@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="wells-M123" updated="2026-12-01">
+    <title>Trigonometry</title>
+    <subtitle>MATH 123 Fall 2026</subtitle>
+    <author url="mailto:wellsc@gvsu.edu">
+        <displayname>Clark Wells</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/wellsc/123course"
+        html="https://wellsc.github.io/123course/course/"
+        />
+    <onesentence>The course site of MATH 123, Trigonometry, at Grand Valley State University, Fall 2026: syllabus, course documents, notes, in-class activities, progress checks and handouts.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        worksheets="yes"
+        />
+</project>
