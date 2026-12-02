@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="greicius-EVS" updated="2026-12-01">
+    <title>Euclidean vector spaces</title>
+    <author>
+        <displayname>Aaron Greicius</displayname>
+        <affiliation>Northwestern University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/agreicius/euc-vec-spaces"
+        html="https://agreicius.github.io/euc-vec-spaces/"
+        />
+    <onesentence>Linear algebra in Euclidean n-space: systems of equations, matrix algebra, vector spaces, linear transformations, eigenvectors and diagonalization, and inner product spaces, with WeBWorK exercises and videos.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        webwork="yes"
+        videos="yes"
+        />
+</project>
