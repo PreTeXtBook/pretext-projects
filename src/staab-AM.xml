@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="staab-AM" updated="2026-12-01">
+    <title>Applied Mathematics</title>
+    <author>
+        <displayname>Peter Staab</displayname>
+        <affiliation>Fitchburg State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/pstaabp/applied-math-book"
+        html="https://pstaabp.github.io/applied-math-book/"
+        />
+    <onesentence>Applied mathematics built on linear algebra: linear systems, matrices, functions and calculus, vector and inner product spaces, eigenvalues, matrix factoring, Fourier series and differential equations.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
