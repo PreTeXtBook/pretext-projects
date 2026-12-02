@@ -1,0 +1,20 @@
+# Catalog status of roch-M345
+
+entry: roch-M345
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://sebroc.github.io/Demo110926v1630/
+html-built: 2026-11-09
+html-pages-read: 16
+source: https://github.com/sebroc/Demo110926v1630
+source-branch: main
+source-commit: b1b2b93454b30033761f0c032244e890f4c88733
+source-commit-date: 2026-11-09
+source-main: PreTeXt/source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+note: the repository is named as a demonstration (Demo110926v1630); its notes are real
+
+history:
+2026-12-01  added to the catalog from the live book (16 pages) and source at b1b2b93; html built 2026-11-09; status OK
