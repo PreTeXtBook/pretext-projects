@@ -1,0 +1,19 @@
+# Catalog status of buske-M312
+
+entry: buske-M312
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://drbuske.github.io/Math312/course/
+html-built: 2026-11-07
+html-pages-read: 130
+source: https://github.com/drbuske/Math312
+source-branch: main
+source-commit: 55644b19eb93cd91e3f2886dc8dd556ee487c0a6
+source-commit-date: 2026-11-07
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (130 pages) and source at 55644b1; html built 2026-11-07; status OK
