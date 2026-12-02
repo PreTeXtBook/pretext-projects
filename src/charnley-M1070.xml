@@ -2,7 +2,7 @@
 <project xml:id="charnley-M1070" updated="2026-12-01">
     <title>MATH 1070 - Fall 2026</title>
     <subtitle>College Algebra</subtitle>
-    <author>
+    <author url="https://sites.math.rutgers.edu/~mpc163/">
         <displayname>Matthew Charnley</displayname>
         <affiliation>Wayne State University</affiliation>
     </author>

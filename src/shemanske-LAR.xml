@@ -2,7 +2,7 @@
 <project xml:id="shemanske-LAR" updated="2026-12-01">
     <title>Linear Algebra Refresher</title>
     <subtitle>Review, Amplification, Examples</subtitle>
-    <author>
+    <author url="https://math.dartmouth.edu/~trs/">
         <displayname>Thomas R. Shemanske</displayname>
         <affiliation>Dartmouth College</affiliation>
     </author>

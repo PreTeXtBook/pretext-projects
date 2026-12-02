@@ -2,7 +2,7 @@
 <project xml:id="menz-CET" updated="2026-12-01">
     <title>Calculus Early Transcendentals</title>
     <subtitle>Differential &amp; Multi-Variable Calculus for Social Sciences</subtitle>
-    <author>
+    <author url="https://www.sfu.ca/math/people/faculty/pmenz.html">
         <displayname>Petra Menz</displayname>
         <affiliation>Simon Fraser University</affiliation>
     </author>

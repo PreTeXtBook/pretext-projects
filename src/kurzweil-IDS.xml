@@ -2,7 +2,7 @@
 <project xml:id="kurzweil-IDS" updated="2026-12-01">
     <title>Introduction to Data Science</title>
     <subtitle>A Low-Code Project-Based Approach</subtitle>
-    <author>
+    <author url="https://www.fortlewis.edu/academics/schools-departments/departments/mathematics-department/about-our-faculty/faculty-details/kurzweil">
         <displayname>Hannah Kurzweil</displayname>
         <affiliation>Fort Lewis College</affiliation>
     </author>

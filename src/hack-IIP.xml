@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="hack-IIP" updated="2026-12-01">
     <title>An Introduction to Imperative Programming</title>
-    <author>
+    <author url="https://compilers.cs.uni-saarland.de/people/hack/">
         <displayname>Sebastian Hack</displayname>
         <affiliation>Saarland University</affiliation>
     </author>

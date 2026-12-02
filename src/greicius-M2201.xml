@@ -2,7 +2,7 @@
 <project xml:id="greicius-M2201" updated="2026-12-01">
     <title>Math 220-1 Single-variable differential calculus</title>
     <subtitle>Kursobjekt</subtitle>
-    <author>
+    <author url="https://www.math.northwestern.edu/people/faculty/aaron-greicius1.html">
         <displayname>Aaron Greicius</displayname>
         <affiliation>Northwestern University</affiliation>
     </author>

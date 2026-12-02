@@ -2,7 +2,7 @@
 <project xml:id="higginbottom-LA" updated="2026-12-01">
     <title>Linear Algebra</title>
     <subtitle>Gathering and Sharpening Tools</subtitle>
-    <author>
+    <author url="https://rhigginbottom.github.io/">
         <displayname>Ryan Higginbottom</displayname>
         <affiliation>Washington and Jefferson College</affiliation>
     </author>

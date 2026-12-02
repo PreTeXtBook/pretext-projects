@@ -2,7 +2,7 @@
 <project xml:id="skiadas-OSCG" updated="2026-12-01">
     <title>Operating Systems course guide</title>
     <subtitle>To follow along with "Three Easy Pieces"</subtitle>
-    <author>
+    <author url="https://www.hanover.edu/academics/faculty/skiadas/">
         <displayname>Charilaos Skiadas</displayname>
         <affiliation>Hanover College</affiliation>
     </author>

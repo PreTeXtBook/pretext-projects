@@ -2,7 +2,7 @@
 <project xml:id="epstein-CIII" updated="2026-12-01">
     <title>Calculus III</title>
     <subtitle>In-Class Activities</subtitle>
-    <author>
+    <author url="https://jme2103.github.io/">
         <displayname>Jonathan Epstein</displayname>
         <affiliation>McDaniel College</affiliation>
     </author>

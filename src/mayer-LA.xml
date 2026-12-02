@@ -2,7 +2,7 @@
 <project xml:id="mayer-LA" updated="2026-12-01">
     <title>Linear Algebra</title>
     <subtitle>MATH 1554 Fall Semester</subtitle>
-    <author>
+    <author url="https://sites.gatech.edu/gregmayer/">
         <displayname>Greg Mayer</displayname>
         <affiliation>Georgia Institute of Technology</affiliation>
     </author>

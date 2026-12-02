@@ -2,7 +2,7 @@
 <project xml:id="geisendorfer-ISA" updated="2026-12-01">
     <title>Introduction to Statistical Analysis</title>
     <subtitle>An interactive approach to analyzing data.</subtitle>
-    <author>
+    <author url="https://www.unco.edu/employee-directory/nancy-geisendorfer/">
         <displayname>Nancy Geisendorfer</displayname>
         <affiliation>University of Northern Colorado</affiliation>
     </author>
@@ -10,7 +10,7 @@
         <displayname>Kristin Kang</displayname>
         <affiliation>University of Northern Colorado</affiliation>
     </author>
-    <author>
+    <author url="https://www.unco.edu/employee-directory/robert-powers/">
         <displayname>Robert Powers</displayname>
         <affiliation>University of Northern Colorado</affiliation>
     </author>

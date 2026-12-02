@@ -2,7 +2,7 @@
 <project xml:id="kurzweil-DSSK" updated="2026-12-01">
     <title>Data Science Starter Kit</title>
     <subtitle>A Step-by-Step Guide for Teachers Wanting to Implement Data Science in their K-12 Classrooms</subtitle>
-    <author>
+    <author url="https://www.fortlewis.edu/academics/schools-departments/departments/mathematics-department/about-our-faculty/faculty-details/kurzweil">
         <displayname>Hannah Kurzweil</displayname>
         <affiliation>Data Science 4 Everyone</affiliation>
     </author>

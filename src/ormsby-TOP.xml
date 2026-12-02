@@ -2,7 +2,7 @@
 <project xml:id="ormsby-TOP" updated="2026-12-01">
     <title>Topology</title>
     <subtitle>MATH 342 Spring 2026</subtitle>
-    <author>
+    <author url="https://e-infinity.space/">
         <displayname>Kyle Ormsby</displayname>
         <affiliation>Reed College</affiliation>
     </author>

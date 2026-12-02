@@ -2,7 +2,7 @@
 <project xml:id="greicius-AA" updated="2026-12-01">
     <title>Abstract algebra</title>
     <subtitle>A Kursobjekt for Math 331</subtitle>
-    <author>
+    <author url="https://www.math.northwestern.edu/people/faculty/aaron-greicius1.html">
         <displayname>Aaron Greicius</displayname>
         <affiliation>Northwestern University</affiliation>
     </author>

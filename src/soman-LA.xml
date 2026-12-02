@@ -2,7 +2,7 @@
 <project xml:id="soman-LA" updated="2026-12-02">
     <title>Linear Algebra</title>
     <subtitle>Companion notes</subtitle>
-    <author>
+    <author url="https://sites.google.com/uohyd.ac.in/abhay-soman/home">
         <displayname>Abhay Soman</displayname>
         <affiliation>University of Hyderabad</affiliation>
     </author>

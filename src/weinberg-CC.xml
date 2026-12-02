@@ -2,7 +2,7 @@
 <project xml:id="weinberg-CC" updated="2026-12-01">
     <title>Calculus in Context</title>
     <subtitle>Modernized</subtitle>
-    <author>
+    <author url="https://www.ithaca.edu/faculty/aweinberg">
         <displayname>Aaron Weinberg</displayname>
     </author>
     <license

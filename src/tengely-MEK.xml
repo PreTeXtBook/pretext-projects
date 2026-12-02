@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="tengely-MEK" updated="2026-12-01" xml:lang="hu-HU">
     <title>MÉK Matematika</title>
-    <author>
+    <author url="https://shrek.unideb.hu/~tengely/">
         <displayname>Szabolcs Tengely</displayname>
         <affiliation>Debreceni Egyetem</affiliation>
     </author>

@@ -2,7 +2,7 @@
 <project xml:id="bowman-MC" updated="2026-12-01">
     <title>Multivariable Calculus</title>
     <subtitle>UAF MATH F253X</subtitle>
-    <author>
+    <author url="https://lnbowman.github.io/">
         <displayname>Latrice Bowman</displayname>
         <affiliation>University of Alaska Fairbanks</affiliation>
     </author>

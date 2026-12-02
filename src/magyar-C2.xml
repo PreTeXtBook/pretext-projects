@@ -2,7 +2,7 @@
 <project xml:id="magyar-C2" updated="2026-12-01">
     <title>Calculus 2</title>
     <subtitle>MSU MTH133</subtitle>
-    <author>
+    <author url="https://users.math.msu.edu/users/magyarp/">
         <displayname>Peter Magyar</displayname>
         <affiliation>Michigan State University</affiliation>
     </author>

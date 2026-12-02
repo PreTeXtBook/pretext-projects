@@ -2,7 +2,7 @@
 <project xml:id="hoang-STDMCS" updated="2026-12-01" xml:lang="vi-VN">
     <title>Một số thuật ngữ trong Toán rời rạc và Khoa học máy tính</title>
     <subtitle>Từ điển chú giải Anh–Việt — Selected Terms in Discrete Mathematics and Computer Science</subtitle>
-    <author>
+    <author url="https://hoanganhduc.github.io/">
         <displayname>Duc A. Hoang (Hoàng Anh Đức)</displayname>
         <affiliation>VNU University of Science</affiliation>
     </author>

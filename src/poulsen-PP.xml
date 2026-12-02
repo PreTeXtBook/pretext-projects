@@ -2,7 +2,7 @@
 <project xml:id="poulsen-PP" updated="2026-12-01">
     <title>The Probability Project</title>
     <subtitle>A textbook by students, for students</subtitle>
-    <author>
+    <author url="https://dylanpoulsen.com/">
         <displayname>Dylan Poulsen</displayname>
         <affiliation>Washington College</affiliation>
     </author>

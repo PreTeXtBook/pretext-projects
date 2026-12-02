@@ -2,7 +2,7 @@
 <project xml:id="fields-DMCS" updated="2026-12-01">
     <title>Discrete Math for Computer Science</title>
     <subtitle>a gentle introduction</subtitle>
-    <author>
+    <author url="https://osj1961.github.io/">
         <displayname>Joe Fields</displayname>
         <affiliation>Southern Connecticut State University</affiliation>
     </author>

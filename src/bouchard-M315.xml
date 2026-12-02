@@ -2,7 +2,7 @@
 <project xml:id="bouchard-M315" updated="2026-12-01">
     <title>MATH 315</title>
     <subtitle>Calculus IV</subtitle>
-    <author>
+    <author url="https://sites.ualberta.ca/~vbouchar/">
         <displayname>Vincent Bouchard</displayname>
         <affiliation>University of Alberta</affiliation>
     </author>

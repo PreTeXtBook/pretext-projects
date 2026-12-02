@@ -2,7 +2,7 @@
 <project xml:id="whaley-PPSIDS" updated="2026-12-01">
     <title>Python Problem Solving and Intro to Data Structures</title>
     <subtitle>The Interactive Edition</subtitle>
-    <author>
+    <author url="https://cci.charlotte.edu/directory/adam-whaley/">
         <displayname>Adam Whaley</displayname>
         <affiliation>UNC Charlotte</affiliation>
     </author>

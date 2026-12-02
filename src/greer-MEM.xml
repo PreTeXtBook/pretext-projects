@@ -2,7 +2,7 @@
 <project xml:id="greer-MEM" updated="2026-12-01">
     <title>Mathematical Epidemiology and More</title>
     <subtitle>A Course on Compartmental Models</subtitle>
-    <author>
+    <author url="https://www.bates.edu/mathematics/faculty-profile/meredith-l-greer">
         <displayname>Meredith L. Greer</displayname>
         <affiliation>Bates College</affiliation>
     </author>

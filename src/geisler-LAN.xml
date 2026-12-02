@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="geisler-LAN" updated="2026-12-02">
     <title>Linear Algebra Notes</title>
-    <author>
+    <author url="https://cameron-geisler-website.pages.dev/about">
         <displayname>Cameron Geisler</displayname>
     </author>
     <license

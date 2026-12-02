@@ -2,7 +2,7 @@
 <project xml:id="mocanasu-MTH3140" updated="2026-12-01">
     <title>MTH 3140 Linear Algebra</title>
     <subtitle>Spring 2024</subtitle>
-    <author>
+    <author url="https://www.msudenver.edu/faculty-staff/mona-mocanasu/">
         <displayname>Mona Mocanasu</displayname>
         <affiliation>MSU Denver</affiliation>
     </author>

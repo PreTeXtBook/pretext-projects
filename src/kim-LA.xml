@@ -2,7 +2,7 @@
 <project xml:id="kim-LA" updated="2026-12-01" xml:lang="ko-KR">
     <title>선형대수학</title>
     <subtitle>문제와 해결</subtitle>
-    <author>
+    <author url="https://www.math.snu.ac.kr/~dohyeongkim/">
         <displayname>김도형 (Dohyeong Kim)</displayname>
         <affiliation>서울대학교</affiliation>
     </author>

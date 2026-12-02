@@ -2,7 +2,7 @@
 <project xml:id="schlicker-ACM" updated="2019-12-01">
     <title>Active Calculus</title>
     <subtitle>Multivariable</subtitle>
-    <author>
+    <author url="https://longnesfa.wordpress.com/">
         <displayname>Nicholas Long</displayname>
     </author>
     <author url="https://appliedcombinatorics.org/appcomb/about-the-authors/">

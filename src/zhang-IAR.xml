@@ -2,11 +2,11 @@
 <project xml:id="zhang-IAR" updated="2026-12-01">
     <title>Introduction to AI Robotics</title>
     <subtitle>Introduction to Artificial Intelligence and Robotics</subtitle>
-    <author>
+    <author url="https://www.mines.edu/about/faculty-directory/profiles/xiaoli-zhang.html">
         <displayname>Xiaoli Zhang</displayname>
         <affiliation>Colorado School of Mines</affiliation>
     </author>
-    <author>
+    <author url="https://www.mines.edu/about/faculty-directory/profiles/christine-liebe.html">
         <displayname>Christine Liebe</displayname>
         <affiliation>Colorado School of Mines</affiliation>
     </author>

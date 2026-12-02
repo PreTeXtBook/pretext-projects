@@ -2,11 +2,11 @@
 <project xml:id="goldstein-FSVC" updated="2026-12-01">
     <title>Functions and single-variable calculus</title>
     <subtitle>A course resource for Math 218</subtitle>
-    <author>
+    <author url="https://www.bc.edu/bc-web/schools/morrissey/departments/math/people/faculty-directory/ellen-goldstein.html">
         <displayname>Ellen Goldstein</displayname>
         <affiliation>Boston College</affiliation>
     </author>
-    <author>
+    <author url="https://www.math.northwestern.edu/people/faculty/aaron-greicius1.html">
         <displayname>Aaron Greicius</displayname>
         <affiliation>Northwestern University</affiliation>
     </author>

@@ -2,11 +2,11 @@
 <project xml:id="jungic-ASN" updated="2021-03-02">
     <title>Adventures of Small Number</title>
     <subtitle>A collection of Short Stories</subtitle>
-    <author>
+    <author url="https://www.sfu.ca/~vjungic/">
         <displayname>Veselin Jungic</displayname>
         <affiliation>Simon Fraser University</affiliation>
     </author>
-    <author>
+    <author url="https://www.math.ubc.ca/user/2445">
         <displayname>Mark MacLean</displayname>
         <affiliation>University of British Columbia</affiliation>
     </author>

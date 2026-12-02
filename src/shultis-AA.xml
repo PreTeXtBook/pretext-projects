@@ -2,7 +2,7 @@
 <project xml:id="shultis-AA" updated="2026-12-01">
     <title>Abstract Algebra</title>
     <subtitle>Course textbook for Math 437 and Math 438 at Gonzaga University with Dr. Shultis</subtitle>
-    <author>
+    <author url="https://pure.gonzaga.edu/p/en/persons/katharine-shultis">
         <displayname>Katharine Shultis</displayname>
         <affiliation>Gonzaga University</affiliation>
     </author>

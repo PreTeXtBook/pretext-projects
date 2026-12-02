@@ -2,7 +2,7 @@
 <project xml:id="shemanske-LAC" updated="2026-12-01">
     <title>Linear Algebra Companion</title>
     <subtitle>A supplement to undergraduate linear algebra enhanced by computation</subtitle>
-    <author>
+    <author url="https://math.dartmouth.edu/~trs/">
         <displayname>Thomas R. Shemanske</displayname>
         <affiliation>Dartmouth College</affiliation>
     </author>

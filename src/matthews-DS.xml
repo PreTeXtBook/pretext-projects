@@ -2,15 +2,15 @@
 <project xml:id="matthews-DS" updated="2026-12-01">
     <title>Dive Into Systems</title>
     <subtitle>Exercises</subtitle>
-    <author>
+    <author url="https://suzannejmatthews.github.io/">
         <displayname>Suzanne J. Matthews</displayname>
         <affiliation>United States Military Academy</affiliation>
     </author>
-    <author>
+    <author url="https://www.cs.swarthmore.edu/~newhall/">
         <displayname>Tia Newhall</displayname>
         <affiliation>Swarthmore College</affiliation>
     </author>
-    <author>
+    <author url="https://www.cs.swarthmore.edu/~kwebb/">
         <displayname>Kevin C. Webb</displayname>
         <affiliation>Swarthmore College</affiliation>
     </author>

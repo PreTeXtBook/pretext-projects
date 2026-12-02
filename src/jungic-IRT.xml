@@ -2,7 +2,7 @@
 <project xml:id="jungic-IRT" updated="2026-12-01">
     <title>Introduction to Ramsey Theory</title>
     <subtitle>Lecture notes for undergraduate course</subtitle>
-    <author>
+    <author url="https://www.sfu.ca/~vjungic/">
         <displayname>Veselin Jungic</displayname>
         <affiliation>Simon Fraser University</affiliation>
     </author>

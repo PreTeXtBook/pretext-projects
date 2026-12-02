@@ -2,7 +2,7 @@
 <project xml:id="mori-LA" updated="2026-12-01" xml:lang="ja-JP">
     <title>正しく始める線形代数</title>
     <subtitle>ベクトルと行列とアルゴリズム</subtitle>
-    <author>
+    <author url="https://ryuhei-mori.github.io/">
         <displayname>森 立平 (Ryuhei Mori)</displayname>
         <affiliation>名古屋大学</affiliation>
     </author>

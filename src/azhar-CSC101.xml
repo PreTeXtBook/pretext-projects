@@ -2,7 +2,7 @@
 <project xml:id="azhar-CSC101" updated="2026-12-01">
     <title>CSC 101</title>
     <subtitle>Principles in Information Technology and Computation</subtitle>
-    <author>
+    <author url="https://www.bmcc.cuny.edu/faculty/mohammad-azhar/">
         <displayname>Azhar</displayname>
         <affiliation>Borough of Manhattan Community College, CUNY</affiliation>
     </author>

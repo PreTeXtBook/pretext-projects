@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="beck-FCCA" updated="2026-12-01">
     <title>A First Course in Complex Analysis</title>
-    <author>
+    <author url="https://matthbeck.github.io/">
         <displayname>Matthias Beck</displayname>
     </author>
     <author>
         <displayname>Gerald Marchesi</displayname>
     </author>
-    <author>
+    <author url="https://people.math.binghamton.edu/dennis/">
         <displayname>Dennis Pixton</displayname>
     </author>
     <author>

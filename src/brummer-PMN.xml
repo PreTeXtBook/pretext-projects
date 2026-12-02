@@ -2,25 +2,25 @@
 <project xml:id="brummer-PMN" updated="2026-12-01">
     <title>Mathematics</title>
     <subtitle>PreCalculus Mathematics at Nebraska</subtitle>
-    <author>
+    <author url="https://math.unl.edu/person/josh-brummer">
         <displayname>Josh Brummer</displayname>
     </author>
-    <author>
+    <author url="https://www.unomaha.edu/college-of-arts-and-sciences/mathematics/about-us/directory/taran-funk.php">
         <displayname>Taran Funk</displayname>
     </author>
-    <author>
+    <author url="https://math.unl.edu/person/lawrence-seminario-romero">
         <displayname>Lawrence Seminario-Romero</displayname>
     </author>
     <author>
         <displayname>Ariel Setniker</displayname>
     </author>
-    <author>
+    <author url="https://www.unomaha.edu/college-of-arts-and-sciences/mathematics/about-us/directory/karina-uhing.php">
         <displayname>Karina Uhing</displayname>
     </author>
     <author url="mailto:nathan.wakefield@unl.edu">
         <displayname>Nathan Wakefield</displayname>
     </author>
-    <author>
+    <author url="https://math.unl.edu/person/catherine-zimmitti/">
         <displayname>Catherine Zimmitti</displayname>
     </author>
     <license

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="margalit-ILA" updated="2026-12-01">
     <title>Interactive Linear Algebra</title>
-    <author>
+    <author url="https://as.vanderbilt.edu/math/bio/dan-margalit/">
         <displayname>Dan Margalit</displayname>
         <affiliation>Vanderbilt University</affiliation>
     </author>
-    <author>
+    <author url="https://scholars.duke.edu/person/joseph.rabinoff">
         <displayname>Joseph Rabinoff</displayname>
         <affiliation>Duke University</affiliation>
     </author>
@@ -13,7 +13,7 @@
         <displayname>Hunter Lehmann</displayname>
         <affiliation>Georgia Institute of Technology</affiliation>
     </author>
-    <author>
+    <author url="https://math.gatech.edu/people/chris-jankowski">
         <displayname>Chris Jankowski</displayname>
         <affiliation>Georgia Institute of Technology</affiliation>
     </author>

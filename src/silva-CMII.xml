@@ -2,7 +2,7 @@
 <project xml:id="silva-CMII" updated="2026-12-01" xml:lang="pt-BR">
     <title>Cálculo M II</title>
     <subtitle>notas de aula</subtitle>
-    <author>
+    <author url="https://ldsufrpe.github.io/">
         <displayname>Leon Silva</displayname>
         <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
     </author>

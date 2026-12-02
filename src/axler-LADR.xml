@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="axler-LADR" updated="2026-12-01">
     <title>Linear algebra done right</title>
-    <author>
+    <author url="https://www.axler.net/">
         <displayname>Sheldon Axler</displayname>
     </author>
     <license

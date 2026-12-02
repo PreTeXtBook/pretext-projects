@@ -2,7 +2,7 @@
 <project xml:id="braught-GK" updated="2026-12-01">
     <title>GitKit (2nd ed.)</title>
     <subtitle>Learn Git and GitHub in Context</subtitle>
-    <author>
+    <author url="https://www.dickinson.edu/site/custom_scripts/dc_faculty_profile_index.php?fac=braught">
         <displayname>Grant Braught</displayname>
         <affiliation>Dickinson College</affiliation>
     </author>
@@ -18,11 +18,11 @@
         <displayname>Ruth Lamprecht</displayname>
         <affiliation>Mount St. Mary’s University</affiliation>
     </author>
-    <author>
+    <author url="https://wne.edu/directory/herman-jackson">
         <displayname>Stoney Jackson</displayname>
         <affiliation>Western New England University</affiliation>
     </author>
-    <author>
+    <author url="https://www.worcester.edu/faculty/karl-wurst/">
         <displayname>Karl R. Wurst</displayname>
         <affiliation>Worcester State University</affiliation>
     </author>

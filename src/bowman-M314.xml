@@ -2,7 +2,7 @@
 <project xml:id="bowman-M314" updated="2026-12-01">
     <title>Linear Algebra</title>
     <subtitle>UAF MATH 314</subtitle>
-    <author>
+    <author url="https://lnbowman.github.io/">
         <displayname>Latrice Bowman</displayname>
         <affiliation>University of Alaska Fairbanks</affiliation>
     </author>

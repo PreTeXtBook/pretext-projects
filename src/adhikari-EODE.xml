@@ -2,7 +2,7 @@
 <project xml:id="adhikari-EODE" updated="2026-12-01">
     <title>Elementary Ordinary Differential Equations</title>
     <subtitle>Methods and Applications</subtitle>
-    <author>
+    <author url="https://facultyweb.kennesaw.edu/dadhikar/">
         <displayname>Dhruba R. Adhikari</displayname>
         <affiliation>Kennesaw State University</affiliation>
     </author>

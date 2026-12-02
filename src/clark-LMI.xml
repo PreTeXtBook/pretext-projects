@@ -2,7 +2,7 @@
 <project xml:id="clark-LMI" updated="2026-12-01">
     <title>Lebesgue measure and integration</title>
     <subtitle>Notes for MTH 409: Real Analysis II</subtitle>
-    <author>
+    <author url="https://sites.google.com/mail.gvsu.edu/clarkdav">
         <displayname>David Clark</displayname>
         <affiliation>Grand Valley State University</affiliation>
     </author>

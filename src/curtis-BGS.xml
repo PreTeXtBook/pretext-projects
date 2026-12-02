@@ -2,7 +2,7 @@
 <project xml:id="curtis-BGS" updated="2026-12-01">
     <title>Better Git Started</title>
     <subtitle>An Introduction to the Command Line, GitHub, and Git</subtitle>
-    <author>
+    <author url="https://ianacurtis.com/">
         <displayname>Ian Curtis</displayname>
     </author>
     <license

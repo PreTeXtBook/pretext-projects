@@ -2,7 +2,7 @@
 <project xml:id="magnus-PPP" updated="2026-12-01">
     <title>Polyominoes, Polygons, and Polyhedra</title>
     <subtitle>Discovering Geometry through Exploration</subtitle>
-    <author>
+    <author url="https://www2.rivier.edu/faculty/tmagnus/">
         <displayname>Teresa D. Magnus</displayname>
         <affiliation>Rivier University</affiliation>
     </author>

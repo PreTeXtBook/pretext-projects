@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="rooney-LADE" updated="2026-12-01">
     <title>Linear Algebra and Differential Equations</title>
-    <author>
+    <author url="https://people.math.wisc.edu/~frooney/">
         <displayname>Frank Rooney</displayname>
         <affiliation>University of Wisconsin, Madison</affiliation>
     </author>
