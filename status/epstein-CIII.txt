@@ -1,0 +1,20 @@
+# Catalog status of epstein-CIII
+
+entry: epstein-CIII
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://jme2103.github.io/calc3activities/
+html-built: 2026-01-30
+html-pages-read: 26
+source: https://github.com/jme2103/calc3activities
+source-branch: main
+source-commit: 013b939a6d132b0e82260140cee3ce025e3e8777
+source-commit-date: 2026-01-30
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (colophon, 2020-2024 Jonathan Epstein; repository created 2025, so no year, decision 86)
+document-id-note: the source has the template's placeholder changeme
+
+history:
+2026-12-01  added to the catalog from the live book (26 pages) and source at 013b939; html built 2026-01-30; status OK
