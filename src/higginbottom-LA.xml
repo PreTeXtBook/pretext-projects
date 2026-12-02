@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="higginbottom-LA" updated="2026-12-01">
+    <title>Linear Algebra</title>
+    <subtitle>Gathering and Sharpening Tools</subtitle>
+    <author>
+        <displayname>Ryan Higginbottom</displayname>
+        <affiliation>Washington and Jefferson College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/rhigginbottom/labook"
+        html="https://rhigginbottom.github.io/labook/"
+        />
+    <onesentence>Linear algebra as gathering and sharpening tools: systems of equations, fields and vector spaces, linear transformations, determinants, dimension, eigenvalues and inner products.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        reading-questions="yes"
+        />
+</project>
