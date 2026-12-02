@@ -1,0 +1,21 @@
+# Catalog status of mori-LA
+
+entry: mori-LA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://linear-algebra-mori.github.io/
+html-built: 2026-11-17
+html-pages-read: 47
+source: https://github.com/linear-algebra-mori/linear-algebra-mori.github.io
+source-branch: main
+source-commit: e41f668d992302e9353bbe90dc5d77f14b5fd2b7
+source-commit-date: 2026-11-17
+source-main: source/main.ptx
+document-id: labr
+licence-as-read: CC BY-SA 4.0 (colophon, copyright 2026 Ryuhei Mori)
+name-note: Japanese title; entry name from its meaning, Linear Algebra, and the colophon's romanised name Ryuhei Mori
+lang-note: the source says en-US; the book is in Japanese
+
+history:
+2026-12-01  added to the catalog from the live book (47 pages) and source at e41f668; html built 2026-11-17; status OK

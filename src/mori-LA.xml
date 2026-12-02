@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="mori-LA" updated="2026-12-01" xml:lang="ja-JP">
+    <title>正しく始める線形代数</title>
+    <subtitle>ベクトルと行列とアルゴリズム</subtitle>
+    <author>
+        <displayname>森 立平</displayname>
+        <affiliation>名古屋大学</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/linear-algebra-mori/linear-algebra-mori.github.io"
+        html="https://linear-algebra-mori.github.io/"
+        />
+    <onesentence>Linear algebra in Japanese, begun correctly with vectors, matrices and algorithms: linear maps, linear spaces and bases, invertible matrices, solving linear equations, change of basis and invariants, and eigenvalues.</onesentence>
+</project>
