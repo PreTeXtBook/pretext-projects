@@ -2,7 +2,7 @@
 <project xml:id="meyer-COLA" updated="2026-12-01">
     <title>Concepts of Linear Algebra</title>
     <subtitle>A Meaningful and Hands-On Introduction</subtitle>
-    <author>
+    <author url="https://sites.google.com/site/drjeffreysmeyer">
         <displayname>Jeffrey S. Meyer</displayname>
         <affiliation>University of California, Riverside</affiliation>
     </author>
