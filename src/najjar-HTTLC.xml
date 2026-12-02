@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="najjar-HTTLC" updated="2026-12-01">
+    <title>How To Think Like A Computer</title>
+    <subtitle>ITSC 1212 - Functions First Edition</subtitle>
+    <author>
+        <displayname>Nadia Najjar</displayname>
+        <affiliation>University of North Carolina at Charlotte</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.3"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://runestone.academy/ns/books/published/fopp-ff-itsc1212/"
+        />
+    <onesentence>The functions-first edition of the text for ITSC 1212 at UNC Charlotte, adapted from Foundations of Python Programming: computational solutions, sequences, functions, modules, conditionals, iteration, nested data, files, exceptions and classes.</onesentence>
+</project>
