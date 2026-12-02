@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="stephenson-C1" updated="2026-12-01">
+    <title>Calculus 1</title>
+    <subtitle>Lewis University Mathematics</subtitle>
+    <author>
+        <displayname>Brittany Stephenson</displayname>
+        <affiliation>Lewis University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/bcs173/Calculus-1-Materials-"
+        html="https://bcs173.github.io/Calculus-1-Materials-/"
+        />
+    <onesentence>Guided notes for Calculus 1 at Lewis University, begun with rates of change.</onesentence>
+</project>
