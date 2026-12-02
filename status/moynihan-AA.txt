@@ -1,0 +1,19 @@
+# Catalog status of moynihan-AA
+
+entry: moynihan-AA
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://mmoynihan5.github.io/MATH419Spring2026/course/
+html-built: 2026-01-19
+html-pages-read: 2
+source: https://github.com/mmoynihan5/MATH419Spring2026
+source-branch: main
+source-commit: fbc1259a6e881cc60a93ceb5db731aac8a3c8560
+source-commit-date: 2026-04-14
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (2 pages) and source at fbc1259; html built 2026-01-19; status OK
