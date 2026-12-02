@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="greicius-AA" updated="2026-12-01">
+    <title>Abstract algebra</title>
+    <subtitle>A Kursobjekt for Math 331</subtitle>
+    <author>
+        <displayname>Aaron Greicius</displayname>
+        <affiliation>Northwestern University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/agreicius/331-1"
+        html="https://agreicius.github.io/331-1/"
+        />
+    <onesentence>A Kursobjekt (course object) for Math 331 at Northwestern University: foundations, group theory, and rings and modules, with lists of notation, definitions, theory, examples and specimens.</onesentence>
+</project>
