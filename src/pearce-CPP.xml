@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="pearce-CPP" updated="2026-12-01">
     <title>C++ for Python Programmers</title>
-    <author>
+    <author url="https://www.berea.edu/academics/departments-programs/computer-science/faculty-staff/dr-jan-pearce">
         <displayname>Jan Pearce</displayname>
         <affiliation>Berea College</affiliation>
     </author>
     <author>
-        <displayname>Brad Miller</displayname>
+        <displayname>Bradley N. Miller</displayname>
     </author>
     <license
         code="CC"

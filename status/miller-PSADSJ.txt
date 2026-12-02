@@ -13,7 +13,7 @@ source-commit: 4fce5404cf778a768f419e5e073e92283489cb3b
 source-commit-date: 2025-08-20
 source-main: source/main.ptx
 document-id: javads
-licence-as-read: CC BY-NC-SA for the online version, no version stated (source's minilicense); 4.0 as in the Kotlin edition; copyright 2023 Franklin Beedle & Associates
+licence-as-read: CC BY-NC-SA for the online version, no version stated (source's minilicense), so none entered; copyright 2023 Franklin Beedle & Associates
 source-note: found by name: RunestoneInteractive/javads, document-id javads matches the address
 
 history:

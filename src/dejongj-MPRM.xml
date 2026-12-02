@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="dejongj-MPRM" updated="2026-12-02">
+    <title>MATH Pre-Requisite Materials</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/dejongj/Pre-Requisite-Math"
+        html="https://dejongj.github.io/Pre-Requisite-Math/"
+        />
+    <onesentence>Prerequisite review for mathematics courses, with WeBWorK exercises: number (prime numbers, greatest common divisors, irrational numbers), fractions and percentages, and algebra (linear equations, quadratic and exponential functions).</onesentence>
+    <features
+        answers="yes"
+        webwork="yes"
+        />
+</project>

@@ -1,0 +1,20 @@
+# Catalog status of davidfarmer-PHYS212
+
+entry: davidfarmer-PHYS212
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://davidfarmer.github.io/phys211quizzes/
+html-built: 2026-10-05
+html-pages-read: 8
+source: https://github.com/davidfarmer/phys211quizzes
+source-branch: main
+source-commit: 2d0f1d75e359d2f7b2abbcf28e89de7e6c1ed914
+source-commit-date: 2026-10-05
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: no author on the pages; entry named for the account that publishes it
+
+history:
+2026-12-02  added to the catalog from the live book (8 pages) and source at 2d0f1d7; html built 2026-10-05; status OK

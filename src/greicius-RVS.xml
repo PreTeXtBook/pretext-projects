@@ -2,7 +2,7 @@
 <project xml:id="greicius-RVS" updated="2026-12-01">
     <title>Real vector spaces</title>
     <subtitle>A first course in linear algebra</subtitle>
-    <author>
+    <author url="https://www.math.northwestern.edu/people/faculty/aaron-greicius1.html">
         <displayname>Aaron Greicius</displayname>
         <affiliation>Northwestern University</affiliation>
     </author>

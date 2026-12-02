@@ -2,7 +2,7 @@
 <project xml:id="norwood-M487" updated="2026-12-01">
     <title>Math 487 at UNL</title>
     <subtitle>Fall 2023 lecture notes</subtitle>
-    <author>
+    <author url="https://zachnorwood.github.io">
         <displayname>Zach Norwood</displayname>
         <affiliation>University of Nebraska–Lincoln</affiliation>
     </author>

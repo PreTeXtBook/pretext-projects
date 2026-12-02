@@ -2,7 +2,7 @@
 <project xml:id="brownlowe-MATH1961" updated="2026-12-01">
     <title>MATH1961</title>
     <subtitle>Linear Algebra</subtitle>
-    <author>
+    <author url="https://profiles.sydney.edu.au/nathan.brownlowe">
         <displayname>Nathan Brownlowe</displayname>
         <affiliation>University of Sydney</affiliation>
     </author>

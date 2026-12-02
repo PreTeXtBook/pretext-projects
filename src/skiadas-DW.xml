@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="skiadas-DW" updated="2026-12-02">
+    <title>Data Wrangling, Data Management and Web Services</title>
+    <author url="https://www.hanover.edu/academics/faculty/skiadas/">
+        <displayname>Charilaos Skiadas</displayname>
+        <affiliation>Hanover College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="cs"
+        level="ugud"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/skiadas/dw-course-site"
+        html="https://skiadas.github.io/dw-course-site/"
+        />
+    <onesentence>The course site for Data Wrangling, Data Management and Web Services at Hanover College, day by day: data formats and text encodings, Python representations of data, reading and writing CSV, and more, with activities and exercises.</onesentence>
+</project>

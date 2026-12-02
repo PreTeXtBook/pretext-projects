@@ -2,7 +2,7 @@
 <project xml:id="bernstein-MAW" updated="2026-12-01">
     <title>Math 211 Activities Workbook</title>
     <subtitle>Adapted from: Understanding Linear Algebra by David Austin</subtitle>
-    <author>
+    <author url="https://davidaustinm.github.io/">
         <displayname>David Austin</displayname>
         <affiliation>Grand Valley State University</affiliation>
     </author>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="atchison-MATH123" updated="2026-12-02">
+    <title>MATH 123 Introduction to Functions</title>
+    <subtitle>Instructor Support</subtitle>
+    <author url="https://www.framingham.edu/our-people/benjamin-atchison-phd">
+        <displayname>Ben Atchison</displayname>
+        <affiliation>Framingham State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/batchison/FSU-MATH-123"
+        html="https://batchison.github.io/FSU-MATH-123/"
+        />
+    <onesentence>Instructor support for MATH 123, Introduction to Functions: the topics list, the department's policies, and additional information.</onesentence>
+</project>

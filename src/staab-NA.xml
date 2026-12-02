@@ -2,7 +2,7 @@
 <project xml:id="staab-NA" updated="2026-12-01">
     <title>Numerical Analysis</title>
     <subtitle>A look at rootfinding, quadrature and approximation using analytic and computing tools</subtitle>
-    <author>
+    <author url="mailto:pstaab@fitchburgstate.edu">
         <displayname>Peter Staab</displayname>
         <affiliation>Fitchburg State University</affiliation>
     </author>

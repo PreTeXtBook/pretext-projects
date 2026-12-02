@@ -2,15 +2,15 @@
 <project xml:id="jungic-CPDC" updated="2026-12-01">
     <title>A Collection of Problems in Differential Calculus</title>
     <subtitle>Problems from Calculus I Final Examinations, 2000–2020, Department of Mathematics, Simon Fraser University</subtitle>
-    <author>
+    <author url="https://www.sfu.ca/~vjungic/">
         <displayname>Veselin Jungic</displayname>
         <affiliation>Simon Fraser University</affiliation>
     </author>
-    <author>
+    <author url="https://www.sfu.ca/math/people/faculty/pmenz.html">
         <displayname>Petra Menz</displayname>
         <affiliation>Simon Fraser University</affiliation>
     </author>
-    <author>
+    <author url="https://www.sfu.ca/~rpyke/">
         <displayname>Randall Pyke</displayname>
         <affiliation>Simon Fraser University</affiliation>
     </author>

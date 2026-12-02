@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="electrichobbit-FMAAL" updated="2026-12-02">
+    <title>Financial Mathematics for Actuaries with Active Learning</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/electrichobbit/fmfa"
+        html="https://electrichobbit.github.io/fmfa/"
+        />
+    <onesentence>Financial mathematics for actuaries through active learning: interest theory and its actuarial notation, level and varying annuities, arbitrage and swaps.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

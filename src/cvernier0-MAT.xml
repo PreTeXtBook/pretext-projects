@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="cvernier0-MAT" updated="2026-12-02" xml:lang="fr-FR">
+    <title>Matrices</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/cvernier0/MPS2_chap1_matrices"
+        html="https://cvernier0.github.io/MPS2_chap1_matrices/"
+        />
+    <onesentence>Un récapitulatif sur les matrices, avec des exercices corrigés : testez vos réflexes, entraînez-vous, et les erreurs à ne pas faire.</onesentence>
+</project>

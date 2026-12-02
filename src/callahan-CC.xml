@@ -2,13 +2,13 @@
 <project xml:id="callahan-CC" updated="2026-12-01">
     <title>Calculus in Context</title>
     <subtitle>The Five College Calculus Project</subtitle>
-    <author>
+    <author url="https://www.smith.edu/people/james-callahan">
         <displayname>James Callahan</displayname>
     </author>
-    <author>
+    <author url="https://www.hampshire.edu/academics/faculty/kenneth-r-hoffman">
         <displayname>Kenneth Hoffman</displayname>
     </author>
-    <author>
+    <author url="https://dacox.people.amherst.edu/">
         <displayname>David Cox</displayname>
     </author>
     <author>

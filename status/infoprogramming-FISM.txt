@@ -1,0 +1,17 @@
+# Catalog status of infoprogramming-FISM
+
+entry: infoprogramming-FISM
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://info-programming.github.io/informatics/
+html-built: unknown
+html-pages-read: 69
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+source-note: the repository https://github.com/info-programming/informatics holds no PreTeXt source on the branch read
+author-note: no author on the pages; entry named for the account that publishes it
+
+history:
+2026-12-02  added to the catalog from the live book (69 pages); html built date unknown; status OK

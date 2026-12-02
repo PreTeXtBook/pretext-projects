@@ -2,7 +2,7 @@
 <project xml:id="cacic-ECII" updated="2026-12-01">
     <title>Enriched Calculus II</title>
     <subtitle>Notes for MATH 1063</subtitle>
-    <author>
+    <author url="https://bcacic.ext.unb.ca/">
         <displayname>Branimir Ćaćić</displayname>
         <affiliation>University of New Brunswick, Fredericton</affiliation>
     </author>

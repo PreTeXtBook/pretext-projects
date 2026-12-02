@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="emigh-LIPA" updated="2026-12-01">
     <title>Learning Introductory Physics with Activities</title>
-    <author>
+    <author url="https://physics.oregonstate.edu/directory/paul-emigh">
         <displayname>Paul J. Emigh</displayname>
         <affiliation>Oregon State University</affiliation>
     </author>
-    <author>
+    <author url="https://physics.oregonstate.edu/node/3026">
         <displayname>Rebecka Tumblin</displayname>
         <affiliation>Oregon State University</affiliation>
     </author>
-    <author>
+    <author url="https://physics.oregonstate.edu/directory/kathryn-z-hadley">
         <displayname>Kathryn Hadley</displayname>
         <affiliation>Oregon State University</affiliation>
     </author>
-    <author>
+    <author url="https://science.oregonstate.edu/directory/danielle-skinner">
         <displayname>Danielle Skinner</displayname>
         <affiliation>Oregon State University</affiliation>
     </author>

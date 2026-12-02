@@ -9,7 +9,7 @@ html-built: 2022-09-21
 html-pages-read: 34
 source: none found
 document-id: unknown (no source)
-licence-as-read: the colophon says Creative Commons BY-SA-NC with no version and no link; entered as BY-NC-SA 4.0
+licence-as-read: the colophon says Creative Commons BY-SA-NC with no version and no link; entered as BY-NC-SA with no version
 
 history:
 2026-12-01  added to the catalog from the live book (34 pages); html built 2022-09-21; status OK

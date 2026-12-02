@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bucknell-PHYS211" updated="2026-12-02">
+    <title>Bucknell Physics 211 Supplement</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="physics"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://davidfarmer.github.io/phys211supplement/"
+        />
+    <onesentence>A supplement for Physics 211 at Bucknell University: equations of motion solved by numerical iteration, liquids, gases and phase transitions, gas processes and the first law, heat engines and the second law, and gravity and geometry, with problems and answers.</onesentence>
+</project>

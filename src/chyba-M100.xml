@@ -2,11 +2,11 @@
 <project xml:id="chyba-M100" updated="2026-12-01">
     <title>Math 100 Lecture Notes</title>
     <subtitle>Spring 2024</subtitle>
-    <author>
+    <author url="https://math.hawaii.edu/wordpress/people/chyba/">
         <displayname>Monique Chyba</displayname>
         <affiliation>University of Hawaiʻi at Mānoa</affiliation>
     </author>
-    <author>
+    <author url="https://math.hawaii.edu/wordpress/people/spost/">
         <displayname>Sarah Widiasih Post</displayname>
         <affiliation>University of Hawaiʻi at Mānoa</affiliation>
     </author>

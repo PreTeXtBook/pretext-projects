@@ -2,7 +2,7 @@
 <project xml:id="montalvo-PBEI" updated="2026-12-01">
     <title>Project Based Engineering Instrumentation</title>
     <subtitle>High Level Coding and Microcontrollers</subtitle>
-    <author>
+    <author url="http://www.aerialsystems.org/">
         <displayname>Carlos Montalvo</displayname>
         <affiliation>University of South Alabama</affiliation>
     </author>

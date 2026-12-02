@@ -2,7 +2,7 @@
 <project xml:id="tran-DC" updated="2026-12-01">
     <title>Differential Calculus</title>
     <subtitle>MATH 1551 - Spring 2027</subtitle>
-    <author>
+    <author url="https://math.gatech.edu/people/thomas-tran">
         <displayname>Thomas Tran</displayname>
         <affiliation>Georgia Institute of Technology</affiliation>
     </author>

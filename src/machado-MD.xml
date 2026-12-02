@@ -17,7 +17,7 @@
     <sites
         html="https://prof-ricardomachado.github.io/notas-mat-discreta/"
         />
-    <onesentence>Notas de aula de Matemática Discreta na Universidade Federal Rural de Pernambuco: números naturais, indução, recorrências, princípios de contagem, binomiais, o princípio das gavetas, probabilidade e matemática financeira.</onesentence>
+    <onesentence>Notas de aula de Matemática Discreta na Universidade Federal Rural de Pernambuco: números naturais, indução, recorrências, princípios de contagem, binomiais, o princípio das gavetas, probabilidade e matemática financeira. ("Discrete Mathematics")</onesentence>
     <features
         answers="yes"
         solutions="yes"

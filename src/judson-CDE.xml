@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="judson-CDE" updated="2026-12-01">
     <title>Coordinated Differential Equations</title>
-    <author>
+    <author url="https://judsonbooks.org/about-the-author/">
         <displayname>Thomas W. Judson</displayname>
         <affiliation>Stephen F. Austin State University</affiliation>
     </author>
@@ -9,7 +9,7 @@
         <displayname>Austin Eide</displayname>
         <affiliation>University of Nebraska-Lincoln</affiliation>
     </author>
-    <author>
+    <author url="https://math.unl.edu/person/adam-larios">
         <displayname>Adam Larios</displayname>
         <affiliation>University of Nebraska-Lincoln</affiliation>
     </author>

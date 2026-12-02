@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="kis-IWC" updated="2026-12-01">
     <title>Introduction to Weather and Climate</title>
-    <author>
+    <author url="https://ou.edu/ags/meteorology/people/faculty/amanda-kis">
         <displayname>Amanda Kis</displayname>
         <affiliation>University of Oklahoma</affiliation>
     </author>
@@ -12,7 +12,7 @@
         pub-year="2024"
         />
     <character
-        subject="science"
+        subject="earth"
         level="ugld"
         phase="develop"
         />

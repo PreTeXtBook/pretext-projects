@@ -2,8 +2,8 @@
 <project xml:id="safranski-CIIEM" updated="2026-12-01">
     <title>Calc II Extra Material</title>
     <subtitle>Not included in Active Calculus</subtitle>
-    <author>
-        <displayname>Chrissy Safranski</displayname>
+    <author url="mailto:csafranski@franciscan.edu">
+        <displayname>Christina Safranski</displayname>
         <affiliation>Franciscan University of Steubenville</affiliation>
     </author>
     <license

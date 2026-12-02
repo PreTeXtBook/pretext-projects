@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ptwiddle-MAS341" updated="2026-12-02">
+    <title>MAS341: Graph Theory</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/ptwiddle/Graph-Theory-Notes"
+        html="https://ptwiddle.github.io/Graph-Theory-Notes/"
+        />
+    <onesentence>Lecture notes for MAS341, Graph Theory: walks, algorithms such as minimum weight spanning trees and longest paths, graphs on surfaces, and colourings, chromatic numbers and chromatic polynomials, with exercises.</onesentence>
+</project>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="forghani-MATH103" updated="2026-12-02">
+    <title>MATH 103 (section 10): Contemporary Mathematics with applications</title>
+    <author url="https://charleston.edu/math/faculty-staff/faculty/forghani-behrang.php">
+        <displayname>Behrang Forghani</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/entropy-rw/MATH103-S26"
+        html="https://entropy-rw.github.io/MATH103-S26/"
+        />
+    <onesentence>The syllabus of section 10 of MATH 103, Contemporary Mathematics with Applications, spring 2026, as questions and answers: learning outcomes, requirements, grades, quizzes and exams, communication, the honor code, and accommodations.</onesentence>
+</project>

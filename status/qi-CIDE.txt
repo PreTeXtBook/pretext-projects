@@ -19,3 +19,4 @@ course-note: the address names the University of Denver's Math 2070, but the pre
 
 history:
 2026-12-01  added to the catalog from the live book (37 pages) and source at 1bac86b; html built 2025-07-01; status OK
+title-note: the title page has "Differential Equation"; corrected

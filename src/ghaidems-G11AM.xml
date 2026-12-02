@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ghaidems-G11AM" updated="2026-12-02">
+    <title>Grade 11 Additional Mathematics</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/ghaidems/grade-11-advanced-maths-section-1"
+        html="https://ghaidems.github.io/grade-11-advanced-maths-section-1/"
+        />
+    <onesentence>The first section of grade 11 additional mathematics: sequences and series, binomial expansion, De Morgan's laws, quadratic inequalities and modelling with algebra.</onesentence>
+</project>

@@ -2,7 +2,7 @@
 <project xml:id="levin-DMOI" updated="2019-04-26">
     <title>Discrete Mathematics</title>
     <subtitle>An Open Introduction</subtitle>
-    <author url="http://math.oscarlevin.com">
+    <author url="https://math.oscarlevin.com/">
         <displayname>Oscar Levin</displayname>
         <affiliation>University of Northern Colorado</affiliation>
     </author>

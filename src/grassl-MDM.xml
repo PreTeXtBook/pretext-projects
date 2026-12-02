@@ -2,11 +2,11 @@
 <project xml:id="grassl-MDM" updated="2026-12-01">
     <title>More Discrete Mathematics</title>
     <subtitle>via Graph Theory</subtitle>
-    <author>
+    <author url="mailto:richard.grassl@unco.edu">
         <displayname>Richard Grassl</displayname>
         <affiliation>University of Northern Colorado</affiliation>
     </author>
-    <author url="http://math.oscarlevin.com">
+    <author url="https://math.oscarlevin.com/">
         <displayname>Oscar Levin</displayname>
         <affiliation>University of Northern Colorado</affiliation>
     </author>

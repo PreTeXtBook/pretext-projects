@@ -1,0 +1,17 @@
+# Catalog status of bucknell-PHYS211
+
+entry: bucknell-PHYS211
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://davidfarmer.github.io/phys211supplement/
+html-built: 2026-09-20
+html-pages-read: 101
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+source-note: the repository https://github.com/davidfarmer/phys211supplement holds no PreTeXt source on the branch read
+author-note: no author on the pages ("Fall, 2026" stands where an author would); entry named for the university its title names
+
+history:
+2026-12-02  added to the catalog from the live book (101 pages); html built 2026-09-20; status OK

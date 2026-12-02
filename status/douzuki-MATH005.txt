@@ -1,0 +1,20 @@
+# Catalog status of douzuki-MATH005
+
+entry: douzuki-MATH005
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://douzuki.github.io/005/
+html-built: 2023-08-07
+html-pages-read: 11
+source: https://github.com/douzuki/005
+source-branch: main
+source-commit: 497f7c2d6d00c2a681fc7d916a3295c47be64984
+source-commit-date: 2023-08-07
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: the source's author element is empty; entry named for the account that publishes it
+
+history:
+2026-12-02  added to the catalog from the live book (11 pages) and source at 497f7c2; html built 2023-08-07; status OK

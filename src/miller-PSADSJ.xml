@@ -13,14 +13,13 @@
         <displayname>Roman Yasinovskyy</displayname>
         <affiliation>Luther College</affiliation>
     </author>
-    <author>
+    <author url="https://catcode.com/">
         <displayname>J. David Eisenberg</displayname>
         <affiliation>Evergreen Valley College</affiliation>
     </author>
     <license
         code="CC"
         variant="BY-NC-SA"
-        version="4.0"
         pub-year="2023"
         />
     <character

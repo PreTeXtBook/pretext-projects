@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="runestone-WCS" updated="2026-12-02">
+    <title>Welcome to CS</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        html="https://runestone.academy/ns/books/published/welcomecs2/"
+        />
+    <onesentence>An introduction to computer science, from computation and computers (binary, logic gates, architecture, algorithms, operating systems and the impacts of computing) to programming.</onesentence>
+</project>

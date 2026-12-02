@@ -2,7 +2,7 @@
 <project xml:id="morelli-JJJ" updated="2026-12-01">
     <title>Java, Java, Java</title>
     <subtitle>Object-Oriented Problem Solving</subtitle>
-    <author>
+    <author url="https://www.cs.trincoll.edu/fac/morelli.html">
         <displayname>Ralph Morelli</displayname>
         <affiliation>Trinity College</affiliation>
     </author>
@@ -10,11 +10,11 @@
         <displayname>Ralph Walde</displayname>
         <affiliation>Trinity College</affiliation>
     </author>
-    <author>
+    <author url="mailto:hoffmanb@elms.edu">
         <displayname>Beryl Hoffman</displayname>
         <affiliation>Elms College</affiliation>
     </author>
-    <author>
+    <author url="https://www.wcupa.edu/sciences-mathematics/computerScience/david-cooper/">
         <displayname>David G. Cooper</displayname>
         <affiliation>West Chester University</affiliation>
     </author>

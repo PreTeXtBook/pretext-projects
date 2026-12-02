@@ -2,7 +2,7 @@
 <project xml:id="long-CLA" updated="2026-12-01">
     <title>Computational Linear Algebra</title>
     <subtitle>Notes and Questions for MATH 3325</subtitle>
-    <author>
+    <author url="https://longnesfa.wordpress.com/">
         <displayname>Nicholas Long</displayname>
         <affiliation>Stephen F. Austin State University</affiliation>
     </author>

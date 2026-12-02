@@ -1,0 +1,21 @@
+# Catalog status of ecartee-MATH152
+
+entry: ecartee-MATH152
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://ecartee.github.io/math152-hogu-sp26/
+html-built: 2026-08-05
+html-pages-read: 2
+source: https://github.com/ecartee/math152-hogu-sp26
+source-branch: main
+source-commit: 308b0e90ed01d73c9ea92a185812e75f0faf623a
+source-commit-date: 2026-08-05
+source-main: source/session1.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: no author on the pages; entry named for the account that publishes it
+source-note: entered at the site's front page, which lists the sessions; the queue held session 1
+
+history:
+2026-12-02  added to the catalog from the live book (2 pages) and source at 308b0e9; html built 2026-08-05; status OK

@@ -1,0 +1,17 @@
+# Catalog status of danielhodgins-CALC2
+
+entry: danielhodgins-CALC2
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://danielhodgins.github.io/Calculus-II-Recitation-materials/
+html-built: 2026-10-21
+html-pages-read: 35
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+source-note: the repository https://github.com/danielhodgins/Calculus-II-Recitation-materials holds no PreTeXt source on the branch read
+author-note: no author on the pages; entry named for the account that publishes it
+
+history:
+2026-12-02  added to the catalog from the live book (35 pages); html built 2026-10-21; status OK

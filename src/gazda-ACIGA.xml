@@ -2,7 +2,7 @@
 <project xml:id="gazda-ACIGA" updated="2026-12-01" xml:lang="fr-FR">
     <title>Algèbre commutative et introduction à la géométrie algébrique</title>
     <subtitle>Travaux dirigés - UM4MA303</subtitle>
-    <author>
+    <author url="https://quentin.gazda.fr/">
         <displayname>Quentin Gazda</displayname>
         <affiliation>IMJ-PRG, Sorbonne Université</affiliation>
     </author>
@@ -18,7 +18,7 @@
         source="https://github.com/quentingazda/Algebre-commutative"
         html="https://quentingazda.github.io/Algebre-commutative/"
         />
-    <onesentence>Les exercices corrigés du cours d'algèbre commutative et introduction à la géométrie algébrique (UM4MA303) de Sorbonne Université.</onesentence>
+    <onesentence>Les exercices corrigés du cours d'algèbre commutative et introduction à la géométrie algébrique (UM4MA303) de Sorbonne Université. ("Commutative Algebra and Introduction to Algebraic Geometry")</onesentence>
     <features
         solutions="yes"
         />

@@ -1,0 +1,18 @@
+# Catalog status of buntes-BUN
+
+entry: buntes-BUN
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://alexjbest.github.io/buntes/
+html-built: unknown
+html-pages-read: 72
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+source-note: the repository https://github.com/alexjbest/buntes holds no PreTeXt source on the branch read
+author-note: the title page names "BUNTES Attendees (notes by Alex)": the seminar's attendees as author, Alex in credits
+credits: Notes by Alex (title page)
+
+history:
+2026-12-02  added to the catalog from the live book (72 pages); html built date unknown; status OK

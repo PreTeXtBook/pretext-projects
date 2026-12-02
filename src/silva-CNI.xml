@@ -6,11 +6,11 @@
         <displayname>Clessius Silva</displayname>
         <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
     </author>
-    <author>
+    <author url="https://ldsufrpe.github.io/">
         <displayname>Leon Silva</displayname>
         <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
     </author>
-    <author>
+    <author url="mailto:ricardo.machadojunior@ufrpe.br">
         <displayname>Ricardo Machado</displayname>
         <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
     </author>
@@ -25,7 +25,7 @@
     <sites
         html="https://prof-ricardomachado.github.io/notas-calculo-ni/"
         />
-    <onesentence>Notas de aula de Cálculo NI na Universidade Federal Rural de Pernambuco: funções, limites e derivadas.</onesentence>
+    <onesentence>Notas de aula de Cálculo NI na Universidade Federal Rural de Pernambuco: funções, limites e derivadas. ("Calculus NI")</onesentence>
     <features
         solutions="yes"
         />

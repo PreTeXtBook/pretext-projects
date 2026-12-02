@@ -2,7 +2,7 @@
 <project xml:id="macdonald-LA" updated="2026-12-01">
     <title>Linear Algebra</title>
     <subtitle>Vectors, Matrices, Spaces, and Transformations</subtitle>
-    <author>
+    <author url="https://smakdonald.github.io/index.html">
         <displayname>Sam Macdonald</displayname>
         <affiliation>University of Nebraska-Lincoln</affiliation>
     </author>

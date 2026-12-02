@@ -2,7 +2,7 @@
 <project xml:id="bouchard-M144" updated="2026-12-01">
     <title>MATH 144</title>
     <subtitle>Calculus for the Physical Sciences I</subtitle>
-    <author>
+    <author url="https://sites.ualberta.ca/~vbouchar/">
         <displayname>Vincent Bouchard</displayname>
         <affiliation>University of Alberta</affiliation>
     </author>

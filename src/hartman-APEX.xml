@@ -2,13 +2,13 @@
 <project xml:id="hartman-APEX" updated="2019-11-27">
     <title>APEX Calculus</title>
     <author url="mailto:hartmangn@vmi.edu">
-        <displayname>Greg Hartman</displayname>
+        <displayname>Gregory Hartman</displayname>
         <affiliation>Virginia Military Institute</affiliation>
     </author>
     <author>
         <displayname>Sean Fitzpatrick (Editor)</displayname>
     </author>
-    <author>
+    <author url="https://pcc.edu/staff/alex-jordan">
         <displayname>Alex Jordan (Editor)</displayname>
     </author>
     <author>

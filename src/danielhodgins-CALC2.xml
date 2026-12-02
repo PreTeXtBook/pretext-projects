@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="danielhodgins-CALC2" updated="2026-12-02">
+    <title>Worksheets for Calculus II</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="worksheets"
+        />
+    <sites
+        html="https://danielhodgins.github.io/Calculus-II-Recitation-materials/"
+        />
+    <onesentence>Weekly recitation worksheets for Calculus II, from integration by parts and trigonometric integrals through series and the integral, comparison, alternating series, ratio and root tests to power series, with solutions.</onesentence>
+    <features
+        solutions="yes"
+        worksheets="yes"
+        />
+</project>

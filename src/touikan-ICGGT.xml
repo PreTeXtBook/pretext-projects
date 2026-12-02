@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="touikan-ICGGT" updated="2026-12-01">
     <title>An introduction to combinatorial and geometric group theory</title>
-    <author>
+    <author url="https://ntouikan.ext.unb.ca/">
         <displayname>Nicholas Touikan</displayname>
     </author>
     <license

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ecartee-MATH152" updated="2026-12-02">
+    <title>MATH 152 Hands-On, Grades Up</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/ecartee/math152-hogu-sp26"
+        html="https://ecartee.github.io/math152-hogu-sp26/"
+        />
+    <onesentence>Printable worksheets for the Hands-On, Grades Up sessions of MATH 152, one per session, beginning with the substitution rule, area between curves and volumes.</onesentence>
+</project>

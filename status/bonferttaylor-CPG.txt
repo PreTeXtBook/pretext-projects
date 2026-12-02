@@ -1,0 +1,21 @@
+# Catalog status of bonferttaylor-CPG
+
+entry: bonferttaylor-CPG
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://petrabt.github.io/ENGS28Guide/
+html-built: 2025-06-26
+html-pages-read: 13
+source: https://github.com/petrabt/ENGS28Guide
+source-branch: main
+source-commit: 2fb3f779599e7ba4b42dea9f2ce6bb0951391b89
+source-commit-date: 2023-10-24
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: no author on the pages; the guide is on petrabt.github.io, the account of her entry bonferttaylor-IM, and serves ENGS 28, the course of her entry bonferttaylor-ES, so entered under her with the affiliation and link of those entries
+phase-note: two sections with ten subsections, last built 2025-06-26: a short finished supplement, not a stub
+
+history:
+2026-12-02  added to the catalog from the live book (13 pages) and source at 2fb3f77; html built 2025-06-26; status OK

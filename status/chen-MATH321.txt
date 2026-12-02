@@ -1,0 +1,20 @@
+# Catalog status of chen-MATH321
+
+entry: chen-MATH321
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://polaris1000m.github.io/321-3/
+html-built: 2026-04-13
+html-pages-read: 9
+source: https://github.com/polaris1000m/321-3
+source-branch: main
+source-commit: b36babc37ae43f917aa4976cfb509bd0a775dfb0
+source-commit-date: 2026-04-13
+source-main: source/main.ptx
+document-id: chen-real-analysis
+licence-as-read: none stated
+name-note: the source writes "Author M. Chen"; "Author" taken as a label
+
+history:
+2026-12-02  added to the catalog from the live book (9 pages) and source at b36babc; html built 2026-04-13; status OK

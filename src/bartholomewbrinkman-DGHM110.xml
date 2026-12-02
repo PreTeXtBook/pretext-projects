@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bartholomewbrinkman-DGHM110" updated="2026-12-02">
+    <title>Intro to Digital Humanities</title>
+    <subtitle>DGHM 110 | Spring 2026</subtitle>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="misc"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/bartholomew-brinkman/IntroDH"
+        html="https://bartholomew-brinkman.github.io/IntroDH/"
+        />
+    <onesentence>The course site for DGHM 110, Introduction to Digital Humanities, spring 2026: the syllabus and the assignments.</onesentence>
+</project>

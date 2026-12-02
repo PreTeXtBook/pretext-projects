@@ -2,7 +2,7 @@
 <project xml:id="sobieska-ELA" updated="2026-12-01">
     <title>Elementary Linear Algebra</title>
     <subtitle>MTH 329</subtitle>
-    <author>
+    <author url="https://www.marshall.edu/math/profile/aleksandra-sobieska-snyder/">
         <displayname>Aleksandra Sobieska</displayname>
         <affiliation>Marshall University</affiliation>
     </author>

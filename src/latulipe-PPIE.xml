@@ -2,7 +2,7 @@
 <project xml:id="latulipe-PPIE" updated="2026-12-01">
     <title>Python Programming, Interactivity and Ethics</title>
     <subtitle>The PreTeXt Interactive Edition</subtitle>
-    <author>
+    <author url="https://celinelatulipe.net/">
         <displayname>Celine Latulipe</displayname>
         <affiliation>University of Manitoba</affiliation>
     </author>

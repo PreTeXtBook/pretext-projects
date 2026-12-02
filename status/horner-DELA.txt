@@ -1,0 +1,21 @@
+# Catalog status of horner-DELA
+
+entry: horner-DELA
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://drhorner7hills.github.io/DQLA_2026-2027/
+html-built: 2026-08-26
+html-pages-read: 1
+source: https://github.com/drhorner7hills/DQLA_2026-2027
+source-branch: main
+source-commit: 32c15e802358cf49e1d6ddf50ce4cf3af7dcffee
+source-commit-date: 2026-08-26
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+name-note: the source names "Dr. Horner" of The Seven Hills School; no given name is shown
+source-note: entered at the course's front page, which lists the slides; the queue held the slides of 2026-08-26
+
+history:
+2026-12-02  added to the catalog from the live book (1 pages) and source at 32c15e8; html built 2026-08-26; status OK

@@ -2,11 +2,11 @@
 <project xml:id="simonds-CLM" updated="2019-05-22">
     <title>Calculus Lab Manual</title>
     <subtitle>MTH 251 at Portland Community College</subtitle>
-    <author>
+    <author url="mailto:ssimonds@pcc.edu">
         <displayname>Steve Simonds</displayname>
         <affiliation>Portland Community College</affiliation>
     </author>
-    <author>
+    <author url="https://pcc.edu/staff/alex-jordan">
         <displayname>Alex Jordan (Editor)</displayname>
         <affiliation>Portland Community College</affiliation>
     </author>

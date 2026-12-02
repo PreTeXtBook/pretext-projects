@@ -2,7 +2,7 @@
 <project xml:id="gilbert-SS" updated="2026-12-01">
     <title>Seafaring Sleuths, a Math and Science Mystery Series</title>
     <subtitle>An Interactive Collection of Mysteries for 1st - 6th Grade Students</subtitle>
-    <author>
+    <author url="https://agmath.github.io/">
         <displayname>Adam Gilbert</displayname>
         <affiliation>Southern New Hampshire University</affiliation>
     </author>

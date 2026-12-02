@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="buntes-BUN" updated="2026-12-02">
+    <title>BUNTES</title>
+    <subtitle>BU Number Theory Expository Seminar</subtitle>
+    <author>
+        <displayname>BUNTES Attendees</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="grad"
+        kind="notes"
+        />
+    <sites
+        html="https://alexjbest.github.io/buntes/"
+        />
+    <onesentence>Notes from the BU Number Theory Expository Seminar, by topic: Abhyankar's conjecture, abelian varieties, Shimura varieties, Gross-Zagier, dessins d'enfants, p-divisible groups, and supersingular isogeny graphs and quaternion algebras.</onesentence>
+</project>

@@ -6,7 +6,7 @@
         <displayname>Yasmine Tawfik</displayname>
         <affiliation>Cégep Gérald-Godin</affiliation>
     </author>
-    <author>
+    <author url="mailto:js.turcotte@cgodin.qc.ca">
         <displayname>Jean-Sébastien Turcotte</displayname>
         <affiliation>Cégep Gérald-Godin</affiliation>
     </author>
@@ -17,7 +17,7 @@
         pub-year="2024"
         />
     <character
-        subject="math"
+        subject="statistics"
         level="ugld"
         kind="lab-manual"
         />
@@ -25,7 +25,7 @@
         source="https://github.com/jeansebastienturcotte/LabosStats"
         html="https://jeansebastienturcotte.github.io/LabosStats/"
         />
-    <onesentence>Laboratoires de probabilités et statistiques au Cégep Gérald-Godin : variables qualitatives et quantitatives, distribution d'échantillonnage, intervalles de confiance, tests d'hypothèses, tests du khi-deux et corrélation.</onesentence>
+    <onesentence>Laboratoires de probabilités et statistiques au Cégep Gérald-Godin : variables qualitatives et quantitatives, distribution d'échantillonnage, intervalles de confiance, tests d'hypothèses, tests du khi-deux et corrélation. ("The Sciences Around Us")</onesentence>
     <features
         worksheets="yes"
         />

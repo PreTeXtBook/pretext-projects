@@ -2,9 +2,9 @@
 <project xml:id="miller-JPP" updated="2026-12-01">
     <title>Java For Python Programmers</title>
     <author>
-        <displayname>Brad Miller</displayname>
+        <displayname>Bradley N. Miller</displayname>
     </author>
-    <author>
+    <author url="https://www.berea.edu/academics/departments-programs/computer-science/faculty-staff/dr-jan-pearce">
         <displayname>Jan Pearce</displayname>
     </author>
     <license

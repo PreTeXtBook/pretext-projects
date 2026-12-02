@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="chance-ISCAM" updated="2026-12-01">
     <title>ISCAM: Investigating Statistical Concepts, Applications, and Methods</title>
-    <author>
+    <author url="https://statistics.calpoly.edu/Beth-Chance">
         <displayname>Beth L. Chance</displayname>
         <affiliation>Cal Poly - San Luis Obispo</affiliation>
     </author>
-    <author>
+    <author url="https://statistics.calpoly.edu/allan-rossman">
         <displayname>Allan J. Rossman</displayname>
         <affiliation>Cal Poly - San Luis Obispo</affiliation>
     </author>
@@ -13,7 +13,7 @@
         code="all-rights"
         />
     <character
-        subject="math"
+        subject="statistics"
         level="ugld"
         phase="ready"
         />

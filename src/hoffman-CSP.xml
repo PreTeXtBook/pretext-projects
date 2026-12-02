@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hoffman-CSP" updated="2026-12-02">
+    <title>CSPossible</title>
+    <subtitle>AP CSP in Python</subtitle>
+    <author url="mailto:hoffmanb@elms.edu">
+        <displayname>Beryl Hoffman</displayname>
+        <affiliation>Elms College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="cs"
+        level="secondary"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/bhoffman0/CSPossible"
+        />
+    <onesentence>AP Computer Science Principles in Python, for the 2027-2028 framework: purposeful apps and programs, selection and iteration, abstraction with lists and procedures, and data-driven decisions using the internet and AI.</onesentence>
+    <features
+        projects="yes"
+        />
+</project>

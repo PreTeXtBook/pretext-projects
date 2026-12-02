@@ -2,8 +2,8 @@
 <project xml:id="gibbons-DBD" updated="2026-12-01">
     <title>Decisions by Design</title>
     <subtitle>Applied Mathematics in Society</subtitle>
-    <author>
-        <displayname>Courtney Gibbons</displayname>
+    <author url="https://crgibbons.github.io">
+        <displayname>Courtney R. Gibbons</displayname>
         <affiliation>Hamilton College</affiliation>
     </author>
     <license

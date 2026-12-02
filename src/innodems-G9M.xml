@@ -2,7 +2,7 @@
 <project xml:id="innodems-G9M" updated="2026-12-01">
     <title>Grade 9 Maths Book</title>
     <subtitle>An Easy Way to Learn Maths</subtitle>
-    <author>
+    <author url="mailto:contact@innodems.org">
         <displayname>INNODEMS</displayname>
     </author>
     <license

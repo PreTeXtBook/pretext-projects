@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="aitorrc-AERO222" updated="2026-12-02">
+    <title>AERO 222: Introduction to Aerospace Computation</title>
+    <subtitle>Accessible Course Materials</subtitle>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="engr"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/aitorrc/AERO222-PreTeXt"
+        html="https://aitorrc.github.io/AERO222-PreTeXt/"
+        />
+    <onesentence>Accessible course materials for AERO 222, Introduction to Aerospace Computation, on solving nonlinear equations by bisection, linear interpolation and regula falsi, with equations as mathematical markup and described figures.</onesentence>
+</project>

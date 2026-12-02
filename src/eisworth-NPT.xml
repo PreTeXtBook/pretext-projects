@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="eisworth-NPT" updated="2026-12-01">
     <title>Notes on PCF Theory</title>
-    <author>
+    <author url="https://www.ohio.edu/directory/todd-eisworth">
         <displayname>Todd Eisworth</displayname>
         <affiliation>Ohio University</affiliation>
     </author>
-    <author>
+    <author url="https://www.math.bgu.ac.il/~kojman/">
         <displayname>Menachem Kojman</displayname>
         <affiliation>Ben-Gurion University of the Negev</affiliation>
     </author>

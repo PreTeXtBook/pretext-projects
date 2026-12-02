@@ -2,7 +2,7 @@
 <project xml:id="deterding-ACI" updated="2026-12-01">
     <title>Advanced Calculus II</title>
     <subtitle>MTH 428/528 Spring 2026</subtitle>
-    <author>
+    <author url="https://www.marshall.edu/math/stephen-deterding/">
         <displayname>Stephen Deterding</displayname>
         <affiliation>Marshall University</affiliation>
     </author>

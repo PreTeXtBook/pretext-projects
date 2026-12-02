@@ -2,7 +2,7 @@
 <project xml:id="charnley-DE" updated="2026-12-01">
     <title>Differential Equations</title>
     <subtitle>An Introduction for Engineers</subtitle>
-    <author>
+    <author url="https://sites.math.rutgers.edu/~mpc163/">
         <displayname>Matthew Charnley</displayname>
         <affiliation>Rutgers University</affiliation>
     </author>

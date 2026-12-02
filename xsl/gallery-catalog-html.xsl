@@ -156,6 +156,10 @@ interest to the individuals named above.
                         <xsl:with-param name="level"   select="'grad'"/>
                     </xsl:apply-templates>
                     <xsl:apply-templates select="." mode="subject-level">
+                        <xsl:with-param name="heading" select="'Statistics'"/>
+                        <xsl:with-param name="subject" select="'statistics'"/>
+                    </xsl:apply-templates>
+                    <xsl:apply-templates select="." mode="subject-level">
                         <xsl:with-param name="heading" select="'Computer Science'"/>
                         <xsl:with-param name="subject" select="'cs'"/>
                     </xsl:apply-templates>
@@ -166,6 +170,18 @@ interest to the individuals named above.
                     <xsl:apply-templates select="." mode="subject-level">
                         <xsl:with-param name="heading" select="'Physics'"/>
                         <xsl:with-param name="subject" select="'physics'"/>
+                    </xsl:apply-templates>
+                    <xsl:apply-templates select="." mode="subject-level">
+                        <xsl:with-param name="heading" select="'Chemistry'"/>
+                        <xsl:with-param name="subject" select="'chemistry'"/>
+                    </xsl:apply-templates>
+                    <xsl:apply-templates select="." mode="subject-level">
+                        <xsl:with-param name="heading" select="'Biology'"/>
+                        <xsl:with-param name="subject" select="'biology'"/>
+                    </xsl:apply-templates>
+                    <xsl:apply-templates select="." mode="subject-level">
+                        <xsl:with-param name="heading" select="'Earth and Atmospheric Science'"/>
+                        <xsl:with-param name="subject" select="'earth'"/>
                     </xsl:apply-templates>
                     <xsl:apply-templates select="." mode="subject-level">
                         <xsl:with-param name="heading" select="'Science'"/>
@@ -257,8 +273,8 @@ interest to the individuals named above.
                       and (character/@level = 'primary' or character/@level = 'secondary'
                            or character/@level = 'ugld' or character/@level = 'ugud'
                            or character/@level = 'grad'))
-                     or character/@subject = 'cs' or character/@subject = 'engr'
-                     or character/@subject = 'physics' or character/@subject = 'science'
+                     or character/@subject = 'statistics' or character/@subject = 'cs' or character/@subject = 'engr'
+                     or character/@subject = 'physics' or character/@subject = 'chemistry' or character/@subject = 'biology' or character/@subject = 'earth' or character/@subject = 'science'
                      or character/@subject = 'expository' or character/@subject = 'doc'
                      or character/@subject = 'misc' or character/@subject = 'music'
                      or character/@subject = 'writing' or character/@subject = 'language'))]"/>
@@ -352,7 +368,9 @@ interest to the individuals named above.
                     </span>
                 </xsl:otherwise>
             </xsl:choose>
-            <xsl:text>, </xsl:text>
+            <xsl:if test="author">
+                <xsl:text>, </xsl:text>
+            </xsl:if>
             <span class="authors">
                 <xsl:apply-templates select="author"/>
             </span>
@@ -601,6 +619,9 @@ interest to the individuals named above.
                 <xsl:text>Mathematics: </xsl:text>
                 <xsl:value-of select="count(project/character[@subject='math'])"/>
                 <br/>
+                <xsl:text>Statistics: </xsl:text>
+                <xsl:value-of select="count(project/character[@subject='statistics'])"/>
+                <br/>
                 <xsl:text>Computer Science: </xsl:text>
                 <xsl:value-of select="count(project/character[@subject='cs'])"/>
                 <br/>
@@ -609,6 +630,15 @@ interest to the individuals named above.
                 <br/>
                 <xsl:text>Physics: </xsl:text>
                 <xsl:value-of select="count(project/character[@subject='physics'])"/>
+                <br/>
+                <xsl:text>Chemistry: </xsl:text>
+                <xsl:value-of select="count(project/character[@subject='chemistry'])"/>
+                <br/>
+                <xsl:text>Biology: </xsl:text>
+                <xsl:value-of select="count(project/character[@subject='biology'])"/>
+                <br/>
+                <xsl:text>Earth and Atmospheric Science: </xsl:text>
+                <xsl:value-of select="count(project/character[@subject='earth'])"/>
                 <br/>
                 <xsl:text>Science: </xsl:text>
                 <xsl:value-of select="count(project/character[@subject='science'])"/>
@@ -735,7 +765,9 @@ interest to the individuals named above.
             <a href="{$best-project-url}" class="title" target="_blank">
                 <xsl:copy-of select="$project-title"/>
             </a>
-            <xsl:text>, </xsl:text>
+            <xsl:if test="$project/author">
+                <xsl:text>, </xsl:text>
+            </xsl:if>
             <span class="authors">
                 <xsl:apply-templates select="$project/author"/>
             </span>

@@ -2,7 +2,7 @@
 <project xml:id="pearce-OS" updated="2026-12-01">
     <title>Open Source</title>
     <subtitle>What It Is and How to Contribute</subtitle>
-    <author>
+    <author url="https://www.berea.edu/academics/departments-programs/computer-science/faculty-staff/dr-jan-pearce">
         <displayname>Jan Pearce</displayname>
         <affiliation>Berea College</affiliation>
     </author>

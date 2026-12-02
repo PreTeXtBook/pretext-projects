@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="danielhodgins-CM" updated="2026-12-02">
+    <title>Combinatorial Methods</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="grad"
+        phase="develop"
+        />
+    <sites
+        html="https://danielhodgins.github.io/Combinatorial-Methods-Notes/"
+        />
+    <onesentence>Notes on combinatorial methods, beginning with algebraic graph theory: the diameter of a graph, and how many vertices a graph of given maximum degree and diameter can have.</onesentence>
+</project>

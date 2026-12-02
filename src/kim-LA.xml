@@ -2,8 +2,8 @@
 <project xml:id="kim-LA" updated="2026-12-01" xml:lang="ko-KR">
     <title>선형대수학</title>
     <subtitle>문제와 해결</subtitle>
-    <author>
-        <displayname>김도형</displayname>
+    <author url="https://www.math.snu.ac.kr/~dohyeongkim/">
+        <displayname>김도형 (Dohyeong Kim)</displayname>
         <affiliation>서울대학교</affiliation>
     </author>
     <license
@@ -21,7 +21,7 @@
         source="https://github.com/dohyeong-kim/linear-algebra-practice"
         html="https://dohyeong-kim.github.io/linear-algebra-practice/"
         />
-    <onesentence>Linear algebra through problems and their solutions, in Korean: the spectral theorem, rigid motions, linear codes, Perron-Frobenius theory, the matrix-tree theorem, attention, fast matrix multiplication and the fast Fourier transform.</onesentence>
+    <onesentence>문제와 해결로 배우는 선형대수학: 스펙트럼 정리, 강체 운동, 선형 부호, 페론-프로베니우스 이론, 행렬-나무 정리, 어텐션, 빠른 행렬 곱셈과 고속 푸리에 변환. ("Linear Algebra: Problems and Solutions")</onesentence>
     <features
         hints="yes"
         solutions="yes"

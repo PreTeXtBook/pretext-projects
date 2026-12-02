@@ -2,7 +2,7 @@
 <project xml:id="dayantsolmon-MT" updated="2026-12-01" xml:lang="mn-MN">
     <title>Хэмжээний онол</title>
     <author>
-        <displayname>Д. Даянцолмон</displayname>
+        <displayname>Д. Даянцолмон (D. Dayantsolmon)</displayname>
         <affiliation>Монгол Улсын Их Сургууль</affiliation>
     </author>
     <license
@@ -17,7 +17,7 @@
         source="https://github.com/dayan2781/Measure-Theory"
         html="https://dayan2781.github.io/Measure-Theory/"
         />
-    <onesentence>Монгол Улсын Их Сургуулийн хэмжээний онолын гарын авлага: алгебр ба σ-алгебр, Борелийн σ-алгебр, хэмжээ, гадаад хэмжээ ба Каратеодорийн теорем, Лебегийн хэмжээ, хэмжигдэх функцийн интеграл, хязгаарын теоремууд ба L^p огторгуй.</onesentence>
+    <onesentence>Монгол Улсын Их Сургуулийн хэмжээний онолын гарын авлага: алгебр ба σ-алгебр, Борелийн σ-алгебр, хэмжээ, гадаад хэмжээ ба Каратеодорийн теорем, Лебегийн хэмжээ, хэмжигдэх функцийн интеграл, хязгаарын теоремууд ба L^p огторгуй. ("Measure Theory")</onesentence>
     <features
         hints="yes"
         />

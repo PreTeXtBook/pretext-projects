@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="danielhodgins-AM" updated="2026-12-02">
+    <title>Applied Math</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="develop"
+        />
+    <sites
+        html="https://danielhodgins.github.io/Applied-Math-Notes/"
+        />
+    <onesentence>Notes in applied mathematics on metric spaces and continuous functions: closure and dense sets, sequential compactness and the Bolzano-Weierstrass theorem, uniform continuity, the space of continuous functions, and convergence and approximation of functions.</onesentence>
+</project>

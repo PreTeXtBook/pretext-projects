@@ -1,0 +1,20 @@
+# Catalog status of boujaida-PD
+
+entry: boujaida-PD
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://texbouja.github.io/cpge-probas/
+html-built: 2025-03-03
+html-pages-read: 18
+source: https://github.com/texbouja/cpge-probas
+source-branch: main
+source-commit: b414c4994791a6f0db2392bd4ac6535dd4b89d08
+source-commit-date: 2025-02-25
+source-main: source/main.ptx
+document-id: probas-25
+licence-as-read: none stated
+author-note: no author on the pages; the material is on texbouja.github.io, the account in the author link of boujaida-EDL, and has the same subtitle, Classes MP/MP*, so entered under him with that entry's affiliation; no link, since https://texbouja.github.io/ gives GitHub's "Site not found"
+
+history:
+2026-12-02  added to the catalog from the live book (18 pages) and source at b414c49; html built 2025-03-03; status OK

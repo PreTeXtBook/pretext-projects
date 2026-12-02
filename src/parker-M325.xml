@@ -2,7 +2,7 @@
 <project xml:id="parker-M325" updated="2026-12-01">
     <title>Math 325</title>
     <subtitle>Winter 2027</subtitle>
-    <author>
+    <author url="https://faculty.gvsu.edu/parkerda/">
         <displayname>Darren Parker</displayname>
         <affiliation>Grand Valley State University</affiliation>
     </author>

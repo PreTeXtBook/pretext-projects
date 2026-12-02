@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="runestone-PSADSC" updated="2026-12-02">
+    <title>Problem Solving with Algorithms and Data Structures using C++</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/RunestoneInteractive/cppds"
+        />
+    <onesentence>Problem solving with algorithms and data structures in C++: analysis, linear and linked structures, recursion, searching and hashing, sorting, and trees and graphs.</onesentence>
+    <features
+        reading-questions="yes"
+        />
+</project>

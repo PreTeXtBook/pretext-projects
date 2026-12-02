@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="davidfarmer-PHYS212" updated="2026-12-02">
+    <title>PHYS 212 Quizzes</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="physics"
+        level="ugld"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/davidfarmer/phys211quizzes"
+        html="https://davidfarmer.github.io/phys211quizzes/"
+        />
+    <onesentence>Six printable quizzes for PHYS 212, each a worksheet with space for working.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

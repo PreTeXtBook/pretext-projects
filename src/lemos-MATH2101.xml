@@ -2,7 +2,7 @@
 <project xml:id="lemos-MATH2101" updated="2026-12-01">
     <title>MATH2101: Linear Algebra</title>
     <subtitle>Lecture Notes</subtitle>
-    <author>
+    <author url="https://lemospj.github.io/">
         <displayname>Pedro Lemos</displayname>
         <affiliation>Temple University</affiliation>
     </author>

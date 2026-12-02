@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="tengely-MEK" updated="2026-12-01" xml:lang="hu-HU">
     <title>MÉK Matematika</title>
-    <author>
+    <author url="https://shrek.unideb.hu/~tengely/">
         <displayname>Szabolcs Tengely</displayname>
         <affiliation>Debreceni Egyetem</affiliation>
     </author>
@@ -16,5 +16,5 @@
     <sites
         html="https://shrek.unideb.hu/~tengely/MEK/"
         />
-    <onesentence>Előadásjegyzetek a Debreceni Egyetem MÉK Matematika tárgyához, tizenhárom előadásban: halmazok, számsorozatok, egyenletrendszerek és mátrixok, determinánsok és sajátértékek, függvények és tulajdonságaik, határérték és folytonosság, differenciálszámítás és alkalmazásai, valamint integrálszámítás.</onesentence>
+    <onesentence>Előadásjegyzetek a Debreceni Egyetem MÉK Matematika tárgyához, tizenhárom előadásban: halmazok, számsorozatok, egyenletrendszerek és mátrixok, determinánsok és sajátértékek, függvények és tulajdonságaik, határérték és folytonosság, differenciálszámítás és alkalmazásai, valamint integrálszámítás. ("MÉK Mathematics")</onesentence>
 </project>

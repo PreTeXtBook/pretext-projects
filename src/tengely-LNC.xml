@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="tengely-LNC" updated="2026-12-01">
     <title>Lecture Notes on Cryptography</title>
-    <author>
+    <author url="https://shrek.unideb.hu/~tengely/">
         <displayname>Szabolcs Tengely</displayname>
         <affiliation>University of Debrecen</affiliation>
     </author>

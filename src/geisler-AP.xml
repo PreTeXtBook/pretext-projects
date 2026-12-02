@@ -2,7 +2,7 @@
 <project xml:id="geisler-AP" updated="2026-12-01">
     <title>Algebra and Precalculus</title>
     <subtitle>A Practical Guide</subtitle>
-    <author>
+    <author url="https://cameron-geisler-website.pages.dev/about">
         <displayname>Cameron Geisler</displayname>
     </author>
     <license

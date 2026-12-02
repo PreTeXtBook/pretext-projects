@@ -2,7 +2,7 @@
 <project xml:id="wells-CAL" updated="2026-12-01">
     <title>Calculus</title>
     <subtitle>MATH 201 Fall 2026</subtitle>
-    <author>
+    <author url="mailto:wellsc@gvsu.edu">
         <displayname>Clark Wells</displayname>
         <affiliation>Grand Valley State University</affiliation>
     </author>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="boujaida-PD" updated="2026-12-02" xml:lang="fr-FR">
+    <title>Probabilités discrètes</title>
+    <subtitle>Classes MP/MP*</subtitle>
+    <author>
+        <displayname>Sadik Boujaida</displayname>
+        <affiliation>CPGE Moulay Youssef</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/texbouja/cpge-probas"
+        html="https://texbouja.github.io/cpge-probas/"
+        />
+    <onesentence>Cours, activités et exercices de probabilités discrètes pour les classes MP/MP* : généralités, variables aléatoires discrètes, espérance et moments, fonctions génératrices, exploration graphique, et exercices d'application, d'approfondissement et de recherche. ("Discrete Probability")</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

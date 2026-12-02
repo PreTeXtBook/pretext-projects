@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="cod-OC1" updated="2026-12-02">
+    <title>College of DuPage OER Calculus 1</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/wechterm/Calculus-1-OER"
+        html="https://wechterm.github.io/Calculus-1-OER/"
+        />
+    <onesentence>Open notes for Calculus 1 at the College of DuPage: functions and graphs, limits, derivatives and their applications, and the definite integral, with exercises, hints and solutions.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        />
+</project>

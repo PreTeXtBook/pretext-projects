@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="staab-AM" updated="2026-12-01">
     <title>Applied Mathematics</title>
-    <author>
+    <author url="mailto:pstaab@fitchburgstate.edu">
         <displayname>Peter Staab</displayname>
         <affiliation>Fitchburg State University</affiliation>
     </author>

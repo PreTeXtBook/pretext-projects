@@ -2,7 +2,7 @@
 <project xml:id="kydoniatis-CIIIN" updated="2026-12-01">
     <title>Calculus III Notes</title>
     <subtitle>These notes are meant for use by students enrolled in my Calculus III course.</subtitle>
-    <author>
+    <author url="https://www.uwyo.edu/mathstats/people/apls/kydoniatis.html">
         <displayname>Konstantinos (Kostas) Kydoniatis</displayname>
         <affiliation>University of Wyoming</affiliation>
     </author>

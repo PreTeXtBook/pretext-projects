@@ -2,7 +2,7 @@
 <project xml:id="charnley-M2010" updated="2026-12-01">
     <title>MATH 2010 - Fall 2026</title>
     <subtitle>Calculus 1</subtitle>
-    <author>
+    <author url="https://sites.math.rutgers.edu/~mpc163/">
         <displayname>Matthew Charnley</displayname>
         <affiliation>Wayne State University</affiliation>
     </author>

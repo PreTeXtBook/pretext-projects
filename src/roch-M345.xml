@@ -2,7 +2,7 @@
 <project xml:id="roch-M345" updated="2026-12-01">
     <title>Math 345: Linear Algebra</title>
     <subtitle>Lecture Notes</subtitle>
-    <author>
+    <author url="https://people.math.wisc.edu/~roch/">
         <displayname>Sebastien Roch</displayname>
     </author>
     <license

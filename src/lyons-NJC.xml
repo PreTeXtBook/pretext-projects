@@ -2,7 +2,7 @@
 <project xml:id="lyons-NJC" updated="2026-12-01">
     <title>Not Just Calculus</title>
     <subtitle>First-Year Introduction to Upper-Level Mathematics</subtitle>
-    <author url="mailto:lyons@lvc.edu">
+    <author url="https://lyonsdw-mathphys.github.io/">
         <displayname>David W. Lyons</displayname>
         <affiliation>Lebanon Valley College</affiliation>
     </author>

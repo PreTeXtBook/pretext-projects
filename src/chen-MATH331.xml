@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="chen-MATH331" updated="2026-12-02">
+    <title>MATH 331-3</title>
+    <author>
+        <displayname>M. Chen</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/polaris1000m/331-3"
+        html="https://polaris1000m.github.io/331-3/"
+        />
+    <onesentence>Lecture notes for MATH 331-3 by date, spring 2026, on field extensions: adjunction, the characteristic, isomorphisms of extensions, fields of rational functions and the tower law.</onesentence>
+</project>

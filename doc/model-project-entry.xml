@@ -74,7 +74,9 @@ interest to the individuals named above.
     <!--     colleagues may specify a single overall affiliation.     -->
     <!--     Do not mix these mechanisms, one or the other            -->
 
-    <!-- author (at least one required)                               -->
+    <!-- author (optional)                                            -->
+    <!--   * none when the work names no author; the entry is then    -->
+    <!--     named for the organisation or account that publishes it  -->
 
     <!-- author/@url (optional)                                       -->
     <!--   * include protocol (i.e. https://)                         -->
@@ -151,7 +153,8 @@ interest to the individuals named above.
     <!-- * these are all codes, use literally                         -->
     <!-- * new codes are added when a project needs one               -->
     <!--                                                              -->
-    <!--   @subject: math, cs, physics, science, engr, writing,       -->
+    <!--   @subject: math, statistics, cs, physics, chemistry,        -->
+    <!--             biology, earth, science, engr, writing,          -->
     <!--             language, music, doc, expository, misc           -->
     <!--   @level: primary, secondary, ugld, ugud, grad, research     -->
     <!--   @kind (course materials only): notes, lab-manual,          -->

@@ -2,7 +2,7 @@
 <project xml:id="blumenthal-IDS" updated="2026-12-01">
     <title>Introduction to Data Science</title>
     <subtitle>A Project-Based Learning Approach</subtitle>
-    <author>
+    <author url="https://sites.google.com/view/ablumenthal">
         <displayname>Adam Blumenthal</displayname>
         <affiliation>Westminster College</affiliation>
     </author>
@@ -10,7 +10,7 @@
         <displayname>Cassidy Faye Krause</displayname>
         <affiliation>Millikin University</affiliation>
     </author>
-    <author>
+    <author url="https://linfield.edu/faculty/klorenzen.html">
         <displayname>Kate Lorenzen</displayname>
         <affiliation>Linfield University</affiliation>
     </author>
@@ -20,7 +20,7 @@
         version="4.0"
         />
     <character
-        subject="math"
+        subject="statistics"
         level="ugld"
         phase="ready"
         />

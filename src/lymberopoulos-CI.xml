@@ -2,7 +2,7 @@
 <project xml:id="lymberopoulos-CI" updated="2026-12-01" xml:lang="pt-BR">
     <title>Cálculo Integral</title>
     <subtitle>MAT0321 - 2026/1</subtitle>
-    <author>
+    <author url="http://www.ime.usp.br/~lymber/">
         <displayname>Alexandre Lymberopoulos</displayname>
         <affiliation>Universidade de São Paulo</affiliation>
     </author>
@@ -18,5 +18,5 @@
         source="https://github.com/lymber/mat0321"
         html="https://lymber.github.io/mat0321/"
         />
-    <onesentence>O site da disciplina MAT0321, Cálculo Integral, da Universidade de São Paulo, 2026/1: informações, andamento das aulas, listas de exercícios, resumos e entregas.</onesentence>
+    <onesentence>O site da disciplina MAT0321, Cálculo Integral, da Universidade de São Paulo, 2026/1: informações, andamento das aulas, listas de exercícios, resumos e entregas. ("Integral Calculus")</onesentence>
 </project>

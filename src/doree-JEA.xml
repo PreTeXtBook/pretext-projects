@@ -2,11 +2,11 @@
 <project xml:id="doree-JEA" updated="2026-12-01">
     <title>Just Enough Algebra</title>
     <subtitle>2026 Edition</subtitle>
-    <author>
+    <author url="https://activediscretemath.com/author.html">
         <displayname>Suzanne Dorée</displayname>
         <affiliation>Augsburg University</affiliation>
     </author>
-    <author>
+    <author url="https://rhinopotamus.github.io">
         <displayname>Spencer Bagley</displayname>
         <affiliation>Westminster University</affiliation>
     </author>
