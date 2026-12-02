@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="kolarkar-LAMVIB.xml"/>
     <xi:include href="scott-LCM.xml"/>
     <xi:include href="safranski-MC.xml"/>
     <xi:include href="eagle-MAGPV.xml"/>

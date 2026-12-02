@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kolarkar-LAMVIB" updated="2026-12-01">
+    <title>Liberal Arts Math for Visually Impaired / Blind Students</title>
+    <subtitle>Satisfies Florida's Liberal Arts Math Requirement</subtitle>
+    <author>
+        <displayname>Ameya S. Kolarkar</displayname>
+        <affiliation>Florida State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/kolarkar/libart_math_vibs"
+        html="https://kolarkar.github.io/libart_math_vibs/"
+        />
+    <onesentence>Liberal arts mathematics written for visually impaired and blind students, meeting Florida's liberal arts mathematics requirement: logic, arguments and diagramming, Venn diagrams, and counting.</onesentence>
+</project>
