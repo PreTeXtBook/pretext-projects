@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="morelli-JJJ" updated="2026-12-01">
+    <title>Java, Java, Java</title>
+    <subtitle>Object-Oriented Problem Solving</subtitle>
+    <author>
+        <displayname>Ralph Morelli</displayname>
+        <affiliation>Trinity College</affiliation>
+    </author>
+    <author>
+        <displayname>Ralph Walde</displayname>
+        <affiliation>Trinity College</affiliation>
+    </author>
+    <author>
+        <displayname>Beryl Hoffman</displayname>
+        <affiliation>Elms College</affiliation>
+    </author>
+    <author>
+        <displayname>David G. Cooper</displayname>
+        <affiliation>West Chester University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="4.0"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/RunestoneInteractive/javajavajava"
+        html="https://runestone.academy/ns/books/published/javajavajava/"
+        />
+    <onesentence>An objects-first introduction to computer science in Java for a CS1 course, in an interactive edition where students run, edit and trace code in the book.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        />
+</project>
