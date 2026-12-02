@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="schlicker-CMC" updated="2026-12-01">
+    <title>Coordinated Multivariable Calculus</title>
+    <author url="https://www.gvsu.edu/math/steve-schlickers-profile-91.htm">
+        <displayname>Steven Schlicker</displayname>
+    </author>
+    <author url="https://appliedcombinatorics.org/appcomb/about-the-authors/">
+        <displayname>Mitchel T. Keller</displayname>
+    </author>
+    <author>
+        <displayname>Nicholas Long</displayname>
+    </author>
+    <author>
+        <displayname>Zach Norwood</displayname>
+    </author>
+    <author>
+        <displayname>Audrey Goodnight</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2013"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://mathbooks.unl.edu/MultiVarCalc/"
+        />
+    <onesentence>An adaptation of Active Calculus Multivariable for the University of Nebraska-Lincoln: multivariable and vector functions, partial derivatives, multiple integrals and vector calculus.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        webwork="yes"
+        />
+</project>
