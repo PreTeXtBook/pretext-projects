@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="dahma-BM" updated="2026-12-01">
+    <title>Business Mathematics</title>
+    <subtitle>Applications Using Algebra and Calculus</subtitle>
+    <author>
+        <displayname>Alfred Dahma</displayname>
+        <affiliation>Indiana University of Pennsylvania</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/alfydahma/Business-Mathematics"
+        html="https://alfydahma.github.io/Business-Mathematics/"
+        />
+    <onesentence>Business mathematics: applications using algebra and calculus.</onesentence>
+</project>
