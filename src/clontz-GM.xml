@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="clontz-GM" updated="2026-12-01">
+    <title>GitHub for Mathematicians</title>
+    <author url="https://clontz.org">
+        <displayname>Steven Clontz</displayname>
+        <affiliation>University of South Alabama</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2023"
+        />
+    <character
+        subject="cs"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        html="http://g4m.code4math.org/"
+        />
+    <onesentence>Git and GitHub for mathematicians: repositories, code, GitHub Pages, AI assistants, collaboration, Jupyter, and mathematical projects built on GitHub.</onesentence>
+</project>
