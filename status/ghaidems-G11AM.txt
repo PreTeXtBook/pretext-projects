@@ -1,0 +1,22 @@
+# Catalog status of ghaidems-G11AM
+
+entry: ghaidems-G11AM
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://ghaidems.github.io/grade-11-advanced-maths-section-1/
+html-built: 2026-09-11
+html-pages-read: 23
+source: https://github.com/ghaidems/grade-11-advanced-maths-section-1
+source-branch: main
+source-commit: d1e81e9a3da7e20188a5e332801235a5bc5d0ed5
+source-commit-date: 2026-09-11
+source-main: pretext/source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: no author named on the pages or in the source; entered without one (Rob, 2026-12-02)
+name-note: named for the GitHub account that publishes it
+phase-note: section 1 of the course so far
+
+history:
+2026-12-02  added to the catalog from the live book (23 pages) and source at d1e81e9; html built 2026-09-11; status OK

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="openmathbooks-LAC" updated="2026-12-02">
+    <title>The Linear Algebra Companion</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/openmathbooks/linear-algebra-companion"
+        />
+    <onesentence>A companion for linear algebra with Sage: systems of equations, vectors and matrices, invertibility and bases, eigenvalues and eigenvectors, and orthogonality and least squares.</onesentence>
+    <features
+        solutions="yes"
+        webwork="yes"
+        />
+</project>

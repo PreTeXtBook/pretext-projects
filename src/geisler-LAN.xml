@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="geisler-LAN" updated="2026-12-02">
+    <title>Linear Algebra Notes</title>
+    <author>
+        <displayname>Cameron Geisler</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/camerongeisler/linear-algebra"
+        html="https://camerongeisler.github.io/linear-algebra/output/html/"
+        />
+    <onesentence>Linear algebra notes, roughly based on Lay's Linear Algebra and Its Applications: vectors and geometry, systems of linear equations and matrices, matrices and linear transformations, determinants, vector spaces, and eigenvalues and eigenvectors.</onesentence>
+</project>

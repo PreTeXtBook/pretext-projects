@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="esromgile-CN" updated="2026-12-02">
+    <title>Calculus Notes</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        html="https://esromgile.github.io/calcnotes/"
+        />
+    <onesentence>Notes for single-variable and multivariable calculus: limits, derivatives and integrals and their applications, inverse trigonometric functions, differential equations, infinite series, parametric and polar curves, vectors and three-dimensional space, and vector-valued functions.</onesentence>
+</project>

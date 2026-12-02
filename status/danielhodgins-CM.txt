@@ -1,0 +1,18 @@
+# Catalog status of danielhodgins-CM
+
+entry: danielhodgins-CM
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://danielhodgins.github.io/Combinatorial-Methods-Notes/
+html-built: 2026-09-01
+html-pages-read: 3
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+source-note: the repository https://github.com/danielhodgins/Combinatorial-Methods-Notes holds no PreTeXt source on the branch read
+author-note: no author on the pages; entry named for the account that publishes it
+phase-note: one section, built 2026-09-01
+
+history:
+2026-12-02  added to the catalog from the live book (3 pages); html built 2026-09-01; status OK

@@ -1,0 +1,21 @@
+# Catalog status of javierac2023-PJCGV
+
+entry: javierac2023-PJCGV
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://javierac2023.github.io/Jacobian_Conjecture_book/
+html-built: 2026-05-12
+html-pages-read: 20
+source: https://github.com/javierac2023/Jacobian_Conjecture_book
+source-branch: main
+source-commit: a4940a869deb54345b0f876a69dcab58b9bd091f
+source-commit-date: 2026-05-12
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: no author named on the pages or in the source; entered without one (Rob, 2026-12-02)
+name-note: named for the GitHub account that publishes it
+
+history:
+2026-12-02  added to the catalog from the live book (20 pages) and source at a4940a8; html built 2026-05-12; status OK

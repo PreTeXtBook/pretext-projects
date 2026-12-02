@@ -1,0 +1,18 @@
+# Catalog status of esromgile-CN
+
+entry: esromgile-CN
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://esromgile.github.io/calcnotes/
+html-built: 2021-08-18
+html-pages-read: 85
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+source-note: the repository https://github.com/esromgile/calcnotes holds no PreTeXt source on the branch read
+author-note: no author on the pages; entry named for the account that publishes it
+phase-note: no front matter, last built 2021-08-18
+
+history:
+2026-12-02  added to the catalog from the live book (85 pages); html built 2021-08-18; status OK

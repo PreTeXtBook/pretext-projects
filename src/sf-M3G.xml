@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="sf-M3G" updated="2026-12-02">
+    <title>Math for 3D Graphics</title>
+    <subtitle>and how to code it up in C++</subtitle>
+    <author>
+        <displayname>SF</displayname>
+    </author>
+    <author>
+        <displayname>UN</displayname>
+    </author>
+    <author>
+        <displayname>PN</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="cs"
+        level="ugud"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/profumer/3dmath"
+        html="https://profumer.github.io/3dmath/"
+        />
+    <onesentence>The mathematics of 3D graphics and how to code it in C++: planes, quaternions, vectors, matrices and dual quaternions.</onesentence>
+</project>

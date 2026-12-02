@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="marcioadames-ALCP" updated="2026-12-02" xml:lang="pt-BR">
+    <title>Álgebra Linear com python</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/marcioadames/ALcomPython"
+        html="https://marcioadames.github.io/ALcomPython/"
+        />
+    <onesentence>Álgebra linear com Python: sistemas de equações lineares, matrizes, espaços e subespaços vetoriais, bases, transformações lineares, autovalores e autovetores, e produto interno e ortogonalidade, com exercícios e projetos. ("Linear Algebra with Python")</onesentence>
+</project>

@@ -1,0 +1,20 @@
+# Catalog status of dejongj-MPRM
+
+entry: dejongj-MPRM
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://dejongj.github.io/Pre-Requisite-Math/
+html-built: 2026-09-09
+html-pages-read: 15
+source: https://github.com/dejongj/Pre-Requisite-Math
+source-branch: main
+source-commit: b26b96a161c5c28c1eceb6b197ec3db252507ac4
+source-commit-date: 2026-09-09
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: no author on the pages; entry named for the account that publishes it
+
+history:
+2026-12-02  added to the catalog from the live book (15 pages) and source at b26b96a; html built 2026-09-09; status OK

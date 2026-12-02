@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="javierac2023-PJCGV" updated="2026-12-02">
+    <title>The plane Jacobian Conjecture from a geometric viewpoint</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="research"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/javierac2023/Jacobian_Conjecture_book"
+        html="https://javierac2023.github.io/Jacobian_Conjecture_book/"
+        />
+    <onesentence>The plane Jacobian conjecture from a geometric viewpoint: polynomials in two variables and their supports, the Jacobian determinant, and the shape of counterexamples.</onesentence>
+</project>

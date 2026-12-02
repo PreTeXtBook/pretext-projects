@@ -1,0 +1,21 @@
+# Catalog status of geisler-LAN
+
+entry: geisler-LAN
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://camerongeisler.github.io/linear-algebra/output/html/
+html-built: 2023-02-04
+html-pages-read: 42
+source: https://github.com/camerongeisler/linear-algebra
+source-branch: master
+source-commit: 9c5a3a9968e0d162753f821c9ebb6ba34506166b
+source-commit-date: 2023-03-01
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: no author on the pages; the notes are on camerongeisler.github.io, the account of his entries geisler-C and geisler-AP, so entered under him
+phase-note: a chapter titled Misc, last built 2023-02-04
+
+history:
+2026-12-02  added to the catalog from the live book (42 pages) and source at 9c5a3a9; html built 2023-02-04; status OK

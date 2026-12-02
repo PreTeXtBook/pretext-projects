@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="frabonim-ESR.xml"/>
+    <xi:include href="dejongj-MPRM.xml"/>
+    <xi:include href="danielhodgins-AM.xml"/>
+    <xi:include href="marcioadames-ALCP.xml"/>
+    <xi:include href="cvernier0-MAT.xml"/>
+    <xi:include href="geisler-LAN.xml"/>
+    <xi:include href="danielhodgins-CM.xml"/>
+    <xi:include href="esromgile-CN.xml"/>
+    <xi:include href="ghaidems-G11AM.xml"/>
+    <xi:include href="openmathbooks-LAC.xml"/>
+    <xi:include href="javierac2023-PJCGV.xml"/>
+    <xi:include href="electrichobbit-FMAAL.xml"/>
+    <xi:include href="runestone-WCS.xml"/>
+    <xi:include href="runestone-PSADSC.xml"/>
+    <xi:include href="sf-M3G.xml"/>
+    <xi:include href="hoffman-CSP.xml"/>
+    <xi:include href="runestone-CSS.xml"/>
     <xi:include href="kang-PTPP.xml"/>
     <xi:include href="wesslen-PR.xml"/>
     <xi:include href="fortlewis-ICA.xml"/>

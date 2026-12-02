@@ -1,0 +1,16 @@
+# Catalog status of openmathbooks-LAC
+
+entry: openmathbooks-LAC
+kind: book
+status: OK
+checked: 2026-12-02
+html-built: 2026-04-01
+html-pages-read: 36
+source: https://github.com/openmathbooks/linear-algebra-companion
+document-id: unknown (no source)
+licence-as-read: none stated
+author-note: no author named on the pages or in the source; entered without one (Rob, 2026-12-02)
+name-note: named for openmathbooks, which publishes it
+
+history:
+2026-12-02  added to the catalog from the live book (36 pages); html built 2026-04-01; status OK

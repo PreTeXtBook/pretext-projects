@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="frabonim-ESR" updated="2026-12-02">
+    <title>Elementary Statistics Review</title>
+    <license
+        code="CC"
+        variant="BY-NC"
+        version="4.0"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/frabonim/statReview"
+        html="https://frabonim.github.io/statReview/"
+        />
+    <onesentence>A review of elementary statistics, remixed from the Math and Stat Reviews at Penn State University: basic terminology, confidence intervals, and hypothesis testing, its procedure and examples.</onesentence>
+</project>

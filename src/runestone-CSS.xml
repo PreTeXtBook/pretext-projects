@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="runestone-CSS" updated="2026-12-02">
+    <title>Computer Science for STEM</title>
+    <subtitle>The PreTeXt Interactive Edition</subtitle>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        html="https://runestone.academy/ns/books/published/mines_csstem/"
+        />
+    <onesentence>Computer science for STEM students in Python, adapted from How to Think Like a Computer Scientist: simple data, artificial intelligence, strings, lists, branching, iteration, functions, modules, files, recursion, and classes and objects.</onesentence>
+</project>
