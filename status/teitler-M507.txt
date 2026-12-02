@@ -1,0 +1,19 @@
+# Catalog status of teitler-M507
+
+entry: teitler-M507
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://zteitler.github.io/analytic-number-theory-notes/
+html-built: 2024-04-26
+html-pages-read: 42
+source: https://github.com/zteitler/analytic-number-theory-notes
+source-branch: main
+source-commit: 859a9971af6d55ba6d557c0326e68604f50091c6
+source-commit-date: 2024-04-26
+source-main: source/main.ptx
+document-id: analytic-number-theory-notes
+licence-as-read: CC BY-SA 4.0 (colophon, 2024 Zach Teitler)
+
+history:
+2026-12-01  added to the catalog from the live book (42 pages) and source at 859a997; html built 2024-04-26; status OK
