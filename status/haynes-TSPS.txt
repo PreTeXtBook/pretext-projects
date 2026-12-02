@@ -1,0 +1,19 @@
+# Catalog status of haynes-TSPS
+
+entry: haynes-TSPS
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://whaynes.github.io/NSMV/
+html-built: 2025-01-02
+html-pages-read: 120
+source: https://github.com/whaynes/NSMV
+source-branch: main
+source-commit: ff4355a119a9ee3bb48eb0a627cb9e437326cfba
+source-commit-date: 2025-05-02
+source-main: source/ptx/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (120 pages) and source at ff4355a; html built 2025-01-02; status OK

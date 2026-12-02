@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="haynes-TSPS.xml"/>
     <xi:include href="hou-SS.xml"/>
     <xi:include href="farman-SP.xml"/>
     <xi:include href="beveridge-NSAE.xml"/>
