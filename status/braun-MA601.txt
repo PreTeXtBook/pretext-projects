@@ -1,0 +1,19 @@
+# Catalog status of braun-MA601
+
+entry: braun-MA601
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://braunmath.github.io/MA601/
+html-built: 2026-11-14
+html-pages-read: 19
+source: https://github.com/braunmath/MA601
+source-branch: main
+source-commit: a43e8638408c07d43508c1365220466530bea2b3
+source-commit-date: 2026-11-14
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (19 pages) and source at a43e863; html built 2026-11-14; status OK

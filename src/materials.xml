@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="parker-M325.xml"/>
+    <xi:include href="oaks-M2760.xml"/>
+    <xi:include href="smith-M22G.xml"/>
+    <xi:include href="pahlow-M163.xml"/>
+    <xi:include href="parker-M122.xml"/>
+    <xi:include href="chyba-M100.xml"/>
+    <xi:include href="trinh-MA30351.xml"/>
+    <xi:include href="poodiack-MA241.xml"/>
+    <xi:include href="to-MA105.xml"/>
+    <xi:include href="braun-MA601.xml"/>
+    <xi:include href="braun-MA415G.xml"/>
+    <xi:include href="braun-MA261.xml"/>
+    <xi:include href="gibbons-DBD.xml"/>
+    <xi:include href="minenkova-M246.xml"/>
+    <xi:include href="shriner-AMCI.xml"/>
+    <xi:include href="oldroyd-AEMLN.xml"/>
+    <xi:include href="cassimiro-ALNI.xml"/>
     <xi:include href="mocanasu-MTH3140.xml"/>
     <xi:include href="zhao-MTH261.xml"/>
     <xi:include href="lemos-MATH2101.xml"/>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="to-MA105" updated="2026-12-01">
+    <title>MA-105 (Survey of Math)</title>
+    <subtitle>Worcester State University</subtitle>
+    <author>
+        <displayname>Hansun To</displayname>
+        <affiliation>Worcester State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/hansunto/Survey-of-Math"
+        html="https://hansunto.github.io/Survey-of-Math/course/"
+        />
+    <onesentence>The course site of MA-105, Survey of Math, at Worcester State University: voting and apportionment, personal finance, probability and statistics, with MyOpenMath activities, hands-on sessions and homework.</onesentence>
+    <features
+        solutions="yes"
+        worksheets="yes"
+        />
+</project>

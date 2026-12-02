@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="poodiack-MA241" updated="2026-12-01">
+    <title>MA241 Manual</title>
+    <subtitle>Mathematical Computation and Modeling</subtitle>
+    <author url="mailto:rpoodiac@norwich.edu">
+        <displayname>Robert D. Poodiack</displayname>
+        <affiliation>Norwich University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="lab-manual"
+        />
+    <sites
+        html="https://poodiack.github.io/mathmodelingNU/"
+        />
+    <onesentence>The lab manual for MA241, Mathematical Computation and Modeling, at Norwich University: getting started with programming, modeling and its assumptions, discrete dynamical systems and the logistic equation, epidemics, fitting lines, geometric similarity and simulation.</onesentence>
+</project>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="pahlow-M163" updated="2026-12-01">
+    <title>Math 163 Notes</title>
+    <author url="mailto:mpahlow@greenriver.edu">
+        <displayname>Michael Pahlow</displayname>
+        <affiliation>Green River College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/michael-f-pahlow/Math163"
+        html="https://michael-f-pahlow.github.io/Math163/"
+        />
+    <onesentence>Notes for Math 163 at Green River College: sequences and series, power and Taylor series, and vectors in two and three dimensions with the dot and cross products.</onesentence>
+    <features
+        videos="yes"
+        />
+</project>

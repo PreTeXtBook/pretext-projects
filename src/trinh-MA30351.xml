@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="trinh-MA30351" updated="2026-12-01">
+    <title>MA30351: Fluid Dynamics</title>
+    <author>
+        <displayname>Phil Trinh</displayname>
+        <affiliation>University of Bath</affiliation>
+    </author>
+    <author>
+        <displayname>Jennifer Tweedy</displayname>
+        <affiliation>University of Bath</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/trinh/MA30351_Fluids"
+        html="https://trinh.github.io/MA30351_Fluids/"
+        />
+    <onesentence>Notes for MA30351, Fluid Dynamics, at the University of Bath, 2025-26: an introduction, kinematics and the Euler equations, with problem sets.</onesentence>
+</project>

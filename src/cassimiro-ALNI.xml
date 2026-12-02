@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="cassimiro-ALNI" updated="2026-12-01" xml:lang="pt-BR">
+    <title>Álgebra Linear NI</title>
+    <author>
+        <displayname>Daniel Cassimiro</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <author url="mailto:ricardo.machadojunior@ufrpe.br">
+        <displayname>Ricardo Machado</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://prof-ricardomachado.github.io/notas-algebra-linear-ni/"
+        />
+    <onesentence>Notas de aula de Álgebra Linear NI na Universidade Federal Rural de Pernambuco: matrizes, sistemas lineares, determinantes, espaços vetoriais, base e dimensão, transformações lineares e diagonalização.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

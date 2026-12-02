@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="minenkova-M246" updated="2026-12-01">
+    <title>Applied Mathematics for Civil Engineers</title>
+    <subtitle>M 246 Fall 2026</subtitle>
+    <author>
+        <displayname>Anastasiia Minenkova</displayname>
+        <affiliation>University of Hartford</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/minenkovaa/M246"
+        html="https://minenkovaa.github.io/M246/course/"
+        />
+    <onesentence>The course site of M 246, Applied Mathematics for Civil Engineers, at the University of Hartford, Fall 2026: course documents, notes, in-class activities, handouts, homework and the resources used.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

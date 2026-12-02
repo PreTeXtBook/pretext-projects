@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="parker-M122" updated="2026-12-01">
+    <title>Math 122</title>
+    <subtitle>Fall 2026 &amp; Winter 2027</subtitle>
+    <author>
+        <displayname>Darren Parker</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/dbparker47/math-122"
+        html="https://dbparker47.github.io/math-122/course/"
+        />
+    <onesentence>The course site of Math 122 at Grand Valley State University, Fall 2026 and Winter 2027: course documents, exams, homework, class preparation and in-class activities section by section.</onesentence>
+    <features
+        worksheets="yes"
+        videos="yes"
+        />
+</project>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="braun-MA261" updated="2026-12-01">
+    <title>MA 261 Course Notes</title>
+    <author>
+        <displayname>Benjamin Braun</displayname>
+        <affiliation>University of Kentucky</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/braunmath/MA261"
+        html="https://braunmath.github.io/MA261/"
+        />
+    <onesentence>Course notes for MA 261 at the University of Kentucky: mathematical reasoning, prime numbers, divisibility, congruences and modular arithmetic, continued fractions and Pythagorean triples, with problems and essays.</onesentence>
+</project>
