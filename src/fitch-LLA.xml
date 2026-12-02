@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fitch-LLA" updated="2026-12-02">
+    <title>Lessons for Linear Algebra</title>
+    <subtitle>Play, Learn, Love Linear Algebra</subtitle>
+    <author url="mailto:mafitch@alaska.edu">
+        <displayname>Mark A. Fitch</displayname>
+        <affiliation>University of Alaska Anchorage</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2023"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="http://www.math.uaa.alaska.edu/~afmaf/classes/math314/lesson/"
+        />
+    <onesentence>Lessons for linear algebra: basic concepts, connections and functions, the determinant, vector spaces, eigenvectors and inner products.</onesentence>
+</project>
