@@ -1,0 +1,15 @@
+# Catalog status of visscher-MCC
+
+entry: visscher-MCC
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://cvisscher.github.io/meteo/
+html-built: 2021-12-02
+html-pages-read: 61
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated on any page
+
+history:
+2026-12-01  added to the catalog from the live book (61 pages); html built 2021-12-02; status OK
