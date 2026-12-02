@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bazett-IDE" updated="2026-12-01">
+    <title>Introduction to Differential Equations</title>
+    <subtitle>Adapted for Math 204 at the University of Victoria</subtitle>
+    <author url="https://www.jirka.org">
+        <displayname>Jiří Lebl</displayname>
+        <affiliation>Oklahoma State University</affiliation>
+    </author>
+    <author>
+        <displayname>Trefor Bazett</displayname>
+        <affiliation>University of Victoria</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2008"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://web.uvic.ca/~tbazett/diffyqs/"
+        source="https://github.com/tbazett/diffyqs"
+        />
+    <onesentence>Jiří Lebl's Notes on Diffy Qs adapted by Trefor Bazett for Math 204 at the University of Victoria: first-order and higher-order equations, systems, Fourier series and partial differential equations, eigenvalue problems, the Laplace transform and power series.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        projects="yes"
+        videos="yes"
+        />
+</project>
