@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="montalvo-PBEI" updated="2026-12-01">
+    <title>Project Based Engineering Instrumentation</title>
+    <subtitle>High Level Coding and Microcontrollers</subtitle>
+    <author>
+        <displayname>Carlos Montalvo</displayname>
+        <affiliation>University of South Alabama</affiliation>
+    </author>
+    <author>
+        <displayname>Marine Feron Leabeater</displayname>
+        <affiliation>Georgia College and State University</affiliation>
+    </author>
+    <author>
+        <displayname>Lisa Schibelius</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2021"
+        />
+    <character
+        subject="engr"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/cmontalvo251/project-based-instrumentation"
+        html="https://cmontalvo251.github.io/project-based-instrumentation/"
+        />
+    <onesentence>Project-based engineering instrumentation with high-level coding and microcontrollers: weekly projects alongside a standard instrumentation course, and a larger systems project.</onesentence>
+</project>
