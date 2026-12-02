@@ -1,0 +1,22 @@
+# Catalog status of boughrira-LAS
+
+entry: boughrira-LAS
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://sagemathoer-ccc.github.io/linear-algebra-with-sage/
+html-built: 2026-11-16
+html-pages-read: 73
+source: https://github.com/sagemathoer-ccc/linear-algebra-with-sage
+source-branch: main
+source-commit: 6bed1a84218f4cde385ec11fddf194f1661ee688
+source-commit-date: 2026-10-21
+source-main: source/manuscript.ptx
+document-id: none in the source
+licence-as-read: the colophon's words say CC BY 4.0, its link is CC BY-SA 4.0; the conditions of both kept, BY-SA 4.0 (the cover's CC BY-NC-SA is an image credit, ignored)
+document-id-note: the source has the template's placeholder changeme
+edition: February 2026
+credits: contributors Sagha Axelsson and Alex Koci (colophon)
+
+history:
+2026-12-01  added to the catalog from the live book (73 pages) and source at 6bed1a8; html built 2026-11-16; status OK

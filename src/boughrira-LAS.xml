@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="boughrira-LAS" updated="2026-12-01">
+    <title>Linear Algebra with SageMath</title>
+    <subtitle>Learn math with open-source software</subtitle>
+    <author>
+        <displayname>Allaoua Boughrira</displayname>
+        <affiliation>City Colleges of Chicago</affiliation>
+    </author>
+    <author>
+        <displayname>Hellen Colman</displayname>
+        <affiliation>City Colleges of Chicago</affiliation>
+    </author>
+    <author>
+        <displayname>Michael Kattner</displayname>
+        <affiliation>City Colleges of Chicago</affiliation>
+    </author>
+    <author>
+        <displayname>Samuel Lubliner</displayname>
+        <affiliation>City Colleges of Chicago</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/sagemathoer-ccc/linear-algebra-with-sage"
+        html="https://sagemathoer-ccc.github.io/linear-algebra-with-sage/"
+        />
+    <onesentence>Learning linear algebra with the open-source software SageMath: vectors and matrices, linear systems, determinants, inverses, vector spaces, and eigenvectors and eigenvalues.</onesentence>
+</project>
