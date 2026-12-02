@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="eisenberg-M1044" updated="2026-12-01">
+    <title>Math 1044 Notes</title>
+    <author>
+        <displayname>Andy Eisenberg</displayname>
+        <affiliation>Temple University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/andyeisenberg/Probability-and-Statistics-Notes"
+        html="https://andyeisenberg.github.io/Probability-and-Statistics-Notes/"
+        />
+    <onesentence>Notes for Math 1044 at Temple University on probability and statistics: probability theory, random variables, expected value and variance, confidence intervals, hypothesis testing and linear regression, with tables.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>
