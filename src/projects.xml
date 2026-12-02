@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="karna-TES.xml"/>
     <xi:include href="manogue-GSF.xml"/>
     <xi:include href="manogue-GMM.xml"/>
     <xi:include href="manogue-GCF.xml"/>

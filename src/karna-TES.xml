@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="karna-TES" updated="2026-12-01">
+    <title>Thermodynamics</title>
+    <subtitle>of Equilibrium Systems</subtitle>
+    <author>
+        <displayname>Sunil Karna</displayname>
+        <affiliation>UCU, Barbourville, KY</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="physics"
+        level="ugud"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/sklkarn/thermodynamics"
+        html="https://sklkarn.github.io/thermodynamics/"
+        />
+    <onesentence>The thermodynamics of equilibrium systems: the laws of thermodynamics and entropy.</onesentence>
+</project>
