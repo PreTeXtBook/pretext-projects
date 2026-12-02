@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="scott-LC" updated="2026-12-01">
+    <title>Lean Calculus</title>
+    <author>
+        <displayname>Chad Scott</displayname>
+        <affiliation>University of Wisconsin - Superior</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/drchscott/calculus"
+        html="https://drchscott.github.io/calculus/"
+        />
+    <onesentence>A compact first course in calculus, from limits and continuity through derivatives, integration and the Fundamental Theorem.</onesentence>
+</project>
