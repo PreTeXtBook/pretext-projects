@@ -1,0 +1,19 @@
+# Catalog status of massmaritime-IME
+
+entry: massmaritime-IME
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://whaynes.github.io/IME/
+html-built: 2024-11-21
+html-pages-read: 276
+source: https://github.com/whaynes/IME
+source-branch: main
+source-commit: 04c777bc9c89e7431de3542ef7c310666ddd4fc5
+source-commit-date: 2026-10-07
+source-main: source/ptx/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (276 pages) and source at 04c777b; html built 2024-11-21; status OK

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="massmaritime-IME" updated="2026-12-01">
+    <title>Introduction to Marine Engineering</title>
+    <author>
+        <displayname>Massachusetts Maritime Academy</displayname>
+        <affiliation>Engineering Department</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="engr"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/whaynes/IME"
+        html="https://whaynes.github.io/IME/"
+        />
+    <onesentence>An introduction to marine engineering: safety, measurement, thermodynamics, electricity, piping, diesel, steam and electric propulsion, auxiliary systems and the training ship TS Patriot State.</onesentence>
+</project>

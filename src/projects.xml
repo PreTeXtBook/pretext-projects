@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="massmaritime-IME.xml"/>
     <xi:include href="bechara-IE.xml"/>
     <xi:include href="bell-EK.xml"/>
     <xi:include href="pasquale-CA.xml"/>
