@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fields-DMCS" updated="2026-12-01">
+    <title>Discrete Math for Computer Science</title>
+    <subtitle>a gentle introduction</subtitle>
+    <author>
+        <displayname>Joe Fields</displayname>
+        <affiliation>Southern Connecticut State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/osj1961/dmcs"
+        html="https://osj1961.github.io/dmcs/"
+        />
+    <onesentence>A gentle introduction to discrete mathematics for computer science: numeration, sets, logic, proof and counting.</onesentence>
+</project>
