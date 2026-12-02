@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fsu-PAF" updated="2026-12-01">
+    <title>Precalculus at FSU</title>
+    <subtitle>A workbook</subtitle>
+    <author url="https://math.fsu.edu">
+        <displayname>Department of Mathematics</displayname>
+        <affiliation>Florida State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/kolarkar/fsu-precalc"
+        html="https://kolarkar.github.io/fsu-precalc/"
+        />
+    <onesentence>A workbook for precalculus at Florida State University, keyed to the ALEKS sections: a review of piecewise and quadratic functions and complex numbers, then polynomial and rational functions, division of polynomials and zeros.</onesentence>
+</project>
