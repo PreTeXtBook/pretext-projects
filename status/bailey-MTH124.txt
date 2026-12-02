@@ -1,0 +1,20 @@
+# Catalog status of bailey-MTH124
+
+entry: bailey-MTH124
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://davidaustinm.github.io/MTH124/class/
+html-built: 2026-12-01
+html-pages-read: 62
+source: https://github.com/davidaustinm/MTH124
+source-branch: main
+source-commit: 3c9e4b47b0a715c2520941ab5976c014d673850a
+source-commit-date: 2026-12-01
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: published from another account (davidaustinm); the title page and syllabus name Dr. Lora Bailey
+
+history:
+2026-12-01  added to the catalog from the live book (62 pages) and source at 3c9e4b4; html built 2026-12-01; status OK

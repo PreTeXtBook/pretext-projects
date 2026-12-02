@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bailey-MTH124" updated="2026-12-01">
+    <title>PreCalculus</title>
+    <subtitle>MATH 124 Semester 2026</subtitle>
+    <author url="mailto:baileylo@gvsu.edu">
+        <displayname>Lora Bailey</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/davidaustinm/MTH124"
+        html="https://davidaustinm.github.io/MTH124/class/"
+        />
+    <onesentence>The course site of MTH 124, Pre-Calculus, at Grand Valley State University: course documents and syllabus, notes, in-class activities, handouts and homework.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
