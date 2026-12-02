@@ -1,0 +1,20 @@
+# Catalog status of shultis-AA
+
+entry: shultis-AA
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://katharineshultis.github.io/Shultis_GonzagaAbstract/
+html-built: 2026-04-19
+html-pages-read: 28
+source: https://github.com/katharineshultis/Shultis_GonzagaAbstract
+source-branch: main
+source-commit: 582676c20daa85bfcfd9865d5dcf2516cce74e7d
+source-commit-date: 2026-04-19
+source-main: source/main.ptx
+document-id: abstract algebra gonzaga shultis
+licence-as-read: CC BY-SA 4.0 (colophon, 2018-2026 Drs. Eric Hogle and Katharine Shultis)
+credits: copyright with Eric Hogle (colophon)
+
+history:
+2026-12-01  added to the catalog from the live book (28 pages) and source at 582676c; html built 2026-04-19; status OK

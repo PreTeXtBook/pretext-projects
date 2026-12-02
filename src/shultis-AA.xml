@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="shultis-AA" updated="2026-12-01">
+    <title>Abstract Algebra</title>
+    <subtitle>Course textbook for Math 437 and Math 438 at Gonzaga University with Dr. Shultis</subtitle>
+    <author>
+        <displayname>Katharine Shultis</displayname>
+        <affiliation>Gonzaga University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2018"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/katharineshultis/Shultis_GonzagaAbstract"
+        html="https://katharineshultis.github.io/Shultis_GonzagaAbstract/"
+        />
+    <onesentence>The course textbook for Math 437 and Math 438 at Gonzaga University: operations, fields, rings, ideals, quotient rings and homomorphisms, the integers, and groups.</onesentence>
+</project>
