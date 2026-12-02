@@ -1,5 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="kerr-MSC4.xml"/>
+    <xi:include href="kerr-MSC3.xml"/>
+    <xi:include href="mcalister-M222W.xml"/>
+    <xi:include href="bouchard-M315.xml"/>
+    <xi:include href="walton-M231.xml"/>
+    <xi:include href="fuller-M2301.xml"/>
+    <xi:include href="greicius-M2302.xml"/>
+    <xi:include href="buske-M221.xml"/>
+    <xi:include href="greicius-M2202.xml"/>
+    <xi:include href="greicius-M2201.xml"/>
+    <xi:include href="charnley-M2010.xml"/>
+    <xi:include href="freeman-M160.xml"/>
+    <xi:include href="ahmadi-M14.xml"/>
+    <xi:include href="bouchard-M144.xml"/>
+    <xi:include href="ahmadi-M13.xml"/>
+    <xi:include href="hardin-MA310.xml"/>
+    <xi:include href="to-MA310.xml"/>
+    <xi:include href="hardin-MA201.xml"/>
+    <xi:include href="to-MA200.xml"/>
+    <xi:include href="cox-MA301.xml"/>
     <xi:include href="kapsin-MA16010.xml"/>
     <xi:include href="agrahari-IC.xml"/>
     <xi:include href="goldstein-FSVC.xml"/>

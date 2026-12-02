@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ahmadi-M14" updated="2026-12-01">
+    <title>MATH 14: Calculus and Analytic Geometry IV</title>
+    <author>
+        <displayname>Mehdi Ahmadi</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/mahmadi-ops/MATH-14"
+        html="https://mahmadi-ops.github.io/MATH-14/"
+        />
+    <onesentence>Notes for MATH 14, Calculus and Analytic Geometry IV: line integrals, multiple integrals and the big theorems of vector calculus.</onesentence>
+    <features
+        answers="yes"
+        videos="yes"
+        solutions="yes"
+        />
+</project>

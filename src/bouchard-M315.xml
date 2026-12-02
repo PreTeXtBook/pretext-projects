@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bouchard-M315" updated="2026-12-01">
+    <title>MATH 315</title>
+    <subtitle>Calculus IV</subtitle>
+    <author>
+        <displayname>Vincent Bouchard</displayname>
+        <affiliation>University of Alberta</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/vincentbouc/MATH315"
+        html="https://vincentbouc.github.io/MATH315/"
+        />
+    <onesentence>Lecture notes for MATH 315, Calculus IV, at the University of Alberta: parametric curves and surfaces, line and surface integrals, differential forms and the exterior derivative, and the generalized Stokes theorem, with worked examples and exercises with full solutions.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

@@ -1,0 +1,19 @@
+# Catalog status of bouchard-M144
+
+entry: bouchard-M144
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://vincentbouc.github.io/MATH144/
+html-built: 2020-11-19
+html-pages-read: 47
+source: https://github.com/vincentbouc/MATH144
+source-branch: main
+source-commit: afa3ed177d32ecf4ad72fae21fa97b9802533ab8
+source-commit-date: 2025-09-29
+source-main: MATH144_lecture_notes.xml
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (47 pages) and source at afa3ed1; html built 2020-11-19; status OK

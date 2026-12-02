@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="charnley-M2010" updated="2026-12-01">
+    <title>MATH 2010 - Fall 2026</title>
+    <subtitle>Calculus 1</subtitle>
+    <author>
+        <displayname>Matthew Charnley</displayname>
+        <affiliation>Wayne State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/mpcharnley/MAT2010-F26-CourseBook"
+        html="https://mpcharnley.github.io/MAT2010-F26-CourseBook/blank/"
+        />
+    <onesentence>The course book of MATH 2010, Calculus 1, at Wayne State University, Fall 2026, in its student version with blanks: course notes, in-class activities, handouts and homework.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

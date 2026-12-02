@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hardin-MA201" updated="2026-12-01">
+    <title>MA-201-BL: Calculus II</title>
+    <subtitle>Summer I 2026</subtitle>
+    <author>
+        <displayname>Jason A. Hardin</displayname>
+        <affiliation>Worcester State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/jasonahardin/MA-201-CalculusII-Summer2026"
+        html="https://jasonahardin.github.io/MA-201-CalculusII-Summer2026/course/"
+        />
+    <onesentence>The syllabus of MA-201-BL, Calculus II, at Worcester State University, Summer I 2026.</onesentence>
+</project>

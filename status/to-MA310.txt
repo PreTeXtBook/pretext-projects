@@ -1,0 +1,19 @@
+# Catalog status of to-MA310
+
+entry: to-MA310
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://hansunto.github.io/Calculus_III/course/
+html-built: 2026-09-12
+html-pages-read: 49
+source: https://github.com/hansunto/Calculus_III
+source-branch: main
+source-commit: 443c874d89aa9322863de110728b95532b2ce9e2
+source-commit-date: 2026-09-12
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (49 pages) and source at 443c874; html built 2026-09-12; status OK

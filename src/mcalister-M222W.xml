@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="mcalister-M222W" updated="2026-12-01">
+    <title>Math-222 Workshops - Fall 2024</title>
+    <author>
+        <displayname>Erich McAlister</displayname>
+        <affiliation>Fort Lewis College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/eamcalister/Math222Fall24Workshops"
+        html="https://eamcalister.github.io/Math222Fall24Workshops/"
+        />
+    <onesentence>Workshops for Math 222 at Fort Lewis College, Fall 2024: sets of harder calculus problems worked in groups.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

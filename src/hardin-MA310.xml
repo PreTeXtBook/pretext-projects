@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hardin-MA310" updated="2026-12-01">
+    <title>MA-310-BL (Calculus III)</title>
+    <subtitle>Summer II 2026</subtitle>
+    <author>
+        <displayname>Jason A. Hardin</displayname>
+        <affiliation>Worcester State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/jasonahardin/MA-310-CalculusIII-Summer2026"
+        html="https://jasonahardin.github.io/MA-310-CalculusIII-Summer2026/course/"
+        />
+    <onesentence>The syllabus of MA-310-BL, Calculus III, at Worcester State University, Summer II 2026.</onesentence>
+</project>

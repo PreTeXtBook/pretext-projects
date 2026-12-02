@@ -1,0 +1,19 @@
+# Catalog status of greicius-M2202
+
+entry: greicius-M2202
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://agreicius.github.io/math220-2/
+html-built: 2023-11-15
+html-pages-read: 38
+source: https://github.com/agreicius/math220-2
+source-branch: main
+source-commit: a9458382367b21e5395d3686e90ab1b8c6704bf6
+source-commit-date: 2025-03-02
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (colophon, 2020-2024 Aaron Greicius; decision 94)
+
+history:
+2026-12-01  added to the catalog from the live book (38 pages) and source at a945838; html built 2023-11-15; status OK

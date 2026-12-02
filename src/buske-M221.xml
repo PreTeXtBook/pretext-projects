@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="buske-M221" updated="2026-12-01">
+    <title>MATH 221</title>
+    <subtitle>Calculus I</subtitle>
+    <author>
+        <displayname>Dale Buske</displayname>
+        <affiliation>St. Cloud State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/drbuske/Math221"
+        html="https://drbuske.github.io/Math221/course/"
+        />
+    <onesentence>The course site of MATH 221, Calculus I, at St. Cloud State University: syllabus, daily preparation, in-class activities and past exams.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        worksheets="yes"
+        />
+</project>

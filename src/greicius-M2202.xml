@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="greicius-M2202" updated="2026-12-01">
+    <title>Math 220-2</title>
+    <subtitle>Kursobjekt</subtitle>
+    <author>
+        <displayname>Aaron Greicius</displayname>
+        <affiliation>Northwestern University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/agreicius/math220-2"
+        html="https://agreicius.github.io/math220-2/"
+        />
+    <onesentence>A Kursobjekt (course object) for Math 220-2, integral calculus, at Northwestern University, with notation, definitions, procedures, theory, examples and interactives.</onesentence>
+</project>

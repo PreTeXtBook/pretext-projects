@@ -1,0 +1,20 @@
+# Catalog status of fuller-M2301
+
+entry: fuller-M2301
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://adamfullermath.github.io/MATH2301/course/
+html-built: 2026-11-22
+html-pages-read: 37
+source: https://github.com/adamfullermath/MATH2301
+source-branch: main
+source-commit: 10e33922f3cd80131ac070b27df3f3bf84613d58
+source-commit-date: 2026-11-22
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: affiliation as fuller-AI; the title page gives none
+
+history:
+2026-12-01  added to the catalog from the live book (37 pages) and source at 10e3392; html built 2026-11-22; status OK

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="cox-MA301" updated="2026-12-01">
+    <title>MA 301</title>
+    <subtitle>Advanced Mathematics for Scientists and Engineers</subtitle>
+    <author url="mailto:coxgeoff@vmi.edu">
+        <displayname>Geoffrey Cox</displayname>
+        <affiliation>Virginia Military Institute</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="course-site"
+        />
+    <sites
+        html="https://geoff-cox.github.io/vector-calc-course/stu/"
+        />
+    <onesentence>The student site of MA 301, Advanced Mathematics for Scientists and Engineers, at the Virginia Military Institute: guided lecture notes, written homework, tests and reviews, syllabus and a Calculus 3 review.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

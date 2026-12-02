@@ -1,0 +1,19 @@
+# Catalog status of kerr-MSC3
+
+entry: kerr-MSC3
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://gabekerr.github.io/scholars/
+html-built: 2026-12-01
+html-pages-read: 32
+source: https://github.com/gabekerr/scholars
+source-branch: main
+source-commit: 3ac3a9e699ab376b9bd886565a060525a24ec7af
+source-commit-date: 2026-12-01
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (colophon, 2020-2023 Gabriel Kerr; repository created 2023, so no year, decision 86)
+
+history:
+2026-12-01  added to the catalog from the live book (32 pages) and source at 3ac3a9e; html built 2026-12-01; status OK

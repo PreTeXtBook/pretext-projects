@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="freeman-M160" updated="2026-12-01">
+    <title>Math 160 Calculus for Physical Scientists 1</title>
+    <author>
+        <displayname>Hilary Freeman</displayname>
+        <affiliation>Colorado State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/hilarytf/improved-octo-pretext-2025"
+        html="https://hilarytf.github.io/improved-octo-pretext-2025/"
+        />
+    <onesentence>Notes for Math 160, Calculus for Physical Scientists 1, at Colorado State University: limits and derivatives.</onesentence>
+</project>

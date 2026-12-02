@@ -1,0 +1,19 @@
+# Catalog status of buske-M221
+
+entry: buske-M221
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://drbuske.github.io/Math221/course/
+html-built: 2026-10-06
+html-pages-read: 113
+source: https://github.com/drbuske/Math221
+source-branch: main
+source-commit: 079ec92d9c0d8ed3b756ac57c94c6834a19d1798
+source-commit-date: 2026-10-06
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (113 pages) and source at 079ec92; html built 2026-10-06; status OK
