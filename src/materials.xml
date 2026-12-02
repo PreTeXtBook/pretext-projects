@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="hallas-MTH108.xml"/>
     <xi:include href="hindeleh-MTH110.xml"/>
     <xi:include href="ramsey-MTH20.xml"/>
     <xi:include href="bouchard-MAPH464.xml"/>
