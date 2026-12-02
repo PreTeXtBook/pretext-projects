@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="dyrlandweaver-CG" updated="2026-12-01">
+    <title>Computer Graphics</title>
+    <subtitle>A Language Agnostic Guide to Fakin’ It</subtitle>
+    <author>
+        <displayname>JonAlf Dyrland-Weaver</displayname>
+        <affiliation>Stuyvesant High School</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="cs"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        html="https://stuycs.org/graphics-book/"
+        />
+    <onesentence>Computer graphics without a particular programming language: lines, matrices and transformations, curves, 3D shapes and polygons, motion and lighting.</onesentence>
+</project>
