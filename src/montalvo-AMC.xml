@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="montalvo-AMC" updated="2026-12-01">
+    <title>Aerospace Mechanics and Controls</title>
+    <subtitle>Planes, Rockets, Quadcopters, Satellites and everything in between</subtitle>
+    <author>
+        <displayname>Carlos Montalvo</displayname>
+        <affiliation>University of South Alabama</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="engr"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/cmontalvo251/aerospace-mechanics-controls"
+        html="https://cmontalvo251.github.io/aerospace-mechanics-controls/"
+        />
+    <onesentence>Mechanics and control of planes, rockets, quadcopters and satellites: particle and rigid-body dynamics, attitude, equations of motion, external forces and moments, and numerical integration.</onesentence>
+</project>

@@ -1,0 +1,20 @@
+# Catalog status of montalvo-AMC
+
+entry: montalvo-AMC
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://cmontalvo251.github.io/aerospace-mechanics-controls/
+html-built: 2026-09-08
+html-pages-read: 131
+source: https://github.com/cmontalvo251/aerospace-mechanics-controls
+source-branch: main
+source-commit: 66147c2f5eac63848c3eb7785129b515f618cce8
+source-commit-date: 2026-09-08
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (colophon)
+document-id-note: the source has the template's placeholder changeme
+
+history:
+2026-12-01  added to the catalog from the live book (131 pages) and source at 66147c2; html built 2026-09-08; status OK
