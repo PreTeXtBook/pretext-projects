@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="ericson-PFE.xml"/>
     <xi:include href="cooper-PGG.xml"/>
     <xi:include href="miller-PSADSP.xml"/>
     <xi:include href="miller-PSADSK.xml"/>

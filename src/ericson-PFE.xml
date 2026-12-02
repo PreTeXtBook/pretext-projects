@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ericson-PFE" updated="2026-12-01">
+    <title>Python for Everyone</title>
+    <subtitle>The PreTeXt Interactive Edition</subtitle>
+    <author>
+        <displayname>Barbara Ericson</displayname>
+        <affiliation>University of Michigan</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="3.0"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/RunestoneInteractive/py4e-int"
+        html="https://runestone.academy/ns/books/published/py4eint/"
+        />
+    <onesentence>An interactive edition of Python for Everybody: variables, conditionals, functions, loops, strings, files, lists, dictionaries, regular expressions and network programming, with worksheets.</onesentence>
+    <features
+        solutions="yes"
+        worksheets="yes"
+        />
+</project>
