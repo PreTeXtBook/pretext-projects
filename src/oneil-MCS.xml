@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="oneil-MCS" updated="2026-12-01">
+    <title>Mathematics in Contemporary Society</title>
+    <subtitle>A Work in Progress</subtitle>
+    <author>
+        <displayname>Elizabeth O'Neil</displayname>
+        <affiliation>Olympic College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/ekoneil8/Mathforlife"
+        html="https://ekoneil8.github.io/Mathforlife/"
+        />
+    <onesentence>Mathematics in contemporary society, pulling back the curtain on everyday mathematics: proportional reasoning, models, personal finance, statistics, counting and probability, and democracy.</onesentence>
+</project>
