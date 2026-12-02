@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="lyons-NJC" updated="2026-12-01">
+    <title>Not Just Calculus</title>
+    <subtitle>First-Year Introduction to Upper-Level Mathematics</subtitle>
+    <author url="mailto:lyons@lvc.edu">
+        <displayname>David W. Lyons</displayname>
+        <affiliation>Lebanon Valley College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2023"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://mathvista.org/not_just_calculus/"
+        />
+    <onesentence>A first-year introduction to upper-level mathematics, so that proof and structure come before the second year: basic tools, and planar algebra and geometry.</onesentence>
+</project>
