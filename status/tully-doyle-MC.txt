@@ -1,0 +1,20 @@
+# Catalog status of tully-doyle-MC
+
+entry: tully-doyle-MC
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://rtullydo.github.io/cryptography-notes/
+html-built: 2021-08-20
+html-pages-read: 44
+source: https://github.com/rtullydo/cryptography-notes
+source-branch: master
+source-commit: 4ad8ba0a829a357d4fe85b89e6a0d28f4bc6783a
+source-commit-date: 2021-08-20
+source-main: cryptography_master.xml
+document-id: none in the source
+licence-as-read: none stated
+course-note: the front page and preface say the notes are for a class first taught as an experimental section in Spring 2019; no course number
+
+history:
+2026-12-01  added to the catalog from the live book (44 pages) and source at 4ad8ba0; html built 2021-08-20; status OK
