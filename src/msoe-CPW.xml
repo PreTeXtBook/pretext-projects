@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="msoe-CPW" updated="2026-12-02">
+    <title>Calculus Preperation Workbook</title>
+    <author>
+        <displayname>Milwaukee School of Engineering</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/bryhtan/MSOE-Calculus"
+        html="https://bryhtan.github.io/MSOE-Calculus/"
+        />
+    <onesentence>A workbook preparing for calculus: the real numbers, exponents, simplifying expressions, solving equations, graphing, functions, exponentials and logarithms, and right-triangle and circle trigonometry.</onesentence>
+    <features
+        videos="yes"
+        />
+</project>
