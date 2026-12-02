@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="maccombs-C1" updated="2026-12-01">
+    <title>Calculus 1</title>
+    <subtitle>MSU MTH132</subtitle>
+    <author>
+        <displayname>Ryan Maccombs</displayname>
+        <affiliation>Michigan State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/maccomb1/MSU-MTH132"
+        html="https://maccomb1.github.io/MSU-MTH132/"
+        />
+    <onesentence>A book for MTH 132, Calculus I, at Michigan State University: precalculus review, limits and continuity, the derivative and its applications, and integrals, with a formula sheet.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
