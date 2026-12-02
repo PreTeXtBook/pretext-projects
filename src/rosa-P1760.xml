@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="rosa-P1760" updated="2026-12-01">
+    <title>Focused Physics I</title>
+    <subtitle>Phys 1760 Fall 2026</subtitle>
+    <author>
+        <displayname>Augusto Medeiros da Rosa</displayname>
+        <affiliation>Washington University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="physics"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/amrosa/focused-physics"
+        html="https://amrosa.github.io/focused-physics/course/"
+        />
+    <onesentence>The course site of Phys 1760, Focused Physics I, at Washington University, Fall 2026: course documents, reading guides and quizzes, in-class activities, reflection assignments, homework and challenge problems.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

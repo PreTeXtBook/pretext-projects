@@ -1,0 +1,19 @@
+# Catalog status of rosa-P1760
+
+entry: rosa-P1760
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://amrosa.github.io/focused-physics/course/
+html-built: 2026-10-30
+html-pages-read: 73
+source: https://github.com/amrosa/focused-physics
+source-branch: main
+source-commit: 072cd62b8f5ed968fd46205df9395b15c8ef7837
+source-commit-date: 2026-10-30
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (73 pages) and source at 072cd62; html built 2026-10-30; status OK
