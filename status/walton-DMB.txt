@@ -1,0 +1,20 @@
+# Catalog status of walton-DMB
+
+entry: walton-DMB
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://dbrianwalton.github.io/math-models-biology/
+html-built: 2025-05-02
+html-pages-read: 38
+source: https://github.com/dbrianwalton/math-models-biology
+source-branch: main
+source-commit: d59095563fc91716298bf00dc91f6bf8a54c265b
+source-commit-date: 2025-03-25
+source-main: source/main.ptx
+document-id: dmb
+licence-as-read: CC BY-SA 4.0 (colophon)
+author-link-note: the colophon's website is the template's pretextbook.org
+
+history:
+2026-12-01  added to the catalog from the live book (38 pages) and source at d590955; html built 2025-05-02; status OK
