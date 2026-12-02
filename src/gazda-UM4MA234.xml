@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="gazda-UM4MA234" updated="2026-12-01" xml:lang="fr-FR">
+    <title>Théorie algébrique des nombres</title>
+    <subtitle>UM4MA234 - Sorbonne Université</subtitle>
+    <author url="https://quentin.gazda.fr/">
+        <displayname>Quentin Gazda</displayname>
+        <affiliation>Sorbonne Université</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="grad"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/quentingazda/Theorie-algebrique-des-nombres-S1-2026-"
+        html="https://quentingazda.github.io/Theorie-algebrique-des-nombres-S1-2026-/"
+        />
+    <onesentence>Notes de cours du module UM4MA234 de Sorbonne Université, en théorie algébrique des nombres : nombres et entiers algébriques, corps de nombres, anneaux d'entiers, factorisation des idéaux et régulateur de Dirichlet.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

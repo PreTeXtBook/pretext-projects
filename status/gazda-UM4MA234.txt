@@ -1,0 +1,20 @@
+# Catalog status of gazda-UM4MA234
+
+entry: gazda-UM4MA234
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://quentingazda.github.io/Theorie-algebrique-des-nombres-S1-2026-/
+html-built: 2026-04-18
+html-pages-read: 32
+source: https://github.com/quentingazda/Theorie-algebrique-des-nombres-S1-2026-
+source-branch: main
+source-commit: 33de19b8d9e135485a7140e4fb312a9d616a1ecd
+source-commit-date: 2026-05-09
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated (the source's Creative Commons colophon is commented out)
+document-id-note: the source has the template's placeholder changeme
+
+history:
+2026-12-01  added to the catalog from the live book (32 pages) and source at 33de19b; html built 2026-04-18; status OK
