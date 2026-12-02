@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="walton-M231" updated="2026-12-01">
+    <title>Math 231 Calculus with Functions</title>
+    <subtitle>Notes on Core Learning Outcomes</subtitle>
+    <author>
+        <displayname>D. Brian Walton</displayname>
+        <affiliation>James Madison University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2022"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/dbrianwalton/math231"
+        html="https://dbrianwalton.github.io/math231/"
+        />
+    <onesentence>Notes on the core learning outcomes of Math 231, Calculus with Functions, at James Madison University.</onesentence>
+</project>
