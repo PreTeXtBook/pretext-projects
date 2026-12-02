@@ -1,0 +1,19 @@
+# Catalog status of gao-DS
+
+entry: gao-DS
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://zhengao00.github.io/fsu-pretext/course/
+html-built: 2026-04-26
+html-pages-read: 12
+source: https://github.com/zhengao00/fsu-pretext
+source-branch: main
+source-commit: 060649263c442047efe6708d9812025f4ce479e2
+source-commit-date: 2026-04-27
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (12 pages) and source at 0606492; html built 2026-04-26; status OK
