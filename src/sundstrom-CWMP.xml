@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="sundstrom-CWMP" updated="2026-12-01">
+    <title>Constructing and Writing Mathematical Proofs</title>
+    <subtitle>A Guide for Mathematics Students</subtitle>
+    <author url="http://www.tedsundstrom.com">
+        <displayname>Ted Sundstrom</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="3.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/gvsuoer/proofs-guide"
+        html="https://gvsuoer.github.io/proofs-guide/"
+        />
+    <onesentence>A guide for students learning to construct and write mathematical proofs.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
