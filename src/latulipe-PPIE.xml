@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="latulipe-PPIE" updated="2026-12-01">
+    <title>Python Programming, Interactivity and Ethics</title>
+    <subtitle>The PreTeXt Interactive Edition</subtitle>
+    <author>
+        <displayname>Celine Latulipe</displayname>
+        <affiliation>University of Manitoba</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.3"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://runestone.academy/ns/books/published/PPIE/"
+        />
+    <onesentence>An introduction to Python programming with event handling, interactivity and ethics, edited from How to Think Like a Computer Scientist.</onesentence>
+</project>
