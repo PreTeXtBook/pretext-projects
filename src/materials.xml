@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="sobieska-ELA.xml"/>
     <xi:include href="long-CLA.xml"/>
     <xi:include href="oldroyd-ALLN.xml"/>
     <xi:include href="gentry-MUSC222.xml"/>
