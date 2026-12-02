@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="silva-CMV" updated="2026-12-01" xml:lang="pt-BR">
+    <title>Cálculo M V</title>
+    <subtitle>notas de aula</subtitle>
+    <author url="mailto:eberson.silva@ufrpe.br">
+        <displayname>Eberson Ferreira da Silva</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <author>
+        <displayname>Ricardo Nunes Machado Junior</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://prof-ricardomachado.github.io/notas-calculo-mv/"
+        />
+    <onesentence>Notas de aula de Cálculo M V na Universidade Federal Rural de Pernambuco: caminhos e campos vetoriais, a integral de linha, rotacional e divergente.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
