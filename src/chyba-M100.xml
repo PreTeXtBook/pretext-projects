@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="chyba-M100" updated="2026-12-01">
+    <title>Math 100 Lecture Notes</title>
+    <subtitle>Spring 2024</subtitle>
+    <author>
+        <displayname>Monique Chyba</displayname>
+        <affiliation>University of Hawaiʻi at Mānoa</affiliation>
+    </author>
+    <author>
+        <displayname>Sarah Widiasih Post</displayname>
+        <affiliation>University of Hawaiʻi at Mānoa</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/sarahwidipost/Math100Text"
+        html="https://sarahwidipost.github.io/Math100Text/"
+        />
+    <onesentence>Lecture notes for Math 100 at the University of Hawaiʻi at Mānoa, Spring 2024: a chapter on Kahoʻolawe introducing units and unit conversion.</onesentence>
+</project>
