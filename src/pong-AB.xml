@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="pong-AB" updated="2026-12-01">
+    <title>Analysis for Beginners</title>
+    <author>
+        <displayname>Wai Yan Pong</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/wypong/analysis"
+        html="https://wypong.github.io/analysis/"
+        />
+    <onesentence>A first course in real analysis: the real numbers, sequences and series, continuity, differentiation, power series, integration and the interchange of limit operations.</onesentence>
+</project>
