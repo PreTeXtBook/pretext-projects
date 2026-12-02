@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bazett-IVC" updated="2026-12-01">
+    <title>Introduction to Vector Calculus</title>
+    <author>
+        <displayname>Trefor Bazett</displayname>
+        <affiliation>University of Victoria</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://web.uvic.ca/~tbazett/VectorCalculus/"
+        />
+    <onesentence>A video text introducing vector calculus, the first third of Math 204 at the University of Victoria, with exercises after the videos.</onesentence>
+    <features
+        videos="yes"
+        />
+</project>
