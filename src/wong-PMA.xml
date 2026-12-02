@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="wong-PMA" updated="2026-12-01">
+    <title>Physics of Media Arts</title>
+    <subtitle>Conceptual Physics for Students of the Media Arts</subtitle>
+    <author>
+        <displayname>Aaron Wong</displayname>
+        <affiliation>Nevada State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="physics"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/aaronwongnsc/Physics-of-Media-Arts"
+        html="https://aaronwongnsc.github.io/Physics-of-Media-Arts/"
+        />
+    <onesentence>Conceptual physics for students of the media arts: the scientific method and measurement, motion, Newton's laws, energy and momentum, simple machines and pressure, light, color and optics, sound and music, and electricity.</onesentence>
+</project>
