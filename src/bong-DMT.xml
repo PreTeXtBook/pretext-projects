@@ -2,7 +2,7 @@
 <project xml:id="bong-DMT" updated="2026-12-01">
     <title>A Discrete Mathematics Text</title>
     <subtitle>An attempt to write a book</subtitle>
-    <author>
+    <author url="https://sites.udel.edu/nhbong/">
         <displayname>Novi H. Bong</displayname>
         <affiliation>University of Delaware</affiliation>
     </author>

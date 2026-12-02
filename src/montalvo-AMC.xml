@@ -2,7 +2,7 @@
 <project xml:id="montalvo-AMC" updated="2026-12-01">
     <title>Aerospace Mechanics and Controls</title>
     <subtitle>Planes, Rockets, Quadcopters, Satellites and everything in between</subtitle>
-    <author>
+    <author url="http://www.aerialsystems.org/">
         <displayname>Carlos Montalvo</displayname>
         <affiliation>University of South Alabama</affiliation>
     </author>

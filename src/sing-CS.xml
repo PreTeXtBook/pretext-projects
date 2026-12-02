@@ -2,7 +2,7 @@
 <project xml:id="sing-CS" updated="2026-12-01">
     <title>Conic Sections</title>
     <subtitle>Using GeoGebra to explore Conic Sections</subtitle>
-    <author>
+    <author url="https://bb-math.com/bernd/home.html">
         <displayname>Bernd Sing</displayname>
         <affiliation>University of the West Indies, Cave Hill</affiliation>
     </author>

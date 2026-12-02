@@ -2,7 +2,7 @@
 <project xml:id="teitler-M507" updated="2026-12-01">
     <title>Analytic Number Theory Course Notes</title>
     <subtitle>Math 507, Spring 2024, Boise State University</subtitle>
-    <author>
+    <author url="https://zteitler.github.io">
         <displayname>Zach Teitler</displayname>
         <affiliation>Boise State University</affiliation>
     </author>

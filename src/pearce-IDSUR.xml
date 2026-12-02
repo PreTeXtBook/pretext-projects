@@ -2,7 +2,7 @@
 <project xml:id="pearce-IDSUR" updated="2026-12-01">
     <title>Introduction to Data Science Using R</title>
     <subtitle>Runestone Version 1</subtitle>
-    <author>
+    <author url="https://www.berea.edu/academics/departments-programs/computer-science/faculty-staff/dr-jan-pearce">
         <displayname>Jan Pearce</displayname>
         <affiliation>Berea College</affiliation>
     </author>

@@ -2,7 +2,7 @@
 <project xml:id="sing-MATH2305" updated="2026-12-01">
     <title>MATH2305 — Differential Equations</title>
     <subtitle>Lecture Notes</subtitle>
-    <author>
+    <author url="https://bb-math.com/bernd/home.html">
         <displayname>Bernd Sing</displayname>
         <affiliation>University of the West Indies, Cave Hill</affiliation>
     </author>

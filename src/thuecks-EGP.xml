@@ -2,7 +2,7 @@
 <project xml:id="thuecks-EGP" updated="2026-12-01">
     <title>Electronics: A Guide for Physicists</title>
     <subtitle>Version 0.1 (In Active Development)</subtitle>
-    <author>
+    <author url="https://www.washcoll.edu/people_departments/faculty/dthuecks2.php">
         <displayname>Derek J. Thuecks</displayname>
         <affiliation>Washington College</affiliation>
     </author>

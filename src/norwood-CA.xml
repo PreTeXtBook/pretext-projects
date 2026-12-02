@@ -2,7 +2,7 @@
 <project xml:id="norwood-CA" updated="2026-12-01">
     <title>Complex Analysis</title>
     <subtitle>Course notes for Math 423 at UNL</subtitle>
-    <author>
+    <author url="https://zachnorwood.github.io">
         <displayname>Zach Norwood</displayname>
         <affiliation>University of Nebraska-Lincoln</affiliation>
     </author>
