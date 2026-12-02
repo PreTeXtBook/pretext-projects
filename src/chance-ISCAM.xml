@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="chance-ISCAM" updated="2026-12-01">
+    <title>ISCAM: Investigating Statistical Concepts, Applications, and Methods</title>
+    <author>
+        <displayname>Beth L. Chance</displayname>
+        <affiliation>Cal Poly - San Luis Obispo</affiliation>
+    </author>
+    <author>
+        <displayname>Allan J. Rossman</displayname>
+        <affiliation>Cal Poly - San Luis Obispo</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://runestone.academy/ns/books/published/iscam/"
+        />
+    <onesentence>Investigating statistical concepts, applications and methods through investigations: probability and normal approximations for proportions, sampling, and onward through inference.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        />
+</project>
