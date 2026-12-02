@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hou-B" updated="2026-12-01">
+    <title>Biology</title>
+    <author>
+        <displayname>Entong Hou</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="science"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/0tickpulse/general-biology-notes"
+        html="https://0tickpulse.github.io/general-biology-notes/"
+        />
+    <onesentence>Notes on general biology: biomolecules, molecular analysis and enzymatic catalysis.</onesentence>
+</project>

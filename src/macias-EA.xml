@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="macias-EA" updated="2026-12-01" xml:lang="es">
+    <title>Estructuras Algebraicas</title>
+    <author>
+        <displayname>Josue Macias</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/josue-ma1/estructuras-algebra"
+        html="https://josue-ma1.github.io/estructuras-algebra/"
+        />
+    <onesentence>Estructuras algebraicas: teoría de números y teoría de grupos.</onesentence>
+</project>

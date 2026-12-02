@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="haynes-TSPS" updated="2026-12-01">
+    <title>Training Ship Patriot State</title>
+    <subtitle>Engineering Training Manual</subtitle>
+    <author>
+        <displayname>William Haynes</displayname>
+        <affiliation>Massachusetts Maritime Academy</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="engr"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/whaynes/NSMV"
+        html="https://whaynes.github.io/NSMV/"
+        />
+    <onesentence>The engineering training manual for the Massachusetts Maritime Academy's training ship Patriot State: main engines, electrical systems, propulsion machinery, auxiliary systems, fire and emergency equipment, watchstanding and casualty control.</onesentence>
+</project>

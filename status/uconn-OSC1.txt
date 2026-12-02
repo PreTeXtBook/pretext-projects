@@ -1,0 +1,18 @@
+# Catalog status of uconn-OSC1
+
+entry: uconn-OSC1
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://www2.math.uconn.edu/ClassHomePages/Math1071/Textbook2/
+html-built: 2023-01-12
+html-pages-read: 54
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-NC-SA 4.0 (colophon, 2020 Rice University; the link points to BY-SA)
+credits: Katie Hall, conversion to PreTeXt, and Kim Savinon and Katie Hall, editors of this edition, University of Connecticut (colophon)
+edition: Custom Business Calculus Edition
+course-note: Math1071 only in the address (decision 55)
+
+history:
+2026-12-01  added to the catalog from the live book (54 pages); html built 2023-01-12; status OK

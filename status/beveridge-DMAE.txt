@@ -1,0 +1,20 @@
+# Catalog status of beveridge-DMAE
+
+entry: beveridge-DMAE
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://mathbeveridge.github.io/math279/
+html-built: unknown
+html-pages-read: 34
+source: https://github.com/mathbeveridge/math279
+source-branch: main
+source-commit: 365f327b49c3f3dd2288ee705c741faf50f72259
+source-commit-date: 2026-11-30
+source-main: discrete.xml
+document-id: none in the source
+licence-as-read: none stated
+course-note: math279 only in the address (decision 55)
+
+history:
+2026-12-01  added to the catalog from the live book (34 pages) and source at 365f327; html built date unknown; status OK

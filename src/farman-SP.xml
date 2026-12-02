@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="farman-SP" updated="2026-12-01">
+    <title>Skeleton Proofs</title>
+    <author url="https://blakefarman.phd">
+        <displayname>Blake Farman</displayname>
+        <affiliation>Louisiana Tech University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://www.blakefarman.phd/proof-techniques/"
+        />
+    <onesentence>Skeleton proofs for the standard proof techniques of an introduction to proofs course, with worked examples: direct proof, contraposition, contradiction, biconditionals, quantified statements and induction.</onesentence>
+</project>

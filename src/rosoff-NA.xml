@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="rosoff-NA" updated="2026-12-01">
+    <title>Notes on Architecture</title>
+    <author>
+        <displayname>David W. Rosoff</displayname>
+        <affiliation>The College of Idaho</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="cs"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/daverosoff/cn160"
+        html="https://daverosoff.github.io/cn160/"
+        />
+    <onesentence>Notes on computer architecture with the Raspberry Pi Pico: Python on the Pico, the C SDK and assembly, with assignments.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        />
+</project>

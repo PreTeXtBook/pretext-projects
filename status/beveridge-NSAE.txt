@@ -1,0 +1,19 @@
+# Catalog status of beveridge-NSAE
+
+entry: beveridge-NSAE
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://mathbeveridge.github.io/netsci/
+html-built: unknown
+html-pages-read: 29
+source: https://github.com/mathbeveridge/netsci
+source-branch: main
+source-commit: 19b58af2da35f1c28ada4503fce6cbd06389c50e
+source-commit-date: 2026-04-17
+source-main: netsci.xml
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (29 pages) and source at 19b58af; html built date unknown; status OK

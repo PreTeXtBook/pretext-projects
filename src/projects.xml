@@ -1,5 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="haynes-TSPS.xml"/>
+    <xi:include href="hou-SS.xml"/>
+    <xi:include href="farman-SP.xml"/>
+    <xi:include href="beveridge-NSAE.xml"/>
+    <xi:include href="beveridge-ECAE.xml"/>
+    <xi:include href="beveridge-DMAE.xml"/>
+    <xi:include href="tully-doyle-NPDE.xml"/>
+    <xi:include href="mcalister-ADE.xml"/>
+    <xi:include href="rosoff-NA.xml"/>
+    <xi:include href="wilson-WSC.xml"/>
+    <xi:include href="uconn-OSC1.xml"/>
+    <xi:include href="fitch-LMC.xml"/>
+    <xi:include href="atchison-CRE.xml"/>
+    <xi:include href="smith-CPH.xml"/>
+    <xi:include href="geisler-C.xml"/>
+    <xi:include href="hou-B.xml"/>
+    <xi:include href="dayantsolmon-MT.xml"/>
+    <xi:include href="skiadas-RAN.xml"/>
+    <xi:include href="tully-doyle-NCA.xml"/>
+    <xi:include href="macias-EA.xml"/>
     <xi:include href="poulsen-PP.xml"/>
     <xi:include href="chih-TBS.xml"/>
     <xi:include href="giol-STA.xml"/>

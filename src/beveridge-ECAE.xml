@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="beveridge-ECAE" updated="2026-12-01">
+    <title>Enumerative Combinatorics</title>
+    <subtitle>Activities and Exercises</subtitle>
+    <author url="mailto:abeverid@macalester.edu">
+        <displayname>Andrew Beveridge</displayname>
+        <affiliation>Macalester College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/mathbeveridge/math379_f21"
+        html="https://mathbeveridge.github.io/math379_f21/"
+        />
+    <onesentence>Activities and exercises for enumerative combinatorics: counting, permutations, generating functions and graphs.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
