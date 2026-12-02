@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="clontz-WMD.xml"/>
     <xi:include href="levin-MSG.xml"/>
     <xi:include href="gilbert-SS.xml"/>
     <xi:include href="johnson-QW.xml"/>
