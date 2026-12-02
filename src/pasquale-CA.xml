@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="pasquale-CA" updated="2026-12-01">
+    <title>Circuit Analysis</title>
+    <author url="https://doctor-pasquale.com">
+        <displayname>Alyssa J. Pasquale</displayname>
+        <affiliation>College of DuPage</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2021"
+        />
+    <character
+        subject="engr"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://doctor-pasquale.com/circuits/"
+        />
+    <onesentence>Circuit analysis: circuit laws and theorems, operational amplifiers, capacitors and inductors, second-order circuits, and phasors and impedances.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        />
+</project>

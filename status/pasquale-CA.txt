@@ -1,0 +1,15 @@
+# Catalog status of pasquale-CA
+
+entry: pasquale-CA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://doctor-pasquale.com/circuits/
+html-built: 2026-10-06
+html-pages-read: 115
+source: none found
+document-id: unknown (no source)
+licence-as-read: the colophon's words say CC-BY-SA-NC, its link is CC BY-NC 4.0; the conditions of both kept, BY-NC-SA 4.0
+
+history:
+2026-12-01  added to the catalog from the live book (115 pages); html built 2026-10-06; status OK
