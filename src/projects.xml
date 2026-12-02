@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="gandini-IRTM.xml"/>
     <xi:include href="meyer-CLG.xml"/>
     <xi:include href="monti-ALG.xml"/>
     <xi:include href="dray-MNEG.xml"/>
