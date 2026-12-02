@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="pearce-AA" updated="2026-12-01">
+    <title>AI for All</title>
+    <author>
+        <displayname>Jan Pearce</displayname>
+        <affiliation>Berea College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/pearcej/ai4all"
+        html="https://runestone.academy/ns/books/published/ai4all/"
+        />
+    <onesentence>Artificial intelligence for every reader: its story, its place in education, search, the statistics it needs, machine learning, neural networks and its future.</onesentence>
+    <features
+        reading-questions="yes"
+        />
+</project>
