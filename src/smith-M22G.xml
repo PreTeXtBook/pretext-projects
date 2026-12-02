@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="smith-M22G" updated="2026-12-01">
+    <title>Math 22 Guide</title>
+    <author url="mailto:ssmith@greenriver.edu">
+        <displayname>Sam Smith</displayname>
+        <affiliation>Green River College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/michael-f-pahlow/Math-22-GRC"
+        html="https://michael-f-pahlow.github.io/Math-22-GRC/"
+        />
+    <onesentence>A guide for Math 22 at Green River College, in seasons: mathematical operations, negative numbers, fractions, decimals and percents, variables and formulas, and equations.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

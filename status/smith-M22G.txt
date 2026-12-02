@@ -1,0 +1,20 @@
+# Catalog status of smith-M22G
+
+entry: smith-M22G
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://michael-f-pahlow.github.io/Math-22-GRC/
+html-built: 2026-08-21
+html-pages-read: 86
+source: https://github.com/michael-f-pahlow/Math-22-GRC
+source-branch: main
+source-commit: 019a1dd9f0d08922b90a08213057e7df17264c05
+source-commit-date: 2026-08-21
+source-main: source/main.ptx
+document-id: math22guide
+licence-as-read: none stated
+credits: Michael Pahlow, editor (title page)
+
+history:
+2026-12-01  added to the catalog from the live book (86 pages) and source at 019a1dd; html built 2026-08-21; status OK
