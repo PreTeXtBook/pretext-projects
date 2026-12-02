@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="rooney-LADE" updated="2026-12-01">
+    <title>Linear Algebra and Differential Equations</title>
+    <author>
+        <displayname>Frank Rooney</displayname>
+        <affiliation>University of Wisconsin, Madison</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/divteq0/DivTeq.github-io"
+        html="https://divteq0.github.io/DivTeq.github-io/"
+        />
+    <onesentence>Differential equations for Math 234 at the University of Wisconsin-Madison, begun with separable and first-order linear equations.</onesentence>
+</project>
