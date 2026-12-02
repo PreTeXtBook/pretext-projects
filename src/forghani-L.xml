@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="forghani-L" updated="2026-12-01">
+    <title>Logic</title>
+    <subtitle>MATH 103 Supplementary Materials</subtitle>
+    <author>
+        <displayname>Behrang Forghani</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/entropy-rw/MATH103-Logic"
+        html="https://entropy-rw.github.io/MATH103-Logic/"
+        />
+    <onesentence>Supplementary materials on logic for MATH 103: statements and connectives, logical equivalence, negation and quantifiers, and arguments, with the course requirements.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
