@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="silva-CNI" updated="2026-12-01" xml:lang="pt-BR">
+    <title>Cálculo NI</title>
+    <subtitle>notas de aula</subtitle>
+    <author url="mailto:clessius.silva@ufrpe.br">
+        <displayname>Clessius Silva</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <author>
+        <displayname>Leon Silva</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <author>
+        <displayname>Ricardo Machado</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://prof-ricardomachado.github.io/notas-calculo-ni/"
+        />
+    <onesentence>Notas de aula de Cálculo NI na Universidade Federal Rural de Pernambuco: funções, limites e derivadas.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
