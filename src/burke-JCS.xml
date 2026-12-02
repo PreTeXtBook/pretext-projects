@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="burke-JCS" updated="2026-12-01">
+    <title>Java for Computer Science</title>
+    <subtitle>Core Principles and Practice</subtitle>
+    <author url="mailto:mburke1@ccri.edu">
+        <displayname>Maggie Burke</displayname>
+        <affiliation>Community College of Rhode Island</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/professorburke/java-book"
+        html="https://professorburke.github.io/java-book/"
+        />
+    <onesentence>Java for computer science students: selection, repetition and files, methods, objects and classes, arrays and algorithms, and the design of object systems.</onesentence>
+    <features
+        reading-questions="yes"
+        />
+</project>
