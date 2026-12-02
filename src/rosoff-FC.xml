@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="rosoff-FC" updated="2026-12-01">
+    <title>Foundations of computation</title>
+    <subtitle>DRAFT EDITION</subtitle>
+    <author>
+        <displayname>David W. Rosoff</displayname>
+        <affiliation>The College of Idaho</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2023"
+        />
+    <character
+        subject="cs"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/daverosoff/cn350"
+        html="https://daverosoff.github.io/cn350/"
+        />
+    <onesentence>A draft text with assignments for a course in the foundations of computation at The College of Idaho: proofs, finite automata, context-free languages, Turing machines and undecidability.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        />
+</project>

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="rosoff-FC.xml"/>
     <xi:include href="bazett-IVC.xml"/>
     <xi:include href="upenn-DIC.xml"/>
     <xi:include href="giol-CA.xml"/>
