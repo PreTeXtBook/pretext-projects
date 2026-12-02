@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="eisworth-NPT" updated="2026-12-01">
+    <title>Notes on PCF Theory</title>
+    <author>
+        <displayname>Todd Eisworth</displayname>
+        <affiliation>Ohio University</affiliation>
+    </author>
+    <author>
+        <displayname>Menachem Kojman</displayname>
+        <affiliation>Ben-Gurion University of the Negev</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="research"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/toddeisworth/dummies"
+        html="https://toddeisworth.github.io/dummies/"
+        />
+    <onesentence>Notes on PCF theory: ordinal-valued functions and the theory of exact upper bounds.</onesentence>
+</project>

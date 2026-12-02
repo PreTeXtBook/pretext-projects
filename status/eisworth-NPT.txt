@@ -1,0 +1,19 @@
+# Catalog status of eisworth-NPT
+
+entry: eisworth-NPT
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://toddeisworth.github.io/dummies/
+html-built: 2024-11-02
+html-pages-read: 15
+source: https://github.com/toddeisworth/dummies
+source-branch: main
+source-commit: 0568371aa495b0ee05e842e077e5aee234ed5ecf
+source-commit-date: 2024-11-02
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (15 pages) and source at 0568371; html built 2024-11-02; status OK
