@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="innodems-G11M" updated="2026-12-01">
+    <title>Grade 11 Mathematics</title>
+    <subtitle>Learners’ Book</subtitle>
+    <author url="mailto:contact@innodems.org">
+        <displayname>INNODEMS</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        landing="https://innodems.github.io/CBC-Grade-11-Maths/"
+        html="https://innodems.github.io/CBC-Grade-11-Maths/student/"
+        source="https://github.com/innodems/CBC-Grade-11-Maths"
+        />
+    <onesentence>A grade 11 mathematics learners' book for Kenya's competency-based curriculum: quadratics, irrational numbers, inequalities, logarithms, sequences and series, matrices, measurement and geometry, and statistics and probability.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        />
+</project>
