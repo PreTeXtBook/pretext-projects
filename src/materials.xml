@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="geisendorfer-STAT250.xml"/>
     <xi:include href="nelsen-QUAN2010.xml"/>
     <xi:include href="mathison-PEC.xml"/>
     <xi:include href="eisenberg-M1044.xml"/>
