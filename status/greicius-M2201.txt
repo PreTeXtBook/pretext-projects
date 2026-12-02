@@ -1,0 +1,19 @@
+# Catalog status of greicius-M2201
+
+entry: greicius-M2201
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://agreicius.github.io/220-1/
+html-built: 2024-12-04
+html-pages-read: 37
+source: https://github.com/agreicius/220-1
+source-branch: main
+source-commit: 38dcac862041172d1eae1631e46ab7215e0466a0
+source-commit-date: 2025-07-10
+source-main: source/main.ptx
+document-id: nusinglediffcalc
+licence-as-read: CC BY-SA 4.0 (colophon; the template's 2024-2025 You, so no year)
+
+history:
+2026-12-01  added to the catalog from the live book (37 pages) and source at 38dcac8; html built 2024-12-04; status OK

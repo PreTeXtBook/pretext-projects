@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="greicius-M2201" updated="2026-12-01">
+    <title>Math 220-1 Single-variable differential calculus</title>
+    <subtitle>Kursobjekt</subtitle>
+    <author>
+        <displayname>Aaron Greicius</displayname>
+        <affiliation>Northwestern University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/agreicius/220-1"
+        html="https://agreicius.github.io/220-1/"
+        />
+    <onesentence>A Kursobjekt (course object) for Math 220-1, single-variable differential calculus, at Northwestern University: notation, definitions, theory and procedures, examples, interactives, and dicta.</onesentence>
+</project>
