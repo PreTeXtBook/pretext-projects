@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="zhang-IAR.xml"/>
     <xi:include href="miller-HTLCS.xml"/>
     <xi:include href="ericson-HTLCSC.xml"/>
     <xi:include href="braught-GK.xml"/>
