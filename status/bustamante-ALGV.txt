@@ -1,0 +1,16 @@
+# Catalog status of bustamante-ALGV
+
+entry: bustamante-ALGV
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://rel-math.communaute.usherbrooke.ca/rel-al/
+html-built: 2026-10-29
+html-pages-read: 64
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-NC-SA 4.0 (colophon link)
+course-note: the colophon says preliminary versions were used in MAT902 at Sherbrooke; the note to teachers offers the notes for any college-level linear algebra course
+
+history:
+2026-12-01  added to the catalog from the live book (64 pages); html built 2026-10-29; status OK
