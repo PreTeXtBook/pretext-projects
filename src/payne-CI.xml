@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="payne-CI" updated="2026-12-01">
+    <title>Calculus I</title>
+    <subtitle>MAT 2417</subtitle>
+    <author>
+        <displayname>Cathrine Payne</displayname>
+        <affiliation>Winston-Salem State University</affiliation>
+    </author>
+    <author>
+        <displayname>Aaron Rapp</displayname>
+        <affiliation>Winston-Salem State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/mathprof337/wssu-calc1"
+        html="https://mathprof337.github.io/wssu-calc1/"
+        />
+    <onesentence>Class slides for MAT 2417, Calculus I, at Winston-Salem State University, section by section from an introduction to limits.</onesentence>
+</project>

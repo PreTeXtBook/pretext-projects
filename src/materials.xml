@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="payne-CI.xml"/>
     <xi:include href="kersey-CI.xml"/>
     <xi:include href="menz-CET.xml"/>
     <xi:include href="lemesurier-C3.xml"/>
