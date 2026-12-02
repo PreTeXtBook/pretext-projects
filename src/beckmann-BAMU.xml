@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="beckmann-BAMU" updated="2026-12-01">
+    <title>Beginning Algebra Made Useful</title>
+    <author>
+        <displayname>Charlene E. Beckmann</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/gvsuoer/beckmann-textbook"
+        html="https://gvsuoer.github.io/beckmann-textbook/"
+        />
+    <onesentence>Beginning algebra made useful by quantifying everyday situations, from commuting to buying pizza: learning mathematics, linear functions and their uses, and quadratic functions, with worksheets throughout.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

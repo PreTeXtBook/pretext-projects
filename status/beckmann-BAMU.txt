@@ -1,0 +1,19 @@
+# Catalog status of beckmann-BAMU
+
+entry: beckmann-BAMU
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://gvsuoer.github.io/beckmann-textbook/
+html-built: 2022-11-16
+html-pages-read: 173
+source: https://github.com/gvsuoer/beckmann-textbook
+source-branch: main
+source-commit: 5469e53d8845d78cab19b445c9b3ac14bc943c1d
+source-commit-date: 2022-11-16
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-NC-SA 4.0 (colophon words and link; the 3.0 link is in a credit)
+
+history:
+2026-12-01  added to the catalog from the live book (173 pages) and source at 5469e53; html built 2022-11-16; status OK

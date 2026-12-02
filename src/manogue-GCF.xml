@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="manogue-GCF" updated="2026-12-01">
+    <title>THE GEOMETRY OF CENTRAL FORCES</title>
+    <author url="mailto:corinne@physics.oregonstate.edu">
+        <displayname>Corinne A. Manogue</displayname>
+        <affiliation>Oregon State University</affiliation>
+    </author>
+    <author url="https://sites.science.oregonstate.edu/~tevian/">
+        <displayname>Tevian Dray</displayname>
+        <affiliation>Oregon State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-ND"
+        version="3.0"
+        pub-year="2009"
+        />
+    <character
+        subject="physics"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        html="https://books.physics.oregonstate.edu/GCF/"
+        />
+    <onesentence>The central force problem from a geometric point of view, with its mathematical preliminaries: power series, vector spaces, differential equations, Fourier series and eigen expansions, then the classical and quantum central force problems.</onesentence>
+</project>

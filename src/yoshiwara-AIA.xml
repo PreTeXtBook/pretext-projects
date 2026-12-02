@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="yoshiwara-AIA" updated="2026-12-01">
+    <title>Activities for Intermediate Algebra</title>
+    <author url="https://yoshiwarabooks.org/">
+        <displayname>Katherine Yoshiwara</displayname>
+        <affiliation>Los Angeles Pierce College</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.2"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/kyoshiwara/int-alg-activities"
+        html="https://kyoshiwara.github.io/int-alg-activities/"
+        />
+    <onesentence>Classroom activities that follow the first chapters of the author's Intermediate Algebra: linear models and their applications, quadratic models and their applications, and functions and their graphs.</onesentence>
+</project>

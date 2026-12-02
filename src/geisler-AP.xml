@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="geisler-AP" updated="2026-12-01">
+    <title>Algebra and Precalculus</title>
+    <subtitle>A Practical Guide</subtitle>
+    <author>
+        <displayname>Cameron Geisler</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://camerongeisler.github.io/algebra-precalculus/frontmatter.html"
+        source="https://github.com/camerongeisler/algebra-precalculus"
+        />
+    <onesentence>A practical guide to algebra and precalculus: algebra review, functions and their properties, quadratic, polynomial, rational, radical, absolute value, exponential and logarithmic functions, sequences and series, trigonometry, and 3D geometry.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        projects="yes"
+        />
+</project>

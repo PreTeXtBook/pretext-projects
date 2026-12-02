@@ -1,0 +1,16 @@
+# Catalog status of denette-AP
+
+entry: denette-AP
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://runestone.academy/ns/books/published/applied-precalculus/
+html-built: unknown
+html-pages-read: 70
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-NC-ND 4.0 (colophon, 2020-2026)
+credits: Kyle Monette, collaborator for the online version (title page)
+
+history:
+2026-12-01  added to the catalog from the live book (70 pages); html built date unknown; status OK

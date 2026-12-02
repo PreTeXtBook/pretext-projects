@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="flcc-AIF" updated="2026-12-01">
+    <title>Algebra and Introduction to Functions</title>
+    <author>
+        <displayname>FLCC Mathematics Department</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/flccmathtexts/flccmathtexts.github.io"
+        html="https://flccmathtexts.github.io/"
+        />
+    <onesentence>Algebra and an introduction to functions: foundations of arithmetic and algebra, solving equations, foundations of functions, and linear functions.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fisher-CAFH" updated="2026-12-01">
+    <title>College Algebra from Here</title>
+    <subtitle>Reasoning with Symbols and Structure (Including Trigonometry)</subtitle>
+    <author>
+        <displayname>Forest Fisher</displayname>
+        <affiliation>Guttman Community College (CUNY)</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/forest-fisher/college-algebra-from-here"
+        html="https://forest-fisher.github.io/college-algebra-from-here/"
+        />
+    <onesentence>College algebra built on reasoning with symbols and structure: quantities that vary and functions, linear, exponential, logarithmic and quadratic functions, and trigonometry.</onesentence>
+</project>

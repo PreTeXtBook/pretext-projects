@@ -1,0 +1,20 @@
+# Catalog status of geisler-AP
+
+entry: geisler-AP
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://camerongeisler.github.io/algebra-precalculus/frontmatter.html
+html-built: unknown
+html-pages-read: 86
+source: https://github.com/camerongeisler/algebra-precalculus
+source-branch: master
+source-commit: fcb541d364e876fb72bc25752c3e1a80b89592b0
+source-commit-date: 2026-02-19
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated (the source's colophon has only the template's My Website)
+address-note: the book's own address serves a download, not a page; entered at frontmatter.html
+
+history:
+2026-12-01  added to the catalog from the live book (86 pages) and source at fcb541d; html built date unknown; status OK

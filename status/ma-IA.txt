@@ -1,0 +1,19 @@
+# Catalog status of ma-IA
+
+entry: ma-IA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://bohrium2b.github.io/Alg1Textbook/
+html-built: 2023-09-17
+html-pages-read: 17
+source: https://github.com/bohrium2b/Alg1Textbook
+source-branch: main
+source-commit: 5fee0fe0c8102093941267a5705b8452113934e5
+source-commit-date: 2023-10-06
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: all rights reserved (colophon: 2020-2023 Dalton Ma All Rights Reserved; repository created 2023, so no year: decision 86)
+
+history:
+2026-12-01  added to the catalog from the live book (17 pages) and source at 5fee0fe; html built 2023-09-17; status OK

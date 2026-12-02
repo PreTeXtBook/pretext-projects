@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="manogue-GSF" updated="2026-12-01">
+    <title>THE GEOMETRY OF STATIC FIELDS</title>
+    <author url="mailto:corinne@physics.oregonstate.edu">
+        <displayname>Corinne A. Manogue</displayname>
+        <affiliation>Oregon State University</affiliation>
+    </author>
+    <author url="https://sites.science.oregonstate.edu/~tevian/">
+        <displayname>Tevian Dray</displayname>
+        <affiliation>Oregon State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-ND"
+        version="3.0"
+        pub-year="2009"
+        />
+    <character
+        subject="physics"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        html="https://books.physics.oregonstate.edu/GSF/"
+        />
+    <onesentence>Static electric fields from a geometric point of view, with the vector calculus they need: potentials from discrete and continuous sources, differentials and integration, step and delta functions, gradient, electric fields and Gauss's law, conservative fields and energy, and currents.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        />
+</project>
