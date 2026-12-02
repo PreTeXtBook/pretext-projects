@@ -101,6 +101,32 @@ interest to the individuals named above.
     <!-- multiple authors, all colleagues  -->
     <affiliation></affiliation>
 
+    <!-- Translation                                                  -->
+
+    <!-- translation (optional)                                       -->
+    <!--   * the project translates another work into the language    -->
+    <!--     of project/@xml:lang, and has an entry of its own        -->
+    <!--   * "author" names the authors of the original work, written -->
+    <!--     as in the original's entry                               -->
+    <!--   * @of (required): the xml:id of the original's entry, or   -->
+    <!--     several separated by spaces; the page links each one,    -->
+    <!--     and each original's entry lists its translations         -->
+    <!--   * @adapted (optional): "yes" when the work calls itself an -->
+    <!--     adaptation as well as a translation                      -->
+    <!--   * @method (optional): "machine" for a machine translation, -->
+    <!--     "machine-assisted" for a translator working with a       -->
+    <!--     machine translation; the page says so                    -->
+    <!--   * translator (optional, repeatable): written like "author" -->
+    <!--     (@url, displayname, affiliation); none when the work     -->
+    <!--     names no translator, and the entry is then named for the -->
+    <!--     site that publishes it                                   -->
+    <!--   * uncomment the next lines to employ                       -->
+    <!-- <translation of="judson-AATA">                               -->
+    <!--     <translator url="https://example.org/">                  -->
+    <!--         <displayname>Antonio Behn</displayname>              -->
+    <!--     </translator>                                            -->
+    <!-- </translation>                                               -->
+
     <!-- License/Terms of Distribution -->
 
     <!-- N.B. "license" refers to the status of editable source, not  -->

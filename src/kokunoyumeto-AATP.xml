@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kokunoyumeto-AATP" updated="2026-12-02" xml:lang="id-ID">
+    <title>Aljabar Abstrak</title>
+    <subtitle>Teori dan Penerapan — Edisi Bahasa Indonesia</subtitle>
+    <author url="https://judsonbooks.org/about-the-author/">
+        <displayname>Thomas W. Judson</displayname>
+        <affiliation>Stephen F. Austin State University</affiliation>
+    </author>
+    <translation of="judson-AATA" method="machine"/>
+    <license
+        code="GFDL"
+        version="1.3"
+        pub-year="1997"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/KokunoYumeto/abstract-algebra-theory-and-applications-id"
+        html="https://kokunoyumeto.github.io/abstract-algebra-theory-and-applications-id/"
+        />
+    <onesentence>Mata kuliah pengantar aljabar abstrak standar untuk dua semester: grup, gelanggang, dan lapangan, serta topik lain seperti teori Galois, dengan komputasi dan penerapan yang tidak sederhana. ("Abstract Algebra: Theory and Applications")</onesentence>
+    <features
+        hints="yes"
+        reading-questions="yes"
+        />
+</project>

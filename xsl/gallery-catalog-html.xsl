@@ -374,16 +374,42 @@ interest to the individuals named above.
             <span class="authors">
                 <xsl:apply-templates select="author"/>
             </span>
-            <!-- a book not in English says which language it is in -->
+            <!-- a book not in English says which language it is in;  -->
+            <!-- a translation names its translators, and says when    -->
+            <!-- it is a machine translation or machine-assisted       -->
             <xsl:if test="@xml:lang and not(starts-with(@xml:lang, 'en'))">
                 <xsl:text> </xsl:text>
                 <span class="language">
                     <xsl:text>(in </xsl:text>
                     <xsl:apply-templates select="." mode="language-name"/>
+                    <xsl:choose>
+                        <xsl:when test="translation/@method = 'machine' or translation/@method = 'machine-assisted'">
+                            <xsl:text>, </xsl:text>
+                            <xsl:apply-templates select="translation" mode="kind"/>
+                            <xsl:if test="translation/translator">
+                                <xsl:text> by </xsl:text>
+                                <xsl:apply-templates select="translation/translator"/>
+                            </xsl:if>
+                        </xsl:when>
+                        <xsl:when test="translation/translator">
+                            <xsl:choose>
+                                <xsl:when test="translation/@adapted = 'yes'">
+                                    <xsl:text>, translated and adapted by </xsl:text>
+                                </xsl:when>
+                                <xsl:otherwise>
+                                    <xsl:text>, translated by </xsl:text>
+                                </xsl:otherwise>
+                            </xsl:choose>
+                            <xsl:apply-templates select="translation/translator"/>
+                        </xsl:when>
+                    </xsl:choose>
                     <xsl:text>)</xsl:text>
                 </span>
             </xsl:if>
         </div>
+        <!-- a translation links its originals, an original its translations -->
+        <xsl:apply-templates select="translation"/>
+        <xsl:apply-templates select="." mode="translations"/>
         <!-- "onesentence" is required, once enforced can drop test on "description" -->
         <xsl:if test="onesentence|description">
             <div class="blurb">
@@ -402,6 +428,117 @@ interest to the individuals named above.
             <xsl:apply-templates select="license"/>
         </div>
     </div>
+</xsl:template>
+
+<!-- A translation links the entry of each work it translates, -->
+<!-- named in its @of, separated by spaces                     -->
+<xsl:template match="translation">
+    <xsl:variable name="ids" select="concat(' ', normalize-space(@of), ' ')"/>
+    <xsl:variable name="originals" select="/register/project[contains($ids, concat(' ', @xml:id, ' '))]"/>
+    <xsl:if test="$originals">
+        <div class="translation">
+            <xsl:apply-templates select="." mode="kind">
+                <xsl:with-param name="capital" select="true()"/>
+            </xsl:apply-templates>
+            <xsl:text> of </xsl:text>
+            <xsl:for-each select="$originals">
+                <xsl:sort select="title"/>
+                <xsl:if test="position() > 1">
+                    <xsl:choose>
+                        <xsl:when test="position() = last()">
+                            <xsl:text> and </xsl:text>
+                        </xsl:when>
+                        <xsl:otherwise>
+                            <xsl:text>, </xsl:text>
+                        </xsl:otherwise>
+                    </xsl:choose>
+                </xsl:if>
+                <a href="#{@xml:id}">
+                    <i>
+                        <xsl:value-of select="title"/>
+                        <xsl:if test="subtitle/node()">
+                            <xsl:text>: </xsl:text>
+                            <xsl:value-of select="subtitle"/>
+                        </xsl:if>
+                    </i>
+                </a>
+            </xsl:for-each>
+            <xsl:text>.</xsl:text>
+        </div>
+    </xsl:if>
+</xsl:template>
+
+<!-- A work lists its translations in the catalog, by language -->
+<xsl:template match="project" mode="translations">
+    <xsl:variable name="id" select="concat(' ', @xml:id, ' ')"/>
+    <xsl:variable name="translations" select="/register/project[contains(concat(' ', normalize-space(translation/@of), ' '), $id)]"/>
+    <xsl:if test="$translations">
+        <div class="translations">
+            <xsl:text>Translations: </xsl:text>
+            <xsl:for-each select="$translations">
+                <xsl:sort select="@xml:lang"/>
+                <xsl:if test="position() > 1">
+                    <xsl:text>, </xsl:text>
+                </xsl:if>
+                <a href="#{@xml:id}">
+                    <xsl:apply-templates select="." mode="language-name"/>
+                </a>
+                <xsl:if test="translation/@method = 'machine' or translation/@method = 'machine-assisted'">
+                    <xsl:text> (</xsl:text>
+                    <xsl:apply-templates select="translation" mode="kind"/>
+                    <xsl:text>)</xsl:text>
+                </xsl:if>
+            </xsl:for-each>
+            <xsl:text>.</xsl:text>
+        </div>
+    </xsl:if>
+</xsl:template>
+
+<!-- The kind of a translation, from its @method and @adapted:   -->
+<!-- "translation", "machine translation" or "machine-assisted   -->
+<!-- translation", then "and adaptation" when it is adapted too  -->
+<xsl:template match="translation" mode="kind">
+    <xsl:param name="capital" select="false()"/>
+    <xsl:choose>
+        <xsl:when test="@method = 'machine' and $capital">
+            <xsl:text>Machine translation</xsl:text>
+        </xsl:when>
+        <xsl:when test="@method = 'machine'">
+            <xsl:text>machine translation</xsl:text>
+        </xsl:when>
+        <xsl:when test="@method = 'machine-assisted' and $capital">
+            <xsl:text>Machine-assisted translation</xsl:text>
+        </xsl:when>
+        <xsl:when test="@method = 'machine-assisted'">
+            <xsl:text>machine-assisted translation</xsl:text>
+        </xsl:when>
+        <xsl:when test="$capital">
+            <xsl:text>Translation</xsl:text>
+        </xsl:when>
+        <xsl:otherwise>
+            <xsl:text>translation</xsl:text>
+        </xsl:otherwise>
+    </xsl:choose>
+    <xsl:if test="@adapted = 'yes'">
+        <xsl:text> and adaptation</xsl:text>
+    </xsl:if>
+</xsl:template>
+
+<!-- A translator is written like an author -->
+<xsl:template match="translator">
+    <xsl:if test="preceding-sibling::translator">
+        <xsl:text>, </xsl:text>
+    </xsl:if>
+    <xsl:choose>
+        <xsl:when test="not(normalize-space(@url) = '')">
+            <a href="{@url}" target="_blank">
+                <xsl:apply-templates select="displayname"/>
+            </a>
+        </xsl:when>
+        <xsl:otherwise>
+            <xsl:apply-templates select="displayname"/>
+        </xsl:otherwise>
+    </xsl:choose>
 </xsl:template>
 
 <!-- English name of a project's language, from its xml:lang -->

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kokunoyumeto-MAL" updated="2026-12-02" xml:lang="id-ID">
+    <title>Memahami Aljabar Linear</title>
+    <author url="https://davidaustinm.github.io/">
+        <displayname>David Austin</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <translation of="austin-ula" method="machine"/>
+    <license
+        code="CC"
+        variant="BY"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/KokunoYumeto/understanding-linear-algebra-id"
+        html="https://kokunoyumeto.github.io/understanding-linear-algebra-id/"
+        />
+    <onesentence>Buku teks untuk pengantar aljabar linear satu semester yang tidak mensyaratkan kalkulus, dengan penekanan pada pemikiran konseptual, penerapan yang memotivasi, dan komputasi. ("Understanding Linear Algebra")</onesentence>
+</project>

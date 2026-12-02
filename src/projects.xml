@@ -1,5 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="kokunoyumeto-MAL.xml"/>
+    <xi:include href="kokunoyumeto-TPBI.xml"/>
+    <xi:include href="kokunoyumeto-MDPT.xml"/>
+    <xi:include href="kokunoyumeto-KT.xml"/>
+    <xi:include href="kokunoyumeto-AATP.xml"/>
+    <xi:include href="yfrite-LAVP.xml"/>
+    <xi:include href="charette-EDSAG.xml"/>
+    <xi:include href="bustamante-CM.xml"/>
+    <xi:include href="costa-AATA.xml"/>
+    <xi:include href="judsonbooks-AATA.xml"/>
+    <xi:include href="behn-AATA.xml"/>
     <xi:include href="frabonim-ESR.xml"/>
     <xi:include href="dejongj-MPRM.xml"/>
     <xi:include href="danielhodgins-AM.xml"/>

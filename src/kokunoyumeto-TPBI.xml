@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kokunoyumeto-TPBI" updated="2026-12-02" xml:lang="id-ID">
+    <title>Topologi</title>
+    <subtitle>Pendekatan Berbasis Inkuiri</subtitle>
+    <author url="https://www.gvsu.edu/math/steve-schlickers-profile-91.htm">
+        <displayname>Steven Schlicker</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <translation of="schlicker-TOP" method="machine"/>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="3.0"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/KokunoYumeto/topology-an-inquiry-based-approach-id"
+        html="https://kokunoyumeto.github.io/topology-an-inquiry-based-approach-id/"
+        />
+    <onesentence>Pengantar topologi berbasis inkuiri melalui ruang metrik: himpunan dan fungsi, ruang metrik, himpunan terbuka dan tertutup, barisan dan kekontinuan, kemudian ruang topologi, subruang, hasil kali dan kuosien, kekompakan dan keterhubungan, dengan pendamping belajar mandiri. ("Topology: An Inquiry-Based Approach")</onesentence>
+    <features
+        hints="yes"
+        />
+</project>

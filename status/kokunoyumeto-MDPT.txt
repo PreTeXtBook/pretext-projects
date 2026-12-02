@@ -1,0 +1,21 @@
+# Catalog status of kokunoyumeto-MDPT
+
+entry: kokunoyumeto-MDPT
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://kokunoyumeto.github.io/discrete-mathematics-open-introduction-id/
+html-built: 2026-08-17
+html-pages-read: 82
+source: https://github.com/KokunoYumeto/discrete-mathematics-open-introduction-id
+source-branch: main
+source-commit: df6131a967ef20769dfbe0ea0e7cbb176c261a48
+source-commit-date: 2026-11-04
+source-main: source/dmoi.ptx
+document-id: dmoi-4
+document-id-clash: levin-DMOI
+licence-as-read: CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0)
+translation-note: Indonesian translation of the fourth edition, from the original's commit 82336dc; the book says only that the text "telah diterjemahkan" (has been translated), independently; entered as a machine translation, as the account's other four translations name OpenAI Codex or an AI workflow; some exercise text is still in English (sec_seq-arithgeom); no translator named; entry named for the account, KokunoYumeto; authors as in levin-DMOI
+
+history:
+2026-12-02  added to the catalog from the live book (82 pages) and source at df6131a; html built 2026-08-17; status OK
