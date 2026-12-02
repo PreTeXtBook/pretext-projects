@@ -1,0 +1,20 @@
+# Catalog status of oseledets-MVC
+
+entry: oseledets-MVC
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://kirill57.github.io/MVC-pretext/
+html-built: 2026-10-17
+html-pages-read: 263
+source: https://github.com/kirill57/MVC-pretext
+source-branch: main
+source-commit: 9b98144e6483527c1d4fe3f3a3597b2720f7d155
+source-commit-date: 2026-10-17
+source-main: source/main.ptx
+document-id: mvcalcbook
+licence-as-read: all rights reserved (source: copyright 2025 Cyrill Oseledets, All rights reserved, First edition, draft)
+phase-note: the source's copyright line says First edition, draft
+
+history:
+2026-12-01  added to the catalog from the live book (263 pages) and source at 9b98144; html built 2026-10-17; status OK

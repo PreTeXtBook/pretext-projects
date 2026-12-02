@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="levin-ACC" updated="2026-12-01">
+    <title>The Active Calculus Companion</title>
+    <author url="http://math.oscarlevin.com">
+        <displayname>Oscar Levin</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <author url="mailto:csafranski@franciscan.edu">
+        <displayname>Christina Safranski</displayname>
+        <affiliation>Franciscan University of Steubenville</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        landing="https://openmathbooks.org/active-calculus-companion"
+        html="https://runestone.academy/ns/books/published/ac-companion/"
+        />
+    <onesentence>A companion to Active Calculus that follows its first four chapters section by section, with solutions and WeBWorK practice.</onesentence>
+    <features
+        solutions="yes"
+        webwork="yes"
+        />
+</project>

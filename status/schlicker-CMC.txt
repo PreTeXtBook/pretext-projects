@@ -1,0 +1,18 @@
+# Catalog status of schlicker-CMC
+
+entry: schlicker-CMC
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://mathbooks.unl.edu/MultiVarCalc/
+html-built: 2025-09-15
+html-pages-read: 52
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-NC-SA 4.0 (colophon words; its link is to BY-SA 4.0, so the conditions of both are kept)
+edition: 2024 Edition
+credits: based on Active Calculus Multivariable
+author-link-note: links as in the catalog's other entries for these authors
+
+history:
+2026-12-01  added to the catalog from the live book (52 pages); html built 2025-09-15; status OK

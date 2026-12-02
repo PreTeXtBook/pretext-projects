@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="karna-CI" updated="2026-12-01">
+    <title>Calculus I</title>
+    <subtitle>Limits and Derivatives</subtitle>
+    <author>
+        <displayname>Sunil Karna</displayname>
+        <affiliation>UCU</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://sklkarn.github.io/math241/"
+        />
+    <onesentence>A first course in calculus, from numbers and functions through limits, differentiation and antiderivatives, with interactive quizzes.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        />
+</project>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="manogue-GVC" updated="2026-12-01">
+    <title>The Geometry of Vector Calculus</title>
+    <author url="mailto:corinne@physics.oregonstate.edu">
+        <displayname>Corinne A. Manogue</displayname>
+        <affiliation>Oregon State University</affiliation>
+    </author>
+    <author url="https://sites.science.oregonstate.edu/~tevian/">
+        <displayname>Tevian Dray</displayname>
+        <affiliation>Oregon State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-ND"
+        version="3.0"
+        pub-year="2009"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        html="https://books.physics.oregonstate.edu/GVC/"
+        />
+    <onesentence>Vector calculus from a geometric point of view, built on the vector differential, for students of mathematics and physics.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>

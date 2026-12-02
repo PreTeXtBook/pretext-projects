@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="buske-SAC" updated="2026-12-01">
+    <title>Sculpted, Active Calculus</title>
+    <author>
+        <displayname>Dale Buske</displayname>
+        <affiliation>St. Cloud State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2022"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://drbuske.github.io/sacalc/"
+        />
+    <onesentence>A reshaped version of Active Calculus, with WeBWorK exercises and solutions.</onesentence>
+    <features
+        solutions="yes"
+        webwork="yes"
+        />
+</project>

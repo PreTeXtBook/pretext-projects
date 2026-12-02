@@ -1,0 +1,22 @@
+# Catalog status of clontz-CTBIL
+
+entry: clontz-CTBIL
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://library.tbil.org/2026/calculus/
+html-built: 2026-07-28
+html-pages-read: 85
+source: https://github.com/TeamBasedInquiryLearning/library
+source-branch: main
+source-commit: 72a7a9429273b382deceeab24801a951a074e659
+source-commit-date: 2026-11-13
+source-main: source/calculus/source/main.ptx
+document-id: tbilcal
+licence-as-read: CC BY-NC-SA 4.0 (the repository's LICENSE.md, linked from the colophon, which says freely available for noncommercial use)
+edition: 2026 Edition (the 2024 edition is also online)
+credits: the title page names the TBIL Community as author, Steven Clontz and Drew Lewis as editors, and contributing authors
+author-link-note: links as in the catalog's TBIL-LA entry
+
+history:
+2026-12-01  added to the catalog from the live book (85 pages) and source at 72a7a94; html built 2026-07-28; status OK

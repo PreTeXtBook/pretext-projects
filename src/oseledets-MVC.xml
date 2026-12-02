@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="oseledets-MVC" updated="2026-12-01">
+    <title>Multi-Variable Calculus</title>
+    <subtitle>From Vectors to Differential Forms</subtitle>
+    <author>
+        <displayname>Cyrill Oseledets</displayname>
+        <affiliation>Richard J. Daley College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/kirill57/MVC-pretext"
+        html="https://kirill57.github.io/MVC-pretext/"
+        />
+    <onesentence>Multivariable calculus from vectors and linear maps through curves, differential calculus in several variables, and differential forms.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        />
+</project>

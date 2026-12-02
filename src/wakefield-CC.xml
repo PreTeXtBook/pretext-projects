@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="wakefield-CC" updated="2026-12-01">
+    <title>Coordinated Calculus</title>
+    <author url="mailto:nathan.wakefield@unl.edu">
+        <displayname>Nathan Wakefield</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <author>
+        <displayname>Christine Kelley</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <author>
+        <displayname>Marla Williams</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <author>
+        <displayname>Michelle Haver</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <author>
+        <displayname>Lawrence Seminario-Romero</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <author>
+        <displayname>Robert Huben</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <author>
+        <displayname>Aurora Marks</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <author>
+        <displayname>Stephanie Prahl</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2019"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        html="https://mathbooks.unl.edu/Calculus/"
+        />
+    <onesentence>An adaptation of Active Calculus for the coordinated calculus courses at the University of Nebraska-Lincoln, from a precalculus review through differential equations.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        webwork="yes"
+        />
+</project>

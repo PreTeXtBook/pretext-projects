@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="callahan-CC" updated="2026-12-01">
+    <title>Calculus in Context</title>
+    <subtitle>The Five College Calculus Project</subtitle>
+    <author>
+        <displayname>James Callahan</displayname>
+    </author>
+    <author>
+        <displayname>Kenneth Hoffman</displayname>
+    </author>
+    <author>
+        <displayname>David Cox</displayname>
+    </author>
+    <author>
+        <displayname>Donal O’Shea</displayname>
+    </author>
+    <author>
+        <displayname>Harriet Pollastek</displayname>
+    </author>
+    <author>
+        <displayname>Lester Senechal</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="1994"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="converting"
+        />
+    <sites
+        html="https://calcvids.org/calculus_in_context/"
+        />
+    <onesentence>The Five College Calculus Project's text, which builds calculus from models of change and differential equations, being converted to PreTeXt.</onesentence>
+</project>

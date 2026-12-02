@@ -1,5 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="hack-IIP.xml"/>
+    <xi:include href="pearce-AA.xml"/>
+    <xi:include href="hou-CH.xml"/>
+    <xi:include href="vranish-AC2.xml"/>
+    <xi:include href="manogue-GVC.xml"/>
+    <xi:include href="levin-ACC.xml"/>
+    <xi:include href="oseledets-SVC.xml"/>
+    <xi:include href="buske-SAC.xml"/>
+    <xi:include href="karna-MC.xml"/>
+    <xi:include href="oseledets-MVC.xml"/>
+    <xi:include href="scott-LC.xml"/>
+    <xi:include href="goldstein-FDC.xml"/>
+    <xi:include href="keep-DC.xml"/>
+    <xi:include href="dray-DC.xml"/>
+    <xi:include href="schlicker-CMC.xml"/>
+    <xi:include href="wakefield-CC.xml"/>
+    <xi:include href="callahan-CC.xml"/>
+    <xi:include href="weinberg-CC.xml"/>
+    <xi:include href="karna-CI.xml"/>
+    <xi:include href="clontz-CTBIL.xml"/>
     <xi:include href="shriner-CBS.xml"/>
     <xi:include href="giol-CDI.xml"/>
     <xi:include href="gonzales-AC.xml"/>

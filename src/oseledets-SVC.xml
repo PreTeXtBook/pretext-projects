@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="oseledets-SVC" updated="2026-12-01">
+    <title>Single-Variable Calculus</title>
+    <subtitle>Change, Accumulation, and Approximation</subtitle>
+    <author>
+        <displayname>Cyrill Oseledets</displayname>
+        <affiliation>Richard J. Daley College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/kirill57/SV-Calculus"
+        html="https://kirill57.github.io/SV-Calculus/"
+        />
+    <onesentence>Single-variable calculus organized around change, accumulation and approximation, from velocity and distance through limits, derivatives and integrals.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>

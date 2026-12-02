@@ -1,0 +1,20 @@
+# Catalog status of pearce-AA
+
+entry: pearce-AA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://runestone.academy/ns/books/published/ai4all/
+html-built: unknown
+html-pages-read: 52
+source: https://github.com/pearcej/ai4all
+source-branch: main
+source-commit: ea10c04c4d59b6895a08b5071db068144e08437f
+source-commit-date: 2026-09-07
+source-main: source/main.ptx
+document-id: ai4all
+licence-as-read: CC BY-NC-SA 4.0 (colophon)
+credits: Jan Pearce is named as editor
+
+history:
+2026-12-01  added to the catalog from the live book (52 pages) and source at ea10c04; html built date unknown; status OK
