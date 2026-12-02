@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="beveridge-HBP" updated="2026-12-01">
+    <title>How to Be a Player</title>
+    <subtitle>Impartial Combinatorial Games</subtitle>
+    <author url="mailto:abeverid@macalester.edu">
+        <displayname>Andrew Beveridge</displayname>
+        <affiliation>Macalester College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/mathbeveridge/games"
+        html="https://mathbeveridge.github.io/games/"
+        />
+    <onesentence>Impartial combinatorial games and how to win them.</onesentence>
+</project>

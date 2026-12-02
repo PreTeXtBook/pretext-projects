@@ -1,0 +1,19 @@
+# Catalog status of beveridge-HBP
+
+entry: beveridge-HBP
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://mathbeveridge.github.io/games/
+html-built: unknown
+html-pages-read: 30
+source: https://github.com/mathbeveridge/games
+source-branch: main
+source-commit: 79833719835e29a757ac4accbfdf5420ec1a0f65
+source-commit-date: 2024-01-09
+source-main: games.xml
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (30 pages) and source at 7983371; html built date unknown; status OK
