@@ -2,7 +2,7 @@
 <project xml:id="deleon-EDELA" updated="2026-12-01">
     <title>Elementary Differential Equations with Linear Algebra</title>
     <subtitle>A Great Textbook for Math 81 at Fresno State</subtitle>
-    <author>
+    <author url="https://csm.fresnostate.edu/math/faculty-staff/resident/doreendl.html">
         <displayname>Doreen De Leon</displayname>
         <affiliation>California State University, Fresno</affiliation>
     </author>

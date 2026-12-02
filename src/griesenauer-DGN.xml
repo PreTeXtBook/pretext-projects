@@ -2,7 +2,7 @@
 <project xml:id="griesenauer-DGN" updated="2026-12-02">
     <title>Dr. G's Notes</title>
     <subtitle>Precalculus</subtitle>
-    <author>
+    <author url="https://www.eckerd.edu/mathematics/faculty/griesenauer/">
         <displayname>Erin Griesenauer</displayname>
         <affiliation>Eckerd College</affiliation>
     </author>
