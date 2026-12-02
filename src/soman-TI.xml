@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="soman-TI" updated="2026-12-01">
+    <title>Topology-I</title>
+    <subtitle>Companion notes</subtitle>
+    <author>
+        <displayname>Abhay Soman</displayname>
+        <affiliation>University of Hyderabad</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/suohyd/Topology-I"
+        html="https://suohyd.github.io/Topology-I/"
+        />
+    <onesentence>Companion notes for a first course in topology at the University of Hyderabad: general constructions and topological spaces.</onesentence>
+</project>
