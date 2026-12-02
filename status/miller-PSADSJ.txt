@@ -1,0 +1,20 @@
+# Catalog status of miller-PSADSJ
+
+entry: miller-PSADSJ
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://runestone.academy/ns/books/published/javads/
+html-built: unknown
+html-pages-read: 175
+source: https://github.com/RunestoneInteractive/javads
+source-branch: main
+source-commit: 4fce5404cf778a768f419e5e073e92283489cb3b
+source-commit-date: 2025-08-20
+source-main: source/main.ptx
+document-id: javads
+licence-as-read: CC BY-NC-SA for the online version, no version stated (source's minilicense); 4.0 as in the Kotlin edition; copyright 2023 Franklin Beedle & Associates
+source-note: found by name: RunestoneInteractive/javads, document-id javads matches the address
+
+history:
+2026-12-01  added to the catalog from the live book (175 pages) and source at 4fce540; html built date unknown; status OK

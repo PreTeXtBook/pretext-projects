@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="charnley-DE" updated="2026-12-01">
+    <title>Differential Equations</title>
+    <subtitle>An Introduction for Engineers</subtitle>
+    <author>
+        <displayname>Matthew Charnley</displayname>
+        <affiliation>Rutgers University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/mpcharnley/diff-eqs-eng-book-pretext"
+        html="https://mpcharnley.github.io/diff-eqs-eng-book-pretext/"
+        />
+    <onesentence>An introduction to differential equations for engineers: first-order and higher-order linear equations, linear algebra, and linear and nonlinear systems.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>

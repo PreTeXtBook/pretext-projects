@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="miller-PSADSJ" updated="2026-12-01">
+    <title>Problem Solving with Algorithms and Data Structures using Java</title>
+    <subtitle>The Interactive Edition</subtitle>
+    <author>
+        <displayname>Bradley N. Miller</displayname>
+        <affiliation>Runestone Academy</affiliation>
+    </author>
+    <author>
+        <displayname>David L. Ranum</displayname>
+    </author>
+    <author>
+        <displayname>Roman Yasinovskyy</displayname>
+        <affiliation>Luther College</affiliation>
+    </author>
+    <author>
+        <displayname>J. David Eisenberg</displayname>
+        <affiliation>Evergreen Valley College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2023"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/RunestoneInteractive/javads"
+        html="https://runestone.academy/ns/books/published/javads/"
+        />
+    <onesentence>The Java translation of the interactive data structures and algorithms book: analysis, basic data structures, recursion, searching and sorting, trees and graphs.</onesentence>
+</project>

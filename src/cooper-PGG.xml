@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="cooper-PGG" updated="2026-12-01">
+    <title>Programming Games with GDScript</title>
+    <author>
+        <displayname>David G. Cooper</displayname>
+        <affiliation>West Chester University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://runestone.academy/ns/books/published/pggd/"
+        />
+    <onesentence>Programming games in GDScript with the Godot engine: infrastructure, 2D games, 3D games and networked games.</onesentence>
+</project>

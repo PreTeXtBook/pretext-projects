@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="qi-CIDE" updated="2026-12-01">
+    <title>A Concise Introduction to Differential Equation</title>
+    <author url="https://feiqimath.github.io/">
+        <displayname>Fei Qi</displayname>
+        <affiliation>University of Denver</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/feiqimath/DU-Math2070"
+        html="https://feiqimath.github.io/DU-Math2070/"
+        />
+    <onesentence>A concise first course in differential equations: first-order, second- and higher-order equations, the Laplace transform and linear systems.</onesentence>
+</project>

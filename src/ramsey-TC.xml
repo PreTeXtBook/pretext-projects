@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ramsey-TC" updated="2026-12-01">
+    <title>Theory of Computation</title>
+    <subtitle>an introduction for programmers</subtitle>
+    <author url="https://shaunramsey.com">
+        <displayname>Shaun D. Ramsey</displayname>
+        <affiliation>Washington College</affiliation>
+    </author>
+    <author>
+        <displayname>Emilee Daniel</displayname>
+        <affiliation>Washington College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        pub-year="2021"
+        />
+    <character
+        subject="cs"
+        level="ugud"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/shaunramsey/ToC-Book"
+        html="https://shaunramsey.github.io/ToC-Book/"
+        />
+    <onesentence>The theory of computation for programmers: finite automata, regular expressions, closure and the pumping lemma, and beyond.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        />
+</project>

@@ -1,0 +1,21 @@
+# Catalog status of qi-CIDE
+
+entry: qi-CIDE
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://feiqimath.github.io/DU-Math2070/
+html-built: 2025-07-01
+html-pages-read: 37
+source: https://github.com/feiqimath/DU-Math2070
+source-branch: main
+source-commit: 1bac86b2d3bdf24cb239a44511548f74f5baf6c5
+source-commit-date: 2025-07-01
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+document-id-note: the source has the template's placeholder changeme
+course-note: the address names the University of Denver's Math 2070, but the preface calls this a textbook, an alternative to commercial ones
+
+history:
+2026-12-01  added to the catalog from the live book (37 pages) and source at 1bac86b; html built 2025-07-01; status OK

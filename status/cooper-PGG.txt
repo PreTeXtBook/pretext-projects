@@ -1,0 +1,15 @@
+# Catalog status of cooper-PGG
+
+entry: cooper-PGG
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://runestone.academy/ns/books/published/pggd/
+html-built: unknown
+html-pages-read: 66
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (66 pages); html built date unknown; status OK

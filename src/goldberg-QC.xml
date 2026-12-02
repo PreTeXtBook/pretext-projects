@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="goldberg-QC" updated="2026-12-01">
+    <title>Quantum Computing</title>
+    <subtitle>A gentle introduction for Liberal Arts Institutions</subtitle>
+    <author>
+        <displayname>Levi Goldberg</displayname>
+        <affiliation>Earlham College</affiliation>
+    </author>
+    <author>
+        <displayname>Shun Suzuki</displayname>
+        <affiliation>Earlham College</affiliation>
+    </author>
+    <author url="https://jaorduz.org">
+        <displayname>Javier Orduz</displayname>
+        <affiliation>Earlham College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="cs"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/qaldas/quaker-ece"
+        html="https://qaldas.github.io/quaker-ece/"
+        />
+    <onesentence>A gentle introduction to quantum computing for liberal arts institutions.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="whaley-PPSIDS" updated="2026-12-01">
+    <title>Python Problem Solving and Intro to Data Structures</title>
+    <subtitle>The Interactive Edition</subtitle>
+    <author>
+        <displayname>Adam Whaley</displayname>
+        <affiliation>UNC Charlotte</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://runestone.academy/ns/books/published/ppsnds/"
+        />
+    <onesentence>Python problem solving and an introduction to data structures, assembled from How to Think Like a Computer Scientist, Problem Solving with Algorithms and Data Structures, and Python for Everybody.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

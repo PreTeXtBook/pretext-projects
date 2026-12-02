@@ -1,0 +1,21 @@
+# Catalog status of morelli-JJJ
+
+entry: morelli-JJJ
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://runestone.academy/ns/books/published/javajavajava/
+html-built: unknown
+html-pages-read: 274
+source: https://github.com/RunestoneInteractive/javajavajava
+source-branch: master
+source-commit: bb0a38d2a7f43ba515dd973020c34e1fce209078
+source-commit-date: 2025-08-27
+source-main: pretext/main.ptx
+document-id: javajavajava
+licence-as-read: CC BY 4.0 (the preface's link for the open licence; no year stated)
+edition: 2024E
+source-note: found by name: RunestoneInteractive/javajavajava, document-id javajavajava matches the address
+
+history:
+2026-12-01  added to the catalog from the live book (274 pages) and source at bb0a38d; html built date unknown; status OK

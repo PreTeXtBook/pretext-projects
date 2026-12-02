@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="staab-SCV" updated="2026-12-01">
+    <title>Scientific Computing and Visualization</title>
+    <subtitle>Coding mathematics using Julia</subtitle>
+    <author url="mailto:pstaab@fitchburgstate.edu">
+        <displayname>Peter Staab</displayname>
+        <affiliation>Fitchburg State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/pstaabp/sci-comp-book"
+        html="https://pstaabp.github.io/sci-comp-book/"
+        />
+    <onesentence>Scientific computing and visualization: coding mathematics in Julia, from number types and functions to numerical methods and plots.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

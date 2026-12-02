@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="mariano-DE" updated="2026-12-01">
+    <title>Differential Equations</title>
+    <author>
+        <displayname>Phanuel Mariano</displayname>
+        <affiliation>Union College</affiliation>
+    </author>
+    <author>
+        <displayname>Ryan Tully-Doyle</displayname>
+        <affiliation>California Polytechnic State University, San Luis Obispo</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/rtullydo/diffeq"
+        html="https://rtullydo.github.io/diffeq/"
+        />
+    <onesentence>Lecture notes covering the topics of an introductory course in differential equations.</onesentence>
+</project>
