@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bonferttaylor-IM" updated="2026-12-01">
+    <title>Introduction to MATLAB</title>
+    <subtitle>As seen in ENGS 20</subtitle>
+    <author url="mailto:petra.bonfert-taylor@dartmouth.edu">
+        <displayname>Petra Bonfert-Taylor</displayname>
+        <affiliation>Dartmouth College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2021"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/petrabt/Matlab"
+        html="https://petrabt.github.io/Matlab/"
+        />
+    <onesentence>The MATLAB part of Dartmouth's ENGS 20, Introduction to Scientific Computing, week by week: arrays, strings, script files, plots, logic and functions, polynomials and curve fitting.</onesentence>
+    <features
+        videos="yes"
+        />
+</project>
