@@ -1,0 +1,17 @@
+# Catalog status of usp-MAT2453
+
+entry: usp-MAT2453
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://users.ime.usp.br/~lymber/teaching/2453-gabaritos/
+html-built: 2024-04-25
+html-pages-read: 19
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-NC-SA 4.0 (ficha técnica, 2023 Alexandre Lymberopoulos)
+credits: compiled by Alexandre Lymberopoulos (ficha técnica)
+author-note: the title page names the course's teaching teams
+
+history:
+2026-12-01  added to the catalog from the live book (19 pages); html built 2024-04-25; status OK
