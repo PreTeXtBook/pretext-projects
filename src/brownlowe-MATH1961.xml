@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="brownlowe-MATH1961" updated="2026-12-01">
+    <title>MATH1961</title>
+    <subtitle>Linear Algebra</subtitle>
+    <author>
+        <displayname>Nathan Brownlowe</displayname>
+        <affiliation>University of Sydney</affiliation>
+    </author>
+    <author>
+        <displayname>Tiernan Cartwright</displayname>
+        <affiliation>University of Sydney</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/nathanbrownlowe/MATH1961_LA"
+        html="https://nathanbrownlowe.github.io/MATH1961_LA/"
+        />
+    <onesentence>Notes for MATH1961, Linear Algebra, at the University of Sydney: vectors, dot and cross products, lines and planes, systems and matrices, span, subspaces and bases, linear transformations, determinants, eigenvalues and diagonalisation, Markov chains and population models.</onesentence>
+</project>
