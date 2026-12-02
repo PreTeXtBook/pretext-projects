@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hawaiiqr-QR" updated="2026-12-01">
+    <title>Quantitative Reasoning</title>
+    <subtitle>A Rigorous Alternative for Algebra 2</subtitle>
+    <author>
+        <displayname>Hawaii QR Workgroup</displayname>
+        <affiliation>Hawaii Department of Education</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/daniel-lim-ocid/QR-pretext"
+        html="https://daniel-lim-ocid.github.io/QR-pretext/"
+        />
+    <onesentence>A rigorous high-school alternative to Algebra 2 in quantitative reasoning: numbers, space, data, patterns and change, uncertainty, and finances.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        />
+</project>
