@@ -1,0 +1,19 @@
+# Catalog status of austin-UMLA
+
+entry: austin-UMLA
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://davidaustinm.github.io/mla/
+html-built: 2026-01-09
+html-pages-read: 22
+source: https://github.com/davidaustinm/mla
+source-branch: main
+source-commit: 7b47f033b366d441f1a22f1c8abc7733bbf0f366
+source-commit-date: 2026-01-09
+source-main: source/main.ptx
+document-id: umla
+licence-as-read: CC BY-SA 4.0 (source, 2024-2025; the live colophon names no licence)
+
+history:
+2026-12-01  added to the catalog from the live book (22 pages) and source at 7b47f03; html built 2026-01-09; status OK
