@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="greicius-M382" updated="2026-12-01">
+    <title>Math 382-0</title>
+    <subtitle>Kursobjekt</subtitle>
+    <author>
+        <displayname>Aaron Greicius</displayname>
+        <affiliation>Northwestern University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/agreicius/382-0"
+        html="https://agreicius.github.io/382-0/"
+        />
+    <onesentence>A course companion for Math 382-0, complex analysis, at Northwestern University: complex arithmetic and functions, differentiation and the Cauchy-Riemann equations, complex line integrals and Cauchy's theorems, power and Laurent series, residues, conformal maps, with appendices of definitions, theorems and examples.</onesentence>
+</project>
