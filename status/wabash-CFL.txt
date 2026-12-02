@@ -1,0 +1,19 @@
+# Catalog status of wabash-CFL
+
+entry: wabash-CFL
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://cbpmckinney.github.io/introtocomputing/
+html-built: 2026-08-16
+html-pages-read: 22
+source: https://github.com/cbpmckinney/introtocomputing
+source-branch: main
+source-commit: eaf9595a4a67d2d9b60d7fa3f9d4e8d7d5a034fc
+source-commit-date: 2026-08-16
+source-main: source/main.ptx
+document-id: wabash-csc101
+licence-as-read: CC BY-SA 4.0 (colophon, 2026-2027 The CSC-101 Team, Wabash College)
+
+history:
+2026-12-01  added to the catalog from the live book (22 pages) and source at eaf9595; html built 2026-08-16; status OK

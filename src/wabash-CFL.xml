@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="wabash-CFL" updated="2026-12-01">
+    <title>Computing: A First Look</title>
+    <subtitle>Notes for CSC-101, Wabash College</subtitle>
+    <author>
+        <displayname>The CSC-101 Team</displayname>
+        <affiliation>Wabash College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/cbpmckinney/introtocomputing"
+        html="https://cbpmckinney.github.io/introtocomputing/"
+        />
+    <onesentence>Evolving notes for CSC-101 at Wabash College, introducing computer science as a discipline: what computer science is, representing information, algorithms and problem solving, how computers and networks work, and computing and society.</onesentence>
+</project>
