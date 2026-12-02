@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hindeleh-MTH110" updated="2026-12-01">
+    <title>Algebra</title>
+    <subtitle>MTH 110 Fall 2026</subtitle>
+    <author>
+        <displayname>Firas Hindeleh</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/hindelef-gv/Firas2"
+        html="https://hindelef-gv.github.io/Firas2/course/"
+        />
+    <onesentence>The course site of MTH 110, Algebra, at Grand Valley State University, Fall 2026: course documents, notes, in-class activities, handouts and learning targets.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
