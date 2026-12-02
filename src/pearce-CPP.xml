@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="pearce-CPP" updated="2026-12-01">
+    <title>C++ for Python Programmers</title>
+    <author>
+        <displayname>Jan Pearce</displayname>
+        <affiliation>Berea College</affiliation>
+    </author>
+    <author>
+        <displayname>Brad Miller</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2018"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pearcej/cpp4python"
+        html="https://runestone.academy/ns/books/published/cpp4py-v2/"
+        />
+    <onesentence>A short book for readers who know some Python and want to move to C++: data types, control structures, functions, collections, input and output, exceptions and graphics.</onesentence>
+    <features
+        reading-questions="yes"
+        />
+</project>
