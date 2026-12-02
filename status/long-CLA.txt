@@ -1,0 +1,19 @@
+# Catalog status of long-CLA
+
+entry: long-CLA
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://istiaq-mh.github.io/Computational-Linear-Algebra-Notes-and-Questions/
+html-built: 2026-02-20
+html-pages-read: 33
+source: https://github.com/istiaq-mh/Computational-Linear-Algebra-Notes-and-Questions
+source-branch: main
+source-commit: fc7d0003d4259179ef5d14fa69dfe38ebea07ca6
+source-commit-date: 2025-10-06
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (colophon, 2022-2023 Nicholas Long)
+
+history:
+2026-12-01  added to the catalog from the live book (33 pages) and source at fc7d000; html built 2026-02-20; status OK
