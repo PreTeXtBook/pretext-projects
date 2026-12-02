@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="dayantsolmon-MA2" updated="2026-12-01" xml:lang="mn-MN">
+    <title>Математик Анализ 2</title>
+    <subtitle>MATH302 — лекц, семинар, дасгал (2026 оны намар)</subtitle>
+    <author>
+        <displayname>Д. Даянцолмон</displayname>
+        <affiliation>Монгол Улсын Их Сургууль</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/dayan2781/Analysis-2"
+        html="https://dayan2781.github.io/Analysis-2/"
+        />
+    <onesentence>Монгол Улсын Их Сургуулийн MATH302 хичээлийн лекц, семинар, дасгал (2026 оны намар): тодорхойгүй интеграл ба эх функц, Риманы интеграл ба түүний чанарууд.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        />
+</project>

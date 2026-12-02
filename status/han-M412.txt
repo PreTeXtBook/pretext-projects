@@ -1,0 +1,19 @@
+# Catalog status of han-M412
+
+entry: han-M412
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://zhengchao-han-math.github.io/math412/
+html-built: 2026-04-28
+html-pages-read: 53
+source: https://github.com/zhengchao-han-math/math412
+source-branch: main
+source-commit: f28175974f56bea80cb8a59f94b1c85b53e5f1a6
+source-commit-date: 2026-04-28
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (53 pages) and source at f281759; html built 2026-04-28; status OK

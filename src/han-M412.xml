@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="han-M412" updated="2026-12-01">
+    <title>Math412 Notes</title>
+    <subtitle>Select Topics in Mathematical Analysis of Functions of One or Several Variables</subtitle>
+    <author url="mailto:zchan@rutgers.edu">
+        <displayname>Zheng-Chao Han</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/zhengchao-han-math/math412"
+        html="https://zhengchao-han-math.github.io/math412/"
+        />
+    <onesentence>Notes for Math412 on select topics in the analysis of functions of one or several variables: integration, sequences and series of functions, power and Fourier series, differential calculus, and exterior calculus.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>

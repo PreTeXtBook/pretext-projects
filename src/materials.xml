@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="magyar-C2.xml"/>
+    <xi:include href="maccombs-C1.xml"/>
+    <xi:include href="stephenson-C1.xml"/>
+    <xi:include href="wells-CAL.xml"/>
+    <xi:include href="laverty-BC.xml"/>
+    <xi:include href="hsiao-AI.xml"/>
+    <xi:include href="dayantsolmon-MA2.xml"/>
+    <xi:include href="dayantsolmon-CA.xml"/>
+    <xi:include href="soman-TI.xml"/>
+    <xi:include href="ormsby-TOP.xml"/>
+    <xi:include href="deterding-RV.xml"/>
+    <xi:include href="shriner-ACOV.xml"/>
+    <xi:include href="han-M412.xml"/>
+    <xi:include href="buske-M423.xml"/>
     <xi:include href="greicius-M344.xml"/>
     <xi:include href="clark-LMI.xml"/>
     <xi:include href="morris-IAP.xml"/>

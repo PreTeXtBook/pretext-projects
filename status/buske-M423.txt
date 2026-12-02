@@ -1,0 +1,20 @@
+# Catalog status of buske-M423
+
+entry: buske-M423
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://drbuske.github.io/Math423/course/
+html-built: 2026-09-14
+html-pages-read: 10
+source: https://github.com/drbuske/Math423
+source-branch: main
+source-commit: b46b83ca879a935930a1318e72132af640f5264a
+source-commit-date: 2026-09-14
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: affiliation as Buske's other entries
+
+history:
+2026-12-01  added to the catalog from the live book (10 pages) and source at b46b83c; html built 2026-09-14; status OK

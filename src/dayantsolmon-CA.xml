@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="dayantsolmon-CA" updated="2026-12-01" xml:lang="mn-MN">
+    <title>Комплекс анализ</title>
+    <subtitle>MATH311 хичээлийн 16 лекцийн гарын авлага</subtitle>
+    <author>
+        <displayname>Д. Даянцолмон</displayname>
+        <affiliation>Монгол Улсын Их Сургууль</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/dayan2781/Complex-Analysis"
+        html="https://dayan2781.github.io/Complex-Analysis/"
+        />
+    <onesentence>Монгол Улсын Их Сургуулийн MATH311 хичээлийн комплекс анализын 16 лекцийн гарын авлага: комплекс тоо ба комплекс хавтгай, Риманы бөмбөлөг, комплекс функц, хязгаар ба тасралтгүй чанар.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>

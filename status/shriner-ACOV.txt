@@ -1,0 +1,20 @@
+# Catalog status of shriner-ACOV
+
+entry: shriner-ACOV
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://jshriner6.github.io/math317-SP2026/
+html-built: 2026-04-30
+html-pages-read: 9
+source: https://github.com/jshriner6/math317-SP2026
+source-branch: main
+source-commit: b30741b1cf87dfdf48dc868aa82cdc351a31074d
+source-commit-date: 2026-04-30
+source-main: source/syllabus.ptx
+document-id: none in the source
+licence-as-read: none stated
+address-note: found as its Portfolio part (/portfolio/); the site's front page lists the syllabus, portfolio and notes, and is entered
+
+history:
+2026-12-01  added to the catalog from the live book (9 pages) and source at b30741b; html built 2026-04-30; status OK

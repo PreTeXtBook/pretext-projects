@@ -1,0 +1,19 @@
+# Catalog status of dayantsolmon-CA
+
+entry: dayantsolmon-CA
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://dayan2781.github.io/Complex-Analysis/
+html-built: 2026-12-01
+html-pages-read: 140
+source: https://github.com/dayan2781/Complex-Analysis
+source-branch: main
+source-commit: 7d0c1d870e5b0362e13f60dd48731ea923e474fe
+source-commit-date: 2026-11-25
+source-main: source/main.ptx
+document-id: complex-analysis
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (140 pages) and source at 7d0c1d8; html built 2026-12-01; status OK

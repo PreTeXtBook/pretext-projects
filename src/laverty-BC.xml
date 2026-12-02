@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="laverty-BC" updated="2026-12-01">
+    <title>Bio-Calculus</title>
+    <subtitle>Notes for Fall 2025</subtitle>
+    <author url="https://seanteachesmath.github.io">
+        <displayname>Sean Laverty</displayname>
+        <affiliation>University of Central Oklahoma</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/seanteachesmath/biocalculus"
+        html="https://seanteachesmath.github.io/biocalculus/"
+        />
+    <onesentence>Notes for a calculus course for biology students, Fall 2025: lines and rates, the derivative, its rules, and the derivatives of exponential and logarithmic functions.</onesentence>
+</project>

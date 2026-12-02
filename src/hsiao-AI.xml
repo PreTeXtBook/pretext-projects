@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hsiao-AI" updated="2026-12-01">
+    <title>臺大數學系 分析一</title>
+    <subtitle>2026 Fall</subtitle>
+    <author>
+        <displayname>蕭欽玉</displayname>
+        <affiliation>National Taiwan University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/hormanderismydad/2026-ntumath-analysis-I-lecture-notes.github.io"
+        html="https://hormanderismydad.github.io/2026-ntumath-analysis-I-lecture-notes.github.io/"
+        />
+    <onesentence>Lecture notes from Analysis I in the Department of Mathematics of National Taiwan University, Fall 2026: Lebesgue measure in R^n, integrals and Fubini's theorem, distributions, tensor products and fundamental solutions.</onesentence>
+</project>
