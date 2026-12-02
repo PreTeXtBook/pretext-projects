@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="goldstein-FDC" updated="2026-12-01">
+    <title>Functions and differential calculus</title>
+    <author>
+        <displayname>Ellen Goldstein</displayname>
+        <affiliation>Boston College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/agreicius/precalc-cal"
+        html="https://agreicius.github.io/precalc-cal/"
+        />
+    <onesentence>Functions and differential calculus in one text, from algebraic functions through derivatives of exponential, logarithmic and trigonometric functions and their uses.</onesentence>
+</project>
