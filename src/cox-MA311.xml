@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="cox-MA311" updated="2026-12-01">
+    <title>MA 311</title>
+    <subtitle>Ordinary Differential Equations - Fall 2026</subtitle>
+    <author url="mailto:coxgeoff@vmi.edu">
+        <displayname>Geoffrey Cox</displayname>
+        <affiliation>Virginia Military Institute</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="course-site"
+        />
+    <sites
+        html="https://geoff-cox.github.io/diff-eqs-course/stu/"
+        />
+    <onesentence>The student site of MA 311, Ordinary Differential Equations, at the Virginia Military Institute, Fall 2026: syllabus and policies, notes, worksheets and resources.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
