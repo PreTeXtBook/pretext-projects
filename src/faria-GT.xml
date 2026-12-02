@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="faria-GT" updated="2026-12-01">
+    <title>Game Theory</title>
+    <subtitle>for Economics, Political Science and Philosophy</subtitle>
+    <author>
+        <displayname>Anna B. Faria</displayname>
+        <affiliation>University of Colorado Colorado Springs</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        html="https://annabfaria.github.io/4440GT/"
+        />
+    <onesentence>Game theory for economics, political science and philosophy, for 4440 Game Theory at the University of Colorado Colorado Springs: solving games, sustaining cooperation, and public goods and externalities.</onesentence>
+</project>
