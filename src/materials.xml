@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="regan-M305.xml"/>
     <xi:include href="norwood-M487.xml"/>
     <xi:include href="parker-M408.xml"/>
     <xi:include href="greicius-M382.xml"/>
