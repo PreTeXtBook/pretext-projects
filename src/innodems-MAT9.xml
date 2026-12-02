@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="innodems-MAT9" updated="2026-12-01">
+    <title>MATHEMATICS</title>
+    <subtitle>STUDENT TEXTBOOK GRADE 9</subtitle>
+    <author url="mailto:contact@innodems.org">
+        <displayname>INNODEMS</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/innodems/Grade_9_Ethiopian_text_book"
+        html="https://innodems.github.io/Grade_9_Ethiopian_text_book/"
+        />
+    <onesentence>A grade 9 mathematics student textbook for Ethiopian schools: the number system, sets, equations and inequalities, trigonometry, polygons, congruence and similarity, vectors, and statistics and probability.</onesentence>
+</project>

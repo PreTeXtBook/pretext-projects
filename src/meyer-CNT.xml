@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="meyer-CNT" updated="2026-12-01">
+    <title>Constructing Number Theory</title>
+    <subtitle>An Investigative Approach</subtitle>
+    <author>
+        <displayname>Jeffrey S. Meyer</displayname>
+        <affiliation>University of California, Riverside</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        pub-year="2016"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/drjeffreysmeyer/numbertheory"
+        html="https://drjeffreysmeyer.github.io/numbertheory/"
+        />
+    <onesentence>An investigative approach to constructing number theory: integers, divisibility, primes, congruence theorems and quadratic reciprocity.</onesentence>
+</project>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="gilbert-SS" updated="2026-12-01">
+    <title>Seafaring Sleuths, a Math and Science Mystery Series</title>
+    <subtitle>An Interactive Collection of Mysteries for 1st - 6th Grade Students</subtitle>
+    <author>
+        <displayname>Adam Gilbert</displayname>
+        <affiliation>Southern New Hampshire University</affiliation>
+    </author>
+    <author>
+        <displayname>Sarah Conway</displayname>
+        <affiliation>Southern New Hampshire University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="primary"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/sconway18/SeafaringSleuths"
+        html="https://sconway18.github.io/SeafaringSleuths/"
+        />
+    <onesentence>An interactive collection of mathematics and science mysteries for students in grades 1 to 6.</onesentence>
+</project>

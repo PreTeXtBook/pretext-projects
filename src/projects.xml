@@ -1,5 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="contreras-CE.xml"/>
+    <xi:include href="meyer-CNT.xml"/>
+    <xi:include href="clontz-WMD.xml"/>
+    <xi:include href="levin-MSG.xml"/>
+    <xi:include href="gilbert-SS.xml"/>
+    <xi:include href="johnson-QW.xml"/>
+    <xi:include href="ince-QRSJ.xml"/>
+    <xi:include href="hawaiiqr-QR.xml"/>
+    <xi:include href="fitch-MTL.xml"/>
+    <xi:include href="oneil-MCS.xml"/>
+    <xi:include href="neel-MAMW.xml"/>
+    <xi:include href="innodems-MAT9.xml"/>
+    <xi:include href="shemanske-LAR.xml"/>
+    <xi:include href="shemanske-LAC.xml"/>
+    <xi:include href="kolarkar-LAMVIB.xml"/>
+    <xi:include href="scott-LCM.xml"/>
+    <xi:include href="safranski-MC.xml"/>
+    <xi:include href="eagle-MAGPV.xml"/>
+    <xi:include href="pham-MTSC.xml"/>
     <xi:include href="lyons-LMAMC.xml"/>
     <xi:include href="greicius-LA.xml"/>
     <xi:include href="boughrira-LAS.xml"/>

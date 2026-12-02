@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="pham-MTSC" updated="2026-12-01" xml:lang="vi-VN">
+    <title>Ma Trận Sơ Cấp</title>
+    <subtitle>Trực Quan Hóa Và Một Số Ứng Dụng</subtitle>
+    <author>
+        <displayname>Phạm Công Vinh</displayname>
+    </author>
+    <author>
+        <displayname>Phạm Xuân Trung</displayname>
+    </author>
+    <license
+        code="GFDL"
+        version="1.3"
+        pub-year="2023"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/vinhphmcng/ma-tran-so-cap"
+        html="https://vinhphmcng.github.io/ma-tran-so-cap/"
+        />
+    <onesentence>Elementary matrices, in Vietnamese, with visualization and applications: real numbers, matrices, determinants and linear transformations, applications, and basic programming.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        />
+</project>

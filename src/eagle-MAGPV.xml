@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="eagle-MAGPV" updated="2026-12-01">
+    <title>Matrix Algebra from a Geometric Point of View</title>
+    <author url="mailto:eaglec@uvic.ca">
+        <displayname>Christopher Eagle</displayname>
+        <affiliation>University of Victoria</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://web.uvic.ca/~eaglec/Math110/"
+        />
+    <onesentence>Matrix algebra from a geometric point of view, from lecture notes with practice problems drawn from open textbooks and new hints, answers and solutions.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        />
+</project>

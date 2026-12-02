@@ -1,0 +1,18 @@
+# Catalog status of contreras-CE
+
+entry: contreras-CE
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://rommeljose.github.io/Curvas_Elipticas/
+html-built: 2024-04-07
+html-pages-read: 39
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated (colophon: edition 2024, Hecho el Depósito de Ley SU2023000007)
+source-note: github.com/rommeljose/Curvas_Elipticas holds the built pages, no PreTeXt source
+edition: 2da 2024
+credits: RJCG, editor and producer (colophon)
+
+history:
+2026-12-01  added to the catalog from the live book (39 pages); html built 2024-04-07; status OK

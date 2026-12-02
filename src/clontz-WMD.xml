@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="clontz-WMD" updated="2026-12-01">
+    <title>What Do Mathematicians Do?</title>
+    <subtitle>An Overview of Undergraduate Mathematics</subtitle>
+    <author url="https://clontz.org">
+        <displayname>Steven Clontz</displayname>
+        <affiliation>University of South Alabama</affiliation>
+    </author>
+    <author url="https://johnestesmath.github.io/">
+        <displayname>John Estes</displayname>
+        <affiliation>Belhaven University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/openmathbooks/what-do-mathematicians-do"
+        html="https://openmathbooks.org/what-do-mathematicians-do/"
+        />
+    <onesentence>An overview of undergraduate mathematics for students starting out: a whirlwind tour, the world of calculus, worlds of algebra, and discovering new mathematics.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

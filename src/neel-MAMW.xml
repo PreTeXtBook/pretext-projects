@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="neel-MAMW" updated="2026-12-01">
+    <title>Mathematics against the Murder of the World</title>
+    <subtitle>Quantitative Reasoning and the Hidden</subtitle>
+    <author url="https://www.seattleu.edu/directory/profiles/david-neel-phd.php">
+        <displayname>David Neel</displayname>
+        <affiliation>Seattle University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/dlewisneel/math-better-world-text"
+        html="https://dlewisneel.github.io/math-better-world-text/"
+        />
+    <onesentence>Quantitative reasoning for a better world: percentages and proportionality, democracy and proportional representation, power in weighted voting, voting methods, and more.</onesentence>
+</project>
