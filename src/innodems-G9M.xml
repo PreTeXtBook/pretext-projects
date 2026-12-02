@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="innodems-G9M" updated="2026-12-01">
+    <title>Grade 9 Maths Book</title>
+    <subtitle>An Easy Way to Learn Maths</subtitle>
+    <author>
+        <displayname>INNODEMS</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/innodems/CBC-Grade-9-Maths"
+        html="https://innodems.github.io/CBC-Grade-9-Maths/"
+        />
+    <onesentence>An easy way to learn grade 9 mathematics, for Kenya's junior school: whole numbers, algebra, measurements, geometry, and data handling and probability.</onesentence>
+</project>

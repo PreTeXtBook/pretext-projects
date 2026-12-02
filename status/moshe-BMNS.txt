@@ -1,0 +1,22 @@
+# Catalog status of moshe-BMNS
+
+entry: moshe-BMNS
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://innodems.github.io/Ethiopia-University-Basic-Maths/
+html-built: 2026-03-27
+html-pages-read: 29
+source: https://github.com/innodems/Ethiopia-University-Basic-Maths
+source-branch: main
+source-commit: 0a63835d26d3574ea00ebca2daee4a29af755502
+source-commit-date: 2026-03-27
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated (colophon: copyright 2019-2025 Ministry of Science and Higher Education)
+document-id-note: the source has the template's placeholder changeme
+credits: converted into PreTeXt by INNODEMS with Bahir Dar University's Department of Mathematics, from the 3rd African STACK Conference; contributors listed on the title page
+author-note: the title page names only the contributors to the conversion; the copyright holder is entered as author (decision 59)
+
+history:
+2026-12-01  added to the catalog from the live book (29 pages) and source at 0a63835; html built 2026-03-27; status OK

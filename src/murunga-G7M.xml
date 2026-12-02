@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="murunga-G7M" updated="2026-12-01">
+    <title>Grade 7 Mathematics</title>
+    <subtitle>Learner's Book</subtitle>
+    <author>
+        <displayname>Daniel Murunga</displayname>
+        <affiliation>INNODEMS</affiliation>
+    </author>
+    <author>
+        <displayname>Sheila Cherotich</displayname>
+        <affiliation>INNODEMS</affiliation>
+    </author>
+    <author>
+        <displayname>Rodgers Maragia</displayname>
+        <affiliation>INNODEMS</affiliation>
+    </author>
+    <author>
+        <displayname>Michael Onyimbo</displayname>
+        <affiliation>INNODEMS</affiliation>
+    </author>
+    <author>
+        <displayname>Henry Onyango</displayname>
+        <affiliation>INNODEMS</affiliation>
+    </author>
+    <author>
+        <displayname>Harriet Moraa</displayname>
+        <affiliation>INNODEMS</affiliation>
+    </author>
+    <author>
+        <displayname>Eric Morara</displayname>
+        <affiliation>INNODEMS</affiliation>
+    </author>
+    <author>
+        <displayname>Isdora Ochieng</displayname>
+        <affiliation>INNODEMS</affiliation>
+    </author>
+    <author>
+        <displayname>Joseph Baya</displayname>
+        <affiliation>INNODEMS</affiliation>
+    </author>
+    <author>
+        <displayname>Purity Ekadeli</displayname>
+        <affiliation>INNODEMS</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/mike-git02/Grade-7-Maths"
+        html="https://mike-git02.github.io/Grade-7-Maths/"
+        />
+    <onesentence>A grade 7 mathematics learner's book for Kenya's junior school: numbers, algebra, measurement, geometry, and data handling and probability.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

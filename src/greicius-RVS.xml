@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="greicius-RVS" updated="2026-12-01">
+    <title>Real vector spaces</title>
+    <subtitle>A first course in linear algebra</subtitle>
+    <author>
+        <displayname>Aaron Greicius</displayname>
+        <affiliation>Northwestern University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/agreicius/240-0"
+        html="https://agreicius.github.io/240-0/"
+        />
+    <onesentence>A first course in linear algebra built on real vector spaces: systems of linear equations, matrices, vector spaces, linear transformations, eigenvectors and diagonalization, and inner product spaces.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        webwork="yes"
+        videos="yes"
+        />
+</project>

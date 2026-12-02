@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="innodems-G8M" updated="2026-12-01">
+    <title>Grade 8 Mathematics Textbook</title>
+    <author url="mailto:contact@innodems.org">
+        <displayname>INNODEMS</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/innodems/CBC-Grade-8-Maths"
+        html="https://innodems.github.io/CBC-Grade-8-Maths/"
+        />
+    <onesentence>A grade 8 mathematics textbook for Kenya's junior school: numbers, algebra, measurements, geometry, and data handling and probability.</onesentence>
+</project>

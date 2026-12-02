@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="downes-JM.xml"/>
+    <xi:include href="innodems-G9M.xml"/>
+    <xi:include href="innodems-G8M.xml"/>
+    <xi:include href="murunga-G7M.xml"/>
+    <xi:include href="innodems-G12CM.xml"/>
+    <xi:include href="innodems-G11M.xml"/>
+    <xi:include href="innodems-G10M.xml"/>
+    <xi:include href="chih-FMT.xml"/>
+    <xi:include href="karna-CM.xml"/>
+    <xi:include href="wong-CMTGP.xml"/>
+    <xi:include href="moshe-BMNS.xml"/>
+    <xi:include href="staab-AM.xml"/>
+    <xi:include href="shemanske-AAR.xml"/>
+    <xi:include href="kim-ALA.xml"/>
+    <xi:include href="kim-LA.xml"/>
+    <xi:include href="mori-LA.xml"/>
+    <xi:include href="greicius-RVS.xml"/>
     <xi:include href="contreras-CE.xml"/>
     <xi:include href="meyer-CNT.xml"/>
     <xi:include href="clontz-WMD.xml"/>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="wong-CMTGP" updated="2026-12-01">
+    <title>College Mathematics Through Games and Programming</title>
+    <subtitle>Mathematical Decision-Making</subtitle>
+    <author>
+        <displayname>Aaron Wong</displayname>
+        <affiliation>Nevada State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/aaronwongnsc/MathThroughGamesAndProgramming"
+        html="https://aaronwongnsc.github.io/MathThroughGamesAndProgramming/"
+        />
+    <onesentence>Mathematical decision-making through games and programming: games of perfect information, logical deduction puzzles, games of chance and two-player games, with worksheets.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
