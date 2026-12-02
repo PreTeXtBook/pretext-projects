@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hartman-ELA" updated="2026-12-01">
+    <title>Elementary Linear Algebra</title>
+    <subtitle>For University of Lethbridge Math 1410</subtitle>
+    <author>
+        <displayname>Gregory Hartman</displayname>
+        <affiliation>Virginia Military Institute</affiliation>
+    </author>
+    <author>
+        <displayname>Carl Stitz</displayname>
+        <affiliation>Lakeland Community College</affiliation>
+    </author>
+    <author>
+        <displayname>Jeff Zeager</displayname>
+        <affiliation>Lorain County Community College</affiliation>
+    </author>
+    <author>
+        <displayname>Sean Fitzpatrick</displayname>
+        <affiliation>University of Lethbridge</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://opentext.uleth.ca/Math1410/"
+        />
+    <onesentence>Elementary linear algebra for Math 1410 at the University of Lethbridge: real and complex numbers, vectors, systems of linear equations, matrix algebra and transformations, and eigenvalues and eigenvectors.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
