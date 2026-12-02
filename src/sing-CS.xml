@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="sing-CS" updated="2026-12-01">
+    <title>Conic Sections</title>
+    <subtitle>Using GeoGebra to explore Conic Sections</subtitle>
+    <author>
+        <displayname>Bernd Sing</displayname>
+        <affiliation>University of the West Indies, Cave Hill</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/bernardo1975/ConicSections"
+        html="https://bernardo1975.github.io/ConicSections/"
+        />
+    <onesentence>Exploring conic sections with GeoGebra, for MATH1235, Python Programming and Mathematical Software, at the University of the West Indies, Cave Hill: the parabola, ellipse and hyperbola.</onesentence>
+</project>
