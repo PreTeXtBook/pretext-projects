@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="costa-AATA" updated="2026-12-02" xml:lang="pt-BR">
+    <title>Álgebra Abstrata</title>
+    <subtitle>Teoria e Aplicações — edição brasileira</subtitle>
+    <author url="https://judsonbooks.org/about-the-author/">
+        <displayname>Thomas W. Judson</displayname>
+        <affiliation>Stephen F. Austin State University</affiliation>
+    </author>
+    <translation of="judson-AATA" adapted="yes">
+        <translator>
+            <displayname>Carlos André Duarte Costa</displayname>
+        </translator>
+    </translation>
+    <license
+        code="GFDL"
+        version="1.3"
+        pub-year="1997"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/projetorealmat/aata"
+        html="https://projetorealmat.github.io/aata/"
+        />
+    <onesentence>Um curso introdutório de álgebra abstrata em dois semestres: grupos, anéis e corpos, e outros temas como a teoria de Galois, com cálculos e aplicações não triviais. ("Abstract Algebra: Theory and Applications")</onesentence>
+    <features
+        hints="yes"
+        reading-questions="yes"
+        />
+</project>
