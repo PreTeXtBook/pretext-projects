@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="downes-JM" updated="2026-12-01">
+    <title>JC Mathematics</title>
+    <author>
+        <displayname>Ronan Downes</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/ronandownes/jcmathspretext"
+        html="https://ronandownes.github.io/jcmathspretext/"
+        />
+    <onesentence>Mathematics for Ireland's Junior Cycle, organised by the learning outcomes of its strands: number, geometry and trigonometry, algebra and functions, and statistics and probability, at ordinary and higher level.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        />
+</project>
