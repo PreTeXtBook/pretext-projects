@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="agrahari-IC.xml"/>
     <xi:include href="goldstein-FSVC.xml"/>
     <xi:include href="allen-FCIII.xml"/>
     <xi:include href="cacic-ECII.xml"/>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="agrahari-IC" updated="2026-12-01">
+    <title>Integral Calculus</title>
+    <subtitle>Lecture Notes for MATH 1540</subtitle>
+    <author>
+        <displayname>Gyaneshwar Agrahari</displayname>
+        <affiliation>Louisiana State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/gyagr7/Calculus-I"
+        html="https://gyagr7.github.io/Calculus-I/"
+        />
+    <onesentence>Lecture notes for MATH 1540 at Louisiana State University, Fall 2026: pre-assignments, a derivatives refresher, optimization and approximation, integrals and their applications.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
