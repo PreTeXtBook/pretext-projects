@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="lemesurier-M120" updated="2026-12-01">
+    <title>Notes for Introductory Calculus (Math 120)</title>
+    <author url="https://lemesurierb.people.charleston.edu/">
+        <displayname>Brenton LeMesurier</displayname>
+        <affiliation>College of Charleston</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="1996"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://lemesurierb.people.charleston.edu/math120-notes/"
+        />
+    <onesentence>Notes for Math 120, Introductory Calculus, at the College of Charleston: functions and graphs, limits, derivatives and their applications, and integrals, with a study guide and tables.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

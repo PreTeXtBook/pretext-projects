@@ -1,0 +1,16 @@
+# Catalog status of lemesurier-M120
+
+entry: lemesurier-M120
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://lemesurierb.people.charleston.edu/math120-notes/
+html-built: 2023-12-19
+html-pages-read: 47
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-SA 4.0 (colophon, 1996-2023 Brenton LeMesurier, College of Charleston)
+edition: Fall 2023
+
+history:
+2026-12-01  added to the catalog from the live book (47 pages); html built 2023-12-19; status OK
