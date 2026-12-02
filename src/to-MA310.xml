@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="to-MA310" updated="2026-12-01">
+    <title>MA-310 (Calculus III)</title>
+    <subtitle>Worcester State University</subtitle>
+    <author>
+        <displayname>Hansun To</displayname>
+        <affiliation>Worcester State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/hansunto/Calculus_III"
+        html="https://hansunto.github.io/Calculus_III/course/"
+        />
+    <onesentence>The course site of MA-310, Calculus III, at Worcester State University: vectors and space, vector-valued functions, partial derivatives, multiple integrals and vector fields, with exercises, MyOpenMath activities and homework.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
