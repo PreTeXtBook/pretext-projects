@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="scott-LCM" updated="2026-12-01">
+    <title>Lean Contemporary Math</title>
+    <author>
+        <displayname>Chad Scott</displayname>
+        <affiliation>University of Wisconsin - Superior</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/drchscott/contemporaryMath"
+        html="https://drchscott.github.io/contemporaryMath/"
+        />
+    <onesentence>A lean text for contemporary mathematics, beginning with statistics and probability.</onesentence>
+</project>
