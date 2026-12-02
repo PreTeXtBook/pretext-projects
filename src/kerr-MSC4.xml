@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kerr-MSC4" updated="2026-12-01">
+    <title>Mathematical Scholars Calculus 4</title>
+    <author url="https://math.ksu.edu/~gdkerr/">
+        <displayname>Gabriel Kerr</displayname>
+        <affiliation>Kansas State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/gabekerr/scholars4"
+        html="https://gabekerr.github.io/scholars4/"
+        />
+    <onesentence>Mathematical Scholars Calculus 4 at Kansas State University: differential and integral calculus in several variables, differential forms and their integrals, Stokes' theorem and partial differential equations.</onesentence>
+</project>
