@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="beveridge-DMAE" updated="2026-12-01">
+    <title>Discrete Mathematics</title>
+    <subtitle>Activities and Exercises</subtitle>
+    <author url="mailto:abeverid@macalester.edu">
+        <displayname>Andrew Beveridge</displayname>
+        <affiliation>Macalester College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/mathbeveridge/math279"
+        html="https://mathbeveridge.github.io/math279/"
+        />
+    <onesentence>Activities and exercises for discrete mathematics: sets, logic and functions; induction and counting; and graphs and trees.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
