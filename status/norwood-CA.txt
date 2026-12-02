@@ -1,0 +1,19 @@
+# Catalog status of norwood-CA
+
+entry: norwood-CA
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://znorwood2.github.io/math423notes/
+html-built: 2023-05-10
+html-pages-read: 36
+source: https://github.com/znorwood2/math423notes
+source-branch: main
+source-commit: a58efbe10b42b8303d216b09a150fa0892a3e793
+source-commit-date: 2023-05-10
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (colophon; copyright line the template's 2020-2023 You, so no year)
+
+history:
+2026-12-01  added to the catalog from the live book (36 pages) and source at a58efbe; html built 2023-05-10; status OK
