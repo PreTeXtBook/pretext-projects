@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="tully-doyle-NCA" updated="2026-12-01">
+    <title>Notes on complex analysis</title>
+    <author>
+        <displayname>Ryan Tully-Doyle</displayname>
+        <affiliation>Cal Poly, SLO</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/rtullydo/complex-analysis-411-notes"
+        html="https://rtullydo.github.io/complex-analysis-411-notes/"
+        />
+    <onesentence>Notes on complex analysis: conformal maps and linear fractional transformations, special functions and analytic continuation, and the prime number theorem.</onesentence>
+</project>

@@ -1,0 +1,20 @@
+# Catalog status of tully-doyle-NCA
+
+entry: tully-doyle-NCA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://rtullydo.github.io/complex-analysis-411-notes/
+html-built: 2023-05-30
+html-pages-read: 21
+source: https://github.com/rtullydo/complex-analysis-411-notes
+source-branch: main
+source-commit: c2ca06b99f08501b8a0300b8d60f5f1557ac5f24
+source-commit-date: 2023-05-30
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+course-note: the address names a course (complex-analysis-411); no page does (decision 55)
+
+history:
+2026-12-01  added to the catalog from the live book (21 pages) and source at c2ca06b; html built 2023-05-30; status OK
