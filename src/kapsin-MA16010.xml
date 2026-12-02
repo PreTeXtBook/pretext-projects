@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kapsin-MA16010" updated="2026-12-01">
+    <title>MA 16010 Course Notes (Nathan Kapsin)</title>
+    <author>
+        <displayname>Nathan Kapsin</displayname>
+        <affiliation>Purdue University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://nkapsin-purdue.github.io/MA-16010_Fall_2026/"
+        />
+    <onesentence>The notes Nathan Kapsin uses for MA 16010 at Purdue University, Fall 2026, adapted from notes by Geoffrey Baring.</onesentence>
+</project>
