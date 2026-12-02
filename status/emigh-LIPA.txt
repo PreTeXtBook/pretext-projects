@@ -1,0 +1,16 @@
+# Catalog status of emigh-LIPA
+
+entry: emigh-LIPA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://lipa.physics.oregonstate.edu/
+html-built: 2026-11-13
+html-pages-read: 424
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated on any page (colophon: This book was authored in PreTeXt)
+credits: additional contributions from Grant Sherer and Josiah Chan (acknowledgements)
+
+history:
+2026-12-01  added to the catalog from the live book (424 pages); html built 2026-11-13; status OK

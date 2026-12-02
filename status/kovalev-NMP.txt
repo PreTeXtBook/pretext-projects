@@ -1,0 +1,19 @@
+# Catalog status of kovalev-NMP
+
+entry: kovalev-NMP
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://drlvk.github.io/nm/
+html-built: 2026-03-05
+html-pages-read: 227
+source: https://github.com/drlvk/nm
+source-branch: main
+source-commit: 88168596423e2cfe221cb77e650c16b54c9d0b04
+source-commit-date: 2026-03-05
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated (no colophon or copyright line)
+
+history:
+2026-12-01  added to the catalog from the live book (227 pages) and source at 8816859; html built 2026-03-05; status OK

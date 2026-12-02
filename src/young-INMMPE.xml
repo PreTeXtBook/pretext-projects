@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="young-INMMPE" updated="2026-12-01">
+    <title>Introduction to Numerical Methods and MATLAB Programming for Engineers</title>
+    <author>
+        <displayname>Todd Young</displayname>
+        <affiliation>Ohio University</affiliation>
+    </author>
+    <author>
+        <displayname>Martin J. Mohlenkamp</displayname>
+        <affiliation>Ohio University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/data-ohio/intro-numerical-methods"
+        html="https://data-ohio.github.io/intro-numerical-methods/"
+        />
+    <onesentence>Numerical methods and MATLAB programming for engineering students: solving equations, linear algebra, functions and data, and differential equations.</onesentence>
+</project>

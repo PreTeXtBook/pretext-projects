@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="karna-MM" updated="2026-12-01">
+    <title>Mathematical Methods</title>
+    <subtitle>For Undergraduate Physics</subtitle>
+    <author>
+        <displayname>Sunil Karna</displayname>
+        <affiliation>UCU, Barbourville, KY</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="physics"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/sklkarn/mathphys"
+        html="https://sklkarn.github.io/mathphys/"
+        />
+    <onesentence>Mathematical methods for undergraduate physics: vector analysis, linear vector spaces, tensors, differential equations, Fourier series, integral transforms, and partial differential equations.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="chih-LO" updated="2026-12-01">
+    <title>Linear Optimization</title>
+    <subtitle>A Geometric Inquiry Course</subtitle>
+    <author>
+        <displayname>Tien Chih</displayname>
+        <affiliation>Oxford College of Emory University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        html="http://linopt.tienchih.org/docs/"
+        />
+    <onesentence>An inquiry-based course in linear optimization from a geometric point of view: the simplex algorithm, noncanonical problems, duality, zero-sum games, transportation and assignment problems, network flows, and integer optimization.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>

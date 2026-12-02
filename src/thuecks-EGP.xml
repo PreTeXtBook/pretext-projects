@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="thuecks-EGP" updated="2026-12-01">
+    <title>Electronics: A Guide for Physicists</title>
+    <subtitle>Version 0.1 (In Active Development)</subtitle>
+    <author>
+        <displayname>Derek J. Thuecks</displayname>
+        <affiliation>Washington College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="physics"
+        level="ugud"
+        phase="develop"
+        />
+    <sites
+        landing="https://dthuecks.github.io/ElectronicsTextbook/"
+        html="https://dthuecks.github.io/ElectronicsTextbook/frontmatter.html"
+        source="https://github.com/dthuecks/ElectronicsTextbook"
+        />
+    <onesentence>Electronics for physicists, with a laboratory part: DC and AC circuits, diodes, transistors, operational amplifiers and digital electronics, lab equipment, and data analysis with Python.</onesentence>
+</project>

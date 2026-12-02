@@ -1,5 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="hou-MM.xml"/>
+    <xi:include href="buske-MAK.xml"/>
+    <xi:include href="karna-MM.xml"/>
+    <xi:include href="emigh-LIPA.xml"/>
+    <xi:include href="karna-KPM.xml"/>
+    <xi:include href="almeida-IP.xml"/>
+    <xi:include href="karna-GP2.xml"/>
+    <xi:include href="karna-GP1.xml"/>
+    <xi:include href="thuecks-EGP.xml"/>
+    <xi:include href="karna-CP2.xml"/>
+    <xi:include href="karna-CP1.xml"/>
+    <xi:include href="austin-PASG.xml"/>
+    <xi:include href="kovalev-NMP.xml"/>
+    <xi:include href="staab-NA.xml"/>
+    <xi:include href="staab-LO.xml"/>
+    <xi:include href="chih-LO.xml"/>
+    <xi:include href="young-INMMPE.xml"/>
+    <xi:include href="graves-AAM.xml"/>
+    <xi:include href="kedlaya-NCFT.xml"/>
+    <xi:include href="helmstutler-IC.xml"/>
     <xi:include href="downes-JM.xml"/>
     <xi:include href="innodems-G9M.xml"/>
     <xi:include href="innodems-G8M.xml"/>

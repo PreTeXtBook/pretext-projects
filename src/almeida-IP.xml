@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="almeida-IP" updated="2026-12-01">
+    <title>Introductory PHYSICS</title>
+    <subtitle>An Algebra-Based Perspective</subtitle>
+    <author>
+        <displayname>Marco Almeida</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="physics"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/maalmeida/PreText"
+        html="https://maalmeida.github.io/PreText/"
+        />
+    <onesentence>Introductory physics from an algebra-based perspective, begun with kinematics and oscillatory motion.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        />
+</project>

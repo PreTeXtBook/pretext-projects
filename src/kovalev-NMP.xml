@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kovalev-NMP" updated="2026-12-01">
+    <title>Numerical Methods with Programming</title>
+    <author url="mailto:lvkovale@syr.edu">
+        <displayname>Leonid Kovalev</displayname>
+        <affiliation>Syracuse University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/drlvk/nm"
+        html="https://drlvk.github.io/nm/"
+        />
+    <onesentence>Numerical methods with programming in MATLAB: the language itself, solving linear and nonlinear equations, root finding and Newton's method, numerical calculus, and more.</onesentence>
+</project>

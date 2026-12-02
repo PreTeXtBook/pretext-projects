@@ -1,0 +1,19 @@
+# Catalog status of staab-LO
+
+entry: staab-LO
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://pstaabp.github.io/linear-optimization-book/
+html-built: 2025-11-29
+html-pages-read: 53
+source: https://github.com/pstaabp/linear-optimization-book
+source-branch: main
+source-commit: c1b6bdbd3a3900530f964e309f5f4b8bad911bb6
+source-commit-date: 2025-12-19
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (colophon; copyright line 2020-20xx with the template's My Website, so no year); as his other entries
+
+history:
+2026-12-01  added to the catalog from the live book (53 pages) and source at c1b6bdb; html built 2025-11-29; status OK

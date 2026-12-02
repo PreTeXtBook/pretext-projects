@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="austin-PASG" updated="2026-12-01">
+    <title>PreFigure Author’s Guide</title>
+    <author>
+        <displayname>David Austin</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="doc"
+        phase="ready"
+        />
+    <sites
+        html="https://prefigure.org/docs/"
+        />
+    <onesentence>The author's guide to PreFigure, for making mathematical diagrams that are accessible: getting started, graphical components, managing a project, accessibility, and examples with their source.</onesentence>
+</project>

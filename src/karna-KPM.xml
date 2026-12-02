@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="karna-KPM" updated="2026-12-01">
+    <title>Kepler’s Planetary Motion</title>
+    <subtitle>from Newtonian Mechanics</subtitle>
+    <author>
+        <displayname>Sunil Karna</displayname>
+        <affiliation>UCU, Barbourville, KY</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2023"
+        />
+    <character
+        subject="physics"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://sklkarn.github.io/Kepler/"
+        />
+    <onesentence>Kepler's laws of planetary motion derived from Newtonian mechanics.</onesentence>
+</project>

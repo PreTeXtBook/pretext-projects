@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hou-MM" updated="2026-12-01">
+    <title>Mechanics with Memes</title>
+    <subtitle>A Not-so-ideal Introduction to Physics</subtitle>
+    <author>
+        <displayname>Entong Hou</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="physics"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/0tickpulse/mechanics-with-memes"
+        html="https://0tickpulse.github.io/mechanics-with-memes/"
+        />
+    <onesentence>An introduction to Newtonian mechanics told through a satirical storyline about university freshmen: dimensional analysis and uncertainty, motion and kinematics, and forces and energy.</onesentence>
+    <features
+        solutions="yes"
+        hints="yes"
+        />
+</project>

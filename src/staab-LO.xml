@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="staab-LO" updated="2026-12-01">
+    <title>Linear Optimization</title>
+    <subtitle>Modeling and Solving Linear problems with Julia and WebCAS</subtitle>
+    <author>
+        <displayname>Peter Staab</displayname>
+        <affiliation>Fitchburg State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/pstaabp/linear-optimization-book"
+        html="https://pstaabp.github.io/linear-optimization-book/"
+        />
+    <onesentence>Modeling and solving linear optimization problems with Julia and WebCAS: linear models, the simplex method, integer problems, solving with software, duality, and the matrix formulation.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

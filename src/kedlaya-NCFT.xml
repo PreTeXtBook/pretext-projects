@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kedlaya-NCFT" updated="2026-12-01">
+    <title>Notes on class field theory</title>
+    <author>
+        <displayname>Kiran S. Kedlaya</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="grad"
+        phase="ready"
+        />
+    <sites
+        html="https://kskedlaya.org/cft/"
+        />
+    <onesentence>Notes on class field theory: the statements and main results, local and adelic approaches, cohomology, Kummer theory and the Brauer group, and abstract class field theory.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>
