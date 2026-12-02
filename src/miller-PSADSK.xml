@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="miller-PSADSK" updated="2026-12-01">
+    <title>Problem Solving with Algorithms and Data Structures using Kotlin</title>
+    <subtitle>The Interactive Edition</subtitle>
+    <author>
+        <displayname>Bradley N. Miller</displayname>
+        <affiliation>Runestone Academy</affiliation>
+    </author>
+    <author>
+        <displayname>David L. Ranum</displayname>
+    </author>
+    <author>
+        <displayname>Roman Yasinovskyy</displayname>
+        <affiliation>Luther College</affiliation>
+    </author>
+    <author>
+        <displayname>J. David Eisenberg</displayname>
+        <affiliation>Evergreen Valley College</affiliation>
+    </author>
+    <author>
+        <displayname>David R. Musicant</displayname>
+        <affiliation>Carleton College</affiliation>
+    </author>
+    <author>
+        <displayname>Anya E. Vostinar</displayname>
+        <affiliation>Carleton College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/Carleton-College-CS/kotlinds"
+        html="https://runestone.academy/ns/books/published/kotlinds/"
+        />
+    <onesentence>The Kotlin translation of the interactive data structures and algorithms book, made for the data structures course at Carleton College: hash tables, search trees, heaps and graphs.</onesentence>
+</project>
