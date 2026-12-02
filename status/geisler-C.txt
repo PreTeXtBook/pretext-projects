@@ -1,0 +1,20 @@
+# Catalog status of geisler-C
+
+entry: geisler-C
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://camerongeisler.github.io/calculus/
+html-built: 2026-04-17
+html-pages-read: 39
+source: https://github.com/camerongeisler/calculus
+source-branch: master
+source-commit: 4a1c8d4b1bd7fb124e148555ccc4bb5f00e13622
+source-commit-date: 2026-04-17
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: the title page gives the author's name as the subtitle
+
+history:
+2026-12-01  added to the catalog from the live book (39 pages) and source at 4a1c8d4; html built 2026-04-17; status OK

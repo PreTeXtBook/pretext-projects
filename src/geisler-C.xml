@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="geisler-C" updated="2026-12-01">
+    <title>Calculus</title>
+    <author>
+        <displayname>Cameron Geisler</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/camerongeisler/calculus"
+        html="https://camerongeisler.github.io/calculus/"
+        />
+    <onesentence>A calculus text: limits, derivatives and differentiation techniques, graphical behavior and applications of derivatives, integration techniques, sequences and series, series representations of functions, differential equations, and vector fields, line integrals and Green's theorem.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        projects="yes"
+        />
+</project>
