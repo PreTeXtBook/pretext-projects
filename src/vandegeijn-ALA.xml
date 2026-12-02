@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="vandegeijn-ALA" updated="2026-12-01">
+    <title>Advanced Linear Algebra</title>
+    <subtitle>Foundations to Frontiers</subtitle>
+    <author>
+        <displayname>Robert van de Geijn</displayname>
+        <affiliation>The University of Texas at Austin</affiliation>
+    </author>
+    <author>
+        <displayname>Margaret Myers</displayname>
+        <affiliation>The University of Texas at Austin</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.3"
+        pub-year="2019"
+        />
+    <character
+        subject="math"
+        level="grad"
+        phase="mature"
+        />
+    <sites
+        html="https://www.cs.utexas.edu/~flame/laff/alaff/"
+        />
+    <onesentence>Advanced linear algebra from foundations to frontiers, the numerical linear algebra of norms, orthogonality, the singular value decomposition, linear least squares, eigenvalue problems and high-performance computing, with many videos.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        videos="yes"
+        />
+</project>
