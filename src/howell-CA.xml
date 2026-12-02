@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="howell-CA" updated="2026-12-01">
+    <title>Complex Analysis</title>
+    <author url="https://www.westmont.edu/people/russell-w-howell-phd">
+        <displayname>Russell W. Howell</displayname>
+        <affiliation>Westmont College</affiliation>
+    </author>
+    <author>
+        <displayname>John H. Mathews</displayname>
+        <affiliation>California State University, Fullerton</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        landing="https://complexanalysis.org/"
+        html="https://complexanalysis.org/web/"
+        pdf="https://complexanalysis.org/howell-complex-analysis-web.pdf"
+        print="https://www.619wreath.com/complex-analysis.html"
+        />
+    <onesentence>Complex analysis for undergraduates in mathematics, physics and engineering, pairing careful proofs with applications such as conformal mapping, fluid flow and electrostatics; six editions with Jones and Bartlett before it became open.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        />
+    <recognition
+        aim="yes"
+        />
+</project>
