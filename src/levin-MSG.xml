@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="levin-MSG" updated="2026-12-01">
+    <title>The Mathematical Success Guide</title>
+    <author url="http://math.oscarlevin.com">
+        <displayname>Oscar Levin</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <author>
+        <displayname>Sarah Sparks</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2023"
+        />
+    <character
+        subject="misc"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/oscarlevin/MathSuccess"
+        html="https://math.oscarlevin.com/MathSuccess/"
+        />
+    <onesentence>A guide to success for mathematics students, from study and test-taking to planning a degree.</onesentence>
+</project>
