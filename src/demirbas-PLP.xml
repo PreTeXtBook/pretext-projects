@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="demirbas-PLP" updated="2026-12-01">
+    <title>PLP</title>
+    <subtitle>An introduction to mathematical proof</subtitle>
+    <author url="mailto:s.demirbas@math.ubc.ca">
+        <displayname>Seçkin Demirbaş</displayname>
+        <affiliation>University of British Columbia</affiliation>
+    </author>
+    <author url="mailto:andrewr@math.ubc.ca">
+        <displayname>Andrew Rechnitzer</displayname>
+        <affiliation>University of British Columbia</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://personal.math.ubc.ca/~PLP/book/"
+        />
+    <onesentence>An introduction to mathematical proof through basic analysis: sets, logic, direct proof, quantifiers, induction, relations, functions, contradiction and cardinality.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        />
+</project>
