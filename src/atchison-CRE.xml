@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="atchison-CRE" updated="2026-12-01">
+    <title>Calculus Review Exercises</title>
+    <author>
+        <displayname>Ben Atchison</displayname>
+        <affiliation>Framingham State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/batchison/Calculus_Project"
+        html="https://batchison.github.io/Calculus_Project/"
+        />
+    <onesentence>Review exercises for calculus, built from APEX Calculus: integration, techniques of antidifferentiation, applications of integration, and sequences and series, with selected answers.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>

@@ -1,0 +1,20 @@
+# Catalog status of atchison-CRE
+
+entry: atchison-CRE
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://batchison.github.io/Calculus_Project/
+html-built: 2026-11-25
+html-pages-read: 10
+source: https://github.com/batchison/Calculus_Project
+source-branch: main
+source-commit: 6e57fba0efc40c33dc793a4e8673e5053b743936
+source-commit-date: 2026-11-25
+source-main: ptx/apex.ptx
+document-id: APEXPROTEUS
+document-id-clash: hartman-APEX
+licence-as-read: CC BY-NC 4.0 (colophon, 2026)
+
+history:
+2026-12-01  added to the catalog from the live book (10 pages) and source at 6e57fba; html built 2026-11-25; status OK

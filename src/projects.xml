@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="atchison-CRE.xml"/>
     <xi:include href="smith-CPH.xml"/>
     <xi:include href="geisler-C.xml"/>
     <xi:include href="hou-B.xml"/>
