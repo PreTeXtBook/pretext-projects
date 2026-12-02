@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="horvath-LNCDM" updated="2026-12-01">
+    <title>Lecture Notes for College Discrete Mathematics</title>
+    <author>
+        <displayname>Gábor Horváth</displayname>
+    </author>
+    <author>
+        <displayname>Szabolcs Tengely</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://tengely.github.io/"
+        />
+    <onesentence>Lecture notes for a college course in discrete mathematics.</onesentence>
+</project>
