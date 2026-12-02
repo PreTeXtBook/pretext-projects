@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="karna-GP2" updated="2026-12-01">
+    <title>General Physics II</title>
+    <author>
+        <displayname>Sunil Karna</displayname>
+        <affiliation>UCU, Barbourville, KY</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="physics"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/sklkarn/calphysii"
+        html="https://sklkarn.github.io/calphysii/"
+        />
+    <onesentence>Calculus-based introductory physics, volume two: electrostatics, electricity, magnetism, waves and acoustics, and optics.</onesentence>
+</project>
