@@ -1,0 +1,16 @@
+# Catalog status of buske-SAC
+
+entry: buske-SAC
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://drbuske.github.io/sacalc/
+html-built: 2022-06-09
+html-pages-read: 75
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-SA 4.0 (colophon)
+source-note: the repository https://github.com/drbuske/sacalc holds only the built pages
+
+history:
+2026-12-01  added to the catalog from the live book (75 pages); html built 2022-06-09; status OK
