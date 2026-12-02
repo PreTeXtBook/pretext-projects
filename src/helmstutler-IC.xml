@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="helmstutler-IC" updated="2026-12-01">
+    <title>Introduction to Cryptography</title>
+    <author>
+        <displayname>Randall D. Helmstutler</displayname>
+        <affiliation>University of Mary Washington</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/rhelmstu/Intro-Crypto"
+        html="https://rhelmstu.github.io/Intro-Crypto/"
+        />
+    <onesentence>An introduction to cryptography and its number theory: congruences, affine encryption and the standard attacks, the Euclidean algorithm and Euler's function, Diffie-Hellman key exchange, ElGamal, RSA and digital signatures, and zero-knowledge proofs.</onesentence>
+</project>
