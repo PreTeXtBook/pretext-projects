@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="mocanasu-MTH3140" updated="2026-12-01">
+    <title>MTH 3140 Linear Algebra</title>
+    <subtitle>Spring 2024</subtitle>
+    <author>
+        <displayname>Mona Mocanasu</displayname>
+        <affiliation>MSU Denver</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/mocanasu/PreTeXTWorkshop"
+        html="https://mocanasu.github.io/PreTeXTWorkshop/"
+        />
+    <onesentence>Daily worksheets and homework for MTH 3140, Linear Algebra, at MSU Denver, Spring 2024.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
