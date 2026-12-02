@@ -1,0 +1,19 @@
+# Catalog status of shriner-AMCI
+
+entry: shriner-AMCI
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://jshriner6.github.io/math271-FA2026/course/
+html-built: 2026-12-01
+html-pages-read: 74
+source: https://github.com/jshriner6/math271-FA2026
+source-branch: main
+source-commit: bb3d2e140dda27213389120722afac022c60d045
+source-commit-date: 2026-12-01
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (74 pages) and source at bb3d2e1; html built 2026-12-01; status OK
