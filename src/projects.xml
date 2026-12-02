@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="greicius-LA.xml"/>
     <xi:include href="boughrira-LAS.xml"/>
     <xi:include href="kumar-LAS.xml"/>
     <xi:include href="axler-LADR.xml"/>
