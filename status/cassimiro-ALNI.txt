@@ -1,0 +1,15 @@
+# Catalog status of cassimiro-ALNI
+
+entry: cassimiro-ALNI
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://prof-ricardomachado.github.io/notas-algebra-linear-ni/
+html-built: 2025-11-13
+html-pages-read: 53
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (53 pages); html built 2025-11-13; status OK
