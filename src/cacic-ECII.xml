@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="cacic-ECII" updated="2026-12-01">
+    <title>Enriched Calculus II</title>
+    <subtitle>Notes for MATH 1063</subtitle>
+    <author>
+        <displayname>Branimir Ćaćić</displayname>
+        <affiliation>University of New Brunswick, Fredericton</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/branimircacic/MATH1063notes"
+        html="https://branimircacic.github.io/MATH1063notes/"
+        />
+    <onesentence>Notes for MATH 1063, Enriched Calculus II, at the University of New Brunswick: integration and techniques of antidifferentiation.</onesentence>
+</project>
