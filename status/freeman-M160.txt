@@ -1,0 +1,19 @@
+# Catalog status of freeman-M160
+
+entry: freeman-M160
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://hilarytf.github.io/improved-octo-pretext-2025/
+html-built: 2025-10-09
+html-pages-read: 23
+source: https://github.com/hilarytf/improved-octo-pretext-2025
+source-branch: main
+source-commit: a70fd42328738ea3c185d1227f09aa06d81099ee
+source-commit-date: 2025-10-09
+source-main: source/main.ptx
+document-id: Math160CSUFA2025
+licence-as-read: CC BY-SA 4.0 (colophon; the template's You, so no year)
+
+history:
+2026-12-01  added to the catalog from the live book (23 pages) and source at a70fd42; html built 2025-10-09; status OK
