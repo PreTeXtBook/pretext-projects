@@ -2,7 +2,7 @@
 <project xml:id="fitch-DMCS" updated="2019-11-25">
     <title>Discrete Mathematics for Computer Science</title>
     <author url="http://math.uaa.alaska.edu/~afmaf">
-        <displayname>Mark Fitch</displayname>
+        <displayname>Mark A. Fitch</displayname>
         <affiliation>U of Alaska Anchorage</affiliation>
     </author>
     <license
