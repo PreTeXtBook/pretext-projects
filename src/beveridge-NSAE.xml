@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="beveridge-NSAE" updated="2026-12-01">
+    <title>Network Science</title>
+    <subtitle>Activities and Exercises</subtitle>
+    <author url="mailto:abeverid@macalester.edu">
+        <displayname>Andrew Beveridge</displayname>
+        <affiliation>Macalester College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/mathbeveridge/netsci"
+        html="https://mathbeveridge.github.io/netsci/"
+        />
+    <onesentence>Activities and exercises for network science: networks and their centrality, communities and power laws, and models and processes on networks.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
