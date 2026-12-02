@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hou-SS" updated="2026-12-01">
+    <title>Signals and Systems</title>
+    <author>
+        <displayname>Entong Hou</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="engr"
+        level="ugud"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/0tickpulse/signals-and-systems-notes"
+        html="https://0tickpulse.github.io/signals-and-systems-notes/"
+        />
+    <onesentence>Notes on signals and systems: continuous-time signals and continuous-time systems.</onesentence>
+</project>
