@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="poodiack-MA224" updated="2026-12-01">
+    <title>MA224 Norwich University: Differential Equations</title>
+    <author url="mailto:rpoodiac@norwich.edu">
+        <displayname>Robert D. Poodiack</displayname>
+        <affiliation>Norwich University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/poodiack/NUDiffEq"
+        html="https://poodiack.github.io/NUDiffEq/"
+        />
+    <onesentence>Notes for MA224, Differential Equations, at Norwich University: basic terminology, separable and linear equations, modeling, and geometric and numerical analysis.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
