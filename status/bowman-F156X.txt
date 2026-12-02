@@ -1,0 +1,19 @@
+# Catalog status of bowman-F156X
+
+entry: bowman-F156X
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://lnbowman.github.io/UAFMath156/course/
+html-built: 2026-05-19
+html-pages-read: 30
+source: https://github.com/lnbowman/UAFMath156
+source-branch: main
+source-commit: bbb182b0a6fed79b776eb6393b7d92514c1a7b24
+source-commit-date: 2026-05-29
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (30 pages) and source at bbb182b; html built 2026-05-19; status OK
