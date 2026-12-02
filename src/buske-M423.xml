@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="buske-M423" updated="2026-12-01">
+    <title>MATH 423</title>
+    <subtitle>Complex Analysis with Applications</subtitle>
+    <author>
+        <displayname>Dale Buske</displayname>
+        <affiliation>St. Cloud State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/drbuske/Math423"
+        html="https://drbuske.github.io/Math423/course/"
+        />
+    <onesentence>The course site of MATH 423, Complex Analysis with Applications, at St. Cloud State University: syllabus and class notes.</onesentence>
+</project>
