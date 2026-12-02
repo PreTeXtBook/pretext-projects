@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="weinberg-CC" updated="2026-12-01">
+    <title>Calculus in Context</title>
+    <subtitle>Modernized</subtitle>
+    <author>
+        <displayname>Aaron Weinberg</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="http://textbook.calcvids.org/"
+        />
+    <onesentence>A modernized edition of the first six chapters of Calculus in Context, building calculus from models of change and successive approximation.</onesentence>
+</project>
