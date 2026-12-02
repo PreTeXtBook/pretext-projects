@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="johnson-QW" updated="2026-12-01">
+    <title>Quantitative Wisdom 2nd Edition</title>
+    <subtitle>Numerical literacy and quantitative reasoning from a wisdom perspective, seeking to engage the whole person.</subtitle>
+    <author url="mailto:johnsor@grace.edu">
+        <displayname>Ryan Johnson</displayname>
+        <affiliation>Grace College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/mathatgrace/qw2"
+        html="https://mathatgrace.github.io/qw2/"
+        />
+    <onesentence>Numerical literacy and quantitative reasoning from a wisdom perspective: numbers, finance, data, mathematical models and democracy.</onesentence>
+</project>
