@@ -1,0 +1,19 @@
+# Catalog status of boujaida-EDL
+
+entry: boujaida-EDL
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://texbouja.github.io/cpge-eqdiff/
+html-built: 2025-03-10
+html-pages-read: 15
+source: https://github.com/texbouja/cpge-eqdiff
+source-branch: main
+source-commit: 664248c9ecc7a694a623e076792ed9a494067296
+source-commit-date: 2025-03-10
+source-main: source/main.ptx
+document-id: equadiff-25
+licence-as-read: CC BY-SA 4.0 (licence page, 2025 Sadik Boujaida)
+
+history:
+2026-12-01  added to the catalog from the live book (15 pages) and source at 664248c; html built 2025-03-10; status OK

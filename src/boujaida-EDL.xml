@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="boujaida-EDL" updated="2026-12-01" xml:lang="fr-FR">
+    <title>Equations différentielles linéaires</title>
+    <subtitle>Classes MP/MP*</subtitle>
+    <author url="https://texbouja.github.io/">
+        <displayname>Sadik Boujaida</displayname>
+        <affiliation>CPGE Moulay Youssef</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/texbouja/cpge-eqdiff"
+        html="https://texbouja.github.io/cpge-eqdiff/"
+        />
+    <onesentence>Cours, thèmes classiques et exercices sur les équations différentielles linéaires pour les classes MP/MP* du CPGE Moulay Youssef.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
