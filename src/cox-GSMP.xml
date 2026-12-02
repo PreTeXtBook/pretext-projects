@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="cox-GSMP" updated="2026-12-01">
+    <title>Getting Started with MATLAB Programming</title>
+    <subtitle>A Resource for Mathematicians, Engineers, and Scientists</subtitle>
+    <author url="mailto:coxgeoff@vmi.edu">
+        <displayname>Geoffrey W. Cox</displayname>
+        <affiliation>Virginia Military Institute</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        html="https://runestone.academy/ns/books/published/matlabrs/"
+        />
+    <onesentence>A first look at MATLAB programming for mathematicians, engineers and scientists, with a quick reference to built-in functions.</onesentence>
+</project>
