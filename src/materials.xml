@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="wells-CAL.xml"/>
     <xi:include href="laverty-BC.xml"/>
     <xi:include href="hsiao-AI.xml"/>
     <xi:include href="dayantsolmon-MA2.xml"/>
