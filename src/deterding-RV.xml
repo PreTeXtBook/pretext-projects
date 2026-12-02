@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="deterding-RV" updated="2026-12-01">
+    <title>Real Variables</title>
+    <subtitle>MATH 650 Fall 2026</subtitle>
+    <author>
+        <displayname>Stephen Deterding</displayname>
+        <affiliation>Marshall University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="grad"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/stemicdet/pretext-demo"
+        html="https://stemicdet.github.io/pretext-demo/course/"
+        />
+    <onesentence>The course site of MATH 650, Real Variables, at Marshall University, Fall 2026: course notes, homework assignments and a final project.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
