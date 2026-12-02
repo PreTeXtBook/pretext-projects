@@ -25,6 +25,9 @@ Robert A. Beezer, David W. Farmer, Alex Jordan
     <subject code="statistics" name="Statistics"/>
     <subject code="cs" name="Computer Science"/>
     <subject code="physics" name="Physics"/>
+    <subject code="chemistry" name="Chemistry"/>
+    <subject code="biology" name="Biology"/>
+    <subject code="earth" name="Earth and Atmospheric Science"/>
     <subject code="science" name="Science"/>
     <subject code="engr" name="Engineering"/>
     <subject code="writing" name="Writing"/>

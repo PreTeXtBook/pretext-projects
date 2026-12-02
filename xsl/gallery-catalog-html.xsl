@@ -172,6 +172,18 @@ interest to the individuals named above.
                         <xsl:with-param name="subject" select="'physics'"/>
                     </xsl:apply-templates>
                     <xsl:apply-templates select="." mode="subject-level">
+                        <xsl:with-param name="heading" select="'Chemistry'"/>
+                        <xsl:with-param name="subject" select="'chemistry'"/>
+                    </xsl:apply-templates>
+                    <xsl:apply-templates select="." mode="subject-level">
+                        <xsl:with-param name="heading" select="'Biology'"/>
+                        <xsl:with-param name="subject" select="'biology'"/>
+                    </xsl:apply-templates>
+                    <xsl:apply-templates select="." mode="subject-level">
+                        <xsl:with-param name="heading" select="'Earth and Atmospheric Science'"/>
+                        <xsl:with-param name="subject" select="'earth'"/>
+                    </xsl:apply-templates>
+                    <xsl:apply-templates select="." mode="subject-level">
                         <xsl:with-param name="heading" select="'Science'"/>
                         <xsl:with-param name="subject" select="'science'"/>
                     </xsl:apply-templates>
@@ -262,7 +274,7 @@ interest to the individuals named above.
                            or character/@level = 'ugld' or character/@level = 'ugud'
                            or character/@level = 'grad'))
                      or character/@subject = 'statistics' or character/@subject = 'cs' or character/@subject = 'engr'
-                     or character/@subject = 'physics' or character/@subject = 'science'
+                     or character/@subject = 'physics' or character/@subject = 'chemistry' or character/@subject = 'biology' or character/@subject = 'earth' or character/@subject = 'science'
                      or character/@subject = 'expository' or character/@subject = 'doc'
                      or character/@subject = 'misc' or character/@subject = 'music'
                      or character/@subject = 'writing' or character/@subject = 'language'))]"/>
@@ -616,6 +628,15 @@ interest to the individuals named above.
                 <br/>
                 <xsl:text>Physics: </xsl:text>
                 <xsl:value-of select="count(project/character[@subject='physics'])"/>
+                <br/>
+                <xsl:text>Chemistry: </xsl:text>
+                <xsl:value-of select="count(project/character[@subject='chemistry'])"/>
+                <br/>
+                <xsl:text>Biology: </xsl:text>
+                <xsl:value-of select="count(project/character[@subject='biology'])"/>
+                <br/>
+                <xsl:text>Earth and Atmospheric Science: </xsl:text>
+                <xsl:value-of select="count(project/character[@subject='earth'])"/>
                 <br/>
                 <xsl:text>Science: </xsl:text>
                 <xsl:value-of select="count(project/character[@subject='science'])"/>
