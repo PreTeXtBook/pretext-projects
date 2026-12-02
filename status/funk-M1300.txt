@@ -1,0 +1,20 @@
+# Catalog status of funk-M1300
+
+entry: funk-M1300
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://thfunk.github.io/UNO-MATH-1300/
+html-built: 2026-11-11
+html-pages-read: 41
+source: https://github.com/thfunk/UNO-MATH-1300
+source-branch: main
+source-commit: c099f08e6988ce6f19beaf53e484065964b7ad32
+source-commit-date: 2026-11-11
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (colophon, 2020-2024 Taran Funk)
+document-id-note: the source has the template's placeholder changeme
+
+history:
+2026-12-01  added to the catalog from the live book (41 pages) and source at c099f08; html built 2026-11-11; status OK
