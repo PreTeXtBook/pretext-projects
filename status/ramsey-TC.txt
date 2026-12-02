@@ -1,0 +1,21 @@
+# Catalog status of ramsey-TC
+
+entry: ramsey-TC
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://shaunramsey.github.io/ToC-Book/
+html-built: 2023-10-29
+html-pages-read: 36
+source: https://github.com/shaunramsey/ToC-Book
+source-branch: main
+source-commit: 843deff5e0a1d23c25fa49f4f5a1c50fee32dce5
+source-commit-date: 2023-10-29
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none: the colophon says Licensing TBD
+credits: Shaun D. Ramsey, Jr., contributor (title page)
+phase-note: the colophon says versioning check 0.102
+
+history:
+2026-12-01  added to the catalog from the live book (36 pages) and source at 843deff; html built 2023-10-29; status OK
