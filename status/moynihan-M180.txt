@@ -1,0 +1,19 @@
+# Catalog status of moynihan-M180
+
+entry: moynihan-M180
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://mmoynihan5.github.io/MATH180003Spring2026/course/
+html-built: 2026-04-14
+html-pages-read: 2
+source: https://github.com/mmoynihan5/MATH180003Spring2026
+source-branch: main
+source-commit: 2ad5931a4c628773c069884cd9e66d77b40f6259
+source-commit-date: 2026-04-09
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (2 pages) and source at 2ad5931; html built 2026-04-14; status OK
