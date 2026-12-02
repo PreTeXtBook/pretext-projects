@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="shriner-CBS" updated="2026-12-01">
+    <title>Calculus for Biological Scientists</title>
+    <author url="mailto:jeffrey.shriner@colostate.edu">
+        <displayname>Jeff Shriner</displayname>
+        <affiliation>Colorado State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2022"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/jshriner6/bio-calc1"
+        html="https://jshriner6.github.io/bio-calc1/"
+        />
+    <onesentence>First-semester calculus for life-science majors, adapted from Active Calculus: functions as models, discrete-time dynamical systems, the derivative and its uses, and continuous-time dynamical systems.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>

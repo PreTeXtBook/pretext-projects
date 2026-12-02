@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fuller-GRA" updated="2026-12-01">
+    <title>Graduate Real Analysis</title>
+    <subtitle>Measure Theory</subtitle>
+    <author url="https://sites.google.com/site/afullermath/">
+        <displayname>Adam H. Fuller</displayname>
+        <affiliation>Ohio University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="grad"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/adamfullermath/graduate-analysis"
+        html="https://adamfullermath.github.io/graduate-analysis/"
+        />
+    <onesentence>Two semesters of graduate real analysis: measure and integration, Lebesgue measure, L<sup>p</sup> and dual spaces, product measures, Haar measure, Hausdorff dimension and probability.</onesentence>
+</project>

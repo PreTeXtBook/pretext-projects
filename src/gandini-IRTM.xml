@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="gandini-IRTM" updated="2026-12-01">
+    <title>Invariant Ring Theory in M2</title>
+    <subtitle>St. Olaf Textbook Edition</subtitle>
+    <author url="https://sites.google.com/a/umich.edu/gandini/">
+        <displayname>Francesca Gandini</displayname>
+        <affiliation>St. Olaf College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2023"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/sumnerst/InvariantTheoryTextbook"
+        html="https://sumnerst.github.io/InvariantTheoryTextbook/"
+        />
+    <onesentence>An introduction to invariant theory with the computer algebra system Macaulay2: representations of groups, invariant rings, degree bounds and algorithms, permutation actions, Gröbner bases and skew invariants.</onesentence>
+</project>

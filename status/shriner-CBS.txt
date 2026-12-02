@@ -1,0 +1,19 @@
+# Catalog status of shriner-CBS
+
+entry: shriner-CBS
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://jshriner6.github.io/bio-calc1/
+html-built: 2026-08-12
+html-pages-read: 82
+source: https://github.com/jshriner6/bio-calc1
+source-branch: main
+source-commit: f31562162e06c8789c3f2aa0bb348c6c72d312a8
+source-commit-date: 2026-08-12
+source-main: source/main.ptx
+document-id: shriner-BC
+licence-as-read: CC BY-SA 4.0 (colophon)
+
+history:
+2026-12-01  added to the catalog from the live book (82 pages) and source at f315621; html built 2026-08-12; status OK

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="macdonald-MA" updated="2026-12-01">
+    <title>Modern Algebra</title>
+    <subtitle>Groups, Rings, Modules, Fields</subtitle>
+    <author url="https://smakdonald.github.io/index.html">
+        <displayname>Sam Macdonald</displayname>
+        <affiliation>University of Nebraska–Lincoln</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="grad"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/smakdonald/Modern-Algebra"
+        html="https://smakdonald.github.io/Modern-Algebra/"
+        />
+    <onesentence>First-year graduate algebra, written with the qualifying exam in view: groups, rings, modules and fields, through Sylow theory, canonical forms and Galois theory.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        />
+</project>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="monti-ALG" updated="2026-12-01" xml:lang="it-IT">
+    <title>Algebra</title>
+    <author url="mailto:valerio.monti@uninsubria.it">
+        <displayname>Valerio Monti</displayname>
+        <affiliation>Università degli Studi dell'Insubria</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.3"
+        pub-year="2022"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/valelav/libro_algebra"
+        html="https://valelav.github.io/libro_algebra/"
+        />
+    <onesentence>An abstract algebra text, from sets, relations and the integers through groups, rings and polynomials to modules over principal ideal domains and canonical forms of matrices.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        />
+</project>

@@ -1,0 +1,20 @@
+# Catalog status of lebl-BA
+
+entry: lebl-BA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://www.jirka.org/ra/html/
+html-built: unknown
+html-pages-read: 81
+source: https://github.com/jirilebl/ra
+source-branch: master
+source-commit: 25e3a7a139a00c64354246ac58e41a3ac21b8210
+document-id: none in the source
+licence-as-read: dual CC BY-NC-SA 4.0 and CC BY-SA 4.0 (colophon); recorded as BY-SA 4.0, as for lebl-DIFFYQS
+source-note: LaTeX, converted to PreTeXt by the author's own script; not cloned
+edition: 6th, update 3 (version 6.3)
+html-built-note: the build comment carries no date
+
+history:
+2026-12-01  added to the catalog from the live book (81 pages) and source at 25e3a7a; html built date unknown; status OK

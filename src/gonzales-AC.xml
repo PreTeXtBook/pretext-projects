@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="gonzales-AC" updated="2026-12-01">
+    <title>Applied Calculus</title>
+    <author url="mailto:kgonzales9@unl.edu">
+        <displayname>Kevin Gonzales</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <author>
+        <displayname>Eric Hopkins</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <author>
+        <displayname>Catherine Zimmitti</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <author>
+        <displayname>Cheryl Kane</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2018"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://mathbooks.unl.edu/AppliedCalculus/"
+        />
+    <onesentence>An applied calculus text adapted from Coordinated Calculus and Active Calculus: limits, derivatives, exponential and logarithmic functions, applications of the derivative, and integration, with WeBWorK exercises.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        webwork="yes"
+        />
+</project>

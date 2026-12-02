@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="walton-DMB" updated="2026-12-01">
+    <title>Dynamic Models for Biology</title>
+    <author>
+        <displayname>D. Brian Walton</displayname>
+        <affiliation>James Madison University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/dbrianwalton/math-models-biology"
+        html="https://dbrianwalton.github.io/math-models-biology/"
+        />
+    <onesentence>Mathematical modeling for biology students, with R and NetLogo: discrete population models, structured populations, continuous dynamics and interacting species.</onesentence>
+</project>

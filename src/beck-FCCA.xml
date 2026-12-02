@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="beck-FCCA" updated="2026-12-01">
+    <title>A First Course in Complex Analysis</title>
+    <author>
+        <displayname>Matthias Beck</displayname>
+    </author>
+    <author>
+        <displayname>Gerald Marchesi</displayname>
+    </author>
+    <author>
+        <displayname>Dennis Pixton</displayname>
+    </author>
+    <author>
+        <displayname>Lucas Sabalka</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="4.0"
+        pub-year="2002"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        landing="https://matthbeck.github.io/complex.html"
+        source="https://github.com/davidaustinm/fcca"
+        html="https://davidaustinm.github.io/fcca/"
+        />
+    <onesentence>A one-semester undergraduate course in complex analysis, from complex numbers and the Cauchy–Riemann equations through Cauchy's theorem and power and Laurent series to the Residue Theorem and its discrete applications.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>

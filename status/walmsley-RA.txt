@@ -1,0 +1,20 @@
+# Catalog status of walmsley-RA
+
+entry: walmsley-RA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://walmsl1.github.io/analysis-book/
+html-built: 2026-11-19
+html-pages-read: 28
+source: https://github.com/walmsl1/analysis-book
+source-branch: main
+source-commit: 593acbc17fe0c6a82f3faa0d53bcfe08ecf1628c
+source-commit-date: 2026-11-19
+source-main: source/main.ptx
+document-id: analysisbook
+licence-as-read: CC BY-SA 4.0 (colophon); copyright years left as the template's 20xx
+phase-note: one chapter so far
+
+history:
+2026-12-01  added to the catalog from the live book (28 pages) and source at 593acbc; html built 2026-11-19; status OK

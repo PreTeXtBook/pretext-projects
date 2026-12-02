@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="meyer-CLG" updated="2026-12-01">
+    <title>Constructing Lie Groups</title>
+    <subtitle>An Investigative Approach</subtitle>
+    <author>
+        <displayname>Jeffrey S. Meyer</displayname>
+        <affiliation>University of California, Riverside</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        pub-year="2016"
+        />
+    <character
+        subject="math"
+        level="grad"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/drjeffreysmeyer/liegroups"
+        html="https://drjeffreysmeyer.github.io/liegroups/"
+        />
+    <onesentence>An investigative introduction to Lie groups and Lie algebras: manifolds and tangent spaces, the exponential map, closed and immersed subgroups, covering groups and the adjoint representation.</onesentence>
+</project>

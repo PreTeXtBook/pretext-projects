@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="schlicker-TOP" updated="2026-12-01">
+    <title>Topology</title>
+    <subtitle>An Inquiry-Based Approach</subtitle>
+    <author url="https://www.gvsu.edu/math/steve-schlickers-profile-91.htm">
+        <displayname>Steven Schlicker</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/gvsuoer/topology"
+        html="https://gvsuoer.github.io/topology/"
+        />
+    <onesentence>An inquiry-based introduction to topology by way of metric spaces: sets and functions, metric spaces, open and closed sets, sequences and continuity, then topological spaces, subspaces, products and quotients, compactness and connectedness.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>

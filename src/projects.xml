@@ -1,5 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="shriner-CBS.xml"/>
+    <xi:include href="giol-CDI.xml"/>
+    <xi:include href="gonzales-AC.xml"/>
+    <xi:include href="jungic-CPDC.xml"/>
+    <xi:include href="greer-MEM.xml"/>
+    <xi:include href="walton-DMB.xml"/>
+    <xi:include href="schlicker-TOP.xml"/>
+    <xi:include href="walmsley-RA.xml"/>
+    <xi:include href="lahn-RA.xml"/>
+    <xi:include href="fuller-GRA.xml"/>
+    <xi:include href="howell-CA.xml"/>
+    <xi:include href="lebl-BA.xml"/>
+    <xi:include href="pong-AB.xml"/>
+    <xi:include href="beck-FCCA.xml"/>
+    <xi:include href="morningstar-RF.xml"/>
+    <xi:include href="macdonald-PA.xml"/>
+    <xi:include href="macdonald-MA.xml"/>
+    <xi:include href="gandini-IRTM.xml"/>
+    <xi:include href="meyer-CLG.xml"/>
+    <xi:include href="monti-ALG.xml"/>
     <xi:include href="dray-MNEG.xml"/>
     <xi:include href="rodman-IBLA.xml"/>
     <xi:include href="TBIL-LA.xml"/>

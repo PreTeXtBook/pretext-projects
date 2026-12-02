@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="lebl-BA" updated="2026-12-01">
+    <title>Basic Analysis I &amp; II</title>
+    <subtitle>Introduction to Real Analysis, Volumes I &amp; II</subtitle>
+    <author url="https://www.jirka.org">
+        <displayname>Jiří Lebl</displayname>
+        <affiliation>Oklahoma State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2009"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        landing="https://www.jirka.org/ra/"
+        source="https://github.com/jirilebl/ra"
+        html="https://www.jirka.org/ra/html/"
+        pdf="https://www.jirka.org/ra/realanal.pdf"
+        />
+    <onesentence>A two-volume introduction to real analysis, from the real numbers, sequences, continuity, derivatives, the Riemann integral and metric spaces to functions of several variables, path integrals and approximation.</onesentence>
+</project>
