@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="karna-STA" updated="2026-12-01">
+    <title>Statistics</title>
+    <subtitle>An Introduction</subtitle>
+    <author>
+        <displayname>Sunil Karna</displayname>
+        <affiliation>UCU, Barbourville, KY</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/sklkarn/stat230"
+        html="https://sklkarn.github.io/stat230/"
+        />
+    <onesentence>An introduction to statistics: descriptive statistics, probability and inferential statistics, with a list of symbols and tables.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        />
+</project>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="poulsen-PP" updated="2026-12-01">
+    <title>The Probability Project</title>
+    <subtitle>A textbook by students, for students</subtitle>
+    <author>
+        <displayname>Dylan Poulsen</displayname>
+        <affiliation>Washington College</affiliation>
+    </author>
+    <author>
+        <displayname>Connor Garrison</displayname>
+        <affiliation>Washington College</affiliation>
+    </author>
+    <author>
+        <displayname>Parker Hayden</displayname>
+        <affiliation>Washington College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2022"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        html="https://dylanpoulsen.com/probproj/"
+        />
+    <onesentence>A probability textbook by students, for students: combinatorics, probability basics, and discrete random variables, with projects.</onesentence>
+</project>

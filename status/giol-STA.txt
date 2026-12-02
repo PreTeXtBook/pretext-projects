@@ -1,0 +1,21 @@
+# Catalog status of giol-STA
+
+entry: giol-STA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://gj026621.github.io/stats/
+html-built: 2026-11-06
+html-pages-read: 10
+source: https://github.com/gj026621/stats
+source-branch: main
+source-commit: e0fe47d6f9461cd61bea9ed66b046bfe495f1a4c
+source-commit-date: 2026-11-06
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (colophon, 2026-2027 Julien Giol)
+phase-note: one chapter, one section and an appendix, built 2026-11 (decision 85)
+course-note: the subtitle names the institution only (decision 107)
+
+history:
+2026-12-01  added to the catalog from the live book (10 pages) and source at e0fe47d; html built 2026-11-06; status OK
