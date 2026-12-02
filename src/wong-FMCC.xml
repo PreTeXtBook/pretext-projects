@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="wong-FMCC" updated="2026-12-01">
+    <title>Foundational Mathematics for Corequisite Courses</title>
+    <subtitle>Succeeding at College Mathematics</subtitle>
+    <author url="mailto:aaron.wong@nevadastate.edu">
+        <displayname>Aaron Wong</displayname>
+        <affiliation>Nevada State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/aaronwongnsc/FoundationsTextbook"
+        html="https://aaronwongnsc.github.io/FoundationsTextbook/"
+        />
+    <onesentence>Foundational mathematics for students in corequisite college courses: algebraic presentation, variables, expressions and equations, exponents, and onward, with worksheets throughout.</onesentence>
+    <features
+        solutions="yes"
+        worksheets="yes"
+        />
+</project>
