@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="roberts-TG" updated="2026-12-01">
+    <title>Taxicab Geometry</title>
+    <subtitle>A Maths Enrichment Topic</subtitle>
+    <author>
+        <displayname>Malcolm Roberts</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/malcolmjonroberts/Taxicab-Geometry"
+        html="https://malcolmjonroberts.github.io/Taxicab-Geometry/"
+        />
+    <onesentence>Taxicab geometry as a mathematics enrichment topic: introductory modules on conics, triangles and trigonometry in taxicab geometry, and investigations.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>

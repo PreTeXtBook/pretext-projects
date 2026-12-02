@@ -1,0 +1,20 @@
+# Catalog status of magnus-PPP
+
+entry: magnus-PPP
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://tjmagnus.github.io/polyomino/frontmatter.html
+html-built: unknown
+html-pages-read: 123
+source: https://github.com/tjmagnus/polyomino
+source-branch: main
+source-commit: 3c02025cc04d94050e8964126e02006440f45b72
+source-commit-date: 2026-11-07
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (colophon)
+html-note: the address the queue had is the CLI's landing page, which links Web to itself; the book opens at frontmatter.html; an instructor's version is at /polyomino/instructor/
+
+history:
+2026-12-01  added to the catalog from the live book (123 pages) and source at 3c02025; html built date unknown; status OK

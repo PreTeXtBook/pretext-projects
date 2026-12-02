@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bell-EK" updated="2026-12-01">
+    <title>Engineering in the Kitchen</title>
+    <author>
+        <displayname>Steven Bell</displayname>
+        <affiliation>Tufts University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2022"
+        />
+    <character
+        subject="engr"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://www.ece.tufts.edu/en/1EK/textbook/"
+        />
+    <onesentence>A first engineering book built around the kitchen: electrical circuits, Python, microprocessors, sensors, and networking and the Internet of Things.</onesentence>
+</project>

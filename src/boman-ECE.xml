@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="boman-ECE" updated="2026-12-01">
+    <title>EPADEL, The Centennial Era: 2001-2026</title>
+    <author>
+        <displayname>Eugene Boman</displayname>
+        <affiliation>The Pennsylvania State University</affiliation>
+    </author>
+    <author>
+        <displayname>Douglas Ensley</displayname>
+        <affiliation>Shippensburg University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="misc"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/ecb5/EPADEL-Centennial"
+        html="https://ecb5.github.io/EPADEL-Centennial/"
+        />
+    <onesentence>The history of the Eastern Pennsylvania and Delaware Section of the MAA from 2001 to 2026, with sketches and profiles, officers, newsletter editors, invited lectures and meetings.</onesentence>
+</project>

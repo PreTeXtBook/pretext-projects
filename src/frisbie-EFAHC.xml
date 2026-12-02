@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="frisbie-EFAHC" updated="2026-12-01">
+    <title>Ethical Foundations of AI Through Historical Context</title>
+    <subtitle>Welcome to our STEM Ethics Open Education Resource</subtitle>
+    <author>
+        <displayname>Rachel L.S. Frisbie</displayname>
+        <affiliation>Michigan State University</affiliation>
+    </author>
+    <author>
+        <displayname>Rachel Roca</displayname>
+        <affiliation>Michigan State University</affiliation>
+    </author>
+    <author>
+        <displayname>Kyla Hotton</displayname>
+        <affiliation>Michigan State University</affiliation>
+    </author>
+    <author>
+        <displayname>Victor Piercey</displayname>
+        <affiliation>Ferris State University</affiliation>
+    </author>
+    <author>
+        <displayname>Emily Bolger</displayname>
+        <affiliation>University of Chicago</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="misc"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/frisbie4296/STEM_Ethics_OER"
+        html="https://frisbie4296.github.io/STEM_Ethics_OER/"
+        />
+    <onesentence>Ethical foundations of artificial intelligence through historical context: modules for STEM students on choosing a STEM professional and on the Zekelman Holocaust Center, with resources and reflection.</onesentence>
+</project>

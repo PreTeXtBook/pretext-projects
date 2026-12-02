@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="zitarelli-ESH" updated="2026-12-01">
+    <title>EPADEL:A Semisesquicentennial History, 1926-2000</title>
+    <author>
+        <displayname>David E. Zitarelli</displayname>
+        <affiliation>Temple University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="misc"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/ecb5/EPaDelHistoryZit"
+        html="https://ecb5.github.io/EPaDelHistoryZit/"
+        />
+    <onesentence>The history of the Eastern Pennsylvania and Delaware Section of the MAA from 1926 to 2000.</onesentence>
+</project>

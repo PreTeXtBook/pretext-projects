@@ -1,0 +1,20 @@
+# Catalog status of bechara-IE
+
+entry: bechara-IE
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://csu-fye.github.io/intro2eng_bechara/
+html-built: 2026-10-12
+html-pages-read: 141
+source: https://github.com/csu-fye/intro2eng_bechara
+source-branch: main
+source-commit: d61f217f9a7131ae2f3600c38d528ec8f0fdd4e4
+source-commit-date: 2026-11-03
+source-main: source/main.ptx
+document-id: intro2eng
+licence-as-read: CC BY-SA 4.0 (colophon; 2020-2024 Samuel Bechara with the template's My Website left in, so the start year is taken as the template's: no year)
+credits: the source also names Isabella Kaze, Dylan Scheller, Seth Wilson, Bert Vermeulen, Chris Torres, Tierney Harvey and Ben Grier; the title page names only Samuel Bechara
+
+history:
+2026-12-01  added to the catalog from the live book (141 pages) and source at d61f217; html built 2026-10-12; status OK

@@ -191,6 +191,10 @@ interest to the individuals named above.
                         <xsl:with-param name="heading" select="'Writing'"/>
                         <xsl:with-param name="subject" select="'writing'"/>
                     </xsl:apply-templates>
+                    <xsl:apply-templates select="." mode="subject-level">
+                        <xsl:with-param name="heading" select="'Languages'"/>
+                        <xsl:with-param name="subject" select="'language'"/>
+                    </xsl:apply-templates>
                     <!-- Anything no section above takes, so no entry can vanish -->
                     <xsl:apply-templates select="." mode="unplaced"/>
                     <!-- All texts being converted, lumped together -->
@@ -257,7 +261,7 @@ interest to the individuals named above.
                      or character/@subject = 'physics' or character/@subject = 'science'
                      or character/@subject = 'expository' or character/@subject = 'doc'
                      or character/@subject = 'misc' or character/@subject = 'music'
-                     or character/@subject = 'writing'))]"/>
+                     or character/@subject = 'writing' or character/@subject = 'language'))]"/>
     <xsl:if test="$unplaced">
         <div class="category">
             <span class="title">Other</span>
@@ -614,6 +618,9 @@ interest to the individuals named above.
                 <br/>
                 <xsl:text>Writing: </xsl:text>
                 <xsl:value-of select="count(project/character[@subject='writing'])"/>
+                <br/>
+                <xsl:text>Languages: </xsl:text>
+                <xsl:value-of select="count(project/character[@subject='language'])"/>
                 <br/>
                 <xsl:text>Documentation: </xsl:text>
                 <xsl:value-of select="count(project/character[@subject='doc'])"/>

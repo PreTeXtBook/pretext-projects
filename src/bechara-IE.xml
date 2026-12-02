@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bechara-IE" updated="2026-12-01">
+    <title>Introduction to Engineering</title>
+    <subtitle>Exploration of Fundamental Engineering Concepts</subtitle>
+    <author>
+        <displayname>Samuel Bechara</displayname>
+        <affiliation>Colorado State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="engr"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/csu-fye/intro2eng_bechara"
+        html="https://csu-fye.github.io/intro2eng_bechara/"
+        />
+    <onesentence>An exploration of fundamental engineering concepts for first-year students: engineers as professionals, units and conversions, spreadsheets and charts, algorithmic thinking and mathematical models.</onesentence>
+    <features
+        videos="yes"
+        />
+</project>

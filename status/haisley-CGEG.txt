@@ -1,0 +1,19 @@
+# Catalog status of haisley-CGEG
+
+entry: haisley-CGEG
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://phil-a-sophist.github.io/concise-guide-english-grammar/
+html-built: 2026-04-27
+html-pages-read: 253
+source: https://github.com/phil-a-sophist/concise-guide-english-grammar
+source-branch: master
+source-commit: b03383003ded2158a3d2479d64ec1f9e5b73f845
+source-commit-date: 2026-06-11
+source-main: pretext/source/main.ptx
+document-id: concise-guide-english-grammar
+licence-as-read: CC BY 4.0 (colophon)
+
+history:
+2026-12-01  added to the catalog from the live book (253 pages) and source at b033830; html built 2026-04-27; status OK

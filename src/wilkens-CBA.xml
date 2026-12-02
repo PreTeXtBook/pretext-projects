@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="wilkens-CBA" updated="2026-12-01">
+    <title>Chromatic-Button-Accordion</title>
+    <subtitle>Chord and Scale Manual, Stradella and Free-Bass</subtitle>
+    <author>
+        <displayname>Peter Wilkens</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="music"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/peterwilkens/Chromatic-Button-Accordion"
+        html="https://peterwilkens.github.io/Chromatic-Button-Accordion/"
+        />
+    <onesentence>A chord and scale manual for the chromatic button accordion, Stradella and free-bass: scales and intervals, the circle of fifths, chords and progressions, chord melody and arpeggios.</onesentence>
+</project>

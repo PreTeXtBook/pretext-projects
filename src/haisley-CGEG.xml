@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="haisley-CGEG" updated="2026-12-01">
+    <title>A Concise Guide to English Grammar</title>
+    <author>
+        <displayname>Phillip Haisley</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="language"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/phil-a-sophist/concise-guide-english-grammar"
+        html="https://phil-a-sophist.github.io/concise-guide-english-grammar/"
+        />
+    <onesentence>A concise guide to English grammar from a linguist's view: language varieties, morphology, word classes, sentence diagramming and sentence elements, through to organization and concision.</onesentence>
+</project>
