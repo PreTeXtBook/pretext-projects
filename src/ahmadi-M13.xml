@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ahmadi-M13" updated="2026-12-01">
+    <title>MATH 13-Calculus and Analytic Geometry III</title>
+    <author>
+        <displayname>Mehdi Ahmadi</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/mahmadi-ops/M13-Mehdi"
+        html="https://mahmadi-ops.github.io/M13-Mehdi/"
+        />
+    <onesentence>Notes for MATH 13, Calculus and Analytic Geometry III: hyperbolic functions, sequences and series, three-dimensional space and vectors, and functions of several variables.</onesentence>
+    <features
+        solutions="yes"
+        videos="yes"
+        hints="yes"
+        answers="yes"
+        />
+</project>
