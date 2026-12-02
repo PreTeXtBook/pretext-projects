@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="vandermolen-BME" updated="2026-12-01">
+    <title>A Beginning, a Muddle, and an End</title>
+    <subtitle>Proof Anyone can Prove</subtitle>
+    <author>
+        <displayname>Robert Vandermolen</displayname>
+        <affiliation>Saint Mary-of-the-Woods College</affiliation>
+    </author>
+    <author>
+        <displayname>Faith Molnar</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://robertvandermolen.github.io/book/web/"
+        />
+    <onesentence>An introduction to proof meant for anyone: logic, argument, direct and indirect proof, sets, induction and relations.</onesentence>
+</project>
