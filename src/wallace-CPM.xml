@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="wallace-CPM" updated="2026-12-01">
+    <title>College Preparatory Mathematics</title>
+    <author>
+        <displayname>Tyler Wallace</displayname>
+        <affiliation>Big Bend Community College</affiliation>
+    </author>
+    <author url="mailto:Andras.Balogh@utrgv.edu">
+        <displayname>Andras Balogh</displayname>
+        <affiliation>The University of Texas Rio Grande Valley</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/utrgv-smss/collegeprepmath"
+        html="https://utrgv-smss.github.io/collegeprepmath/"
+        />
+    <onesentence>College preparatory mathematics: pre-algebra, linear equations, graphing, inequalities, systems of equations, polynomials and factoring, rational expressions, radicals, quadratics and functions.</onesentence>
+</project>

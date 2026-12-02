@@ -1,0 +1,21 @@
+# Catalog status of wallace-CPM
+
+entry: wallace-CPM
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://utrgv-smss.github.io/collegeprepmath/
+html-built: 2025-09-05
+html-pages-read: 91
+source: https://github.com/utrgv-smss/collegeprepmath
+source-branch: main
+source-commit: 73aa4489f181046612de978a56777994c9653227
+source-commit-date: 2025-09-05
+source-main: source/main.ptx
+document-id: College Preparatory Mathematics for Texas HB5
+licence-as-read: CC BY-SA 4.0 (colophon, 2020-2023 Andras Balogh; repository created 2023, so no year: decision 86)
+credits: the HTML version is edited by Andras Balogh (title page)
+author-note: the source lists the PDF link as an author; left out
+
+history:
+2026-12-01  added to the catalog from the live book (91 pages) and source at 73aa448; html built 2025-09-05; status OK
