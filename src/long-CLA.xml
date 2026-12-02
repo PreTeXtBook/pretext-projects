@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="long-CLA" updated="2026-12-01">
+    <title>Computational Linear Algebra</title>
+    <subtitle>Notes and Questions for MATH 3325</subtitle>
+    <author>
+        <displayname>Nicholas Long</displayname>
+        <affiliation>Stephen F. Austin State University</affiliation>
+    </author>
+    <author>
+        <displayname>Md Istiaq Hossain</displayname>
+        <affiliation>Stephen F. Austin State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2022"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/istiaq-mh/Computational-Linear-Algebra-Notes-and-Questions"
+        html="https://istiaq-mh.github.io/Computational-Linear-Algebra-Notes-and-Questions/"
+        />
+    <onesentence>Notes and questions for MATH 3325, Computational Linear Algebra, at Stephen F. Austin State University: solving linear systems, matrices, and applications of linear algebra.</onesentence>
+</project>

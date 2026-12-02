@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bernstein-MAW" updated="2026-12-01">
+    <title>Math 211 Activities Workbook</title>
+    <subtitle>Adapted from: Understanding Linear Algebra by David Austin</subtitle>
+    <author>
+        <displayname>David Austin</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <author>
+        <displayname>Erica Bernstein</displayname>
+        <affiliation>University of Hawaii at Hilo</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="worksheets"
+        />
+    <sites
+        html="https://ericabernstein.github.io/Linearalgebra-Activityworkbook/"
+        />
+    <onesentence>An activities workbook for Math 211, adapted from David Austin's Understanding Linear Algebra: vectors and matrices, matrix multiplication and transformations, linear systems and row reduction, span, independence, invertibility, and orthogonality and least squares.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        />
+</project>

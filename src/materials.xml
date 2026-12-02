@@ -1,5 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="mocanasu-MTH3140.xml"/>
+    <xi:include href="zhao-MTH261.xml"/>
+    <xi:include href="lemos-MATH2101.xml"/>
+    <xi:include href="brownlowe-MATH1961.xml"/>
+    <xi:include href="ahmadi-M53.xml"/>
+    <xi:include href="roch-M345.xml"/>
+    <xi:include href="buske-M312.xml"/>
+    <xi:include href="bernstein-MAW.xml"/>
+    <xi:include href="greicius-M334.xml"/>
+    <xi:include href="minenkova-M220.xml"/>
+    <xi:include href="mayer-LA.xml"/>
+    <xi:include href="bowman-M314.xml"/>
+    <xi:include href="greicius-M2911.xml"/>
+    <xi:include href="keller-LA.xml"/>
+    <xi:include href="shriner-LA1.xml"/>
+    <xi:include href="gibbons-LA.xml"/>
+    <xi:include href="sobieska-ELA.xml"/>
+    <xi:include href="long-CLA.xml"/>
     <xi:include href="oldroyd-ALLN.xml"/>
     <xi:include href="gentry-MUSC222.xml"/>
     <xi:include href="staniszewski-M317.xml"/>

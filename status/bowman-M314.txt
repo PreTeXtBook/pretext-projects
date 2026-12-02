@@ -1,0 +1,19 @@
+# Catalog status of bowman-M314
+
+entry: bowman-M314
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://lnbowman.github.io/UAFMath314/course/
+html-built: 2026-05-20
+html-pages-read: 12
+source: https://github.com/lnbowman/UAFMath314
+source-branch: main
+source-commit: 69c2de71143b85f077182a9ffde384cf4792f515
+source-commit-date: 2026-06-18
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (12 pages) and source at 69c2de7; html built 2026-05-20; status OK

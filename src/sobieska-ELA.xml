@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="sobieska-ELA" updated="2026-12-01">
+    <title>Elementary Linear Algebra</title>
+    <subtitle>MTH 329</subtitle>
+    <author>
+        <displayname>Aleksandra Sobieska</displayname>
+        <affiliation>Marshall University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/olasobieska/MTH329ELA"
+        html="https://olasobieska.github.io/MTH329ELA/"
+        />
+    <onesentence>Notes for MTH 329, Elementary Linear Algebra, at Marshall University: systems of equations and matrices, inverses and elementary matrices, determinants, vectors and their geometry, span, independence, bases and dimension.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        />
+</project>

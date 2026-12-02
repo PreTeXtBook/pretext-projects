@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ahmadi-M53" updated="2026-12-01">
+    <title>MATH 53--Linear Algebra</title>
+    <author>
+        <displayname>Mehdi Ahmadi</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/mahmadi-ops/MATH-53"
+        html="https://mahmadi-ops.github.io/MATH-53/"
+        />
+    <onesentence>Notes for MATH 53, Linear Algebra: systems of equations, vectors, linear transformations, matrix algebra, subspaces, determinants, vector spaces, and eigenvalues and eigenvectors.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>

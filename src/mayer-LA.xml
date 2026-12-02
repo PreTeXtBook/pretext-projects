@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="mayer-LA" updated="2026-12-01">
+    <title>Linear Algebra</title>
+    <subtitle>MATH 1554 Fall Semester</subtitle>
+    <author>
+        <displayname>Greg Mayer</displayname>
+        <affiliation>Georgia Institute of Technology</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/mihirmalladi44/math1554lecturenotes"
+        html="https://mihirmalladi44.github.io/math1554lecturenotes/course/"
+        />
+    <onesentence>The course site of MATH 1554, Linear Algebra, at Georgia Tech, fall semester: course documents, notes, worksheets, handouts and homework.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

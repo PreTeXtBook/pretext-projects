@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bowman-M314" updated="2026-12-01">
+    <title>Linear Algebra</title>
+    <subtitle>UAF MATH 314</subtitle>
+    <author>
+        <displayname>Latrice Bowman</displayname>
+        <affiliation>University of Alaska Fairbanks</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/lnbowman/UAFMath314"
+        html="https://lnbowman.github.io/UAFMath314/course/"
+        />
+    <onesentence>The course documents of MATH 314, Linear Algebra, at the University of Alaska Fairbanks: syllabus, components, policies, rubrics and support.</onesentence>
+</project>

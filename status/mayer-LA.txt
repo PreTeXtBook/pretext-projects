@@ -1,0 +1,20 @@
+# Catalog status of mayer-LA
+
+entry: mayer-LA
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://mihirmalladi44.github.io/math1554lecturenotes/course/
+html-built: 2026-10-19
+html-pages-read: 55
+source: https://github.com/mihirmalladi44/math1554lecturenotes
+source-branch: main
+source-commit: c6e308321ea9437d6ff39dab5f671cd4691a1fce
+source-commit-date: 2026-10-19
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: published from another person's GitHub account (mihirmalladi44); the title page names Greg Mayer
+
+history:
+2026-12-01  added to the catalog from the live book (55 pages) and source at c6e3083; html built 2026-10-19; status OK

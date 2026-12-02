@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="buske-M312" updated="2026-12-01">
+    <title>MATH 312</title>
+    <subtitle>Linear Algebra</subtitle>
+    <author>
+        <displayname>Dale Buske</displayname>
+        <affiliation>St. Cloud State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/drbuske/Math312"
+        html="https://drbuske.github.io/Math312/course/"
+        />
+    <onesentence>The course site of MATH 312, Linear Algebra, at St. Cloud State University: syllabus, solutions to the activities of six chapters, and practice exams.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        worksheets="yes"
+        />
+</project>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="roch-M345" updated="2026-12-01">
+    <title>Math 345: Linear Algebra</title>
+    <subtitle>Lecture Notes</subtitle>
+    <author>
+        <displayname>Sebastien Roch</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/sebroc/Demo110926v1630"
+        html="https://sebroc.github.io/Demo110926v1630/"
+        />
+    <onesentence>Lecture notes for Math 345, Linear Algebra, following Nicholson's Linear Algebra with Applications: systems of linear equations, matrix algebra and determinants.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="shriner-LA1" updated="2026-12-01">
+    <title>Linear Algebra 1</title>
+    <subtitle>Math 369, Fall 2025</subtitle>
+    <author url="mailto:jeffrey.shriner@colostate.edu">
+        <displayname>Jeff Shriner</displayname>
+        <affiliation>Colorado State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="course-site"
+        />
+    <sites
+        html="https://jshriner6.github.io/math369-FA2025/"
+        source="https://github.com/jshriner6/math369-FA2025"
+        />
+    <onesentence>The site of Math 369, Linear Algebra 1, at Colorado State University, Fall 2025: syllabus, labs and notes.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

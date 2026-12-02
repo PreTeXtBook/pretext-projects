@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="keller-LA" updated="2026-12-01">
+    <title>Linear Algebra</title>
+    <subtitle>Notes for MATH 341</subtitle>
+    <author url="http://math.mitchkeller.phd/">
+        <displayname>Mitchel T. Keller</displayname>
+        <affiliation>University of Wisconsin-Madison</affiliation>
+    </author>
+    <author>
+        <displayname>Nicholas Long</displayname>
+        <affiliation>Stephen F. Austin State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2022"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        html="http://math.mitchkeller.phd/linear-algebra/"
+        />
+    <onesentence>Notes for MATH 341, Linear Algebra, at the University of Wisconsin-Madison: solving systems, vector spaces, connecting ideas, and inner product spaces.</onesentence>
+</project>
