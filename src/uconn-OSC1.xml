@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="uconn-OSC1" updated="2026-12-01">
+    <title>OpenStax Calculus</title>
+    <subtitle>Volume 1</subtitle>
+    <author>
+        <displayname>OpenStax</displayname>
+        <affiliation>Rice University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://www2.math.uconn.edu/ClassHomePages/Math1071/Textbook2/"
+        />
+    <onesentence>The University of Connecticut's custom business calculus edition of OpenStax Calculus Volume 1, converted to PreTeXt: functions and graphs, limits, derivatives and their applications, and integration and its applications.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        />
+</project>
