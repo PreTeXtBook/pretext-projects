@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="dayantsolmon-CA.xml"/>
     <xi:include href="soman-TI.xml"/>
     <xi:include href="ormsby-TOP.xml"/>
     <xi:include href="deterding-RV.xml"/>
