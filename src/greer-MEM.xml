@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="greer-MEM" updated="2026-12-01">
+    <title>Mathematical Epidemiology and More</title>
+    <subtitle>A Course on Compartmental Models</subtitle>
+    <author>
+        <displayname>Meredith L. Greer</displayname>
+        <affiliation>Bates College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/mergreer/mathematical-epidemiology"
+        html="https://mergreer.github.io/mathematical-epidemiology/"
+        />
+    <onesentence>Compartmental models of disease for students with one semester of calculus: building and analysing models, the basic reproduction number, vaccination, incubation and isolation, and fitting models to data.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>
