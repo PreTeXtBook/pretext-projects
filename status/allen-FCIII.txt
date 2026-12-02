@@ -1,0 +1,20 @@
+# Catalog status of allen-FCIII
+
+entry: allen-FCIII
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://blue17echo1.github.io/pretext/
+html-built: 2025-06-15
+html-pages-read: 14
+source: https://github.com/blue17echo1/pretext
+source-branch: main
+source-commit: 196d45b9eb29c3662d9124dea70c3ccd87494dbe
+source-commit-date: 2025-06-15
+source-main: source/main.ptx
+document-id: frcccalciii
+licence-as-read: CC BY-SA 4.0 (colophon; the template's 2020-2024 You, so no year)
+author-note: the title page misspells Community
+
+history:
+2026-12-01  added to the catalog from the live book (14 pages) and source at 196d45b; html built 2025-06-15; status OK

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="allen-FCIII" updated="2026-12-01">
+    <title>FRCC Calculus III</title>
+    <subtitle>Lecture Notes and Practice Problems</subtitle>
+    <author>
+        <displayname>Aaron Allen</displayname>
+        <affiliation>Front Range Community College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/blue17echo1/pretext"
+        html="https://blue17echo1.github.io/pretext/"
+        />
+    <onesentence>Lecture notes and practice problems for Calculus III at Front Range Community College: vector operations and line integrals.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>
