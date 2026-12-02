@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="caples-DMC" updated="2026-12-01">
+    <title>Discrete Mathematics for Computing</title>
+    <author>
+        <displayname>Christine Caples</displayname>
+        <affiliation>Southern New Hampshire University</affiliation>
+    </author>
+    <author>
+        <displayname>Adam Gilbert</displayname>
+        <affiliation>Southern New Hampshire University</affiliation>
+    </author>
+    <author>
+        <displayname>Melanie Fraser</displayname>
+        <affiliation>Cornell University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2022"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/agmath/DiscreteMathForComputing"
+        html="https://agmath.github.io/DiscreteMathForComputing/"
+        />
+    <onesentence>Discrete mathematics for computing students: number bases, sets, logic and Boolean algebra, counting, functions, probability, arrays and graphs.</onesentence>
+</project>
