@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="oaks-M2760" updated="2026-12-01">
+    <title>Math 2760 Notes</title>
+    <subtitle>Winter 2026</subtitle>
+    <author>
+        <displayname>Jon Oaks</displayname>
+        <affiliation>Macomb Community College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/mallwalker52/math-2760"
+        html="https://mallwalker52.github.io/math-2760/"
+        />
+    <onesentence>Notes for Math 2760 at Macomb Community College, Winter 2026: vectors and geometry in space, vector-valued functions and motion, surfaces and coordinate systems, functions of several variables, gradients, optimization and Lagrange multipliers.</onesentence>
+</project>
