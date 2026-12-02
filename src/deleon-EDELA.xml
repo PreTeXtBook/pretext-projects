@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="deleon-EDELA" updated="2026-12-01">
+    <title>Elementary Differential Equations with Linear Algebra</title>
+    <subtitle>A Great Textbook for Math 81 at Fresno State</subtitle>
+    <author>
+        <displayname>Doreen De Leon</displayname>
+        <affiliation>California State University, Fresno</affiliation>
+    </author>
+    <author>
+        <displayname>Marat V. Markin</displayname>
+        <affiliation>California State University, Fresno</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        pub-year="2016"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/traviskelm/DiffEqnsBook"
+        html="https://traviskelm.github.io/DiffEqnsBook/"
+        />
+    <onesentence>Elementary differential equations with linear algebra for Math 81 at Fresno State, begun with first-order equations.</onesentence>
+</project>
