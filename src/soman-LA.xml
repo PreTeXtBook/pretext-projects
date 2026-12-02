@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="soman-LA" updated="2026-12-02">
+    <title>Linear Algebra</title>
+    <subtitle>Companion notes</subtitle>
+    <author>
+        <displayname>Abhay Soman</displayname>
+        <affiliation>University of Hyderabad</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/suohyd/Linear-Algebra"
+        html="https://suohyd.github.io/Linear-Algebra/"
+        />
+    <onesentence>Companion notes for linear algebra: linear transformations and isomorphisms, basis and dimension, quotient spaces, invariant subspaces and eigenvectors, and the Cayley-Hamilton theorem and Jordan normal form.</onesentence>
+</project>
