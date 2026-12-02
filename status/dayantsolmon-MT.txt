@@ -1,0 +1,20 @@
+# Catalog status of dayantsolmon-MT
+
+entry: dayantsolmon-MT
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://dayan2781.github.io/Measure-Theory/
+html-built: 2026-11-27
+html-pages-read: 26
+source: https://github.com/dayan2781/Measure-Theory
+source-branch: main
+source-commit: f773e53e047f027b8039ca9071f05d1d37159c34
+source-commit-date: 2026-11-27
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: the title page writes "Даян"; the same account's other entries give "Д. Даянцолмон"
+
+history:
+2026-12-01  added to the catalog from the live book (26 pages) and source at f773e53; html built 2026-11-27; status OK
