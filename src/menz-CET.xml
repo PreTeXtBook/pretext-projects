@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="menz-CET" updated="2026-12-01">
+    <title>Calculus Early Transcendentals</title>
+    <subtitle>Differential &amp; Multi-Variable Calculus for Social Sciences</subtitle>
+    <author>
+        <displayname>Petra Menz</displayname>
+        <affiliation>Simon Fraser University</affiliation>
+    </author>
+    <author>
+        <displayname>Nicola Mulberry</displayname>
+        <affiliation>Simon Fraser University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://www.sfu.ca/math-coursenotes/Math%20157%20Course%20Notes/"
+        />
+    <onesentence>Differential and multivariable calculus for the social sciences, the course notes for Math 157 at Simon Fraser University: functions, limits, derivatives and their applications, three dimensions and partial differentiation.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        videos="yes"
+        />
+</project>
