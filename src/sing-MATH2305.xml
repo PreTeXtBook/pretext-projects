@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="sing-MATH2305" updated="2026-12-01">
+    <title>MATH2305 — Differential Equations</title>
+    <subtitle>Lecture Notes</subtitle>
+    <author>
+        <displayname>Bernd Sing</displayname>
+        <affiliation>University of the West Indies, Cave Hill</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/bernardo1975/DifferentialEquations"
+        html="https://bernardo1975.github.io/DifferentialEquations/"
+        />
+    <onesentence>Lecture notes for MATH2305, Differential Equations, at the University of the West Indies, Cave Hill: a first look at modeling with differential equations (exponential and logistic growth, SIR, HIV, COVID-19), with an appendix on methods of integration.</onesentence>
+</project>
