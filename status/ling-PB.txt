@@ -1,0 +1,16 @@
+# Catalog status of ling-PB
+
+entry: ling-PB
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://www.physicsbootcamp.org/frontmatter.html
+html-built: unknown
+html-pages-read: 572
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated on any page
+scope-note: the site also holds JEE Solutions of Exams, a separate collection, not entered
+
+history:
+2026-12-01  added to the catalog from the live book (572 pages); html built date unknown; status OK

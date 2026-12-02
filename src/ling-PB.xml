@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ling-PB" updated="2026-12-01">
+    <title>Physics Bootcamp</title>
+    <author>
+        <displayname>Samuel J. Ling</displayname>
+        <affiliation>Truman State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="physics"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        landing="https://www.physicsbootcamp.org/"
+        html="https://www.physicsbootcamp.org/frontmatter.html"
+        />
+    <onesentence>A free, problem-centered review of introductory physics for college and AP physics, MCAT review and contest preparation, in volumes on mechanics, applications of mechanics, thermodynamics, and more.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        />
+</project>
