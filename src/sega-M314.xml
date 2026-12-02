@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="sega-M314" updated="2026-12-01">
+    <title>MATH 314</title>
+    <subtitle>Graph Theory with Applications</subtitle>
+    <author>
+        <displayname>Liana Sega</displayname>
+        <affiliation>UMKC</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/slianam-debug/MATH_314"
+        html="https://slianam-debug.github.io/MATH_314/"
+        />
+    <onesentence>Homework assignments and exam reviews for MATH 314, Graph Theory with Applications, at UMKC.</onesentence>
+</project>
