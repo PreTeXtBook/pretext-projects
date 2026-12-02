@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fuller-M2301" updated="2026-12-01">
+    <title>MATH 2301- Calculus I</title>
+    <subtitle>Fall 2026, Section 110</subtitle>
+    <author>
+        <displayname>Adam Fuller</displayname>
+        <affiliation>Ohio University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/adamfullermath/MATH2301"
+        html="https://adamfullermath.github.io/MATH2301/course/"
+        />
+    <onesentence>The course site of MATH 2301, Calculus I, section 110, at Ohio University, Fall 2026: recitations, quizzes and midterm exams.</onesentence>
+    <features
+        solutions="yes"
+        worksheets="yes"
+        />
+</project>
