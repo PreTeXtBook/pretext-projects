@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="kedlaya-NCFT.xml"/>
     <xi:include href="helmstutler-IC.xml"/>
     <xi:include href="downes-JM.xml"/>
     <xi:include href="innodems-G9M.xml"/>
