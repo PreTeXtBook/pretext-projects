@@ -1,5 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="tully-doyle-MC.xml"/>
+    <xi:include href="breuer-M3170.xml"/>
+    <xi:include href="tengely-LNC.xml"/>
+    <xi:include href="greicius-M336.xml"/>
+    <xi:include href="teitler-M507.xml"/>
+    <xi:include href="kuo-M342.xml"/>
+    <xi:include href="soman-QM1.xml"/>
+    <xi:include href="tengely-MEK.xml"/>
+    <xi:include href="shriner-M156.xml"/>
+    <xi:include href="schlickewei-M2.xml"/>
+    <xi:include href="breuer-M1120.xml"/>
+    <xi:include href="regan-M305.xml"/>
+    <xi:include href="norwood-M487.xml"/>
+    <xi:include href="parker-M408.xml"/>
+    <xi:include href="greicius-M382.xml"/>
     <xi:include href="parker-M325.xml"/>
     <xi:include href="oaks-M2760.xml"/>
     <xi:include href="smith-M22G.xml"/>

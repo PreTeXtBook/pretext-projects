@@ -1,0 +1,19 @@
+# Catalog status of shriner-M156
+
+entry: shriner-M156
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://jshriner6.github.io/math156-FA2026/course/
+html-built: 2026-12-01
+html-pages-read: 58
+source: https://github.com/jshriner6/math156-FA2026
+source-branch: main
+source-commit: ddfa337d08381bfebfc2c6a8fe544e0a93ea993b
+source-commit-date: 2026-12-01
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (58 pages) and source at ddfa337; html built 2026-12-01; status OK

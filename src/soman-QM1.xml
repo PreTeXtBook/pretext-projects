@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="soman-QM1" updated="2026-12-01">
+    <title>Questions for Math-1</title>
+    <subtitle>A course for Biology and Applied Geology students</subtitle>
+    <author>
+        <displayname>Abhay Soman</displayname>
+        <affiliation>University of Hyderabad</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2023"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/suohyd/Math-1"
+        html="https://suohyd.github.io/Math-1/"
+        />
+    <onesentence>Practice questions for Math-1, a course for biology and applied geology students at the University of Hyderabad: matrices, row echelon form, rank and determinant, linear maps, eigenvalues and diagonalization, and analytic geometry, with computations in SageMath.</onesentence>
+</project>

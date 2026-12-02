@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="teitler-M507" updated="2026-12-01">
+    <title>Analytic Number Theory Course Notes</title>
+    <subtitle>Math 507, Spring 2024, Boise State University</subtitle>
+    <author>
+        <displayname>Zach Teitler</displayname>
+        <affiliation>Boise State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="grad"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/zteitler/analytic-number-theory-notes"
+        html="https://zteitler.github.io/analytic-number-theory-notes/"
+        />
+    <onesentence>Course notes for Math 507, analytic number theory, at Boise State University, Spring 2024: Bertrand's postulate, arithmetic functions, the floor function, summation formulas, elementary results on the distribution of primes, and Dirichlet's theorem.</onesentence>
+</project>

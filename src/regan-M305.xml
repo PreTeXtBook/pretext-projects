@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="regan-M305" updated="2026-12-01">
+    <title>Mathematical Modeling</title>
+    <subtitle>MATH 305 Fall 2026</subtitle>
+    <author url="mailto:reganmar@gvsu.edu">
+        <displayname>Maggie Regan</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/reganmargaret1/MTH305"
+        html="https://reganmargaret1.github.io/MTH305/course/"
+        />
+    <onesentence>The course site of MATH 305, Mathematical Modeling, at Grand Valley State University, Fall 2026: course documents, in-class activities on formulating, interpreting and testing models, optimization and differential equation models, with homework, labs, quizzes and a final project.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

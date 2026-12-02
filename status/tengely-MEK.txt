@@ -1,0 +1,16 @@
+# Catalog status of tengely-MEK
+
+entry: tengely-MEK
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://shrek.unideb.hu/~tengely/MEK/
+html-built: 2024-12-03
+html-pages-read: 56
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+author-note: the title page writes the name in Hungarian order, "Tengely Szabolcs"
+
+history:
+2026-12-01  added to the catalog from the live book (56 pages); html built 2024-12-03; status OK

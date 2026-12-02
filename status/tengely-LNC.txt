@@ -1,0 +1,16 @@
+# Catalog status of tengely-LNC
+
+entry: tengely-LNC
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://shrek.unideb.hu/~tengely/crypto/
+html-built: 2020-04-06
+html-pages-read: 13
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+course-note: the introduction says the notes are based on class material at the University of Debrecen; no course number
+
+history:
+2026-12-01  added to the catalog from the live book (13 pages); html built 2020-04-06; status OK

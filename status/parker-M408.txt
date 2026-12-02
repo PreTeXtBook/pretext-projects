@@ -1,0 +1,20 @@
+# Catalog status of parker-M408
+
+entry: parker-M408
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://dbparker47.github.io/math-408/course/
+html-built: 2026-11-12
+html-pages-read: 107
+source: https://github.com/dbparker47/math-408
+source-branch: main
+source-commit: d3fecb57930a95d2d100791e06f1f32e7a420520
+source-commit-date: 2026-11-12
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: the title page writes "Instructor: Darren Parker"
+
+history:
+2026-12-01  added to the catalog from the live book (107 pages) and source at d3fecb5; html built 2026-11-12; status OK

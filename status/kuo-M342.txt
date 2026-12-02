@@ -1,0 +1,20 @@
+# Catalog status of kuo-M342
+
+entry: kuo-M342
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://lkk324437-jpg.github.io/MATH-342-Spring-2026/course/
+html-built: 2026-04-08
+html-pages-read: 13
+source: https://github.com/lkk324437-jpg/MATH-342-Spring-2026
+source-branch: main
+source-commit: 95aae0ea08a6fb66779782d8d565f824b9510f30
+source-commit-date: 2026-04-19
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: named as instructor in the syllabus; the title page names nobody; published from another account (lkk324437-jpg)
+
+history:
+2026-12-01  added to the catalog from the live book (13 pages) and source at 95aae0e; html built 2026-04-08; status OK

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="breuer-M3170" updated="2026-12-01">
+    <title>MATH3170</title>
+    <subtitle>Number Theory</subtitle>
+    <author>
+        <displayname>Michael Coons</displayname>
+    </author>
+    <author>
+        <displayname>Florian Breuer</displayname>
+        <affiliation>The University of Newcastle, Australia</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/florianbreuer/MATH3170"
+        html="https://florianbreuer.github.io/MATH3170/"
+        />
+    <onesentence>Course notes for MATH3170, Number Theory, at the University of Newcastle, Australia: divisibility, primes, congruences, number-theoretic functions, orders and primitive roots, quadratic residues, primality, continued fractions and the Fibonacci sequence.</onesentence>
+</project>
