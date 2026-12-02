@@ -1,0 +1,20 @@
+# Catalog status of breuer-M1120
+
+entry: breuer-M1120
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://florianbreuer.github.io/MATH1120/
+html-built: 2026-08-18
+html-pages-read: 26
+source: https://github.com/florianbreuer/MATH1120
+source-branch: main
+source-commit: eaf9194b3390995bfd95142ed4de5f5c9f1ca5e5
+source-commit-date: 2026-08-18
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: the title page writes "Edited by: Florian Breuer" and names no other author
+
+history:
+2026-12-01  added to the catalog from the live book (26 pages) and source at eaf9194; html built 2026-08-18; status OK

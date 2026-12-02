@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="breuer-M1120" updated="2026-12-01">
+    <title>Mathematics 1120</title>
+    <subtitle>Mathematics for Engineering, Science and Technology 2 [Revised Notes]</subtitle>
+    <author>
+        <displayname>Florian Breuer</displayname>
+        <affiliation>The University of Newcastle, Australia</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/florianbreuer/MATH1120"
+        html="https://florianbreuer.github.io/MATH1120/"
+        />
+    <onesentence>Revised notes for Mathematics 1120, Mathematics for Engineering, Science and Technology 2, at the University of Newcastle, Australia: calculus of several variables and Maclaurin series, linear algebra, and differential equations.</onesentence>
+</project>
