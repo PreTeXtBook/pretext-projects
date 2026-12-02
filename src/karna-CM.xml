@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="karna-CM" updated="2026-12-01">
+    <title>Contemprory Mathematics</title>
+    <subtitle>An Introduction</subtitle>
+    <author>
+        <displayname>Sunil Karna</displayname>
+        <affiliation>UCU, Barbourville, KY</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/sklkarn/cont_math"
+        html="https://sklkarn.github.io/cont_math/"
+        />
+    <onesentence>An introduction to contemporary mathematics: number systems, sets, counting, permutations and combinations, probability, and descriptive statistics.</onesentence>
+</project>
