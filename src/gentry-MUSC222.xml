@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="gentry-MUSC222" updated="2026-12-01">
+    <title>Music Technology and Production I</title>
+    <subtitle>MUSC 222-Fall 2026</subtitle>
+    <author>
+        <displayname>Christian Gentry</displayname>
+        <affiliation>Framingham State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="music"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/callangentry/MUSC222-Fall2026"
+        html="https://callangentry.github.io/MUSC222-Fall2026/"
+        />
+    <onesentence>The syllabus of MUSC 222, Music Technology and Production I, at Framingham State University, Fall 2026.</onesentence>
+</project>

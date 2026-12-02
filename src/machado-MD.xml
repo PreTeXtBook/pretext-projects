@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="machado-MD" updated="2026-12-01" xml:lang="pt-BR">
+    <title>Matemática Discreta</title>
+    <subtitle>notas de aula</subtitle>
+    <author url="mailto:ricardo.machadojunior@ufrpe.br">
+        <displayname>Ricardo Machado</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://prof-ricardomachado.github.io/notas-mat-discreta/"
+        />
+    <onesentence>Notas de aula de Matemática Discreta na Universidade Federal Rural de Pernambuco: números naturais, indução, recorrências, princípios de contagem, binomiais, o princípio das gavetas, probabilidade e matemática financeira.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        />
+</project>

@@ -1,0 +1,20 @@
+# Catalog status of forghani-L
+
+entry: forghani-L
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://entropy-rw.github.io/MATH103-Logic/
+html-built: 2026-03-25
+html-pages-read: 8
+source: https://github.com/entropy-rw/MATH103-Logic
+source-branch: main
+source-commit: 9e5f077979844c419ff5f4135f4ae12c4282b074
+source-commit-date: 2026-03-25
+source-main: source/main.ptx
+document-id: authorslastnamelowercase-ShortTitleCamelCase
+licence-as-read: none stated
+author-note: named in the source; the built title page names nobody
+
+history:
+2026-12-01  added to the catalog from the live book (8 pages) and source at 9e5f077; html built 2026-03-25; status OK

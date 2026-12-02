@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="vanblargan-GT" updated="2026-12-01">
+    <title>Game Theory: Interactive Notes for Math 486</title>
+    <subtitle>Penn State University</subtitle>
+    <author>
+        <displayname>Caroline VanBlargan</displayname>
+        <affiliation>Penn State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/cgvanblargan/math486"
+        html="https://cgvanblargan.github.io/math486/"
+        />
+    <onesentence>Interactive notes for Math 486, Game Theory, at Penn State: backward induction, dominated strategies, Nash equilibria, games in extensive form with complete and incomplete information, and mixed strategies.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        />
+</project>

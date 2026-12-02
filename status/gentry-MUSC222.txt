@@ -1,0 +1,19 @@
+# Catalog status of gentry-MUSC222
+
+entry: gentry-MUSC222
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://callangentry.github.io/MUSC222-Fall2026/
+html-built: 2026-05-21
+html-pages-read: 2
+source: https://github.com/callangentry/MUSC222-Fall2026
+source-branch: main
+source-commit: f75ca83d843ef4983e9d49003ddff47c9e9e9609
+source-commit-date: 2026-05-21
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (2 pages) and source at f75ca83; html built 2026-05-21; status OK

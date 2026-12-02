@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hardin-MA309" updated="2026-12-01">
+    <title>Topics in Mathematics for Middle and Secondary Teachers</title>
+    <author>
+        <displayname>Jason A. Hardin</displayname>
+        <affiliation>Worcester State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/jasonahardin/MA-309"
+        html="https://jasonahardin.github.io/MA-309/"
+        />
+    <onesentence>Notes for MA-309, Topics in Mathematics for Middle and Secondary Teachers, at Worcester State University, Spring 2026: number systems.</onesentence>
+</project>

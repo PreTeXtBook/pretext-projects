@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="oldroyd-ALLN.xml"/>
+    <xi:include href="gentry-MUSC222.xml"/>
+    <xi:include href="staniszewski-M317.xml"/>
+    <xi:include href="sing-CS.xml"/>
+    <xi:include href="hardin-MA309.xml"/>
+    <xi:include href="hardin-MA132.xml"/>
+    <xi:include href="johnson-MY.xml"/>
+    <xi:include href="levin-OVOGTB.xml"/>
+    <xi:include href="chih-MMTG.xml"/>
+    <xi:include href="sega-M314.xml"/>
+    <xi:include href="machado-MD.xml"/>
+    <xi:include href="forghani-L.xml"/>
+    <xi:include href="vanblargan-GT.xml"/>
+    <xi:include href="vig-ENGR012.xml"/>
     <xi:include href="hoehn-DMII.xml"/>
     <xi:include href="clark-MTH210.xml"/>
     <xi:include href="machado-C.xml"/>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="johnson-MY" updated="2026-12-01">
+    <title>Money and You</title>
+    <subtitle>Course Notes</subtitle>
+    <author>
+        <displayname>Jesse Johnson</displayname>
+        <affiliation>Westfield State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/j-squared-westfield/Money-and-You"
+        html="https://j-squared-westfield.github.io/Money-and-You/"
+        />
+    <onesentence>Twelve weeks of course notes for Money and You at Westfield State University, from money psychology, financial goals and budgeting to saving, credit and debt management.</onesentence>
+</project>

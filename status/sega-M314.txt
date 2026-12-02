@@ -1,0 +1,20 @@
+# Catalog status of sega-M314
+
+entry: sega-M314
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://slianam-debug.github.io/MATH_314/
+html-built: 2026-11-11
+html-pages-read: 22
+source: https://github.com/slianam-debug/MATH_314
+source-branch: main
+source-commit: 4db3c7267c701a25f380e2593c8fcc9d0b338c31
+source-commit-date: 2026-11-11
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (colophon; the template's 2020-2024 You, so no year)
+author-note: the title page's affiliation is the template's "Your UMKC"; UMKC as sega-M5509
+
+history:
+2026-12-01  added to the catalog from the live book (22 pages) and source at 4db3c72; html built 2026-11-11; status OK

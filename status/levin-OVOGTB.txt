@@ -1,0 +1,15 @@
+# Catalog status of levin-OVOGTB
+
+entry: levin-OVOGTB
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://math.oscarlevin.com/math795-fall20/
+html-built: 2020-12-09
+html-pages-read: 33
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-SA 4.0 (colophon, 2020 Oscar Levin)
+
+history:
+2026-12-01  added to the catalog from the live book (33 pages); html built 2020-12-09; status OK
