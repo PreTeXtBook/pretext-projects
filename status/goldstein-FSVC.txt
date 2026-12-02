@@ -1,0 +1,20 @@
+# Catalog status of goldstein-FSVC
+
+entry: goldstein-FSVC
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://agreicius.github.io/218/
+html-built: 2026-10-14
+html-pages-read: 63
+source: https://github.com/agreicius/218
+source-branch: main
+source-commit: 1e9fc6b50e75c7e013c7506e0ed198a89977d0b7
+source-commit-date: 2026-10-14
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (colophon, 2020-2024 Ellen Goldstein; repository created 2025, so no year, decision 86)
+document-id-note: the source has the template's placeholder changeme
+
+history:
+2026-12-01  added to the catalog from the live book (63 pages) and source at 1e9fc6b; html built 2026-10-14; status OK
