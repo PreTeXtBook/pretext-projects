@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="karna-CP1.xml"/>
     <xi:include href="austin-PASG.xml"/>
     <xi:include href="kovalev-NMP.xml"/>
     <xi:include href="staab-NA.xml"/>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="karna-CP1" updated="2026-12-01">
+    <title>College Physics I</title>
+    <author>
+        <displayname>Sunil Karna</displayname>
+        <affiliation>UCU, Barbourville, KY</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="physics"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/sklkarn/alphysi"
+        html="https://sklkarn.github.io/alphysi/"
+        />
+    <onesentence>Algebra-based college physics, volume one: units and vectors, motion, forces and equilibrium, energy and collisions, gravitation, rigid bodies, elasticity, fluids, and heat and thermodynamics.</onesentence>
+</project>
