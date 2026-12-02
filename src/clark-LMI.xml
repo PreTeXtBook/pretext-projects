@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="clark-LMI" updated="2026-12-01">
+    <title>Lebesgue measure and integration</title>
+    <subtitle>Notes for MTH 409: Real Analysis II</subtitle>
+    <author>
+        <displayname>David Clark</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/dccmath/mth-409-lebesgue-notes"
+        html="https://dccmath.github.io/mth-409-lebesgue-notes/"
+        />
+    <onesentence>Notes on Lebesgue measure and integration for MTH 409, Real Analysis II, at Grand Valley State University.</onesentence>
+</project>
