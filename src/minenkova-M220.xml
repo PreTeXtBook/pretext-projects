@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="minenkova-M220" updated="2026-12-01">
+    <title>Linear Algebra and Matrix Theory</title>
+    <subtitle>M 220 Fall 2026</subtitle>
+    <author>
+        <displayname>Anastasiia Minenkova</displayname>
+        <affiliation>University of Hartford</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/minenkovaa/M220"
+        html="https://minenkovaa.github.io/M220/course/"
+        />
+    <onesentence>The course site of M 220, Linear Algebra and Matrix Theory, at the University of Hartford, Fall 2026: course documents, notes, practice problems for the learning outcomes, handouts and writing assignments.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
