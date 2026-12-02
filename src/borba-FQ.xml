@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="borba-FQ" updated="2026-12-02" xml:lang="pt-BR">
+    <title>Função Quadrática</title>
+    <author>
+        <displayname>Leonardo Costa de Borba</displayname>
+    </author>
+    <author>
+        <displayname>Márcio Rostirolla Adames</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/leonardocosbor/Fun-o-Quadr-tica"
+        html="https://leonardocosbor.github.io/Fun-o-Quadr-tica/"
+        />
+    <onesentence>Um ebook interativo e dinâmico para o ensino de função quadrática no ensino médio.</onesentence>
+</project>
