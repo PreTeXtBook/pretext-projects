@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="miller-PSADSP" updated="2026-12-01">
+    <title>Problem Solving with Algorithms and Data Structures using Python</title>
+    <subtitle>The Interactive Edition</subtitle>
+    <author>
+        <displayname>Bradley N. Miller</displayname>
+        <affiliation>Runestone Academy</affiliation>
+    </author>
+    <author>
+        <displayname>David L. Ranum</displayname>
+    </author>
+    <author>
+        <displayname>Roman Yasinovskyy</displayname>
+        <affiliation>Luther College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        pub-year="2023"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        html="https://runestone.academy/ns/books/published/pswadsup/"
+        />
+    <onesentence>The interactive edition of the Python data structures and algorithms book: analysis, basic data structures, recursion, searching and sorting, trees and graphs.</onesentence>
+</project>

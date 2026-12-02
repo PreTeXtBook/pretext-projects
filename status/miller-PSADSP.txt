@@ -1,0 +1,16 @@
+# Catalog status of miller-PSADSP
+
+entry: miller-PSADSP
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://runestone.academy/ns/books/published/pswadsup/
+html-built: unknown
+html-pages-read: 147
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated: the colophon gives only ©2023 Franklin Beedle & Associates
+source-note: yasinovskyy/pythonds3 holds no PreTeXt source
+
+history:
+2026-12-01  added to the catalog from the live book (147 pages); html built date unknown; status OK
