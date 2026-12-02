@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="mcalister-ADE" updated="2026-12-01">
+    <title>Applied Differential Equations with Insightmaker and Data (Fall 2025 Ed.)</title>
+    <author url="mailto:mcalister_e@fortlewis.edu">
+        <displayname>Erich McAlister</displayname>
+        <affiliation>Fort Lewis College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/eamcalister/InsightmakerODEModeling"
+        html="https://eamcalister.github.io/InsightmakerODEModeling/"
+        />
+    <onesentence>Applied differential equations through modeling in Insightmaker and with data: an introduction to Insightmaker, first-order modeling scenarios, and higher order equations and systems.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
