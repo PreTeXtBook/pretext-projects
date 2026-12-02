@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kokunoyumeto-MDPT" updated="2026-12-02" xml:lang="id-ID">
+    <title>Matematika Diskret</title>
+    <subtitle>Sebuah Pengantar Terbuka, Edisi Keempat</subtitle>
+    <author url="https://math.oscarlevin.com/">
+        <displayname>Oscar Levin</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <translation of="levin-DMOI" method="machine"/>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2013"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/KokunoYumeto/discrete-mathematics-open-introduction-id"
+        html="https://kokunoyumeto.github.io/discrete-mathematics-open-introduction-id/"
+        />
+    <onesentence>Buku teks matematika diskret untuk mahasiswa matematika tahun pertama atau kedua, terutama calon guru: logika dan pembuktian, teori graf, pencacahan, dan barisan. ("Discrete Mathematics: An Open Introduction")</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        reading-questions="yes"
+        webwork="yes"
+        worksheets="yes"
+        />
+</project>
