@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="levin-OVOGTB" updated="2026-12-01">
+    <title>Our Very Own Graph Theory Book</title>
+    <subtitle>MATH 795, Fall 2020</subtitle>
+    <author>
+        <displayname>Andrea Alt</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <author>
+        <displayname>Lida Bentz</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <author>
+        <displayname>Evan Czysz</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <author>
+        <displayname>Jenna Krieschel</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <author>
+        <displayname>Julie Lang</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <author url="http://math.oscarlevin.com">
+        <displayname>Oscar Levin</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <author>
+        <displayname>Wesley Martsching</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <author>
+        <displayname>Adam Ruff</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <author>
+        <displayname>Sarah Sparks</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="grad"
+        kind="notes"
+        />
+    <sites
+        html="https://math.oscarlevin.com/math795-fall20/"
+        />
+    <onesentence>A graph theory book written by the class of MATH 795 at the University of Northern Colorado, Fall 2020: paths, trees, planarity, coloring, matchings and computability.</onesentence>
+</project>
