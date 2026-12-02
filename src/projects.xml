@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="beckmann-BAMU.xml"/>
     <xi:include href="denette-AP.xml"/>
     <xi:include href="laverty-AA.xml"/>
     <xi:include href="ma-IA.xml"/>
