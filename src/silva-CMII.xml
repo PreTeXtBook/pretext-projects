@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="silva-CMII" updated="2026-12-01" xml:lang="pt-BR">
+    <title>Cálculo M II</title>
+    <subtitle>notas de aula</subtitle>
+    <author>
+        <displayname>Leon Silva</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <author>
+        <displayname>Deibsom Silva</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <author>
+        <displayname>Ricardo Machado</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://prof-ricardomachado.github.io/notas-calculo-mii/"
+        />
+    <onesentence>Notas de aula de Cálculo M II na Universidade Federal Rural de Pernambuco: somas de Riemann, a integral indefinida e técnicas de integração.</onesentence>
+</project>
