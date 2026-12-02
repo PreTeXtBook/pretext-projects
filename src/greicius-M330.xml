@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="greicius-M330" updated="2026-12-01">
+    <title>Math 330-3</title>
+    <subtitle>Kursobjekt</subtitle>
+    <author>
+        <displayname>Aaron Greicius</displayname>
+        <affiliation>Northwestern University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2023"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/agreicius/330-3"
+        html="https://agreicius.github.io/330-3/"
+        />
+    <onesentence>A Kursobjekt (course object) for Math 330-3 at Northwestern University: foundations and Galois theory, with lists of notation, definitions, theory, procedures and examples.</onesentence>
+</project>

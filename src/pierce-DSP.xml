@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="pierce-DSP" updated="2026-12-01">
+    <title>Data Science with Python</title>
+    <author>
+        <displayname>Virgil U Pierce</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/virgilpierce/virgilpierce.github.io"
+        html="https://virgilpierce.github.io/"
+        />
+    <onesentence>Data science with Python for STAT 411 at the University of Northern Colorado, Fall 2019, opening with the course syllabus.</onesentence>
+</project>

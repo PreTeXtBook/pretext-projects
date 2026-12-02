@@ -1,0 +1,20 @@
+# Catalog status of gazda-ACIGA
+
+entry: gazda-ACIGA
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://quentingazda.github.io/Algebre-commutative/
+html-built: 2026-12-01
+html-pages-read: 17
+source: https://github.com/quentingazda/Algebre-commutative
+source-branch: main
+source-commit: a9fade0f26d32cd56514f90b5a73c425c95b095b
+source-commit-date: 2026-12-01
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+credits: the course is Jean-François Dat's (preface)
+
+history:
+2026-12-01  added to the catalog from the live book (17 pages) and source at a9fade0; html built 2026-12-01; status OK

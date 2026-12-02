@@ -1,0 +1,20 @@
+# Catalog status of sega-M5519
+
+entry: sega-M5519
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://slianam-debug.github.io/Algebra-II/
+html-built: 2026-05-06
+html-pages-read: 21
+source: https://github.com/slianam-debug/Algebra-II
+source-branch: main
+source-commit: c6d5d051bb3a615d2aee74ecffd5c31443be056a
+source-commit-date: 2026-05-06
+source-main: source/main.ptx
+document-id: MATH 5509
+document-id-clash: sega-M5509
+licence-as-read: CC BY-SA 4.0 (source; the template's 2020-2024 You, so no year; the live pages show no colophon)
+
+history:
+2026-12-01  added to the catalog from the live book (21 pages) and source at c6d5d05; html built 2026-05-06; status OK

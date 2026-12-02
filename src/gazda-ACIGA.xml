@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="gazda-ACIGA" updated="2026-12-01" xml:lang="fr-FR">
+    <title>Algèbre commutative et introduction à la géométrie algébrique</title>
+    <subtitle>Travaux dirigés - UM4MA303</subtitle>
+    <author>
+        <displayname>Quentin Gazda</displayname>
+        <affiliation>IMJ-PRG, Sorbonne Université</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="grad"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/quentingazda/Algebre-commutative"
+        html="https://quentingazda.github.io/Algebre-commutative/"
+        />
+    <onesentence>Les exercices corrigés du cours d'algèbre commutative et introduction à la géométrie algébrique (UM4MA303) de Sorbonne Université.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

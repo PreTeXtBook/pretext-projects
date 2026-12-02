@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="moynihan-AA" updated="2026-12-01">
+    <title>Abstract Algebra</title>
+    <subtitle>MATH 419 Spring 2026</subtitle>
+    <author>
+        <displayname>Matthew Moynihan</displayname>
+        <affiliation>Framingham State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/mmoynihan5/MATH419Spring2026"
+        html="https://mmoynihan5.github.io/MATH419Spring2026/course/"
+        />
+    <onesentence>The syllabus of MATH 419, Abstract Algebra, at Framingham State University, Spring 2026.</onesentence>
+</project>

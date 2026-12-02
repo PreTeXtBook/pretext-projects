@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="jungic-PRE" updated="2026-12-01">
+    <title>Precalculus</title>
+    <subtitle>Lecture Notes</subtitle>
+    <author>
+        <displayname>Veselin Jungic</displayname>
+        <affiliation>Simon Fraser University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2021"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://www.sfu.ca/~vjungic/Precalculus/"
+        />
+    <onesentence>Lecture notes in precalculus for students taking Math 100 at Simon Fraser University, with solutions and videos.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

@@ -1,0 +1,16 @@
+# Catalog status of jungic-PRE
+
+entry: jungic-PRE
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://www.sfu.ca/~vjungic/Precalculus/
+html-built: 2021-08-16
+html-pages-read: 38
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-NC-SA 4.0 (colophon, "2021-2020": the template's 2020 left after the author's 2021)
+edition: Second Edition
+
+history:
+2026-12-01  added to the catalog from the live book (38 pages); html built 2021-08-16; status OK

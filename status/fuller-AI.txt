@@ -1,0 +1,19 @@
+# Catalog status of fuller-AI
+
+entry: fuller-AI
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://adamfullermath.github.io/MATH6301/course/
+html-built: 2026-10-23
+html-pages-read: 10
+source: https://github.com/adamfullermath/MATH6301
+source-branch: main
+source-commit: 89ae879c0ad0904f7654a4fbbce06cde76bf19a9
+source-commit-date: 2026-10-23
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (10 pages) and source at 89ae879; html built 2026-10-23; status OK

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="sega-M5519" updated="2026-12-01">
+    <title>MATH 5519</title>
+    <subtitle>Algebra II</subtitle>
+    <author>
+        <displayname>Liana Sega</displayname>
+        <affiliation>UMKC</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="grad"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/slianam-debug/Algebra-II"
+        html="https://slianam-debug.github.io/Algebra-II/"
+        />
+    <onesentence>Homework assignments and exam reviews for MATH 5519, Algebra II, at the University of Missouri-Kansas City.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fuller-AI" updated="2026-12-01">
+    <title>Analysis I</title>
+    <subtitle>MATH 6301 Fall 2026-27</subtitle>
+    <author>
+        <displayname>Adam Fuller</displayname>
+        <affiliation>Ohio University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="grad"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/adamfullermath/MATH6301"
+        html="https://adamfullermath.github.io/MATH6301/course/"
+        />
+    <onesentence>The course site of MATH 6301, Analysis I, at Ohio University, Fall 2026: notes, homework and midterms.</onesentence>
+</project>

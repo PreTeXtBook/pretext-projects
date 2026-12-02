@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="norwood-CA" updated="2026-12-01">
+    <title>Complex Analysis</title>
+    <subtitle>Course notes for Math 423 at UNL</subtitle>
+    <author>
+        <displayname>Zach Norwood</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/znorwood2/math423notes"
+        html="https://znorwood2.github.io/math423notes/"
+        />
+    <onesentence>Course notes in complex analysis for Math 423 at the University of Nebraska-Lincoln.</onesentence>
+</project>

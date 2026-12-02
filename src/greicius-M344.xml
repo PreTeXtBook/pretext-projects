@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="greicius-M344" updated="2026-12-01">
+    <title>Math 344-1</title>
+    <subtitle>Kursobjekt</subtitle>
+    <author>
+        <displayname>Aaron Greicius</displayname>
+        <affiliation>Northwestern University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/agreicius/344-1"
+        html="https://agreicius.github.io/344-1/"
+        />
+    <onesentence>A Kursobjekt (course object) for Math 344-1 at Northwestern University: foundations and point-set topology, with notation, definitions, theory, specimens and examples.</onesentence>
+    <features
+        projects="yes"
+        />
+</project>

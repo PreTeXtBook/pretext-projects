@@ -1,0 +1,19 @@
+# Catalog status of pierce-DSP
+
+entry: pierce-DSP
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://virgilpierce.github.io/
+html-built: 2019-11-19
+html-pages-read: 84
+source: https://github.com/virgilpierce/virgilpierce.github.io
+source-branch: master
+source-commit: 011482b247c36918c7120f5f64f97207192760b6
+source-commit-date: 2020-01-23
+source-main: datascience.xml
+document-id: none in the source
+licence-as-read: none stated on any page or in the source
+
+history:
+2026-12-01  added to the catalog from the live book (84 pages) and source at 011482b; html built 2019-11-19; status OK

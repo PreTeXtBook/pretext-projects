@@ -1,0 +1,20 @@
+# Catalog status of greicius-AA
+
+entry: greicius-AA
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://agreicius.github.io/331-1/
+html-built: 2026-05-30
+html-pages-read: 62
+source: https://github.com/agreicius/331-1
+source-branch: main
+source-commit: ccb9fdcb7530174720c8b3ea4535ce04d36ec74b
+source-commit-date: 2026-05-30
+source-main: source/main.ptx
+document-id: NUgt
+licence-as-read: CC BY-SA 4.0 (colophon; copyright line the template's 2025-2030 You, so no year)
+author-note: the title page misspells Northwestern; written as in Greicius's other entries (decision 97)
+
+history:
+2026-12-01  added to the catalog from the live book (62 pages) and source at ccb9fdc; html built 2026-05-30; status OK

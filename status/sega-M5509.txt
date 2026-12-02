@@ -1,0 +1,19 @@
+# Catalog status of sega-M5509
+
+entry: sega-M5509
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://slianam-debug.github.io/learn3/
+html-built: 2025-12-04
+html-pages-read: 18
+source: https://github.com/slianam-debug/learn3
+source-branch: main
+source-commit: 93f9f3a6a073dd7e2ec137baccbcb7f685a69ec6
+source-commit-date: 2025-12-04
+source-main: source/main.ptx
+document-id: MATH 5509
+licence-as-read: CC BY-SA 4.0 (source; the template's 2020-2024 You, so no year; the live pages show no colophon)
+
+history:
+2026-12-01  added to the catalog from the live book (18 pages) and source at 93f9f3a; html built 2025-12-04; status OK

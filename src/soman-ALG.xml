@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="soman-ALG" updated="2026-12-01">
+    <title>Algebra</title>
+    <subtitle>A course for Ph. D. students</subtitle>
+    <author>
+        <displayname>Abhay Soman</displayname>
+        <affiliation>University of Hyderabad</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="grad"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/suohyd/Algebra-PhD-new"
+        html="https://suohyd.github.io/Algebra-PhD-new/"
+        />
+    <onesentence>An algebra course for Ph.D. students at the University of Hyderabad: associative algebras, quaternion algebras, modules, and the Artin-Wedderburn theorem, with worksheets.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

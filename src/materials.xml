@@ -1,5 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="greicius-M344.xml"/>
+    <xi:include href="clark-LMI.xml"/>
+    <xi:include href="morris-IAP.xml"/>
+    <xi:include href="norwood-CA.xml"/>
+    <xi:include href="fuller-AI.xml"/>
+    <xi:include href="deterding-ACI.xml"/>
+    <xi:include href="keough-MAI.xml"/>
+    <xi:include href="sega-M5519.xml"/>
+    <xi:include href="sega-M5509.xml"/>
+    <xi:include href="greicius-M330.xml"/>
+    <xi:include href="bell-GG.xml"/>
+    <xi:include href="gazda-ACIGA.xml"/>
+    <xi:include href="soman-AII.xml"/>
+    <xi:include href="soman-ALG.xml"/>
+    <xi:include href="moynihan-AA.xml"/>
+    <xi:include href="shultis-AA.xml"/>
+    <xi:include href="greicius-AA.xml"/>
+    <xi:include href="pierce-DSP.xml"/>
+    <xi:include href="jungic-PRE.xml"/>
+    <xi:include href="wright-MS.xml"/>
     <xi:include href="jackson-MS.xml"/>
     <xi:include href="acosta-MIM.xml"/>
     <xi:include href="homp-CM.xml"/>

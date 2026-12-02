@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="wright-MS" updated="2026-12-01">
+    <title>Mathematics in Society</title>
+    <subtitle>A Quantitative Reasoning Course for Fitchburg State University</subtitle>
+    <author>
+        <displayname>Sarah Wright</displayname>
+        <affiliation>Fitchburg State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/ohsewright/MathInSociety"
+        html="https://ohsewright.github.io/MathInSociety/"
+        />
+    <onesentence>A quantitative reasoning course for Fitchburg State University: foundations, proportional reasoning, modeling, statistical thinking, geometry, probability, financial mathematics and logic.</onesentence>
+    <features
+        solutions="yes"
+        webwork="yes"
+        />
+</project>
