@@ -1,0 +1,16 @@
+# Catalog status of homp-CM
+
+entry: homp-CM
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://mathbooks.unl.edu/Contemporary/
+html-built: 2024-10-02
+html-pages-read: 70
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-SA 3.0 United States (colophon, 2018-2024 UNL Mathematics Department)
+credits: supported by The Mabel Elizabeth Kelly Fund (title page); much from David Lippman's Math in Society (acknowledgements)
+
+history:
+2026-12-01  added to the catalog from the live book (70 pages); html built 2024-10-02; status OK
