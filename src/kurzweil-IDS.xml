@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kurzweil-IDS" updated="2026-12-01">
+    <title>Introduction to Data Science</title>
+    <subtitle>A Low-Code Project-Based Approach</subtitle>
+    <author>
+        <displayname>Hannah Kurzweil</displayname>
+        <affiliation>Fort Lewis College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/hkurzweil/DataScienceFoundations"
+        html="https://hkurzweil.github.io/DataScienceFoundations/"
+        />
+    <onesentence>A low-code, project-based introduction to data science with CODAP: foundations, the data investigation process, essential data moves, and visualization and communication, with a project guide.</onesentence>
+</project>
