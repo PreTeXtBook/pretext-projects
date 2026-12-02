@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="vanblargan-DE" updated="2026-12-01">
+    <title>Differential Equations: Interactive Notes for Math 250</title>
+    <subtitle>Penn State University</subtitle>
+    <author>
+        <displayname>Caroline VanBlargan</displayname>
+        <affiliation>Penn State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/cgvanblargan/math250"
+        html="https://cgvanblargan.github.io/math250/"
+        />
+    <onesentence>Interactive notes for Math 250 at Penn State: the fundamentals of differential equations, first-order autonomous equations and their applications, second-order equations and the mass-spring system, the Laplace transform, and systems.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        videos="yes"
+        />
+</project>
