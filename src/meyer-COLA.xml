@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="meyer-COLA" updated="2026-12-01">
+    <title>Concepts of Linear Algebra</title>
+    <subtitle>A Meaningful and Hands-On Introduction</subtitle>
+    <author>
+        <displayname>Jeffrey S. Meyer</displayname>
+        <affiliation>University of California, Riverside</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        pub-year="2016"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/drjeffreysmeyer/COLA"
+        html="https://drjeffreysmeyer.github.io/COLA/"
+        />
+    <onesentence>A meaningful and hands-on introduction to linear algebra: vectors, linear combinations, matrix multiplication, solution sets, bases, inverses, decompositions, determinants and eigentheory.</onesentence>
+</project>
