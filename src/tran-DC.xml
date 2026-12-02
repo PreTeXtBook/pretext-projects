@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="tran-DC" updated="2026-12-01">
+    <title>Differential Calculus</title>
+    <subtitle>MATH 1551 - Spring 2027</subtitle>
+    <author>
+        <displayname>Thomas Tran</displayname>
+        <affiliation>Georgia Institute of Technology</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/ttrangt/MATH-1551"
+        html="https://ttrangt.github.io/MATH-1551/course/"
+        />
+    <onesentence>The course site of MATH 1551, Differential Calculus, at Georgia Tech, Spring 2027: course documents, worksheets and practice exercises, guided lecture notes and homework.</onesentence>
+</project>
