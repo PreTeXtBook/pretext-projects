@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="macdonald-LA" updated="2026-12-01">
+    <title>Linear Algebra</title>
+    <subtitle>Vectors, Matrices, Spaces, and Transformations</subtitle>
+    <author>
+        <displayname>Sam Macdonald</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/smakdonald/Linear-Algebra"
+        html="https://smakdonald.github.io/Linear-Algebra/"
+        />
+    <onesentence>Linear algebra of vectors, matrices, spaces and transformations.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

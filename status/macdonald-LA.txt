@@ -1,0 +1,20 @@
+# Catalog status of macdonald-LA
+
+entry: macdonald-LA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://smakdonald.github.io/Linear-Algebra/
+html-built: 2023-04-14
+html-pages-read: 47
+source: https://github.com/smakdonald/Linear-Algebra
+source-branch: main
+source-commit: 63edcf6e3b2f3d6bf49314409103ec9afc51f096
+source-commit-date: 2023-04-19
+source-main: source/Linear-Algebra.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (colophon)
+phase-note: 26 of the 47 pages are marked draft; last built 2023-04
+
+history:
+2026-12-01  added to the catalog from the live book (47 pages) and source at 63edcf6; html built 2023-04-14; status OK
