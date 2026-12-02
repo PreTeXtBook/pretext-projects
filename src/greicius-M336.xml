@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="greicius-M336" updated="2026-12-01">
+    <title>Elementary number theory</title>
+    <subtitle>A Kursobjekt for Math 336</subtitle>
+    <author>
+        <displayname>Aaron Greicius</displayname>
+        <affiliation>Northwestern University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/agreicius/336-2"
+        html="https://agreicius.github.io/336-2/"
+        />
+    <onesentence>A course companion for Math 336, elementary number theory, at Northwestern University: modular arithmetic, orders and primitive roots, pseudoprimes and public-key cryptography, quadratic residues and reciprocity, Pythagorean triples, Pell's equation, Gaussian integers and rings of integers.</onesentence>
+</project>
