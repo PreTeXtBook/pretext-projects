@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="wilson-WSC" updated="2026-12-01">
+    <title>Workbook for Stewart's "Calculus"</title>
+    <author url="mailto:cw@ou.edu">
+        <displayname>Cory Wilson</displayname>
+        <affiliation>University of Oklahoma</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2022"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/cg2wilson/stewart-calculus-workbook"
+        html="https://cg2wilson.github.io/stewart-calculus-workbook/"
+        />
+    <onesentence>A workbook to accompany Stewart's Calculus, chapter by chapter through sixteen chapters.</onesentence>
+</project>
