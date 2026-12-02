@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kerr-MSC3" updated="2026-12-01">
+    <title>Mathematical Scholars Calculus 3</title>
+    <author url="https://math.ksu.edu/~gdkerr/">
+        <displayname>Gabriel Kerr</displayname>
+        <affiliation>Kansas State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/gabekerr/scholars"
+        html="https://gabekerr.github.io/scholars/"
+        />
+    <onesentence>Mathematical Scholars Calculus 3 at Kansas State University: an overview, linear algebra, linear geometry, linear operators and ordinary differential equations.</onesentence>
+</project>
