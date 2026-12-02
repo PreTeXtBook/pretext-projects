@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="vig-ENGR012.xml"/>
     <xi:include href="hoehn-DMII.xml"/>
     <xi:include href="clark-MTH210.xml"/>
     <xi:include href="machado-C.xml"/>

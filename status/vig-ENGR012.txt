@@ -1,0 +1,20 @@
+# Catalog status of vig-ENGR012
+
+entry: vig-ENGR012
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://scc-data-science.github.io/scc-engr-012-discrete-math-text/
+html-built: 2026-11-23
+html-pages-read: 56
+source: https://github.com/scc-data-science/scc-engr-012-discrete-math-text
+source-branch: main
+source-commit: 44ad1b5aaaee524b22880a9e2f790e357c3c48e7
+source-commit-date: 2026-11-23
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+note: chapter introductions say "Coming soon!"
+
+history:
+2026-12-01  added to the catalog from the live book (56 pages) and source at 44ad1b5; html built 2026-11-23; status OK

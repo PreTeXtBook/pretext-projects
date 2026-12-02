@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="vig-ENGR012" updated="2026-12-01">
+    <title>ENGR 012 Course Notes</title>
+    <subtitle>Discrete Mathematics for Scientists and Engineers</subtitle>
+    <author>
+        <displayname>Cody Vig</displayname>
+        <affiliation>Solano Community College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/scc-data-science/scc-engr-012-discrete-math-text"
+        html="https://scc-data-science.github.io/scc-engr-012-discrete-math-text/"
+        />
+    <onesentence>Course notes for ENGR 012, Discrete Mathematics for Scientists and Engineers, at Solano Community College: propositional and predicate logic, proof, sets, number theory, combinatorics, probability and recursion.</onesentence>
+</project>
