@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="manogue-GMM" updated="2026-12-01">
+    <title>THE GEOMETRY OF MATHEMATICAL METHODS</title>
+    <author url="mailto:corinne@physics.oregonstate.edu">
+        <displayname>Corinne A. Manogue</displayname>
+        <affiliation>Oregon State University</affiliation>
+    </author>
+    <author url="https://sites.science.oregonstate.edu/~tevian/">
+        <displayname>Tevian Dray</displayname>
+        <affiliation>Oregon State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-ND"
+        version="3.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        html="https://books.physics.oregonstate.edu/GMM/"
+        />
+    <onesentence>Mathematical methods for physics from a geometric point of view: coordinates and vectors, complex numbers, matrices and eigenvectors, differentials and the vector differential, vector integrals and derivatives, power series, vector spaces, differential equations, delta functions, and eigen expansions.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        />
+</project>
