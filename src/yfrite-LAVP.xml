@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="yfrite-LAVP" updated="2026-12-02" xml:lang="ru">
+    <title>Линейная алгебра: верный подход</title>
+    <author url="https://www.axler.net/">
+        <displayname>Sheldon Axler</displayname>
+    </author>
+    <translation of="axler-LADR"/>
+    <license
+        code="CC"
+        variant="BY-NC"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        html="https://ladr.yfrite.tatar/"
+        />
+    <onesentence>Четвёртое издание учебника линейной алгебры Акслера, построенного вокруг операторов: векторные пространства, линейные отображения, собственные значения, пространства со скалярным произведением, операторы и полилинейная алгебра. ("Linear Algebra Done Right")</onesentence>
+</project>
