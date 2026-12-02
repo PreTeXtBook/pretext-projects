@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="pearce-OS" updated="2026-12-01">
+    <title>Open Source</title>
+    <subtitle>What It Is and How to Contribute</subtitle>
+    <author>
+        <displayname>Jan Pearce</displayname>
+        <affiliation>Berea College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2022"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/pearcej/opensource"
+        html="https://runestone.academy/ns/books/published/opensource/"
+        />
+    <onesentence>What open source software is and how to contribute: community and communication, the development environment, Git, licensing and documentation, with a quick-start guide.</onesentence>
+</project>
