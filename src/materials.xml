@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="bowman-MC.xml"/>
     <xi:include href="semple-MC.xml"/>
     <xi:include href="zhao-MTH254.xml"/>
     <xi:include href="zhao-MTH252.xml"/>

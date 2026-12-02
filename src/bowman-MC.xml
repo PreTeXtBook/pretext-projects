@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bowman-MC" updated="2026-12-01">
+    <title>Multivariable Calculus</title>
+    <subtitle>UAF MATH F253X</subtitle>
+    <author>
+        <displayname>Latrice Bowman</displayname>
+        <affiliation>University of Alaska Fairbanks</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/lnbowman/UAFMath253"
+        html="https://lnbowman.github.io/UAFMath253/course/"
+        />
+    <onesentence>The course site of MATH F253X, Multivariable Calculus, at the University of Alaska Fairbanks: course documents, functions of several variables, differential and integral calculus and their applications.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        worksheets="yes"
+        videos="yes"
+        />
+</project>
