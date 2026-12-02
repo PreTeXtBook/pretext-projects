@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="walker-ICM" updated="2026-12-01">
+    <title>Introduction to Coding for Math</title>
+    <subtitle>From Nothing to Mathematics with Python</subtitle>
+    <author>
+        <displayname>Jerimi Ann Walker</displayname>
+        <affiliation>Moraine Valley Community College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/jerimiannwalker/IntroCodingforMath"
+        html="https://jerimiannwalker.github.io/IntroCodingforMath/"
+        />
+    <onesentence>Python coding for mathematics students starting from nothing: loops, mini projects, functions and libraries.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        />
+</project>
