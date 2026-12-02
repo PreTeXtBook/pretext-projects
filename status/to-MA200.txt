@@ -1,0 +1,19 @@
+# Catalog status of to-MA200
+
+entry: to-MA200
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://hansunto.github.io/MA-200/course/
+html-built: 2026-09-10
+html-pages-read: 63
+source: https://github.com/hansunto/MA-200
+source-branch: main
+source-commit: 5a0c714b297359e03347c8f8c8ec63b6bed8a734
+source-commit-date: 2026-09-10
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (63 pages) and source at 5a0c714; html built 2026-09-10; status OK
