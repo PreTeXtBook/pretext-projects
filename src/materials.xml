@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="machado-CNII.xml"/>
     <xi:include href="silva-CNI.xml"/>
     <xi:include href="silva-CMV.xml"/>
     <xi:include href="silva-CMII.xml"/>

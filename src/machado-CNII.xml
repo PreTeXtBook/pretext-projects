@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="machado-CNII" updated="2026-12-01" xml:lang="pt-BR">
+    <title>Cálculo NII</title>
+    <subtitle>notas de aula</subtitle>
+    <author url="mailto:ricardo.machadojunior@ufrpe.br">
+        <displayname>Ricardo Machado</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://prof-ricardomachado.github.io/notas-calculo-nii/"
+        />
+    <onesentence>Notas de aula de Cálculo NII na Universidade Federal Rural de Pernambuco: a integral, limites, derivadas, máximos e mínimos.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
