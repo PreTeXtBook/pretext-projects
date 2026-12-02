@@ -18,3 +18,4 @@ document-id-note: the source has the template's placeholder changeme
 
 history:
 2026-12-01  added to the catalog from the live book (55 pages) and source at 187e1f8; html built 2026-04-22; status OK
+title-note: the title page spells it "Contemprory"; corrected
