@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="laverty-AA" updated="2026-12-01">
+    <title>Applied Algebra</title>
+    <subtitle>Modeling and functions</subtitle>
+    <author>
+        <displayname>Sean Laverty</displayname>
+        <affiliation>University of Central Oklahoma</affiliation>
+    </author>
+    <author>
+        <displayname>Brittany Bannish</displayname>
+        <affiliation>University of Central Oklahoma</affiliation>
+    </author>
+    <author>
+        <displayname>Britney Hopkins</displayname>
+        <affiliation>University of Central Oklahoma</affiliation>
+    </author>
+    <author>
+        <displayname>Erin Williams</displayname>
+        <affiliation>University of Central Oklahoma</affiliation>
+    </author>
+    <author url="https://yoshiwarabooks.org/">
+        <displayname>Katherine Yoshiwara</displayname>
+        <affiliation>Los Angeles Pierce College</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.3"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://ucomath.github.io/mfg/"
+        />
+    <onesentence>Applied algebra through modeling and functions, a local adaptation of Modeling, Functions, and Graphs: linear and quadratic models, functions and their graphs, powers and roots, exponential and logarithmic functions, and more.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        />
+</project>

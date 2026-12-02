@@ -1,0 +1,16 @@
+# Catalog status of laverty-AA
+
+entry: laverty-AA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://ucomath.github.io/mfg/
+html-built: 2020-07-30
+html-pages-read: 93
+source: none found
+document-id: unknown (no source)
+licence-as-read: GFDL 1.3 or any later version (colophon, 2020 Sean Laverty)
+credits: a local adaptation of Katherine Yoshiwara's Modeling, Functions, and Graphs (yoshiwara-mfg), with function composition added (preface); Sean Laverty responsible for editing and maintenance (title page)
+
+history:
+2026-12-01  added to the catalog from the live book (93 pages); html built 2020-07-30; status OK
