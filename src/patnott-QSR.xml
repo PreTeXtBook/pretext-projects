@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="patnott-QSR" updated="2026-12-02">
+    <title>Quantitative Skills and Reasoning</title>
+    <subtitle>Activity Workbook</subtitle>
+    <author>
+        <displayname>Megan Patnott</displayname>
+        <affiliation>Regis University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/mpatnott/qsr"
+        html="https://mpatnott.github.io/qsr/"
+        />
+    <onesentence>An activity workbook for quantitative skills and reasoning: linear models, rates of change and linear trends, exponential models and percent change, logarithmic models, and direct and inverse variation.</onesentence>
+</project>

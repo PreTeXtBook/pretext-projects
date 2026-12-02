@@ -1,0 +1,20 @@
+# Catalog status of patnott-QSR
+
+entry: patnott-QSR
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://mpatnott.github.io/qsr/
+html-built: 2026-10-07
+html-pages-read: 60
+source: https://github.com/mpatnott/qsr
+source-branch: main
+source-commit: 688e69f96931b49dca8f532ab7cef9764f450728
+source-commit-date: 2026-10-07
+source-main: source/main.ptx
+document-id: qsrworkbook
+licence-as-read: CC BY-NC 4.0 (colophon, 2024 Megan Patnott; adapted from Quantway and other open texts)
+source-note: adapted from Carnegie Math Pathways' Quantway and other open texts listed in the colophon
+
+history:
+2026-12-02  added to the catalog from the live book (60 pages) and source at 688e69f; html built 2026-10-07; status OK
