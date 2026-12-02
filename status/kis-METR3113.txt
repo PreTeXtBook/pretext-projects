@@ -1,0 +1,19 @@
+# Catalog status of kis-METR3113
+
+entry: kis-METR3113
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://somet-code.github.io/dynamics-pretext/
+html-built: 2026-09-25
+html-pages-read: 76
+source: https://github.com/somet-code/dynamics-pretext
+source-branch: main
+source-commit: 496bb3f257caca53084fb984fb03976d2c1f4ae7
+source-commit-date: 2026-09-25
+source-main: source/main.ptx
+document-id: Atmospheric Dynamics I
+licence-as-read: none stated (colophon: ©2026 Dr. Amanda Kis, no licence)
+
+history:
+2026-12-01  added to the catalog from the live book (76 pages) and source at 496bb3f; html built 2026-09-25; status OK
