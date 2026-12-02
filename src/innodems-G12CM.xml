@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="innodems-G12CM" updated="2026-12-01">
+    <title>Grade 12 Core Mathematics</title>
+    <subtitle>Learners’ Book</subtitle>
+    <author url="mailto:contact@innodems.org">
+        <displayname>INNODEMS</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        html="https://innodems.github.io/CBC-Grade-12-Maths/core/students/"
+        source="https://github.com/innodems/CBC-Grade-12-Maths"
+        />
+    <onesentence>A grade 12 core mathematics learners' book for Kenya's competency-based curriculum: sets, binomial expansions, proportions and rates, linear programming, matrices and transformations, area approximations, loci, and more.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        />
+</project>
