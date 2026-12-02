@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="mathison-PEC" updated="2026-12-01">
+    <title>Notes for P exam class</title>
+    <subtitle>Hopefully to be a book soon</subtitle>
+    <author>
+        <displayname>Chase Mathison</displayname>
+        <affiliation>Shenandoah University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/math-is-on/p-exam-course"
+        html="https://math-is-on.github.io/p-exam-course/"
+        />
+    <onesentence>Notes for a class at Shenandoah University preparing for the actuarial P exam: general probability, and univariate and multivariate random variables.</onesentence>
+</project>
