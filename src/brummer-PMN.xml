@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="brummer-PMN" updated="2026-12-01">
+    <title>Mathematics</title>
+    <subtitle>PreCalculus Mathematics at Nebraska</subtitle>
+    <author>
+        <displayname>Josh Brummer</displayname>
+    </author>
+    <author>
+        <displayname>Taran Funk</displayname>
+    </author>
+    <author>
+        <displayname>Lawrence Seminario-Romero</displayname>
+    </author>
+    <author>
+        <displayname>Ariel Setniker</displayname>
+    </author>
+    <author>
+        <displayname>Karina Uhing</displayname>
+    </author>
+    <author>
+        <displayname>Nathan Wakefield</displayname>
+    </author>
+    <author>
+        <displayname>Catherine Zimmitti</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="3.0"
+        pub-year="2018"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://mathbooks.unl.edu/PreCalculus/"
+        />
+    <onesentence>Precalculus mathematics in three parts: intermediate algebra, college algebra, and college trigonometry.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        webwork="yes"
+        />
+</project>
