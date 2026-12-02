@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="macdonald-PA" updated="2026-12-01">
+    <title>Postmodern Algebra</title>
+    <author url="https://smakdonald.github.io/index.html">
+        <displayname>Sam Macdonald</displayname>
+        <affiliation>University of Nebraska–Lincoln</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="grad"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/smakdonald/Homological-Algebra"
+        html="https://smakdonald.github.io/Homological-Algebra/"
+        />
+    <onesentence>Graduate homological and commutative algebra: chain complexes, derived functors, spectral sequences, dimension theory, depth, Cohen–Macaulay rings and local cohomology.</onesentence>
+</project>
