@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="emigh-LIPA" updated="2026-12-01">
+    <title>Learning Introductory Physics with Activities</title>
+    <author>
+        <displayname>Paul J. Emigh</displayname>
+        <affiliation>Oregon State University</affiliation>
+    </author>
+    <author>
+        <displayname>Rebecka Tumblin</displayname>
+        <affiliation>Oregon State University</affiliation>
+    </author>
+    <author>
+        <displayname>Kathryn Hadley</displayname>
+        <affiliation>Oregon State University</affiliation>
+    </author>
+    <author>
+        <displayname>Danielle Skinner</displayname>
+        <affiliation>Oregon State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="physics"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://lipa.physics.oregonstate.edu/"
+        />
+    <onesentence>Pre-class resources and activities for learning introductory physics: vectors, motion and forces, energy and momentum, rotation, oscillations and waves, optics, and electricity and magnetism.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        projects="yes"
+        videos="yes"
+        />
+</project>
