@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="shemanske-LAR" updated="2026-12-01">
+    <title>Linear Algebra Refresher</title>
+    <subtitle>Review, Amplification, Examples</subtitle>
+    <author>
+        <displayname>Thomas R. Shemanske</displayname>
+        <affiliation>Dartmouth College</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.2"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        html="https://math.dartmouth.edu/~trs/PreTeXtProjects/linear-algebra-refresher-CLI/output/web/"
+        />
+    <onesentence>A linear algebra refresher with review, amplification and examples: a quick review of a first course, vector space constructions and inner product spaces.</onesentence>
+</project>
