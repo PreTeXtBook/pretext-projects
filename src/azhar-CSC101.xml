@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="azhar-CSC101" updated="2026-12-01">
+    <title>CSC 101</title>
+    <subtitle>Principles in Information Technology and Computation</subtitle>
+    <author>
+        <displayname>Azhar</displayname>
+        <affiliation>Borough of Manhattan Community College, CUNY</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://runestone.academy/ns/books/published/csc101bmcc/"
+        />
+    <onesentence>Notes for CSC 101, Principles in Information Technology and Computation, at the Borough of Manhattan Community College: an introduction to programming in Python with selection, repetition and functions.</onesentence>
+</project>

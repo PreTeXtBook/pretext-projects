@@ -1,0 +1,16 @@
+# Catalog status of azhar-CSC101
+
+entry: azhar-CSC101
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://runestone.academy/ns/books/published/csc101bmcc/
+html-built: unknown
+html-pages-read: 65
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-SA 4.0 (colophon, 2025 Dr. Azhar)
+author-note: the title page gives only "Dr. Azhar"
+
+history:
+2026-12-01  added to the catalog from the live book (65 pages); html built date unknown; status OK
