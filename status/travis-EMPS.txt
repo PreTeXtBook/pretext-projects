@@ -1,0 +1,16 @@
+# Catalog status of travis-EMPS
+
+entry: travis-EMPS
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://math.mc.edu/travis/mathbook/Probability/
+html-built: unknown
+html-pages-read: 104
+source: none found
+document-id: unknown (no source)
+licence-as-read: GFDL 1.2 or any later version (colophon, 2015-today)
+edition-note: builds of 2021 (FinancialMath/), 2023 (HTML/) and 2025 (Probability/) are on the author's site; the newest, Probability/, is entered
+
+history:
+2026-12-01  added to the catalog from the live book (104 pages); html built date unknown; status OK

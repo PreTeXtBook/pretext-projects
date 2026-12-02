@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="travis-EMPS" updated="2026-12-01">
+    <title>Essentials of Mathematical Probability and Statistics</title>
+    <author url="mailto:travis@mc.edu">
+        <displayname>John Travis</displayname>
+        <affiliation>Mississippi College</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.2"
+        pub-year="2015"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        html="https://math.mc.edu/travis/mathbook/Probability/"
+        />
+    <onesentence>Essentials of mathematical probability and statistics, with interactive computation and WeBWorK exercises.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        webwork="yes"
+        />
+</project>
