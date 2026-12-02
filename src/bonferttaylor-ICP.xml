@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bonferttaylor-ICP" updated="2026-12-01">
+    <title>Introduction to C-Programming</title>
+    <subtitle>As seen in ENGS 20</subtitle>
+    <author url="mailto:petra.bonfert-taylor@dartmouth.edu">
+        <displayname>Petra Bonfert-Taylor</displayname>
+        <affiliation>Dartmouth College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2021"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://engs20book.thayer.dartmouth.edu/"
+        />
+    <onesentence>The C programming half of Dartmouth's ENGS 20, Introduction to Scientific Computing: first steps in C, digital representation of data, control flow and functions, and onward.</onesentence>
+    <features
+        hints="yes"
+        reading-questions="yes"
+        videos="yes"
+        />
+</project>
