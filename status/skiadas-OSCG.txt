@@ -1,0 +1,19 @@
+# Catalog status of skiadas-OSCG
+
+entry: skiadas-OSCG
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://skiadas.github.io/OperatingSystemsCourse/
+html-built: 2026-04-12
+html-pages-read: 48
+source: https://github.com/skiadas/OperatingSystemsCourse
+source-branch: main
+source-commit: 5933f4f94453eea8d464fd466a14a1987901ce22
+source-commit-date: 2026-04-12
+source-main: source/main.ptx
+document-id: operating-systems-course
+licence-as-read: CC BY-SA 4.0 (colophon, 2025-2030 Haris Skiadas)
+
+history:
+2026-12-01  added to the catalog from the live book (48 pages) and source at 5933f4f; html built 2026-04-12; status OK
