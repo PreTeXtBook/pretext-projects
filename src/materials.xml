@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="shriner-PDE.xml"/>
     <xi:include href="boujaida-EDL.xml"/>
     <xi:include href="vanblargan-DE.xml"/>
     <xi:include href="james-M262.xml"/>

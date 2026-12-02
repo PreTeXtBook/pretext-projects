@@ -1,0 +1,20 @@
+# Catalog status of shriner-PDE
+
+entry: shriner-PDE
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://jshriner6.github.io/math332-SP2026/
+html-built: 2026-04-18
+html-pages-read: 9
+source: https://github.com/jshriner6/math332-SP2026
+source-branch: main
+source-commit: 4d2ad3fc9742846d4a9fbb0761e1c5f349794d6d
+source-commit-date: 2026-04-29
+source-main: source/syllabus.ptx
+document-id: none in the source
+licence-as-read: none stated
+course-note: found as its Homework part; the site's front page is entered (decision 139), as shriner-ACOV
+
+history:
+2026-12-01  added to the catalog from the live book (9 pages) and source at 4d2ad3f; html built 2026-04-18; status OK
