@@ -1,0 +1,16 @@
+# Catalog status of lyons-LMAMC
+
+entry: lyons-LMAMC
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://mathvista.org/linmatalg/
+html-built: 2025-02-13
+html-pages-read: 12
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-NC-SA 4.0 (colophon)
+edition: May 2021 Edition, revised February 13, 2025
+
+history:
+2026-12-01  added to the catalog from the live book (12 pages); html built 2025-02-13; status OK
