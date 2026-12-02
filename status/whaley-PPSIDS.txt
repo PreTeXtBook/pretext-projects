@@ -1,0 +1,16 @@
+# Catalog status of whaley-PPSIDS
+
+entry: whaley-PPSIDS
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://runestone.academy/ns/books/published/ppsnds/
+html-built: unknown
+html-pages-read: 183
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+credits: assembled by Adam Whaley from How to Think Like a Computer Scientist, Problem Solving with Algorithms and Data Structures, and Python for Everybody (title page)
+
+history:
+2026-12-01  added to the catalog from the live book (183 pages); html built date unknown; status OK
