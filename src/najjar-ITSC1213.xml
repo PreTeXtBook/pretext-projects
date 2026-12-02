@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="najjar-ITSC1213" updated="2026-12-01">
+    <title>ITSC 1213 - Introduction to CS 2</title>
+    <subtitle>How to Design Programs with Object Oriented Programming</subtitle>
+    <author>
+        <displayname>Nadia Najjar</displayname>
+        <affiliation>University of North Carolina at Charlotte</affiliation>
+    </author>
+    <author>
+        <displayname>Dhruv Dhamani</displayname>
+        <affiliation>University of North Carolina at Charlotte</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="4.0"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://runestone.academy/ns/books/published/uncc_cs2/"
+        />
+    <onesentence>The text of ITSC 1213, Introduction to CS 2, at UNC Charlotte, designing programs with object-oriented programming in Java: the design recipe, Java syntax and semantics, classes and objects, iteration and arrays, strings, exceptions and interfaces, and class hierarchies.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

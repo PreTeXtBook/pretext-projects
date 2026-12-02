@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="najjar-ITSC1213.xml"/>
     <xi:include href="skiadas-IR.xml"/>
     <xi:include href="najjar-HTTLC.xml"/>
     <xi:include href="gao-DS.xml"/>
