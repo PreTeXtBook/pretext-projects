@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="clontz-CTBIL" updated="2026-12-01">
+    <title>Calculus for Team-Based Inquiry Learning</title>
+    <author url="https://clontz.org">
+        <displayname>Steven Clontz</displayname>
+        <affiliation>University of South Alabama</affiliation>
+    </author>
+    <author url="mailto:drewlewis@southalabama.edu">
+        <displayname>Drew Lewis</displayname>
+        <affiliation>Center for Grading Reform</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2021"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/TeamBasedInquiryLearning/library"
+        html="https://library.tbil.org/2026/calculus/"
+        />
+    <onesentence>An inquiry-based calculus text for team-based classrooms, with activities on limits, derivatives, integrals, sequences, series and power series.</onesentence>
+    <features
+        videos="yes"
+        />
+</project>
