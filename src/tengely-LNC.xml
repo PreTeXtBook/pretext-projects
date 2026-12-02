@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="tengely-LNC" updated="2026-12-01">
+    <title>Lecture Notes on Cryptography</title>
+    <author>
+        <displayname>Szabolcs Tengely</displayname>
+        <affiliation>University of Debrecen</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        html="https://shrek.unideb.hu/~tengely/crypto/"
+        />
+    <onesentence>Lecture notes on cryptography from class material at the University of Debrecen: classical ciphers, knapsack cryptosystems, RSA, the Rabin and Paillier cryptosystems, the discrete logarithm problem and attacks on it, NTRU and Shamir's secret sharing, with SageMath solutions.</onesentence>
+</project>
