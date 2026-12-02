@@ -1,0 +1,21 @@
+# Catalog status of kokunoyumeto-KT
+
+entry: kokunoyumeto-KT
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://kokunoyumeto.github.io/applied-combinatorics-id/
+html-built: 2026-08-22
+html-pages-read: 190
+source: https://github.com/KokunoYumeto/applied-combinatorics-id
+source-branch: main
+source-commit: b6cfafd0566d9c33a46adac3896294718951a17a
+source-commit-date: 2026-11-04
+source-main: source/source/main.ptx
+document-id: appcomb
+document-id-clash: keller-AC
+licence-as-read: CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0)
+translation-note: Indonesian translation and localisation of edition 2017.3, from the original's commit 33b20df; machine translation: the colophon reads "Bantuan sistem untuk terjemahan, pelokalan, backend, dan metadata: OpenAI Codex gpt-5.6-sol, Ultra"; no translator named; entry named for the account, KokunoYumeto; authors as in keller-AC
+
+history:
+2026-12-02  added to the catalog from the live book (190 pages) and source at b6cfafd; html built 2026-08-22; status OK
