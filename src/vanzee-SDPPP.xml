@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="vanzee-SDPPP" updated="2026-12-01">
+    <title>A Study of the Development of the Paradigms in Physics Program</title>
+    <author>
+        <displayname>Emily H. van Zee</displayname>
+        <affiliation>Oregon State University</affiliation>
+    </author>
+    <author url="mailto:corinne@physics.oregonstate.edu">
+        <displayname>Corinne A. Manogue</displayname>
+        <affiliation>Oregon State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-ND"
+        version="3.0"
+        pub-year="2018"
+        />
+    <character
+        subject="expository"
+        level="research"
+        phase="ready"
+        />
+    <sites
+        html="https://books.physics.oregonstate.edu/P20/"
+        />
+    <onesentence>A study of how the Paradigms in Physics program at Oregon State University developed, and the lessons learned.</onesentence>
+</project>
