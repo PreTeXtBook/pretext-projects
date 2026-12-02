@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="norwood-M487" updated="2026-12-01">
+    <title>Math 487 at UNL</title>
+    <subtitle>Fall 2023 lecture notes</subtitle>
+    <author>
+        <displayname>Zach Norwood</displayname>
+        <affiliation>University of Nebraska–Lincoln</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/znorwood2/math487notes"
+        html="https://znorwood2.github.io/math487notes/"
+        />
+    <onesentence>Lecture notes for Math 487, probability, at the University of Nebraska–Lincoln, Fall 2023: probability spaces, random variables, jointly distributed random variables, and generating functions and limit theorems.</onesentence>
+</project>
