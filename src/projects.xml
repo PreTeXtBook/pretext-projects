@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="russo-CPSJIO.xml"/>
     <xi:include href="estes-COD.xml"/>
     <xi:include href="pearce-CPP.xml"/>
     <xi:include href="seibel-BHS.xml"/>
