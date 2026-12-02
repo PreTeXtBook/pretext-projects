@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="zhao-MTH261.xml"/>
     <xi:include href="lemos-MATH2101.xml"/>
     <xi:include href="brownlowe-MATH1961.xml"/>
     <xi:include href="ahmadi-M53.xml"/>

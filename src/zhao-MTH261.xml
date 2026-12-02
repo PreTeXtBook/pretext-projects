@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="zhao-MTH261" updated="2026-12-01">
+    <title>MTH 261 Intro to Linear Algebra</title>
+    <subtitle>Fall 2026</subtitle>
+    <author>
+        <displayname>Richard Zhao</displayname>
+        <affiliation>Portland State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/richardzhao-math/MTH261-Fall26"
+        html="https://richardzhao-math.github.io/MTH261-Fall26/"
+        />
+    <onesentence>Notes for MTH 261, Introduction to Linear Algebra, at Portland State University, Fall 2026: systems of equations, matrix algebra, determinants and diagonalization, vector geometry, the vector space R^n and linear transformations, with exam reviews.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
