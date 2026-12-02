@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="morris-IAP.xml"/>
     <xi:include href="norwood-CA.xml"/>
     <xi:include href="fuller-AI.xml"/>
     <xi:include href="deterding-ACI.xml"/>

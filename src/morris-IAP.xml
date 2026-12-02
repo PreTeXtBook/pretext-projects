@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="morris-IAP" updated="2026-12-01">
+    <title>Intensive Analysis Prep</title>
+    <author>
+        <displayname>Quinn Morris</displayname>
+        <affiliation>Appalachian State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="grad"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/morrisqa/analysis-prep"
+        html="https://morrisqa.github.io/analysis-prep/"
+        />
+    <onesentence>Nine modules for incoming graduate students preparing for MAT 5610 at Appalachian State University: proof, the real numbers, cardinality, sequences and series, limits and continuity, and onward.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        />
+</project>
