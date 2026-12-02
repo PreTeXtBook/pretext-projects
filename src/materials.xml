@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="to-MA105.xml"/>
     <xi:include href="braun-MA601.xml"/>
     <xi:include href="braun-MA415G.xml"/>
     <xi:include href="braun-MA261.xml"/>

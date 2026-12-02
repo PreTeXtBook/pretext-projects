@@ -1,0 +1,19 @@
+# Catalog status of to-MA105
+
+entry: to-MA105
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://hansunto.github.io/Survey-of-Math/course/
+html-built: 2026-11-02
+html-pages-read: 62
+source: https://github.com/hansunto/Survey-of-Math
+source-branch: main
+source-commit: 23ea3fe2e0a8e3fffe0df2daaf26977dd5c8055d
+source-commit-date: 2026-11-02
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (62 pages) and source at 23ea3fe; html built 2026-11-02; status OK
