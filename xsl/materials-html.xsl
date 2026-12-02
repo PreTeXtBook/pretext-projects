@@ -27,6 +27,7 @@ Robert A. Beezer, David W. Farmer, Alex Jordan
     <subject code="science" name="Science"/>
     <subject code="engr" name="Engineering"/>
     <subject code="writing" name="Writing"/>
+    <subject code="language" name="Languages"/>
     <subject code="music" name="Music"/>
     <subject code="expository" name="Expository"/>
     <subject code="doc" name="Documentation"/>
