@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="tawfik-LSAN" updated="2026-12-01" xml:lang="fr-CA">
+    <title>Les sciences autour de nous</title>
+    <subtitle>Laboratoires de probabilités et statistiques</subtitle>
+    <author>
+        <displayname>Yasmine Tawfik</displayname>
+        <affiliation>Cégep Gérald-Godin</affiliation>
+    </author>
+    <author>
+        <displayname>Jean-Sébastien Turcotte</displayname>
+        <affiliation>Cégep Gérald-Godin</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="lab-manual"
+        />
+    <sites
+        source="https://github.com/jeansebastienturcotte/LabosStats"
+        html="https://jeansebastienturcotte.github.io/LabosStats/"
+        />
+    <onesentence>Laboratoires de probabilités et statistiques au Cégep Gérald-Godin : variables qualitatives et quantitatives, distribution d'échantillonnage, intervalles de confiance, tests d'hypothèses, tests du khi-deux et corrélation.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
