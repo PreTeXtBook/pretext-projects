@@ -1,0 +1,19 @@
+# Catalog status of ramsey-MTH20
+
+entry: ramsey-MTH20
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://miranda-ramsey.github.io/mth20-workbook/
+html-built: 2025-05-10
+html-pages-read: 49
+source: https://github.com/miranda-ramsey/mth20-workbook
+source-branch: main
+source-commit: 3340a3415db8a61056152cc8def97003a06662d8
+source-commit-date: 2025-05-10
+source-main: source/main.ptx
+document-id: mth20workbook
+licence-as-read: CC BY-SA 4.0 (colophon, 2024-2025 Miranda Ramsey)
+
+history:
+2026-12-01  added to the catalog from the live book (49 pages) and source at 3340a34; html built 2025-05-10; status OK
