@@ -1,0 +1,20 @@
+# Catalog status of karna-MC
+
+entry: karna-MC
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://sklkarn.github.io/cal_III/
+html-built: 2026-11-22
+html-pages-read: 33
+source: https://github.com/sklkarn/cal_III
+source-branch: main
+source-commit: 817307cf240ed910eca4a8560b3e3c6b2895dd54
+source-commit-date: 2026-11-22
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (colophon; copyright line left as the template's 2020-2024 You, so no year recorded)
+document-id-note: the source has the template's placeholder changeme
+
+history:
+2026-12-01  added to the catalog from the live book (33 pages) and source at 817307c; html built 2026-11-22; status OK

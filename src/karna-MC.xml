@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="karna-MC" updated="2026-12-01">
+    <title>Multivariable Calculus</title>
+    <subtitle>Calculus III</subtitle>
+    <author>
+        <displayname>Sunil Karna</displayname>
+        <affiliation>UCU</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/sklkarn/cal_III"
+        html="https://sklkarn.github.io/cal_III/"
+        />
+    <onesentence>A third-semester calculus text: the geometry of space, vector functions, partial derivatives, multiple integrals and vector calculus.</onesentence>
+</project>
