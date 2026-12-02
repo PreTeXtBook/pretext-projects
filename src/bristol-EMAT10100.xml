@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bristol-EMAT10100" updated="2026-12-02">
+    <title>Engineering Maths 1</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/ecartee/engmaths1-workshops"
+        html="https://ecartee.github.io/engmaths1-workshops/"
+        />
+    <onesentence>Printable workshop worksheets for Engineering Maths 1 (EMAT10100) at the University of Bristol, beginning with vectors and the dot product, and cross products, lines and planes.</onesentence>
+</project>

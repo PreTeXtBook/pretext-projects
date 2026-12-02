@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="gvmth100-MTH108" updated="2026-12-02">
+    <title>MTH 108 Algebra - Stretch I</title>
+    <subtitle>Course materials</subtitle>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/gvmth100/working_pretext"
+        html="https://gvmth100.github.io/working_pretext/"
+        />
+    <onesentence>The course site for MTH 108, Algebra - Stretch I: the calendar, course policies, worksheets on basic skills and operations and their applications, and homework sets, with solutions.</onesentence>
+    <features
+        solutions="yes"
+        worksheets="yes"
+        />
+</project>

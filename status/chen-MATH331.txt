@@ -1,0 +1,21 @@
+# Catalog status of chen-MATH331
+
+entry: chen-MATH331
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://polaris1000m.github.io/331-3/
+html-built: 2026-04-05
+html-pages-read: 6
+source: https://github.com/polaris1000m/331-3
+source-branch: main
+source-commit: f9adaee33bd27a5b7cd0810663b9ee72b30e02ac
+source-commit-date: 2026-04-05
+source-main: source/main.ptx
+document-id: chen-abstract-algebra
+licence-as-read: none stated
+name-note: the source writes "Author M. Chen"; "Author" taken as a label
+credits: Jack Thilin, notes for the lecture of 4-3-26 (section 3)
+
+history:
+2026-12-02  added to the catalog from the live book (6 pages) and source at f9adaee; html built 2026-04-05; status OK

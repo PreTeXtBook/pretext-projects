@@ -1,0 +1,20 @@
+# Catalog status of skiadas-DW
+
+entry: skiadas-DW
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://skiadas.github.io/dw-course-site/
+html-built: 2025-05-20
+html-pages-read: 27
+source: https://github.com/skiadas/dw-course-site
+source-branch: main
+source-commit: b7d30323b0ece39202aa880bc303a6b0e549eb0b
+source-commit-date: 2025-05-20
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: no author on the pages; the site is on skiadas.github.io, the account of his entries skiadas-IR, skiadas-OSCG and skiadas-RAN, so entered under him with the affiliation of those entries
+
+history:
+2026-12-02  added to the catalog from the live book (27 pages) and source at b7d3032; html built 2025-05-20; status OK

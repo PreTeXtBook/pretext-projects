@@ -1,0 +1,20 @@
+# Catalog status of aitorrc-AERO222
+
+entry: aitorrc-AERO222
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://aitorrc.github.io/AERO222-PreTeXt/
+html-built: 2026-08-11
+html-pages-read: 10
+source: https://github.com/aitorrc/AERO222-PreTeXt
+source-branch: main
+source-commit: 34193709a09fea2b6797a5977284980add1d77f9
+source-commit-date: 2026-08-11
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: no author on the pages; entry named for the account that publishes it
+
+history:
+2026-12-02  added to the catalog from the live book (10 pages) and source at 3419370; html built 2026-08-11; status OK

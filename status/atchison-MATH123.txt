@@ -1,0 +1,20 @@
+# Catalog status of atchison-MATH123
+
+entry: atchison-MATH123
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://batchison.github.io/FSU-MATH-123/
+html-built: 2026-08-31
+html-pages-read: 5
+source: https://github.com/batchison/FSU-MATH-123
+source-branch: main
+source-commit: c8f81d41e2aa64c8016d12fbe5de2f00fb646480
+source-commit-date: 2026-08-31
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: no author on the pages; the site is on batchison.github.io, the account of his entry atchison-CRE, and its repository is FSU-MATH-123, so entered under him with that entry's affiliation
+
+history:
+2026-12-02  added to the catalog from the live book (5 pages) and source at c8f81d4; html built 2026-08-31; status OK

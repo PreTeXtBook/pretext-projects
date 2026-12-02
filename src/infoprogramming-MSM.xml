@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="infoprogramming-MSM" updated="2026-12-02" xml:lang="ja-JP">
+    <title>数学 補助資料</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://info-programming.github.io/math-resume/"
+        />
+    <onesentence>数学の補助資料：数学を学ぶ目的と背景、記号と式、項と式、展開と因数分解、多項式、関数とグラフ、2次関数、指数と冪乗、三角関数、幾何、論理。 ("Mathematics: Supplementary Materials")</onesentence>
+</project>

@@ -1,0 +1,21 @@
+# Catalog status of cod-OC1
+
+entry: cod-OC1
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://wechterm.github.io/Calculus-1-OER/
+html-built: 2026-11-24
+html-pages-read: 47
+source: https://github.com/wechterm/Calculus-1-OER
+source-branch: main
+source-commit: 4b01ffd9366d6f7fd046a31e30bf869bb6b2087a
+source-commit-date: 2026-11-24
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: no author on the pages; entry named for the college its title names
+title-note: the live title writes "Dupage"; the college's name is DuPage
+
+history:
+2026-12-02  added to the catalog from the live book (47 pages) and source at 4b01ffd; html built 2026-11-24; status OK

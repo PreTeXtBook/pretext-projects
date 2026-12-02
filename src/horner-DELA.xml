@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="horner-DELA" updated="2026-12-02">
+    <title>Differential Equations with Linear Algebra</title>
+    <subtitle>2026-2027</subtitle>
+    <author>
+        <displayname>Horner</displayname>
+        <affiliation>The Seven Hills School</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/drhorner7hills/DQLA_2026-2027"
+        html="https://drhorner7hills.github.io/DQLA_2026-2027/"
+        />
+    <onesentence>Class slides for the 2026-2027 course in differential equations with linear algebra at The Seven Hills School, beginning with differential equations as mathematical models and integrals as general and particular solutions.</onesentence>
+</project>

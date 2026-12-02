@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="douzuki-MATH005" updated="2026-12-02">
+    <title>Math 005</title>
+    <subtitle>Algebra</subtitle>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/douzuki/005"
+        html="https://douzuki.github.io/005/"
+        />
+    <onesentence>Notes for Math 005, Algebra: arithmetic and absolute value, the order of operations, rational numbers, algebraic expressions, clearing fractions, and solving linear equations and inequalities.</onesentence>
+</project>

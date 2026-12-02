@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bonferttaylor-CPG" updated="2026-12-02">
+    <title>ENGS 28 C Programming Guide</title>
+    <author url="mailto:petra.bonfert-taylor@dartmouth.edu">
+        <displayname>Petra Bonfert-Taylor</displayname>
+        <affiliation>Dartmouth College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/petrabt/ENGS28Guide"
+        html="https://petrabt.github.io/ENGS28Guide/"
+        />
+    <onesentence>A guide to C programming for ENGS 28 at Dartmouth College: Linux commands, basic syntax, variables and their scope, integer division and casting, branching and logic, loops, and functions.</onesentence>
+</project>

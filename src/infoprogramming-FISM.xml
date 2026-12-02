@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="infoprogramming-FISM" updated="2026-12-02" xml:lang="ja-JP">
+    <title>情報学基礎 補助資料</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://info-programming.github.io/informatics/"
+        />
+    <onesentence>情報学基礎の補助資料：情報社会と情報学、情報、コミュニケーション、メディア、システム、創発、介入、論理、表現と内容。 ("Foundations of Informatics: Supplementary Materials")</onesentence>
+</project>

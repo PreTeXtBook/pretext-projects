@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="stevenclontz-MATH2500" updated="2026-12-02">
+    <title>Math 2500: Linear Algebra</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://stevenclontz.github.io/tjh-linear-algebra/"
+        />
+    <onesentence>Class notes for an inquiry-based linear algebra course, Math 2500, to accompany Strang's Introduction to Linear Algebra: vectors, the dot product and matrices, solving systems, vector spaces and subspaces, bases, orthogonality, determinants, and eigendata and the singular value decomposition.</onesentence>
+</project>
