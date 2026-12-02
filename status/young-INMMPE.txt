@@ -1,0 +1,20 @@
+# Catalog status of young-INMMPE
+
+entry: young-INMMPE
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://data-ohio.github.io/intro-numerical-methods/
+html-built: 2026-08-21
+html-pages-read: 57
+source: https://github.com/data-ohio/intro-numerical-methods
+source-branch: main
+source-commit: 07a7567d92cd4ed779002abb645fc3142790664e
+source-commit-date: 2026-05-28
+source-main: source/main.ptx
+document-id: intro-numerical-methods
+licence-as-read: CC BY-NC-SA 4.0 (colophon; 2020-2026, but the source repository was created in 2026, so no year: decision 86)
+history-note: the preface says the notes began in a course for civil engineering majors in 2002-2004
+
+history:
+2026-12-01  added to the catalog from the live book (57 pages) and source at 07a7567; html built 2026-08-21; status OK
