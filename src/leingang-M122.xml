@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="leingang-M122" updated="2026-12-01">
+    <title>MATH-UA 122 Calculus II</title>
+    <subtitle>Fall 2025</subtitle>
+    <author>
+        <displayname>Matthew Leingang</displayname>
+        <affiliation>New York University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/nyumathclinic/coursedocs-0122-1258-public"
+        html="https://nyumathclinic.github.io/coursedocs-0122-1258-public/"
+        />
+    <onesentence>The course documents of MATH-UA 122, Calculus II, at New York University, Fall 2025: syllabus, problem sets, activities, notes and worksheets.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
