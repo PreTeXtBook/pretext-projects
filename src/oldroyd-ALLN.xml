@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="oldroyd-ALLN" updated="2026-12-01">
+    <title>Applied Linear Algebra Lecture Notes</title>
+    <subtitle>West Virginia Wesleyan College</subtitle>
+    <author url="mailto:oldroyd.j@wvwc.edu">
+        <displayname>Jesse Oldroyd</displayname>
+        <affiliation>West Virginia Wesleyan College</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.2"
+        pub-year="2017"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://j-oldroyd.github.io/wvwc-applied-linear-algebra/output/html/"
+        />
+    <onesentence>Lecture notes for applied linear algebra at West Virginia Wesleyan College: norm and distance, linear independence, matrices, linear equations, linear dynamical systems, and matrix multiplication and inverses.</onesentence>
+</project>
