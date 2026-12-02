@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="seibel-BHS" updated="2026-12-01">
+    <title>BHSawesome</title>
+    <subtitle>AP CSA</subtitle>
+    <author url="mailto:peterseibel@berkeley.net">
+        <displayname>Peter Seibel</displayname>
+        <affiliation>Berkeley High School</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2014"
+        />
+    <character
+        subject="cs"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/gigamonkey/bhsawesome2"
+        html="https://runestone.academy/ns/books/published/BHSawesome2/"
+        />
+    <onesentence>A reorganized version of CSAwesome2 for AP Computer Science A in Java, from values and methods through classes, ArrayLists, algorithms and AP practice.</onesentence>
+    <features
+        projects="yes"
+        />
+</project>
