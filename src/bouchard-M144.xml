@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bouchard-M144" updated="2026-12-01">
+    <title>MATH 144</title>
+    <subtitle>Calculus for the Physical Sciences I</subtitle>
+    <author>
+        <displayname>Vincent Bouchard</displayname>
+        <affiliation>University of Alberta</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/vincentbouc/MATH144"
+        html="https://vincentbouc.github.io/MATH144/"
+        />
+    <onesentence>Notes to accompany the lectures of MATH 144, Calculus for the Physical Sciences I, at the University of Alberta: functions, limits, differentiation and its applications, and integration, each lecture with its objectives, instructional videos and a summary.</onesentence>
+    <features
+        videos="yes"
+        />
+</project>
