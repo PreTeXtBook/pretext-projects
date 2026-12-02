@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="mathceo-MCCF" updated="2026-12-01">
+    <title>The Math CEO Connections Framework</title>
+    <subtitle>Six Dimensions of Culturally Responsive Teaching</subtitle>
+    <author>
+        <displayname>UCI Math CEO</displayname>
+        <affiliation>University of California, Irvine</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/mathceo-uci/crt-framework"
+        html="https://mathceo-uci.github.io/crt-framework/"
+        />
+    <onesentence>A start guide to culturally responsive teaching in after-school mathematics programmes: six dimensions, the contexts they apply in, and possible modifications.</onesentence>
+</project>
