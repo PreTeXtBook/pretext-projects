@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kim-AAS" updated="2026-12-01">
+    <title>Algebra</title>
+    <subtitle>Applications and Strategies</subtitle>
+    <author>
+        <displayname>Edward D. Kim</displayname>
+        <affiliation>University of Wisconsin-La Crosse</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://algebra-applications-strategies.github.io/"
+        />
+    <onesentence>Algebra written informally for students, with applications and strategies: expressions and equations, analytic geometry, functions, and exponential and logarithmic functions.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>
