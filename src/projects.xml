@@ -1,5 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="miller-JPP.xml"/>
+    <xi:include href="burke-JCS.xml"/>
+    <xi:include href="walker-ICM.xml"/>
+    <xi:include href="zhang-IAR.xml"/>
+    <xi:include href="miller-HTLCS.xml"/>
+    <xi:include href="ericson-HTLCSC.xml"/>
+    <xi:include href="braught-GK.xml"/>
+    <xi:include href="clontz-GM.xml"/>
+    <xi:include href="cox-GSMP.xml"/>
+    <xi:include href="hrehirchuk-FPP.xml"/>
+    <xi:include href="darouse-FPJ.xml"/>
+    <xi:include href="matthews-DS.xml"/>
+    <xi:include href="hoffman-CSA.xml"/>
+    <xi:include href="pearce-CSS.xml"/>
+    <xi:include href="dyrlandweaver-CG.xml"/>
+    <xi:include href="russo-CPSJIO.xml"/>
+    <xi:include href="estes-COD.xml"/>
+    <xi:include href="pearce-CPP.xml"/>
+    <xi:include href="seibel-BHS.xml"/>
     <xi:include href="hack-IIP.xml"/>
     <xi:include href="pearce-AA.xml"/>
     <xi:include href="hou-CH.xml"/>

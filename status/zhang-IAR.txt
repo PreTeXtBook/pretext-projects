@@ -1,0 +1,15 @@
+# Catalog status of zhang-IAR
+
+entry: zhang-IAR
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://runestone.academy/ns/books/published/airobotics200/
+html-built: unknown
+html-pages-read: 90
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-SA 4.0 (colophon; copyright line left as the template's 2020-2022 Me, so no year recorded)
+
+history:
+2026-12-01  added to the catalog from the live book (90 pages); html built date unknown; status OK

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="matthews-DS" updated="2026-12-01">
+    <title>Dive Into Systems</title>
+    <subtitle>Exercises</subtitle>
+    <author>
+        <displayname>Suzanne J. Matthews</displayname>
+        <affiliation>United States Military Academy</affiliation>
+    </author>
+    <author>
+        <displayname>Tia Newhall</displayname>
+        <affiliation>Swarthmore College</affiliation>
+    </author>
+    <author>
+        <displayname>Kevin C. Webb</displayname>
+        <affiliation>Swarthmore College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-ND"
+        version="4.0"
+        pub-year="2018"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        landing="https://diveintosystems.org/"
+        html="https://diveintosystems.org/exercises/"
+        />
+    <onesentence>Online exercises for the textbook Dive Into Systems: C, debugging, data representation, computer architecture, assembly, memory and operating systems.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        />
+</project>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="miller-HTLCS" updated="2026-12-01">
+    <title>How to Think Like a Computer Scientist</title>
+    <subtitle>The PreTeXt Interactive Edition</subtitle>
+    <author>
+        <displayname>Brad Miller</displayname>
+    </author>
+    <author>
+        <displayname>David Ranum</displayname>
+    </author>
+    <license
+        code="GFDL"
+        version="1.3"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/RunestoneInteractive/thinkcspy"
+        html="https://runestone.academy/ns/books/published/httlacs/"
+        />
+    <onesentence>The interactive edition of How to Think Like a Computer Scientist, learning to program in Python from data and turtle graphics through functions, lists, files, classes and recursion.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

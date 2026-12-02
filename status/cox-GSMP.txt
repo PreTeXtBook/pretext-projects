@@ -1,0 +1,16 @@
+# Catalog status of cox-GSMP
+
+entry: cox-GSMP
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://runestone.academy/ns/books/published/matlabrs/
+html-built: unknown
+html-pages-read: 20
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+phase-note: one chapter; the preface has headings but no text
+
+history:
+2026-12-01  added to the catalog from the live book (20 pages); html built date unknown; status OK

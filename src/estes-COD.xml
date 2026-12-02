@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="estes-COD" updated="2026-12-01">
+    <title>CodeWave</title>
+    <subtitle>An open introduction to Python</subtitle>
+    <author>
+        <displayname>John Estes</displayname>
+        <affiliation>Georgia Institute of Technology</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/johnestesmath/codewavepython"
+        html="https://johnestesmath.github.io/codewavepython/"
+        />
+    <onesentence>An open introduction to Python: basics, strings, conditionals and loops, lists, sets and dictionaries, functions and randomness, and projects.</onesentence>
+</project>

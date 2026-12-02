@@ -1,0 +1,19 @@
+# Catalog status of braught-GK
+
+entry: braught-GK
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://runestone.academy/ns/books/published/gitkit2ed/
+html-built: 2026-11-22
+html-pages-read: 66
+source: https://github.com/HFOSSedu/GitKit-Codespace
+source-branch: main
+source-commit: 93ec959e5f08cd74d13c9a0bf6d16f945f3ffc57
+source-commit-date: 2026-08-23
+source-main: source/main.ptx
+document-id: gitkit2ed
+licence-as-read: CC BY-SA 4.0 (colophon; copyright HFOSS Kits)
+
+history:
+2026-12-01  added to the catalog from the live book (66 pages) and source at 93ec959; html built 2026-11-22; status OK

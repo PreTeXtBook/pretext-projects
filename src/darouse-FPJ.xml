@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="darouse-FPJ" updated="2026-12-01">
+    <title>Foundations of Programming with JavaScript</title>
+    <subtitle>An adaptation of Foundations of Python Programming</subtitle>
+    <author>
+        <displayname>Jacob Darouse</displayname>
+    </author>
+    <license
+        code="GFDL"
+        version="1.3"
+        pub-year="2026"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/jacobdarouse/Foundations-of-Programming-with-JavaScript"
+        html="https://jacobdarouse.github.io/Foundations-of-Programming-with-JavaScript/"
+        />
+    <onesentence>An adaptation of Foundations of Python Programming to JavaScript, so far through how programs work and for loops.</onesentence>
+</project>

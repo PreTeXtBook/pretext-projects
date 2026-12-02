@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="pearce-CSS" updated="2026-12-01">
+    <title>Computer Systems Security</title>
+    <subtitle>Planning for Success</subtitle>
+    <author>
+        <displayname>Jan Pearce</displayname>
+        <affiliation>Berea College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/pearcej/comp-sys-sec"
+        html="https://runestone.academy/ns/books/published/comp-sys-sec/"
+        />
+    <onesentence>Computer systems security for planning: cryptography, malware, protocols, attacks and defences, vulnerability management, incident response and virtualization.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>

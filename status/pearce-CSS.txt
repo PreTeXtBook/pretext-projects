@@ -1,0 +1,20 @@
+# Catalog status of pearce-CSS
+
+entry: pearce-CSS
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://runestone.academy/ns/books/published/comp-sys-sec/
+html-built: unknown
+html-pages-read: 93
+source: https://github.com/pearcej/comp-sys-sec
+source-branch: main
+source-commit: c21c8e6ddbff1afe4c40a816c5ee3dda9210ca4f
+source-commit-date: 2026-07-04
+source-main: source/main.ptx
+document-id: comp-sys-sec
+licence-as-read: CC BY-NC-SA 4.0 (colophon words; the other Creative Commons links on the pages are image credits)
+credits: Jan Pearce is named as editor
+
+history:
+2026-12-01  added to the catalog from the live book (93 pages) and source at c21c8e6; html built date unknown; status OK

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="zhang-IAR" updated="2026-12-01">
+    <title>Introduction to AI Robotics</title>
+    <subtitle>Introduction to Artificial Intelligence and Robotics</subtitle>
+    <author>
+        <displayname>Xiaoli Zhang</displayname>
+        <affiliation>Colorado School of Mines</affiliation>
+    </author>
+    <author>
+        <displayname>Christine Liebe</displayname>
+        <affiliation>Colorado School of Mines</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://runestone.academy/ns/books/published/airobotics200/"
+        />
+    <onesentence>A brief introduction to AI robotics with VEX AIM robots: control loops, kinematics, path planning, navigation, mapping and localization, machine learning and vision.</onesentence>
+    <features
+        reading-questions="yes"
+        />
+</project>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="miller-JPP" updated="2026-12-01">
+    <title>Java For Python Programmers</title>
+    <author>
+        <displayname>Brad Miller</displayname>
+    </author>
+    <author>
+        <displayname>Jan Pearce</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/RunestoneInteractive/java4python"
+        html="https://runestone.academy/ns/books/published/java4py2/"
+        />
+    <onesentence>A short book to help students who have had a semester or two of Python learn Java.</onesentence>
+</project>
