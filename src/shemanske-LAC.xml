@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="shemanske-LAC" updated="2026-12-01">
+    <title>Linear Algebra Companion</title>
+    <subtitle>A supplement to undergraduate linear algebra enhanced by computation</subtitle>
+    <author>
+        <displayname>Thomas R. Shemanske</displayname>
+        <affiliation>Dartmouth College</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.2"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        html="https://math.dartmouth.edu/~trs/PreTeXtProjects/UGLinearAlgebraCompanion-CLI/output/web/"
+        />
+    <onesentence>A supplement to undergraduate linear algebra enhanced by computation: matrices, vector spaces and linear maps, constructing bases, a review of core topics, and inner product spaces.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>

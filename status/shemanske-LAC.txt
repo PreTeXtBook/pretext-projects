@@ -1,0 +1,15 @@
+# Catalog status of shemanske-LAC
+
+entry: shemanske-LAC
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://math.dartmouth.edu/~trs/PreTeXtProjects/UGLinearAlgebraCompanion-CLI/output/web/
+html-built: 2025-01-19
+html-pages-read: 44
+source: none found
+document-id: unknown (no source)
+licence-as-read: GFDL 1.2 or any later version (colophon)
+
+history:
+2026-12-01  added to the catalog from the live book (44 pages); html built 2025-01-19; status OK
