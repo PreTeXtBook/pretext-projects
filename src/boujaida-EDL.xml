@@ -21,7 +21,7 @@
         source="https://github.com/texbouja/cpge-eqdiff"
         html="https://texbouja.github.io/cpge-eqdiff/"
         />
-    <onesentence>Cours, thèmes classiques et exercices sur les équations différentielles linéaires pour les classes MP/MP* du CPGE Moulay Youssef.</onesentence>
+    <onesentence>Cours, thèmes classiques et exercices sur les équations différentielles linéaires pour les classes MP/MP* du CPGE Moulay Youssef. ("Linear Differential Equations")</onesentence>
     <features
         solutions="yes"
         />

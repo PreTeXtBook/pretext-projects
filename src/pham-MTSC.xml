@@ -22,7 +22,7 @@
         source="https://github.com/vinhphmcng/ma-tran-so-cap"
         html="https://vinhphmcng.github.io/ma-tran-so-cap/"
         />
-    <onesentence>Elementary matrices, in Vietnamese, with visualization and applications: real numbers, matrices, determinants and linear transformations, applications, and basic programming.</onesentence>
+    <onesentence>Ma trận sơ cấp, trực quan hóa và một số ứng dụng: số thực, ma trận, định thức và phép biến đổi tuyến tính, các ứng dụng, và lập trình cơ bản. ("Elementary Matrices")</onesentence>
     <features
         hints="yes"
         answers="yes"

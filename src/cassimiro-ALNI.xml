@@ -20,7 +20,7 @@
     <sites
         html="https://prof-ricardomachado.github.io/notas-algebra-linear-ni/"
         />
-    <onesentence>Notas de aula de Álgebra Linear NI na Universidade Federal Rural de Pernambuco: matrizes, sistemas lineares, determinantes, espaços vetoriais, base e dimensão, transformações lineares e diagonalização.</onesentence>
+    <onesentence>Notas de aula de Álgebra Linear NI na Universidade Federal Rural de Pernambuco: matrizes, sistemas lineares, determinantes, espaços vetoriais, base e dimensão, transformações lineares e diagonalização. ("Linear Algebra NI")</onesentence>
     <features
         solutions="yes"
         />

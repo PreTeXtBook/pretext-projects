@@ -19,7 +19,7 @@
         source="https://github.com/valelav/libro_algebra"
         html="https://valelav.github.io/libro_algebra/"
         />
-    <onesentence>An abstract algebra text, from sets, relations and the integers through groups, rings and polynomials to modules over principal ideal domains and canonical forms of matrices.</onesentence>
+    <onesentence>Un testo di algebra astratta, dagli insiemi, le relazioni e gli interi, attraverso gruppi, anelli e polinomi, fino ai moduli su domini a ideali principali e alle forme canoniche delle matrici.</onesentence>
     <features
         hints="yes"
         answers="yes"

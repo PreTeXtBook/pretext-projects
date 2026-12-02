@@ -34,9 +34,7 @@
         Also, this digital textbook is fueled with Python code and Sage interacts to help students experiment with algorithms.
         Topics covered include root finding, polynomial interpolation, numerical integration and number theory.</p>
     </description>
-    <onesentence>
-        Algorithms from the mathematician's viewpoint: an introductory course with Python code and Sage interacts.
-    </onesentence>
+    <onesentence>Les algorithmes du point de vue du mathématicien : un cours d'introduction avec du code Python et des interacts Sage. ("Mathematics and Algorithms")</onesentence>
     <features
         hints="yes"
         answers="yes"

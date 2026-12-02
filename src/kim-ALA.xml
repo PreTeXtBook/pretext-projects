@@ -21,5 +21,5 @@
         source="https://github.com/dohyeong-kim/abstract-linear-algebra"
         html="https://dohyeong-kim.github.io/abstract-linear-algebra/"
         />
-    <onesentence>Abstract linear algebra in Korean, vector spaces and the principles of algebra: vector spaces and linear maps, isomorphism theorems, diagonalization, the Cayley-Hamilton theorem and minimal polynomials, and tensor products.</onesentence>
+    <onesentence>벡터공간과 대수학의 원리로 배우는 추상선형대수학: 벡터공간과 선형사상, 동형정리, 대각화, 케일리-해밀턴 정리와 최소다항식, 텐서곱. ("Abstract Linear Algebra")</onesentence>
 </project>

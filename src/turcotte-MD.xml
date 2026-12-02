@@ -18,7 +18,7 @@
         source="https://github.com/jeansebastienturcotte/MADIR"
         html="https://jeansebastienturcotte.github.io/MADIR/"
         />
-    <onesentence>Discrete mathematics, in French: logic, proof, sets and functions, number representation, counting, recurrence relations and graph theory.</onesentence>
+    <onesentence>Mathématiques discrètes : logique, preuve, ensembles et fonctions, représentation des nombres, dénombrement, relations de récurrence et théorie des graphes. ("Discrete Mathematics")</onesentence>
     <features
         hints="yes"
         answers="yes"

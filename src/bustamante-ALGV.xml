@@ -23,7 +23,7 @@
     <sites
         html="https://rel-math.communaute.usherbrooke.ca/rel-al/"
         />
-    <onesentence>Linear algebra and vector geometry, in French: vectors and geometry, linear systems, matrix algebra, vector spaces and coordinates, and determinants, with worksheets.</onesentence>
+    <onesentence>Algèbre linéaire et géométrie vectorielle, avec des feuilles d'exercices : vecteurs et géométrie, systèmes linéaires, algèbre matricielle, espaces vectoriels et coordonnées, et déterminants. ("Linear Algebra and Vector Geometry")</onesentence>
     <features
         answers="yes"
         solutions="yes"

@@ -24,9 +24,7 @@
         source="https://github.com/JeanSebastienTurcotte/ALIR"
         html="https://jeansebastienturcotte.github.io/ALIR/"
         />
-    <onesentence>
-        Notes de cours pour un premier cours d'algèbre linéaire, avec une forte emphase sur la géométrie vectorielle.
-    </onesentence>
+    <onesentence>Notes de cours pour un premier cours d'algèbre linéaire, avec une forte emphase sur la géométrie vectorielle. ("Linear Algebra: Intuition and Rigour")</onesentence>
     <description>
         <p>Une approche <em>géométrique</em> à l'algèbre linéaire avec de nombreux exemples dynamiques et interactifs.</p>
         <p>La théorie est présentée à la fois d'une manière intuitive (se basant sur la géométrie) et rigoureuse.</p>

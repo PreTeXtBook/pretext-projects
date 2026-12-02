@@ -21,5 +21,5 @@
         source="https://github.com/linear-algebra-mori/linear-algebra-mori.github.io"
         html="https://linear-algebra-mori.github.io/"
         />
-    <onesentence>Linear algebra in Japanese, begun correctly with vectors, matrices and algorithms: linear maps, linear spaces and bases, invertible matrices, solving linear equations, change of basis and invariants, and eigenvalues.</onesentence>
+    <onesentence>ベクトルと行列とアルゴリズムから正しく始める線形代数：線形写像、線形空間と基底、正則行列、連立一次方程式の解法、基底の変換と不変量、固有値。 ("Linear Algebra, Begun Correctly")</onesentence>
 </project>

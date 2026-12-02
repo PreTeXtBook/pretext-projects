@@ -21,7 +21,7 @@
     <sites
         html="https://prof-ricardomachado.github.io/notas-combinatoria/"
         />
-    <onesentence>Combinatorial analysis and probability, from counting principles, permutations and combinations through the binomial theorem, inclusion and exclusion, and probability spaces, with SageMath.</onesentence>
+    <onesentence>Análise combinatória e probabilidade, dos princípios de contagem, permutações e combinações ao teorema binomial, inclusão e exclusão e espaços de probabilidade, com o SageMath. ("Combinatorial Analysis and Probability")</onesentence>
     <features
         answers="yes"
         solutions="yes"

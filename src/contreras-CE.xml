@@ -16,5 +16,5 @@
     <sites
         html="https://rommeljose.github.io/Curvas_Elipticas/"
         />
-    <onesentence>Elliptic curves as the cryptographic basis of electronic currencies, in Spanish: the new algebra, elliptic curves and elliptic cryptography, with a SageMath tutorial.</onesentence>
+    <onesentence>Las curvas elípticas como base criptográfica de las monedas electrónicas: la nueva álgebra, las curvas elípticas y la criptografía elíptica, con un tutorial de SageMath. ("Elliptic Curves")</onesentence>
 </project>
