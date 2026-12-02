@@ -1,0 +1,19 @@
+# Catalog status of doree-JEA
+
+entry: doree-JEA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://rhinopotamus.github.io/jea-summer-2025/2026/
+html-built: 2026-11-16
+html-pages-read: 87
+source: https://github.com/rhinopotamus/jea-summer-2025
+source-branch: summer-2025
+source-commit: 6b564002af37118b0c9f99c5ff104ca4f8771709
+source-commit-date: 2026-04-27
+source-main: source/main.ptx
+document-id: justenoughalgebra
+licence-as-read: CC BY-SA 4.0 (colophon, 2014-2026 Suzanne Dorée)
+
+history:
+2026-12-01  added to the catalog from the live book (87 pages) and source at 6b56400; html built 2026-11-16; status OK
