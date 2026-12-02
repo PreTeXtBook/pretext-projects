@@ -5,14 +5,14 @@
         <displayname>Gregory Hartman</displayname>
         <affiliation>Virginia Military Institute</affiliation>
     </author>
-    <author>
-        <displayname>Sean Fitzpatrick (Editor)</displayname>
+    <author url="http://www.cs.uleth.ca/~fitzpat">
+        <displayname>Sean Fitzpatrick</displayname>
     </author>
     <author url="https://pcc.edu/staff/alex-jordan">
-        <displayname>Alex Jordan (Editor)</displayname>
+        <displayname>Alex Jordan</displayname>
     </author>
     <author>
-        <displayname>Carly Vollet (Editor)</displayname>
+        <displayname>Carly Vollet</displayname>
     </author>
     <license
         code="CC"
