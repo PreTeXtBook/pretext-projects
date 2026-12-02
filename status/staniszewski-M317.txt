@@ -1,0 +1,19 @@
+# Catalog status of staniszewski-M317
+
+entry: staniszewski-M317
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://christopherstaniszewski.github.io/S26MATH317/
+html-built: 2026-04-08
+html-pages-read: 8
+source: https://github.com/christopherstaniszewski/S26MATH317
+source-branch: main
+source-commit: ebeed1bee0246a79b67ee8b1b9677142d0bf80fe
+source-commit-date: 2026-04-08
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (8 pages) and source at ebeed1b; html built 2026-04-08; status OK

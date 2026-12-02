@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="staniszewski-M317" updated="2026-12-01">
+    <title>Higher Geometry</title>
+    <subtitle>MATH 317 Spring 2026</subtitle>
+    <author>
+        <displayname>Christopher Staniszewski</displayname>
+        <affiliation>Framingham State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/christopherstaniszewski/S26MATH317"
+        html="https://christopherstaniszewski.github.io/S26MATH317/"
+        />
+    <onesentence>The syllabus of MATH 317, Higher Geometry, at Framingham State University, Spring 2026: course information, grading, policies, important dates and questions.</onesentence>
+</project>
