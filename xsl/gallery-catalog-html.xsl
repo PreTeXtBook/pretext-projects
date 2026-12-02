@@ -368,7 +368,9 @@ interest to the individuals named above.
                     </span>
                 </xsl:otherwise>
             </xsl:choose>
-            <xsl:text>, </xsl:text>
+            <xsl:if test="author">
+                <xsl:text>, </xsl:text>
+            </xsl:if>
             <span class="authors">
                 <xsl:apply-templates select="author"/>
             </span>
@@ -763,7 +765,9 @@ interest to the individuals named above.
             <a href="{$best-project-url}" class="title" target="_blank">
                 <xsl:copy-of select="$project-title"/>
             </a>
-            <xsl:text>, </xsl:text>
+            <xsl:if test="$project/author">
+                <xsl:text>, </xsl:text>
+            </xsl:if>
             <span class="authors">
                 <xsl:apply-templates select="$project/author"/>
             </span>
