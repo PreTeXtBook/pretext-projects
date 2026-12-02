@@ -22,6 +22,7 @@ Robert A. Beezer, David W. Farmer, Alex Jordan
 <!-- Subjects and levels, in the order the page presents them -->
 <xsl:variable name="subjects-rtf">
     <subject code="math" name="Mathematics"/>
+    <subject code="statistics" name="Statistics"/>
     <subject code="cs" name="Computer Science"/>
     <subject code="physics" name="Physics"/>
     <subject code="science" name="Science"/>

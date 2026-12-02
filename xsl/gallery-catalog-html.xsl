@@ -156,6 +156,10 @@ interest to the individuals named above.
                         <xsl:with-param name="level"   select="'grad'"/>
                     </xsl:apply-templates>
                     <xsl:apply-templates select="." mode="subject-level">
+                        <xsl:with-param name="heading" select="'Statistics'"/>
+                        <xsl:with-param name="subject" select="'statistics'"/>
+                    </xsl:apply-templates>
+                    <xsl:apply-templates select="." mode="subject-level">
                         <xsl:with-param name="heading" select="'Computer Science'"/>
                         <xsl:with-param name="subject" select="'cs'"/>
                     </xsl:apply-templates>
@@ -257,7 +261,7 @@ interest to the individuals named above.
                       and (character/@level = 'primary' or character/@level = 'secondary'
                            or character/@level = 'ugld' or character/@level = 'ugud'
                            or character/@level = 'grad'))
-                     or character/@subject = 'cs' or character/@subject = 'engr'
+                     or character/@subject = 'statistics' or character/@subject = 'cs' or character/@subject = 'engr'
                      or character/@subject = 'physics' or character/@subject = 'science'
                      or character/@subject = 'expository' or character/@subject = 'doc'
                      or character/@subject = 'misc' or character/@subject = 'music'
@@ -600,6 +604,9 @@ interest to the individuals named above.
             <td style="vertical-align:top;padding-right:20px;">
                 <xsl:text>Mathematics: </xsl:text>
                 <xsl:value-of select="count(project/character[@subject='math'])"/>
+                <br/>
+                <xsl:text>Statistics: </xsl:text>
+                <xsl:value-of select="count(project/character[@subject='statistics'])"/>
                 <br/>
                 <xsl:text>Computer Science: </xsl:text>
                 <xsl:value-of select="count(project/character[@subject='cs'])"/>
