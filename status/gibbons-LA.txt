@@ -1,0 +1,20 @@
+# Catalog status of gibbons-LA
+
+entry: gibbons-LA
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://crgibbons.github.io/LinearAlgebra-S26/
+html-built: 2026-02-17
+html-pages-read: 9
+source: https://github.com/crgibbons/LinearAlgebra-S26
+source-branch: main
+source-commit: 16fcb162beb60c577f7460c724443ef6f6c7cbc1
+source-commit-date: 2026-02-17
+source-main: source/syllabus.ptx
+document-id: none in the source
+licence-as-read: none stated
+course-note: found as its In-Class Activities part (homework/); the site's front page, which lists the parts, is entered (decision 139)
+
+history:
+2026-12-01  added to the catalog from the live book (9 pages) and source at 16fcb16; html built 2026-02-17; status OK
