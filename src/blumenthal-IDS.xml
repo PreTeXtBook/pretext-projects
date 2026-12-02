@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="blumenthal-IDS" updated="2026-12-01">
+    <title>Introduction to Data Science</title>
+    <subtitle>A Project-Based Learning Approach</subtitle>
+    <author>
+        <displayname>Adam Blumenthal</displayname>
+        <affiliation>Westminster College</affiliation>
+    </author>
+    <author>
+        <displayname>Cassidy Faye Krause</displayname>
+        <affiliation>Millikin University</affiliation>
+    </author>
+    <author>
+        <displayname>Kate Lorenzen</displayname>
+        <affiliation>Linfield University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/klorenzen/intro-data-science"
+        html="https://klorenzen.github.io/intro-data-science/"
+        />
+    <onesentence>A project-based introduction to data science: data ethics, dealing with data, visualization, communication, statistics and machine learning, and graph-based models, with projects.</onesentence>
+</project>
