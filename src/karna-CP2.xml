@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="karna-CP2" updated="2026-12-01">
+    <title>College Physics II</title>
+    <author>
+        <displayname>Sunil Karna</displayname>
+        <affiliation>UCU, Barbourville, KY</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="physics"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/sklkarn/alphysii"
+        html="https://sklkarn.github.io/alphysii/"
+        />
+    <onesentence>Algebra-based college physics, volume two: electrostatics, electricity, magnetism, waves and acoustics, and optics.</onesentence>
+</project>
