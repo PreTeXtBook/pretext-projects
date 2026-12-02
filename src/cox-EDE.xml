@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="cox-EDE" updated="2026-12-01">
+    <title>Exploring Differential Equations</title>
+    <subtitle>An Interactive, Student-Centered Approach</subtitle>
+    <author url="mailto:coxgeoff@vmi.edu">
+        <displayname>Geoffrey W. Cox</displayname>
+        <affiliation>Virginia Military Institute</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/geoff-cox/debookrs"
+        html="https://geoff-cox.github.io/debookrs/interactive/"
+        />
+    <onesentence>An interactive, student-centered course in differential equations: first-order methods, qualitative and numerical methods, linear equations and the Laplace transform.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        />
+</project>

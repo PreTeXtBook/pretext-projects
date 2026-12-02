@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="machado-ACP" updated="2026-12-01" xml:lang="pt-BR">
+    <title>Análise Combinatória e Probabilidade</title>
+    <subtitle>Com Aplicações no SageMath</subtitle>
+    <author url="mailto:ricardo.machadojunior@ufrpe.br">
+        <displayname>Ricardo Machado</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <author url="mailto:gabriel.guedes@ufrpe.br">
+        <displayname>Gabriel Guedes</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://prof-ricardomachado.github.io/notas-combinatoria/"
+        />
+    <onesentence>Combinatorial analysis and probability, from counting principles, permutations and combinations through the binomial theorem, inclusion and exclusion, and probability spaces, with SageMath.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        />
+</project>

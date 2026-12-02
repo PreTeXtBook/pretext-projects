@@ -1,5 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="jungic-IRT.xml"/>
+    <xi:include href="nordstrom-IP.xml"/>
+    <xi:include href="ernst-IDM.xml"/>
+    <xi:include href="beveridge-HBP.xml"/>
+    <xi:include href="weathers-EDM.xml"/>
+    <xi:include href="hamidi-DMALAP.xml"/>
+    <xi:include href="caples-DMC.xml"/>
+    <xi:include href="nordstrom-DM.xml"/>
+    <xi:include href="ahmed-DMS.xml"/>
+    <xi:include href="fields-DMCS.xml"/>
+    <xi:include href="sundstrom-CWMP.xml"/>
+    <xi:include href="morris-COM.xml"/>
+    <xi:include href="machado-ACP.xml"/>
+    <xi:include href="ernst-IPIBL.xml"/>
+    <xi:include href="doree-ADM.xml"/>
+    <xi:include href="fields-GIAM.xml"/>
+    <xi:include href="bong-DMT.xml"/>
+    <xi:include href="vandermolen-BME.xml"/>
+    <xi:include href="cox-EDE.xml"/>
+    <xi:include href="adhikari-EODE.xml"/>
     <xi:include href="miller-JPP.xml"/>
     <xi:include href="burke-JCS.xml"/>
     <xi:include href="walker-ICM.xml"/>

@@ -1,0 +1,16 @@
+# Catalog status of nordstrom-DM
+
+entry: nordstrom-DM
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://nordstrommath.com/DiscreteMathText/
+html-built: 2026-11-16
+html-pages-read: 70
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-SA 4.0 (colophon)
+author-link-note: as in the catalog's nordstrom-IGT
+
+history:
+2026-12-01  added to the catalog from the live book (70 pages); html built 2026-11-16; status OK

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="nordstrom-IP" updated="2026-12-01">
+    <title>Introduction to Proofs</title>
+    <subtitle>An Active Exploration of Mathematical Language</subtitle>
+    <author url="https://www.linfield.edu/faculty/jfirkins.html">
+        <displayname>Jennifer Firkins Nordstrom</displayname>
+        <affiliation>Linfield University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2023"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://nordstrommath.com/IntroProofsText/"
+        />
+    <onesentence>A first course in proof writing, with examples from discrete mathematics, number theory and set theory.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        />
+</project>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="adhikari-EODE" updated="2026-12-01">
+    <title>Elementary Ordinary Differential Equations</title>
+    <subtitle>Methods and Applications</subtitle>
+    <author>
+        <displayname>Dhruba R. Adhikari</displayname>
+        <affiliation>Kennesaw State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="http://dhrubaadhikari.me/ODE-book-2026/"
+        />
+    <onesentence>Ordinary differential equations by methods and applications: first-order equations, higher-order equations, series solutions and the Laplace transform.</onesentence>
+</project>

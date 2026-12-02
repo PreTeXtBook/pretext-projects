@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hamidi-DMALAP" updated="2026-12-01">
+    <title>Discrete Mathematics with Applied Linear Algebra, Probability, and Statistics</title>
+    <author url="mailto:hamidim@erau.edu">
+        <displayname>Mitch Hamidi</displayname>
+        <affiliation>Embry-Riddle Aeronautical University</affiliation>
+    </author>
+    <author url="mailto:ismertl@erau.edu">
+        <displayname>Lara Ismert</displayname>
+        <affiliation>Embry-Riddle Aeronautical University</affiliation>
+    </author>
+    <author url="mailto:solieb@erau.edu">
+        <displayname>Brent Solie</displayname>
+        <affiliation>Embry-Riddle Aeronautical University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/mitch-hamidi/discretemath"
+        html="https://mitch-hamidi.github.io/discretemath/"
+        />
+    <onesentence>Discrete mathematics together with applied linear algebra, probability and statistics, remixed from open textbooks.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        />
+</project>

@@ -1,0 +1,23 @@
+# Catalog status of fields-GIAM
+
+entry: fields-GIAM
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://osj1961.github.io/giam/mbx/html/
+html-built: 2017-05-24
+html-pages-read: 67
+source: https://github.com/osj1961/giam
+source-branch: master
+source-commit: 167696e84825936ea2fef09fbc5286afdcd26671
+source-commit-date: 2026-08-03
+source-main: pretext/index.mbx
+document-id: none in the source
+licence-as-read: none stated in the live book or the PreTeXt source
+edition: version 4.0
+title-note: the source's title carries a LaTeX version macro
+affiliation-note: affiliation as in the same author's Discrete Math for Computer Science (fields-DMCS)
+html-note: the HTML was built in 2017; the source repository changed in 2026
+
+history:
+2026-12-01  added to the catalog from the live book (67 pages) and source at 167696e; html built 2017-05-24; status OK

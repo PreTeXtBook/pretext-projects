@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="jungic-IRT" updated="2026-12-01">
+    <title>Introduction to Ramsey Theory</title>
+    <subtitle>Lecture notes for undergraduate course</subtitle>
+    <author>
+        <displayname>Veselin Jungic</displayname>
+        <affiliation>Simon Fraser University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2014"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        html="https://opentext.uleth.ca/Ramsey/"
+        />
+    <onesentence>Lecture notes for an undergraduate course in Ramsey theory.</onesentence>
+</project>

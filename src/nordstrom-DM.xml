@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="nordstrom-DM" updated="2026-12-01">
+    <title>Discrete Mathematics</title>
+    <subtitle>An Active Approach to Mathematical Reasoning</subtitle>
+    <author url="https://www.linfield.edu/faculty/jfirkins.html">
+        <displayname>Jennifer Firkins Nordstrom</displayname>
+        <affiliation>Linfield University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2023"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://nordstrommath.com/DiscreteMathText/"
+        />
+    <onesentence>Discrete mathematics with an emphasis on mathematical reasoning and proof, with activities in every section.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        reading-questions="yes"
+        />
+</project>

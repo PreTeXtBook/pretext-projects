@@ -1,0 +1,20 @@
+# Catalog status of doree-ADM
+
+entry: doree-ADM
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://suzannedoree.github.io/activediscreteTEST0312826/
+html-built: 2026-09-25
+html-pages-read: 65
+source: https://github.com/suzannedoree/activediscreteTEST0312826
+source-branch: main
+source-commit: 3ea369d89b78177d280196966f68aa2ec66f0854
+source-commit-date: 2026-09-25
+source-main: Doree-main/source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY 4.0 (colophon words)
+html-note: the project site activediscretemath.com links the book at this address, which has TEST in its name
+
+history:
+2026-12-01  added to the catalog from the live book (65 pages) and source at 3ea369d; html built 2026-09-25; status OK

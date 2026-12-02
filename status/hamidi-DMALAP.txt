@@ -1,0 +1,20 @@
+# Catalog status of hamidi-DMALAP
+
+entry: hamidi-DMALAP
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://mitch-hamidi.github.io/discretemath/
+html-built: 2024-11-12
+html-pages-read: 162
+source: https://github.com/mitch-hamidi/discretemath
+source-branch: main
+source-commit: 0c5d201b46d71b7e9dbc3f3c362eed73b28346cd
+source-commit-date: 2024-11-12
+source-main: source/main.ptx
+document-id: dmalaps
+licence-as-read: CC BY-NC-SA 4.0 (colophon)
+credits: a remix of open textbooks, among them Understanding Linear Algebra by David Austin
+
+history:
+2026-12-01  added to the catalog from the live book (162 pages) and source at 0c5d201; html built 2024-11-12; status OK

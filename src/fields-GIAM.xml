@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fields-GIAM" updated="2026-12-01">
+    <title>A Gentle Introduction to the Art of Mathematics</title>
+    <author>
+        <displayname>Joe Fields</displayname>
+        <affiliation>Southern Connecticut State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/osj1961/giam"
+        html="https://osj1961.github.io/giam/mbx/html/"
+        />
+    <onesentence>An introduction to proof and the art of mathematics: logic, sets, proof techniques, relations and functions, and cardinality.</onesentence>
+</project>

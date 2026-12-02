@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ernst-IPIBL" updated="2026-12-01">
+    <title>An Introduction to Proof via Inquiry-Based Learning</title>
+    <author url="http://danaernst.com/">
+        <displayname>Dana C. Ernst</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2023"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="http://danaernst.com/IntroToProofViaIBL/"
+        />
+    <onesentence>An inquiry-based introduction to proof: logic, sets, induction, the real numbers, three famous theorems, relations, functions and cardinality.</onesentence>
+</project>

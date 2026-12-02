@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ahmed-DMS" updated="2026-12-01">
+    <title>Discrete Math with SageMath</title>
+    <subtitle>Learn math with open-source software</subtitle>
+    <author>
+        <displayname>Zunaid Ahmed</displayname>
+        <affiliation>City Colleges of Chicago</affiliation>
+    </author>
+    <author>
+        <displayname>Hellen Colman</displayname>
+        <affiliation>City Colleges of Chicago</affiliation>
+    </author>
+    <author>
+        <displayname>Samuel Lubliner</displayname>
+        <affiliation>City Colleges of Chicago</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/sagemathoer-ccc/sage-discrete-math"
+        html="https://sagemathoer-ccc.github.io/sage-discrete-math/"
+        />
+    <onesentence>Discrete mathematics with the open-source system SageMath, from sets and combinatorics through graphs, trees, lattices, Boolean algebra and finite state machines, written by students.</onesentence>
+</project>
