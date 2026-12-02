@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="mariano-DE.xml"/>
     <xi:include href="charnley-DE.xml"/>
     <xi:include href="qi-CIDE.xml"/>
     <xi:include href="scholer-WPDS.xml"/>

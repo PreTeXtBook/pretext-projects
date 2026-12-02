@@ -1,0 +1,19 @@
+# Catalog status of mariano-DE
+
+entry: mariano-DE
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://rtullydo.github.io/diffeq/
+html-built: 2021-03-10
+html-pages-read: 89
+source: https://github.com/rtullydo/diffeq
+source-branch: master
+source-commit: 4edda6ea6e7781f3daedf1c4ce4da83cdf1238c9
+source-commit-date: 2021-09-03
+source-main: diffeqs.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (89 pages) and source at 4edda6e; html built 2021-03-10; status OK
