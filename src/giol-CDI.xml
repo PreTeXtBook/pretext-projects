@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="giol-CDI" updated="2026-12-01" xml:lang="fr-FR">
+    <title>Calcul différentiel et intégral</title>
+    <subtitle>pour le CÉGEP</subtitle>
+    <author url="https://juliengiol.github.io/">
+        <displayname>Julien Giol</displayname>
+        <affiliation>Collège Ahuntsic</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/gj026621/cdi"
+        html="https://gj026621.github.io/cdi/"
+        />
+    <onesentence>Differential and integral calculus for the CÉGEP: limits and continuity, the derivative and its applications, and the indefinite and definite integral and their applications.</onesentence>
+</project>

@@ -1,0 +1,22 @@
+# Catalog status of giol-CDI
+
+entry: giol-CDI
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://gj026621.github.io/cdi/
+html-built: 2026-05-22
+html-pages-read: 23
+source: https://github.com/gj026621/cdi
+source-branch: main
+source-commit: c576dd78d88c7b623901957b3b53b9b8f04b6fac
+source-commit-date: 2026-05-22
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (colophon, in French)
+document-id-note: the source has the template's placeholder changeme
+phase-note: chapters 4 to 7 have no sections yet
+author-link-note: the same address as giol-MAA
+
+history:
+2026-12-01  added to the catalog from the live book (23 pages) and source at c576dd7; html built 2026-05-22; status OK
