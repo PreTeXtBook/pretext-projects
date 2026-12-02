@@ -1,0 +1,16 @@
+# Catalog status of karna-KPM
+
+entry: karna-KPM
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://sklkarn.github.io/Kepler/
+html-built: 2025-12-13
+html-pages-read: 11
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-SA 4.0 (colophon; copyright 2023-2026 SK)
+source-note: github.com/sklkarn/Kepler holds the built pages, no PreTeXt source
+
+history:
+2026-12-01  added to the catalog from the live book (11 pages); html built 2025-12-13; status OK
