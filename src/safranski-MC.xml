@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="safranski-MC" updated="2026-12-01">
+    <title>Matrix Calculations</title>
+    <subtitle>A subspace of linear algebra</subtitle>
+    <author>
+        <displayname>Chrissy Safranski</displayname>
+        <affiliation>Franciscan University of Steubenville</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://runestone.academy/ns/books/published/matrixcalculations/"
+        />
+    <onesentence>The calculations of linear algebra without much theory, for first-year students in computer science and engineering: linear equations and augmented matrices, and matrices as mathematical objects.</onesentence>
+    <features
+        answers="yes"
+        reading-questions="yes"
+        worksheets="yes"
+        webwork="yes"
+        />
+</project>

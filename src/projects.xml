@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="safranski-MC.xml"/>
     <xi:include href="eagle-MAGPV.xml"/>
     <xi:include href="pham-MTSC.xml"/>
     <xi:include href="lyons-LMAMC.xml"/>
