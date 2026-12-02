@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="visscher-MCC" updated="2026-12-01">
+    <title>Meteorology and Climate Change</title>
+    <author url="mailto:channon.visscher@dordt.edu">
+        <displayname>Channon Visscher</displayname>
+        <affiliation>Dordt University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="science"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://cvisscher.github.io/meteo/"
+        />
+    <onesentence>An introduction to meteorology and climate change: the atmosphere's composition, structure and energy, clouds and precipitation, winds and global circulation, air masses and fronts, and climate and its history.</onesentence>
+</project>

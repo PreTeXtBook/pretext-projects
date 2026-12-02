@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="doree-JEA" updated="2026-12-01">
+    <title>Just Enough Algebra</title>
+    <subtitle>2026 Edition</subtitle>
+    <author>
+        <displayname>Suzanne Dorée</displayname>
+        <affiliation>Augsburg University</affiliation>
+    </author>
+    <author>
+        <displayname>Spencer Bagley</displayname>
+        <affiliation>Westminster University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2014"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/rhinopotamus/jea-summer-2025"
+        html="https://rhinopotamus.github.io/jea-summer-2025/2026/"
+        />
+    <onesentence>Just enough algebra for students on their way to quantitative courses: variables, equations and how to solve them, linear and exponential equations, interludes, and trigonometry, with practice final exams.</onesentence>
+</project>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="clontz-PTBIL" updated="2026-12-01">
+    <title>Precalculus for Team-Based Inquiry Learning</title>
+    <subtitle>2026 Edition</subtitle>
+    <author url="https://clontz.org">
+        <displayname>Steven Clontz</displayname>
+        <affiliation>University of South Alabama</affiliation>
+    </author>
+    <author url="mailto:drewlewis@southalabama.edu">
+        <displayname>Drew Lewis</displayname>
+        <affiliation>Center for Grading Reform</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2021"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://library.tbil.org/2026/precalculus/"
+        source="https://github.com/TeamBasedInquiryLearning/library"
+        />
+    <onesentence>An inquiry-based precalculus text for team-based classrooms: equations and inequalities, functions, linear functions, polynomial and rational functions, exponential and logarithmic functions, and more.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>

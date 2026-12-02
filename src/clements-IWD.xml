@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="clements-IWD" updated="2026-12-01">
+    <title>An Introduction to Working with Data</title>
+    <subtitle>In a Kenyan Context with R</subtitle>
+    <author>
+        <displayname>Lily Clements</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        html="https://pretextbooks.github.io/iwd/"
+        source="https://github.com/PreTeXtBooks/iwd"
+        />
+    <onesentence>Working with data through Kenyan case studies, STACK questions and R: multilevel data, exploring, cleaning and recoding data, visualising multidimensional data, data shapes, factors, missing values, and variability.</onesentence>
+</project>

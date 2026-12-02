@@ -1,0 +1,20 @@
+# Catalog status of pearce-IDSUR
+
+entry: pearce-IDSUR
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://runestone.academy/ns/books/published/intro2datasci/
+html-built: unknown
+html-pages-read: 84
+source: https://github.com/pearcej/intro2datasci
+source-branch: main
+source-commit: aa8ee2fa2fceb632f16aeeae6e412ffe130450da
+source-commit-date: 2026-07-31
+source-main: source/main.ptx
+document-id: intro2datasci
+licence-as-read: CC BY-NC-SA 4.0 (colophon, 2025-present)
+credits: Jan Pearce, editor; from Jeffrey Stanton's Introduction to Data Science (Syracuse University), with Berea College student interns (preface and acknowledgements)
+
+history:
+2026-12-01  added to the catalog from the live book (84 pages) and source at aa8ee2f; html built date unknown; status OK

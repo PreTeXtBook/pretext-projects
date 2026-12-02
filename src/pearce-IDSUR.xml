@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="pearce-IDSUR" updated="2026-12-01">
+    <title>Introduction to Data Science Using R</title>
+    <subtitle>Runestone Version 1</subtitle>
+    <author>
+        <displayname>Jan Pearce</displayname>
+        <affiliation>Berea College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/pearcej/intro2datasci"
+        html="https://runestone.academy/ns/books/published/intro2datasci/"
+        />
+    <onesentence>An interactive introduction to data science using R: about data, identifying data problems, R and R Markdown, rows and columns, sampling, big data, RStudio, and onward.</onesentence>
+</project>

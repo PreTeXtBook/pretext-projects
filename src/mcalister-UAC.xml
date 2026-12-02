@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="mcalister-UAC" updated="2026-12-01">
+    <title>Understanding Algebra for Calculus</title>
+    <author url="mailto:mcalister_e@fortlewis.edu">
+        <displayname>Erich McAlister</displayname>
+        <affiliation>Fort Lewis College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/eamcalister/113Book"
+        html="https://eamcalister.github.io/113Book/"
+        />
+    <onesentence>Algebra for calculus, from years of one-on-one work with students: arithmetic with numbers, algebraic expressions and equations, functions, and families of functions.</onesentence>
+</project>

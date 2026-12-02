@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="orduz-ESMDS" updated="2026-12-01">
+    <title>Elementary Statistics, Modeling and Data Science</title>
+    <subtitle>Math, concepts, and applications</subtitle>
+    <author url="https://www.jaorduz.org">
+        <displayname>Javier Orduz</displayname>
+        <affiliation>Earlham College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2022"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/jaorduz/StatisticalForDS"
+        html="https://jaorduz.github.io/StatisticalForDS/"
+        />
+    <onesentence>Elementary statistics, modeling and data science, with mathematics, concepts and applications.</onesentence>
+</project>

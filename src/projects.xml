@@ -1,5 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="johnson-PFA.xml"/>
+    <xi:include href="duncan-OS.xml"/>
+    <xi:include href="chance-ISCAM.xml"/>
+    <xi:include href="geisendorfer-ISA.xml"/>
+    <xi:include href="pearce-IDSUR.xml"/>
+    <xi:include href="blumenthal-IDS.xml"/>
+    <xi:include href="kurzweil-IDS.xml"/>
+    <xi:include href="johnson-GPCTA.xml"/>
+    <xi:include href="clements-IWD.xml"/>
+    <xi:include href="travis-EMF.xml"/>
+    <xi:include href="travis-EMPS.xml"/>
+    <xi:include href="orduz-ESMDS.xml"/>
+    <xi:include href="pong-ES.xml"/>
+    <xi:include href="visscher-MCC.xml"/>
+    <xi:include href="openjc-JCS.xml"/>
+    <xi:include href="kis-IWC.xml"/>
+    <xi:include href="mcalister-UAC.xml"/>
+    <xi:include href="clontz-PTBIL.xml"/>
+    <xi:include href="brummer-PMN.xml"/>
+    <xi:include href="doree-JEA.xml"/>
     <xi:include href="yoshiwara-IA.xml"/>
     <xi:include href="wong-FMCC.xml"/>
     <xi:include href="yoshiwara-CM.xml"/>

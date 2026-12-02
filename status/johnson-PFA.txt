@@ -1,0 +1,20 @@
+# Catalog status of johnson-PFA
+
+entry: johnson-PFA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://j-squared-westfield.github.io/P-Exam-Book/
+html-built: 2026-08-31
+html-pages-read: 17
+source: https://github.com/j-squared-westfield/P-Exam-Book
+source-branch: main
+source-commit: aa16555e0ce33ab6ab29e643ef4baa9a783f82f9
+source-commit-date: 2026-08-31
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated (the colophon is empty)
+phase-note: one chapter, six sections, built 2026-08
+
+history:
+2026-12-01  added to the catalog from the live book (17 pages) and source at aa16555; html built 2026-08-31; status OK

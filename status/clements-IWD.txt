@@ -1,0 +1,22 @@
+# Catalog status of clements-IWD
+
+entry: clements-IWD
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://pretextbooks.github.io/iwd/
+html-built: unknown
+html-pages-read: 76
+source: https://github.com/PreTeXtBooks/iwd
+source-branch: main
+source-commit: b42eeb55c461d4e365ad0cec9c5fb187b73486b4
+source-commit-date: 2026-11-06
+source-main: pretext/source/main.ptx
+document-id: tidy-text-mining
+licence-as-read: none stated on any page or in the source (two images carry their own CC licences)
+edition-note: IDEMS International's Foundational Data Skills (idemsinternational.github.io/foundational-data-skills/) says the book has moved here
+phase-note: the source's README: chapters 1 to 4 complete, 5 to 10 in progress
+source-note: the commit date is the day only (2026-11-06); the old address's source was idemsinternational/foundational-data-skills
+
+history:
+2026-12-01  added to the catalog from the live book (76 pages) and source at b42eeb5; html built date unknown; status OK

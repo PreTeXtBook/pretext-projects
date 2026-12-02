@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="johnson-GPCTA" updated="2026-12-01">
+    <title>Gotta (Probably) Catch Them All!</title>
+    <author>
+        <displayname>Jesse Johnson</displayname>
+        <affiliation>Westfield State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/j-squared-westfield/Probability-Theory"
+        html="https://j-squared-westfield.github.io/Probability-Theory/"
+        />
+    <onesentence>Probability theory, begun with its fundamentals.</onesentence>
+</project>

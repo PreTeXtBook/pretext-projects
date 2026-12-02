@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="johnson-PFA" updated="2026-12-01">
+    <title>Probability for Future Actuaries</title>
+    <subtitle>Getting Ready for the P Exam</subtitle>
+    <author>
+        <displayname>Jesse Johnson</displayname>
+        <affiliation>Westfield State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/j-squared-westfield/P-Exam-Book"
+        html="https://j-squared-westfield.github.io/P-Exam-Book/"
+        />
+    <onesentence>Probability for future actuaries getting ready for the P exam, begun with a review of algebra and calculus.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
