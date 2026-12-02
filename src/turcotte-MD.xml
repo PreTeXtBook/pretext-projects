@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="turcotte-MD" updated="2026-12-01" xml:lang="fr-CA">
+    <title>Mathématiques discrètes</title>
+    <author>
+        <displayname>Jean-Sébastien Turcotte</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/jeansebastienturcotte/MADIR"
+        html="https://jeansebastienturcotte.github.io/MADIR/"
+        />
+    <onesentence>Discrete mathematics, in French: logic, proof, sets and functions, number representation, counting, recurrence relations and graph theory.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        reading-questions="yes"
+        />
+</project>

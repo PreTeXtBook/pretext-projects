@@ -1,0 +1,16 @@
+# Catalog status of horvath-LNCDM
+
+entry: horvath-LNCDM
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://tengely.github.io/
+html-built: 2018-10-10
+html-pages-read: 37
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+source-note: the repository https://github.com/tengely/tengely.github.io holds no PreTeXt source on its default branch
+
+history:
+2026-12-01  added to the catalog from the live book (37 pages); html built 2018-10-10; status OK

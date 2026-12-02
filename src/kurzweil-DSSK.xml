@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kurzweil-DSSK" updated="2026-12-01">
+    <title>Data Science Starter Kit</title>
+    <subtitle>A Step-by-Step Guide for Teachers Wanting to Implement Data Science in their K-12 Classrooms</subtitle>
+    <author>
+        <displayname>Hannah Kurzweil</displayname>
+        <affiliation>Data Science 4 Everyone</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/hkurzweil/DS_StarterKit"
+        html="https://hkurzweil.github.io/DS_StarterKit/"
+        />
+    <onesentence>A step-by-step guide for K-12 teachers bringing data science into their classrooms, from foundations for all teachers to plans for each grade band.</onesentence>
+</project>

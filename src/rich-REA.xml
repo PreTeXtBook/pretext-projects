@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="rich-REA" updated="2026-12-01">
+    <title>Reasoning</title>
+    <subtitle>An Introduction to Logic, Sets, and Functions</subtitle>
+    <author>
+        <displayname>Elaine Rich</displayname>
+        <affiliation>The University of Texas at Austin</affiliation>
+    </author>
+    <author>
+        <displayname>Alan Kaylor Cline</displayname>
+        <affiliation>The University of Texas at Austin</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        pub-year="2014"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        html="https://www.cs.utexas.edu/%7Ednp/frege/"
+        />
+    <onesentence>An introduction to logic, sets and functions, with answers, solutions and videos throughout.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        videos="yes"
+        />
+</project>

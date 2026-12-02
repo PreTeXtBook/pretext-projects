@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="clifton-FGM" updated="2026-12-01">
+    <title>Fostering Growth Mindsets</title>
+    <subtitle>Implementing Standards-Based Grading in College Algebra</subtitle>
+    <author url="mailto:aclifton@latech.edu">
+        <displayname>Ann Clifton</displayname>
+        <affiliation>Louisiana Tech University</affiliation>
+    </author>
+    <author url="mailto:bfarman@latech.edu">
+        <displayname>Blake Farman</displayname>
+        <affiliation>Louisiana Tech University</affiliation>
+    </author>
+    <author url="mailto:kcorbett@latech.edu">
+        <displayname>Krystal Corbett Cruse</displayname>
+        <affiliation>Louisiana Tech University</affiliation>
+    </author>
+    <author url="mailto:long@latech.edu">
+        <displayname>Will Long</displayname>
+        <affiliation>Louisiana Tech University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="expository"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://www.blakefarman.phd/Fostering-Growth-Mindsets-Implementing-Standards-Based-Grading-in-College-Algebra/"
+        />
+    <onesentence>An article on fostering growth mindsets by standards-based grading in college algebra, with the course's standards.</onesentence>
+</project>

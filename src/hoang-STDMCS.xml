@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hoang-STDMCS" updated="2026-12-01" xml:lang="vi-VN">
+    <title>Một số thuật ngữ trong Toán rời rạc và Khoa học máy tính</title>
+    <subtitle>Từ điển chú giải Anh–Việt — Selected Terms in Discrete Mathematics and Computer Science</subtitle>
+    <author>
+        <displayname>Duc A. Hoang (Hoàng Anh Đức)</displayname>
+        <affiliation>VNU University of Science</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/hoanganhduc/dm-concepts-vi"
+        html="https://hoanganhduc.github.io/dm-concepts-vi/"
+        />
+    <onesentence>An English–Vietnamese glossary of selected terms in discrete mathematics and computer science, with explanations, from A to Z.</onesentence>
+</project>

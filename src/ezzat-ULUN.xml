@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ezzat-ULUN" updated="2026-12-01">
+    <title>A University-Level Understanding of Number</title>
+    <subtitle>with an eye towards elementary education</subtitle>
+    <author>
+        <displayname>Shannon Ezzat</displayname>
+        <affiliation>Cape Breton University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2021"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/shannonezzat/MathForElementarySchoolTeachers"
+        html="https://shannonezzat.github.io/MathForElementarySchoolTeachers/"
+        />
+    <onesentence>A university-level understanding of number for future elementary teachers: the language of mathematics, whole numbers and integers, algorithms, fractions, decimals, divisibility and irrational numbers.</onesentence>
+    <features
+        solutions="yes"
+        videos="yes"
+        />
+</project>

@@ -1,0 +1,16 @@
+# Catalog status of grassl-MDM
+
+entry: grassl-MDM
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://discrete.openmathbooks.org/more/
+html-built: unknown
+html-pages-read: 40
+source: none found
+document-id: unknown (no source)
+licence-as-read: GFDL 1.3 or any later version (colophon)
+html-note: the queue had https://discrete.openmathbooks.org/more/mdm/, a directory listing of a copy; the book itself is at /more/, the colophon's website
+
+history:
+2026-12-01  added to the catalog from the live book (40 pages); html built date unknown; status OK

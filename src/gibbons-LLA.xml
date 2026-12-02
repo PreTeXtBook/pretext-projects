@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="gibbons-LLA" updated="2026-12-01">
+    <title>Logic for Linear Algebraists</title>
+    <subtitle>150 minutes of logic for proof writing</subtitle>
+    <author url="https://crgibbons.github.io">
+        <displayname>Courtney R. Gibbons</displayname>
+        <affiliation>Hamilton College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/crgibbons/LogicForLinearAlgebra"
+        html="https://crgibbons.github.io/LogicForLinearAlgebra/"
+        />
+    <onesentence>About 150 minutes of logic for proof writing, for students of linear algebra: connectives, quantifiers and proof techniques, with challenging exercises.</onesentence>
+</project>

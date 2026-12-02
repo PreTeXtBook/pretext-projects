@@ -1,0 +1,19 @@
+# Catalog status of kurzweil-DSSK
+
+entry: kurzweil-DSSK
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://hkurzweil.github.io/DS_StarterKit/
+html-built: 2025-07-08
+html-pages-read: 223
+source: https://github.com/hkurzweil/DS_StarterKit
+source-branch: main
+source-commit: 29b7243258e25a6d36909517e09fe7aef08fe71e
+source-commit-date: 2025-07-08
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-NC-SA 4.0 (colophon: names BY-SA 4.0 but says the licence does not allow commercial use, so the conditions of both are kept; copyright line the template's 2020-2024 You, no year)
+
+history:
+2026-12-01  added to the catalog from the live book (223 pages) and source at 29b7243; html built 2025-07-08; status OK

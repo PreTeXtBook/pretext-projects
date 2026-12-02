@@ -1,0 +1,15 @@
+# Catalog status of rich-REA
+
+entry: rich-REA
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://www.cs.utexas.edu/%7Ednp/frege/
+html-built: 2022-09-05
+html-pages-read: 334
+source: none found
+document-id: unknown (no source)
+licence-as-read: all rights reserved (colophon)
+
+history:
+2026-12-01  added to the catalog from the live book (334 pages); html built 2022-09-05; status OK

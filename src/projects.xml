@@ -1,5 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="staab-MEE.xml"/>
+    <xi:include href="mohlenkamp-GP.xml"/>
+    <xi:include href="clifton-FGM.xml"/>
+    <xi:include href="kurzweil-DSSK.xml"/>
+    <xi:include href="lapp-AST.xml"/>
+    <xi:include href="ezzat-ULUN.xml"/>
+    <xi:include href="vanzee-SDPPP.xml"/>
+    <xi:include href="dahma-BM.xml"/>
+    <xi:include href="ruskey-VD.xml"/>
+    <xi:include href="davies-TAP.xml"/>
+    <xi:include href="rich-REA.xml"/>
+    <xi:include href="demirbas-PLP.xml"/>
+    <xi:include href="eisworth-NPT.xml"/>
+    <xi:include href="lyons-NJC.xml"/>
+    <xi:include href="hoang-STDMCS.xml"/>
+    <xi:include href="grassl-MDM.xml"/>
+    <xi:include href="eisworth-MST.xml"/>
+    <xi:include href="turcotte-MD.xml"/>
+    <xi:include href="gibbons-LLA.xml"/>
+    <xi:include href="horvath-LNCDM.xml"/>
     <xi:include href="jungic-IRT.xml"/>
     <xi:include href="nordstrom-IP.xml"/>
     <xi:include href="ernst-IDM.xml"/>

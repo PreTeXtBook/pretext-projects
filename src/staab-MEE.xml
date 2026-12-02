@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="staab-MEE" updated="2026-12-01">
+    <title>Mathematics for Elementary Educators</title>
+    <subtitle>The foundational mathematics for future teachers</subtitle>
+    <author>
+        <displayname>Peter Staab</displayname>
+        <affiliation>Fitchburg State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/pstaabp/math-for-elementary-education-book"
+        html="https://pstaabp.github.io/math-for-elementary-education-book/"
+        />
+    <onesentence>The foundational mathematics for future elementary teachers: numbers, models, mental math, algorithms, factors and primes, fractions, ratios and percents, integers and decimals.</onesentence>
+</project>

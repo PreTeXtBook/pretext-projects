@@ -1,0 +1,15 @@
+# Catalog status of clifton-FGM
+
+entry: clifton-FGM
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://www.blakefarman.phd/Fostering-Growth-Mindsets-Implementing-Standards-Based-Grading-in-College-Algebra/
+html-built: 2025-12-21
+html-pages-read: 13
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (13 pages); html built 2025-12-21; status OK

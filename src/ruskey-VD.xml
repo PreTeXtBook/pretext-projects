@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ruskey-VD" updated="2026-12-01">
+    <title>Venn Diagrams</title>
+    <subtitle>A Mathematical Survey</subtitle>
+    <author url="https://webhome.cs.uvic.ca/~ruskey/">
+        <displayname>Frank Ruskey</displayname>
+        <affiliation>University of Victoria</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/ruskey-frank/VD_Book"
+        html="https://ruskey-frank.github.io/VD_Book/"
+        />
+    <onesentence>A mathematical survey of Venn diagrams: their graphs, symmetric diagrams, geometric variations, generalizations and open problems.</onesentence>
+</project>
