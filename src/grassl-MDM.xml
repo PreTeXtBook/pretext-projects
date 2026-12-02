@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="grassl-MDM" updated="2026-12-01">
+    <title>More Discrete Mathematics</title>
+    <subtitle>via Graph Theory</subtitle>
+    <author>
+        <displayname>Richard Grassl</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <author url="http://math.oscarlevin.com">
+        <displayname>Oscar Levin</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.3"
+        pub-year="2018"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        html="https://discrete.openmathbooks.org/more/"
+        />
+    <onesentence>A second course in discrete mathematics through graph theory: basic and advanced combinatorics, graphs and additional topics, with projects.</onesentence>
+    <features
+        hints="yes"
+        solutions="yes"
+        />
+</project>
