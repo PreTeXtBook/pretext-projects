@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="pong-ES" updated="2026-12-01">
+    <title>Elementary Statistics</title>
+    <author>
+        <displayname>Wai Yan Pong</displayname>
+    </author>
+    <license
+        code="all-rights"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/wypong/statbook"
+        html="https://wypong.github.io/statbook/"
+        />
+    <onesentence>Elementary statistics: data types and displays, center and spread, linear regression, probability, discrete random variables, binomial and normal distributions, and onward to inference.</onesentence>
+</project>

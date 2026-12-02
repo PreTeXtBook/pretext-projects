@@ -1,0 +1,20 @@
+# Catalog status of pong-ES
+
+entry: pong-ES
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://wypong.github.io/statbook/
+html-built: 2026-09-06
+html-pages-read: 109
+source: https://github.com/wypong/statbook
+source-branch: main
+source-commit: 4e6f4332f1dbddffda397a75a6b714db7705d793
+source-commit-date: 2026-10-25
+source-main: source/main.ptx
+document-id: elementarystatistics
+licence-as-read: none stated (source: copyright 2026 Wai Yan Pong, "being developed as an open PreTeXt textbook")
+phase-note: the source calls it a book being developed
+
+history:
+2026-12-01  added to the catalog from the live book (109 pages) and source at 4e6f433; html built 2026-09-06; status OK
