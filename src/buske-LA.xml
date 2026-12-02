@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="buske-LA" updated="2026-12-01">
+    <title>Linear Algebra</title>
+    <author>
+        <displayname>Dale Buske</displayname>
+        <affiliation>St. Cloud State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/drbuske/linearalgebra"
+        html="https://drbuske.github.io/linearalgebra/"
+        />
+    <onesentence>A linear algebra text adapted from David Austin's Understanding Linear Algebra: systems, vectors and matrices, invertibility and bases, eigenvalues, vector spaces, orthogonality and least squares, with Sage.</onesentence>
+</project>
