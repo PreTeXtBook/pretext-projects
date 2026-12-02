@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="margalit-ILA" updated="2026-12-01">
+    <title>Interactive Linear Algebra</title>
+    <author>
+        <displayname>Dan Margalit</displayname>
+        <affiliation>Vanderbilt University</affiliation>
+    </author>
+    <author>
+        <displayname>Joseph Rabinoff</displayname>
+        <affiliation>Duke University</affiliation>
+    </author>
+    <author>
+        <displayname>Hunter Lehmann</displayname>
+        <affiliation>Georgia Institute of Technology</affiliation>
+    </author>
+    <author>
+        <displayname>Chris Jankowski</displayname>
+        <affiliation>Georgia Institute of Technology</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.3"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/hunterlehmann/ILA-UE"
+        html="https://hunterlehmann.github.io/ILA-UE/ila/"
+        />
+    <onesentence>An interactive first course in linear algebra with many interactive figures: systems of equations in algebra and geometry, linear transformations and matrix algebra, determinants, eigenvalues and orthogonality.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

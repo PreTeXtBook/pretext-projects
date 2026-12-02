@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="margalit-ILA.xml"/>
     <xi:include href="greicius-EVS.xml"/>
     <xi:include href="lapp-DLA.xml"/>
     <xi:include href="davis-CLA.xml"/>
