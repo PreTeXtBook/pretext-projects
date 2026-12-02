@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="chih-TBS" updated="2026-12-01">
+    <title>Team Based Statistics</title>
+    <author url="mailto:tien.chih.math@gmail.com">
+        <displayname>Tien Chih</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/tienchih/tbil-stats"
+        html="https://tienchih.github.io/tbil-stats/"
+        />
+    <onesentence>Introductory statistics for team-based inquiry learning, with activities, explorations and interactive exercises.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>
