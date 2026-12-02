@@ -1,0 +1,17 @@
+# Catalog status of menz-CET
+
+entry: menz-CET
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://www.sfu.ca/math-coursenotes/Math%20157%20Course%20Notes/
+html-built: 2020-07-13
+html-pages-read: 67
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-NC-SA 4.0 (link on the pages; no copyright line read)
+course-note: the address is math-coursenotes/Math 157 Course Notes
+credits: an SFU Open Educational Resources Grant; converted to PreTeXt with help from David Farmer (acknowledgements)
+
+history:
+2026-12-01  added to the catalog from the live book (67 pages); html built 2020-07-13; status OK

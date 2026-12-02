@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="safranski-CIIEM" updated="2026-12-01">
+    <title>Calc II Extra Material</title>
+    <subtitle>Not included in Active Calculus</subtitle>
+    <author>
+        <displayname>Chrissy Safranski</displayname>
+        <affiliation>Franciscan University of Steubenville</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/tanaquil18/calciiwriting"
+        html="https://tanaquil18.github.io/calciiwriting/"
+        />
+    <onesentence>Extra material for a Calculus II course that uses Active Calculus: partial fractions and trigonometric integrals.</onesentence>
+</project>

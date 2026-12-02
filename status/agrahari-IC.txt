@@ -1,0 +1,19 @@
+# Catalog status of agrahari-IC
+
+entry: agrahari-IC
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://gyagr7.github.io/Calculus-I/
+html-built: 2026-11-26
+html-pages-read: 56
+source: https://github.com/gyagr7/Calculus-I
+source-branch: main
+source-commit: 18dd2c0dc0284dda2a80e2cb96e97fc1c3e34df5
+source-commit-date: 2026-11-26
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (56 pages) and source at 18dd2c0; html built 2026-11-26; status OK

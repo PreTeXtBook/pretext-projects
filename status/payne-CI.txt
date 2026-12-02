@@ -1,0 +1,19 @@
+# Catalog status of payne-CI
+
+entry: payne-CI
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://mathprof337.github.io/wssu-calc1/
+html-built: 2026-08-14
+html-pages-read: 79
+source: https://github.com/mathprof337/wssu-calc1
+source-branch: main
+source-commit: e984599dcefce995707aff33e2474fb560aad1fb
+source-commit-date: 2026-08-14
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (79 pages) and source at e984599; html built 2026-08-14; status OK

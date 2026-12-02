@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kersey-CI" updated="2026-12-01">
+    <title>Calculus I</title>
+    <subtitle>MATH 131 Spring 2026</subtitle>
+    <author url="mailto:elizabeth.kersey@unco.edu">
+        <displayname>Elizabeth Kersey</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/ekersey10/kerseycalc1sp26"
+        html="https://ekersey10.github.io/kerseycalc1sp26/"
+        />
+    <onesentence>The course site of MATH 131, Calculus I, at the University of Northern Colorado, Spring 2026: syllabus with learning targets, course documents and in-class activities.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

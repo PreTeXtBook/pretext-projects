@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="epstein-CIII" updated="2026-12-01">
+    <title>Calculus III</title>
+    <subtitle>In-Class Activities</subtitle>
+    <author>
+        <displayname>Jonathan Epstein</displayname>
+        <affiliation>McDaniel College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/jme2103/calc3activities"
+        html="https://jme2103.github.io/calc3activities/"
+        />
+    <onesentence>In-class activities for Calculus III at McDaniel College: multivariable and vector functions, partial derivatives, multiple integrals and the fundamental theorems of vector calculus.</onesentence>
+</project>

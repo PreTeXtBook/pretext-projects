@@ -1,0 +1,19 @@
+# Catalog status of moynihan-CI
+
+entry: moynihan-CI
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://mmoynihan5.github.io/MATH219Fall2026/course/
+html-built: 2026-09-13
+html-pages-read: 2
+source: https://github.com/mmoynihan5/MATH219Fall2026
+source-branch: main
+source-commit: 166e28a30c37ca3f889b82b8ca50b686224676d7
+source-commit-date: 2026-09-13
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (2 pages) and source at 166e28a; html built 2026-09-13; status OK

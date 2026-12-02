@@ -1,0 +1,16 @@
+# Catalog status of fitch-CIA
+
+entry: fitch-CIA
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: http://www.math.uaa.alaska.edu/~afmaf/classes/math251/lessons/
+html-built: 2026-11-25
+html-pages-read: 62
+source: none found
+document-id: unknown (no source)
+licence-as-read: GFDL 1.2 (colophon, 2020 Mark Fitch)
+edition: Fall 2025
+
+history:
+2026-12-01  added to the catalog from the live book (62 pages); html built 2026-11-25; status OK

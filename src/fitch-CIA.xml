@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fitch-CIA" updated="2026-12-01">
+    <title>Calculus I: Activities</title>
+    <author>
+        <displayname>Mark A. Fitch</displayname>
+        <affiliation>University of Alaska Anchorage</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.2"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="worksheets"
+        />
+    <sites
+        html="http://www.math.uaa.alaska.edu/~afmaf/classes/math251/lessons/"
+        />
+    <onesentence>Class activities for Calculus I (Math 251) at the University of Alaska Anchorage: limits, derivatives and their uses, integrals and special functions.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

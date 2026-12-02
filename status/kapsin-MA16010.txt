@@ -1,0 +1,18 @@
+# Catalog status of kapsin-MA16010
+
+entry: kapsin-MA16010
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://nkapsin-purdue.github.io/MA-16010_Fall_2026/
+html-built: 2026-08-26
+html-pages-read: 6
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+source-note: the repository https://github.com/nkapsin-purdue/MA-16010_Fall_2026 holds no PreTeXt source on the branch read
+credits: adapted from notes by Geoffrey Baring (introduction)
+author-note: the author is named in the title only
+
+history:
+2026-12-01  added to the catalog from the live book (6 pages); html built 2026-08-26; status OK

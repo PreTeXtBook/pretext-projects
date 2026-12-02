@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="moynihan-CI" updated="2026-12-01">
+    <title>Calculus I</title>
+    <subtitle>MATH 219 Fall 2026</subtitle>
+    <author>
+        <displayname>Matthew Moynihan</displayname>
+        <affiliation>Framingham State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/mmoynihan5/MATH219Fall2026"
+        html="https://mmoynihan5.github.io/MATH219Fall2026/course/"
+        />
+    <onesentence>The syllabus of MATH 219, Calculus I, at Framingham State University, Fall 2026.</onesentence>
+</project>

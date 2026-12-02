@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="goldstein-FSVC" updated="2026-12-01">
+    <title>Functions and single-variable calculus</title>
+    <subtitle>A course resource for Math 218</subtitle>
+    <author>
+        <displayname>Ellen Goldstein</displayname>
+        <affiliation>Boston College</affiliation>
+    </author>
+    <author>
+        <displayname>Aaron Greicius</displayname>
+        <affiliation>Northwestern University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/agreicius/218"
+        html="https://agreicius.github.io/218/"
+        />
+    <onesentence>A course resource for Math 218, functions and single-variable calculus, in two parts, with notation, definitions, theory, examples and exercises.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        webwork="yes"
+        />
+</project>

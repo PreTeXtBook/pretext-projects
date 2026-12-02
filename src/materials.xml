@@ -1,5 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="kapsin-MA16010.xml"/>
+    <xi:include href="agrahari-IC.xml"/>
+    <xi:include href="goldstein-FSVC.xml"/>
+    <xi:include href="allen-FCIII.xml"/>
+    <xi:include href="cacic-ECII.xml"/>
+    <xi:include href="tran-DC.xml"/>
+    <xi:include href="machado-CNII.xml"/>
+    <xi:include href="silva-CNI.xml"/>
+    <xi:include href="silva-CMV.xml"/>
+    <xi:include href="silva-CMII.xml"/>
+    <xi:include href="lymberopoulos-CI.xml"/>
+    <xi:include href="kydoniatis-CIIIN.xml"/>
+    <xi:include href="epstein-CIII.xml"/>
+    <xi:include href="fitch-CIA.xml"/>
+    <xi:include href="moynihan-CI.xml"/>
+    <xi:include href="payne-CI.xml"/>
+    <xi:include href="kersey-CI.xml"/>
+    <xi:include href="menz-CET.xml"/>
+    <xi:include href="lemesurier-C3.xml"/>
+    <xi:include href="safranski-CIIEM.xml"/>
     <xi:include href="magyar-C2.xml"/>
     <xi:include href="maccombs-C1.xml"/>
     <xi:include href="stephenson-C1.xml"/>
