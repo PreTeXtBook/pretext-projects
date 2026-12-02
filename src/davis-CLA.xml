@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="davis-CLA" updated="2026-12-01">
+    <title>Coordinated Linear Algebra</title>
+    <author>
+        <displayname>Anna Davis</displayname>
+        <affiliation>Ohio Dominican University</affiliation>
+    </author>
+    <author>
+        <displayname>Paul Zachlin</displayname>
+        <affiliation>Lakeland Community College</affiliation>
+    </author>
+    <author>
+        <displayname>Allan Donsig</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <author>
+        <displayname>Levi Heath</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <author>
+        <displayname>Mikkel Munkholm</displayname>
+        <affiliation>University of Nebraska-Lincoln</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://mathbooks.unl.edu/LinearAlgebra/"
+        />
+    <onesentence>A first course in linear algebra: linear systems, vectors, matrices, vector spaces, determinants, eigenvalues and eigenvectors, and orthogonality.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        />
+</project>
