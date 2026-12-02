@@ -1,0 +1,16 @@
+# Catalog status of hack-IIP
+
+entry: hack-IIP
+kind: book
+status: OK
+checked: 2026-12-01
+html: https://neuralcoder3.github.io/prog2-book/
+html-built: 2024-08-04
+html-pages-read: 116
+source: none found
+document-id: unknown (no source)
+licence-as-read: CC BY-SA 4.0 (colophon)
+source-note: the repository https://github.com/neuralcoder3/prog2-book holds no PreTeXt source on its default branch
+
+history:
+2026-12-01  added to the catalog from the live book (116 pages); html built 2024-08-04; status OK

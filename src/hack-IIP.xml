@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hack-IIP" updated="2026-12-01">
+    <title>An Introduction to Imperative Programming</title>
+    <author>
+        <displayname>Sebastian Hack</displayname>
+        <affiliation>Saarland University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2012"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        html="https://neuralcoder3.github.io/prog2-book/"
+        />
+    <onesentence>Imperative programming from the machine up: number representation and MIPS assembly, C and its memory model, program correctness, data structures, and objects in Java.</onesentence>
+</project>
