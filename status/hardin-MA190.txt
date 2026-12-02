@@ -1,0 +1,19 @@
+# Catalog status of hardin-MA190
+
+entry: hardin-MA190
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://jasonahardin.github.io/MA-190-Precalculus-Summer2026/course/
+html-built: 2026-07-07
+html-pages-read: 5
+source: https://github.com/jasonahardin/MA-190-Precalculus-Summer2026
+source-branch: main
+source-commit: ad8e22edd809d83005cac2c8cb58bade07fd8bfa
+source-commit-date: 2026-07-07
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (5 pages) and source at ad8e22e; html built 2026-07-07; status OK

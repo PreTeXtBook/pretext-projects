@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="pcc-MTH112" updated="2026-12-01">
+    <title>Lab Manual for MTH 112</title>
+    <subtitle>Precalculus II: Trigonometry</subtitle>
+    <author>
+        <displayname>Mathematics Faculty</displayname>
+        <affiliation>Portland Community College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="lab-manual"
+        />
+    <sites
+        source="https://github.com/miranda-ramsey/mth112-lab-manual"
+        html="https://miranda-ramsey.github.io/mth112-lab-manual/"
+        />
+    <onesentence>The lab manual for MTH 112, Precalculus II: Trigonometry, at Portland Community College: the unit circle, periodic functions, trigonometric identities and further applications of trigonometry.</onesentence>
+    <features
+        reading-questions="yes"
+        />
+</project>

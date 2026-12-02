@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="chih-M346" updated="2026-12-01">
+    <title>Linear Optimization</title>
+    <subtitle>MATH 346 Spring 2026</subtitle>
+    <author url="https://tienchih.github.io">
+        <displayname>Tien Chih</displayname>
+        <affiliation>Oxford College of Emory University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/tienchih/Spring2026"
+        html="https://tienchih.github.io/Spring2026/course/"
+        />
+    <onesentence>The syllabus of Math 346, Linear Optimization, at Oxford College of Emory University, Spring 2026.</onesentence>
+</project>

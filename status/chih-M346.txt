@@ -1,0 +1,19 @@
+# Catalog status of chih-M346
+
+entry: chih-M346
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://tienchih.github.io/Spring2026/course/
+html-built: 2026-01-09
+html-pages-read: 5
+source: https://github.com/tienchih/Spring2026
+source-branch: main
+source-commit: 2f2412d6ea90e50821337dd0d08d37c661055fe4
+source-commit-date: 2026-01-09
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (5 pages) and source at 2f2412d; html built 2026-01-09; status OK

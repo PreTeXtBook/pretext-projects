@@ -1,0 +1,20 @@
+# Catalog status of pcc-MTH111
+
+entry: pcc-MTH111
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://miranda-ramsey.github.io/mth111-lab-notebook/
+html-built: 2026-02-13
+html-pages-read: 27
+source: https://github.com/miranda-ramsey/mth111-lab-notebook
+source-branch: main
+source-commit: 8a28a3f1f7c479bb4ad1cf9639414571ba99f610
+source-commit-date: 2026-02-13
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-NC-SA 4.0 (colophon, 2025 Portland Community College)
+credits: Scot Leavitt, project lead; Miranda Ramsey, PreTeXt conversion; Shane Horner, Ross Kouzes and Scot Leavitt, contributing authors; and additional contributors (colophon)
+
+history:
+2026-12-01  added to the catalog from the live book (27 pages) and source at 8a28a3f; html built 2026-02-13; status OK

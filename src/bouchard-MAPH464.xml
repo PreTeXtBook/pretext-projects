@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bouchard-MAPH464" updated="2026-12-01">
+    <title>MA PH 464 - Group Theory in Physics</title>
+    <subtitle>Lecture Notes</subtitle>
+    <author>
+        <displayname>Vincent Bouchard</displayname>
+        <affiliation>University of Alberta</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="physics"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/vincentbouc/MAPH364"
+        html="https://vincentbouc.github.io/MAPH364/"
+        />
+    <onesentence>Lecture notes for MA PH 464, Group Theory in Physics, at the University of Alberta: groups and representations, characters, Lie groups and Lie algebras and their representations, with applications from crystallography to the Lorentz and Poincaré groups and the Standard Model.</onesentence>
+</project>

@@ -1,0 +1,20 @@
+# Catalog status of valera-P201
+
+entry: valera-P201
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://valeraml.github.io/phys201notes/
+html-built: 2024-04-12
+html-pages-read: 28
+source: https://github.com/valeraml/phys201notes
+source-branch: main
+source-commit: 9f477875bfb8f6ce1f3c805b2cd3e6d7de0e82e1
+source-commit-date: 2024-04-30
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+document-id-note: the source has the template's placeholder changeme
+
+history:
+2026-12-01  added to the catalog from the live book (28 pages) and source at 9f47787; html built 2024-04-12; status OK

@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="charnley-M1070.xml"/>
+    <xi:include href="hardin-MA190.xml"/>
+    <xi:include href="hardin-MA180.xml"/>
+    <xi:include href="pcc-MTH112.xml"/>
+    <xi:include href="pcc-MTH111.xml"/>
+    <xi:include href="funk-M1300.xml"/>
+    <xi:include href="demoulpied-CA.xml"/>
+    <xi:include href="hallas-MTH108.xml"/>
+    <xi:include href="hindeleh-MTH110.xml"/>
+    <xi:include href="ramsey-MTH20.xml"/>
+    <xi:include href="bouchard-MAPH464.xml"/>
+    <xi:include href="rosa-P1760.xml"/>
+    <xi:include href="valera-P201.xml"/>
+    <xi:include href="minenkova-M350.xml"/>
+    <xi:include href="chih-M346.xml"/>
+    <xi:include href="gazda-UM4MA234.xml"/>
+    <xi:include href="machado-TN.xml"/>
     <xi:include href="tully-doyle-MC.xml"/>
     <xi:include href="breuer-M3170.xml"/>
     <xi:include href="tengely-LNC.xml"/>

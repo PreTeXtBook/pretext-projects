@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ramsey-MTH20" updated="2026-12-01">
+    <title>Activity Workbook for MTH 20</title>
+    <subtitle>Fundamentals of Mathematics</subtitle>
+    <author url="https://www.pcc.edu/staff/miranda-ramsey/">
+        <displayname>Miranda Ramsey</displayname>
+        <affiliation>Portland Community College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/miranda-ramsey/mth20-workbook"
+        html="https://miranda-ramsey.github.io/mth20-workbook/"
+        />
+    <onesentence>An activity workbook for MTH 20, Fundamentals of Mathematics, at Portland Community College: integers, fractions and rational numbers, with printable worksheets, group games, problem sets and reviews.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="demoulpied-CA" updated="2026-12-01">
+    <title>College Algebra</title>
+    <subtitle>Colorado State University</subtitle>
+    <author>
+        <displayname>Jason DeMoulpied</displayname>
+        <affiliation>Colorado State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/demoulpied/CSU-CollegeAlgebra"
+        html="https://demoulpied.github.io/CSU-CollegeAlgebra/"
+        />
+    <onesentence>College Algebra at Colorado State University: quantities and functions, linear functions, polynomial and rational functions, and exponential and logarithmic functions.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>

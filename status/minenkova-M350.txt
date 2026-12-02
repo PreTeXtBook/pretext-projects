@@ -1,0 +1,19 @@
+# Catalog status of minenkova-M350
+
+entry: minenkova-M350
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://minenkovaa.github.io/M350/course/
+html-built: 2026-11-16
+html-pages-read: 29
+source: https://github.com/minenkovaa/M350
+source-branch: main
+source-commit: 2c40025c8d3bbd8c8375118924d49e94d3949e6b
+source-commit-date: 2026-11-16
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-01  added to the catalog from the live book (29 pages) and source at 2c40025; html built 2026-11-16; status OK

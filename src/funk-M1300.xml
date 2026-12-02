@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="funk-M1300" updated="2026-12-01">
+    <title>College Algebra</title>
+    <subtitle>MATH 1300, 1320</subtitle>
+    <author>
+        <displayname>Taran Funk</displayname>
+        <affiliation>University of Nebraska at Omaha</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/thfunk/UNO-MATH-1300"
+        html="https://thfunk.github.io/UNO-MATH-1300/"
+        />
+    <onesentence>Notes for College Algebra, MATH 1300 and 1320, at the University of Nebraska at Omaha, organised by learning objectives: foundations, linear functions, composition and transformation, exponential and logarithmic functions, quadratic and higher polynomial functions, and rational functions.</onesentence>
+</project>

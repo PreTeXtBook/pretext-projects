@@ -1,0 +1,19 @@
+# Catalog status of demoulpied-CA
+
+entry: demoulpied-CA
+kind: course materials
+status: OK
+checked: 2026-12-01
+html: https://demoulpied.github.io/CSU-CollegeAlgebra/
+html-built: 2025-09-24
+html-pages-read: 29
+source: https://github.com/demoulpied/CSU-CollegeAlgebra
+source-branch: main
+source-commit: bd3f9a5ee573be092bfba61f972fb8ae7595f7bc
+source-commit-date: 2025-09-24
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (colophon, 2024 Jason DeMoulpied)
+
+history:
+2026-12-01  added to the catalog from the live book (29 pages) and source at bd3f9a5; html built 2025-09-24; status OK

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hallas-MTH108" updated="2026-12-01">
+    <title>Algebra - Stretch I</title>
+    <subtitle>MTH 108</subtitle>
+    <author>
+        <displayname>Jamie Hallas</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/jay-hallas/gvsu-mth108"
+        html="https://jay-hallas.github.io/gvsu-mth108/course/"
+        />
+    <onesentence>The course site of MTH 108, Algebra - Stretch I, at Grand Valley State University: course documents, notes, in-class activities, learning target practice and homework.</onesentence>
+    <features
+        answers="yes"
+        worksheets="yes"
+        />
+</project>
