@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="yoshiwara-IA" updated="2026-12-01">
+    <title>Intermediate Algebra</title>
+    <subtitle>Functions and Graphs</subtitle>
+    <author url="https://yoshiwarabooks.org/">
+        <displayname>Katherine Yoshiwara</displayname>
+        <affiliation>Los Angeles Pierce College</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.2"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/byoshiwara/int-algebra"
+        html="https://byoshiwara.github.io/int-algebra/"
+        />
+    <onesentence>Intermediate algebra through modeling and problem solving: linear and quadratic models, functions and their graphs, powers and roots, exponential functions, polynomial and rational functions, and more.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        />
+</project>
