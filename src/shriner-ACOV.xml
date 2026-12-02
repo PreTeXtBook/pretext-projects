@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="shriner-ACOV" updated="2026-12-01">
+    <title>Advanced Calculus of One Variable</title>
+    <subtitle>Math 317, Spring 2026</subtitle>
+    <author url="mailto:jeffrey.shriner@colostate.edu">
+        <displayname>Jeff Shriner</displayname>
+        <affiliation>Colorado State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="course-site"
+        />
+    <sites
+        html="https://jshriner6.github.io/math317-SP2026/"
+        source="https://github.com/jshriner6/math317-SP2026"
+        />
+    <onesentence>The site of Math 317, Advanced Calculus of One Variable, at Colorado State University, Spring 2026: syllabus, notes, and portfolio problems.</onesentence>
+</project>
