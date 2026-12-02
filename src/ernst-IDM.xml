@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ernst-IDM" updated="2026-12-01">
+    <title>Introduction to Discrete Mathematics</title>
+    <author url="http://danaernst.com/">
+        <displayname>Dana C. Ernst</displayname>
+    </author>
+    <author>
+        <displayname>John W. Hagood</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="http://danaernst.com/NAUDiscreteMathematics/"
+        />
+    <onesentence>An inquiry-based introduction to discrete mathematics: counting, functions, permutations and combinations, the binomial theorem, pigeonholes, inclusion and exclusion, induction, recurrences and graphs.</onesentence>
+</project>
