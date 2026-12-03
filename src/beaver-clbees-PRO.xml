@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="beaver-clbees-PRO" updated="2026-12-02">
+    <title>Probability</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/beaver-clbees/Probability"
+        html="https://beaver-clbees.github.io/Probability/"
+        />
+    <onesentence>Worksheets for a probability course: counting methods, conditional probability and Bayes' theorem, independent events, discrete and continuous random variables, expected values, the binomial distribution and moment generating functions.</onesentence>
+</project>

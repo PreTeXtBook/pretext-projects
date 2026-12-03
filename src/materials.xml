@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="beaver-clbees-PRO.xml"/>
     <xi:include href="boujaida-PD.xml"/>
     <xi:include href="gvmth100-MTH108.xml"/>
     <xi:include href="atchison-MATH123.xml"/>
