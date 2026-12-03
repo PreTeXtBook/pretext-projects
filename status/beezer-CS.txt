@@ -1,0 +1,15 @@
+# Catalog status of beezer-CS
+
+entry: beezer-CS
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://buzzard.pugetsound.edu/cs/
+html-built: 2019-01-21
+html-pages-read: 23
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+
+history:
+2026-12-02  added to the catalog from the live book (23 pages); html built 2019-01-21; status OK

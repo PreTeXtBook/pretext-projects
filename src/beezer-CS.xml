@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="beezer-CS" updated="2026-12-02">
+    <title>Combinatorial Sage</title>
+    <author url="https://buzzard.pugetsound.edu/">
+        <displayname>Robert A. Beezer</displayname>
+        <affiliation>U of Puget Sound</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        html="https://buzzard.pugetsound.edu/cs/"
+        />
+    <onesentence>An introduction to the productive use of the Sage library in combinatorics: basic and advanced counting, permutations, combinations and ordered partitions, the birthday problem, block designs and graph theory.</onesentence>
+</project>
