@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="clements-ADAD" updated="2026-12-02">
+    <title>Applications of Data and AI for Development</title>
+    <author>
+        <displayname>Lily Clements</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/pretextbooks/ai-for-development"
+        html="https://pretextbooks.github.io/ai-for-development/"
+        />
+    <onesentence>A course on data and artificial intelligence in development: how AI affects development, proxy variables and feedback loops, hype and harm, how AI is built and governed, better data, the people behind AI, community-centred AI, and stress-testing an idea.</onesentence>
+</project>
