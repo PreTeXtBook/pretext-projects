@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hitchman-GCTG" updated="2026-12-02">
+    <title>GCT Guide</title>
+    <author url="https://www.linfield.edu/faculty/mhitchm.html">
+        <displayname>Michael P. Hitchman</displayname>
+        <affiliation>Linfield University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        html="https://mphitchman.com/gctguide/"
+        />
+    <onesentence>An activity guide to Geometry with an Introduction to Cosmic Topology, with Sage cells for complex numbers and transformations of the extended plane, GeoGebra constructions in Euclidean, hyperbolic and elliptic geometry, and worksheets for group or independent work.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
