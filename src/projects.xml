@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="idems-PSC.xml"/>
     <xi:include href="idems-SRM.xml"/>
     <xi:include href="idems-RMC.xml"/>
     <xi:include href="idems-RMDG.xml"/>
