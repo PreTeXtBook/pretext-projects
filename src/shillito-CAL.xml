@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="shillito-CAL" updated="2026-12-02">
+    <title>Calculus</title>
+    <subtitle>Small Changes, Big Ideas</subtitle>
+    <author>
+        <displayname>Bill Shillito</displayname>
+        <affiliation>Oglethorpe University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/bill-j-shillito/calculus-scbi"
+        html="https://bill-j-shillito.github.io/calculus-scbi/online/"
+        />
+    <onesentence>A calculus text in progress, from describing change (differentiation and its applications, integration, differential equations and limits) to harnessing infinity (analytic geometry, area and volume, and beyond).</onesentence>
+</project>
