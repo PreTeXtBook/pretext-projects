@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="stern-LSRI" updated="2026-12-02">
+    <title>Learning Statistics with R-Instat</title>
+    <subtitle>An Introduction to Statistics with R-Instat for Beginners</subtitle>
+    <author>
+        <displayname>Roger Stern</displayname>
+    </author>
+    <author>
+        <displayname>Lily Clements</displayname>
+    </author>
+    <author>
+        <displayname>Rodgers Maragia</displayname>
+    </author>
+    <author>
+        <displayname>Armstrong Opondo</displayname>
+    </author>
+    <author>
+        <displayname>Joseph Baya</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/pretextbooks/lsrinstat"
+        html="https://pretextbooks.github.io/lsrinstat/"
+        />
+    <onesentence>An introduction to statistics with R-Instat for beginners: research design, getting started with R-Instat and R, descriptive statistics and graphs, basic programming, probability, estimation, hypothesis testing, categorical data, comparing means, regression, ANOVA, and Bayesian statistics.</onesentence>
+</project>
