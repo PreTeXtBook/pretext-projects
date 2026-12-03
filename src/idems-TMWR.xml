@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-TMWR" updated="2026-12-02">
+    <title>Tidy Modeling with R</title>
+    <author>
+        <displayname>Max Kuhn</displayname>
+    </author>
+    <author url="http://juliasilge.com/">
+        <displayname>Julia Silge</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="statistics"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/TMwR"
+        html="https://pretextbooks.github.io/TMwR/"
+        />
+    <onesentence>Modeling with tidymodels in R: a tidyverse primer, data spending, fitting models with parsnip, workflows, feature engineering with recipes, judging model effectiveness, resampling, tuning, explaining models, and ensembles.</onesentence>
+</project>
