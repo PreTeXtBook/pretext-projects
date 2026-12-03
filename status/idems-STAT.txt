@@ -1,0 +1,21 @@
+# Catalog status of idems-STAT
+
+entry: idems-STAT
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/osbooks-statistics/
+html-built: 2026-06-04
+html-pages-read: 189
+source: https://github.com/pretextbooks/osbooks-statistics
+source-branch: main
+source-commit: ae8d16c2b1ffca149842c99a8815eb7c98e857b3
+source-commit-date: 2026-06-04
+source-main: pretext/source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY 4.0 (creativecommons.org/licenses/by/4.0)
+credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
+copyright-note: ©2013–2026 OpenStax
+
+history:
+2026-12-02  added to the catalog from the live book (189 pages) and source at ae8d16c; html built 2026-06-04; status OK

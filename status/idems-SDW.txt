@@ -1,0 +1,20 @@
+# Catalog status of idems-SDW
+
+entry: idems-SDW
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/statisticsdonewrong/
+html-built: 2026-05-01
+html-pages-read: 41
+source: https://github.com/pretextbooks/statisticsdonewrong
+source-branch: main
+source-commit: 690386361ed0cd46a58dd88c88d875607a636147
+source-commit-date: 2026-05-01
+source-main: pretext/source/main.ptx
+document-id: statistics-done-wrong
+licence-as-read: CC BY 3.0 (creativecommons.org/licenses/by/3.0, creativecommons.org/licenses/by-nc/2.5)
+credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
+
+history:
+2026-12-02  added to the catalog from the live book (41 pages) and source at 6903863; html built 2026-05-01; status OK

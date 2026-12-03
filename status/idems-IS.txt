@@ -1,0 +1,21 @@
+# Catalog status of idems-IS
+
+entry: idems-IS
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/introductory-statistics/
+html-built: 2026-11-12
+html-pages-read: 100
+source: https://github.com/pretextbooks/introductory-statistics
+source-branch: master
+source-commit: 981c4e106a59774f8bc16693cf941b36be8f02b2
+source-commit-date: 2026-11-12
+source-main: pretext/source/main.ptx
+document-id: introductory-statistics
+licence-as-read: CC BY-SA 3.0 United States (colophon and note)
+credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
+title-note: the PreTeXt edition's title page reads Introductory Statistics; its note calls it a conversion of OpenIntro Statistics, Fourth Edition
+
+history:
+2026-12-02  added to the catalog from the live book (100 pages) and source at 981c4e1; html built 2026-11-12; status OK

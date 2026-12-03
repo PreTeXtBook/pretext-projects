@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="clements-PRA" updated="2026-12-02">
+    <title>Principles of Responsible AI</title>
+    <subtitle>In a Kenyan Context</subtitle>
+    <author>
+        <displayname>Lily Clements</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/pretextbooks/responsible-ai"
+        html="https://pretextbooks.github.io/responsible-ai/"
+        />
+    <onesentence>Principles of responsible AI in a Kenyan context: demystifying AI, the illusion of autonomy, misuse and misinterpretation, bias and where it comes from, core principles, responsibility, and putting them into practice.</onesentence>
+</project>

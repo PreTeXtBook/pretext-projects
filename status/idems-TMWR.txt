@@ -1,0 +1,20 @@
+# Catalog status of idems-TMWR
+
+entry: idems-TMWR
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/TMwR/
+html-built: 2026-06-05
+html-pages-read: 31
+source: https://github.com/pretextbooks/TMwR
+source-branch: main
+source-commit: 0038203508b9a1ba2b4d32135308e3ef49341dd2
+source-commit-date: 2026-06-05
+source-main: pretext/source/main.ptx
+document-id: tmwr
+licence-as-read: none stated
+credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
+
+history:
+2026-12-02  added to the catalog from the live book (31 pages) and source at 0038203; html built 2026-06-05; status OK

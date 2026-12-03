@@ -1,0 +1,20 @@
+# Catalog status of idems-RRUR
+
+entry: idems-RRUR
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/Reproducible-Research-Using-R/
+html-built: 2026-05-06
+html-pages-read: 178
+source: https://github.com/pretextbooks/Reproducible-Research-Using-R
+source-branch: main
+source-commit: 70b02c9d9f900e2e035a8cb59f46fe2ea6af9485
+source-commit-date: 2026-05-06
+source-main: pretext/source/main.ptx
+document-id: reproducible-research-using-r
+licence-as-read: CC BY 4.0 (creativecommons.org/licenses/by/4.0)
+credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
+
+history:
+2026-12-02  added to the catalog from the live book (178 pages) and source at 70b02c9; html built 2026-05-06; status OK

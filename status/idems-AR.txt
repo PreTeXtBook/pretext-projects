@@ -1,0 +1,20 @@
+# Catalog status of idems-AR
+
+entry: idems-AR
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/adv-r/
+html-built: 2026-05-26
+html-pages-read: 50
+source: https://github.com/pretextbooks/adv-r
+source-branch: master
+source-commit: 265f0a4512172c01a851931f03a395a589f7f2a3
+source-commit-date: 2026-05-26
+source-main: pretext/source/main.ptx
+document-id: advanced-r
+licence-as-read: CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0)
+credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
+
+history:
+2026-12-02  added to the catalog from the live book (50 pages) and source at 265f0a4; html built 2026-05-26; status OK

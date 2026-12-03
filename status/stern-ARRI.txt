@@ -1,0 +1,19 @@
+# Catalog status of stern-ARRI
+
+entry: stern-ARRI
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/r-instat-book/
+html-built: 2026-11-12
+html-pages-read: 44
+source: https://github.com/pretextbooks/r-instat-book
+source-branch: main
+source-commit: 3bfc4bb3326f9b045b32f1526cd02df79e6a2ac4
+source-commit-date: 2026-11-12
+source-main: pretext/source/main.ptx
+document-id: learning-statistics-r-instat
+licence-as-read: none stated
+
+history:
+2026-12-02  added to the catalog from the live book (44 pages) and source at 3bfc4bb; html built 2026-11-12; status OK

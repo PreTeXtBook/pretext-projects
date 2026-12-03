@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-LDLS" updated="2026-12-02">
+    <title>Lies, Damned Lies, or Statistics</title>
+    <subtitle>How to Tell the Truth with Statistics</subtitle>
+    <author url="https://poritz.net/jonathan">
+        <displayname>Jonathan A. Poritz</displayname>
+        <affiliation>Colorado State University, Pueblo</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2017"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/pretextbooks/lies-damned-statistics"
+        html="https://pretextbooks.github.io/lies-damned-statistics/"
+        />
+    <onesentence>How to tell the truth with statistics: one-variable and bivariate descriptive statistics, linear regression, probability, gathering good data, and basic inferences.</onesentence>
+</project>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-BMLR" updated="2026-12-02">
+    <title>Beyond Multiple Linear Regression</title>
+    <subtitle>Applied Generalized Linear Models and Multilevel Models in R</subtitle>
+    <author>
+        <displayname>Paul Roback</displayname>
+        <affiliation>St. Olaf College</affiliation>
+    </author>
+    <author>
+        <displayname>Julie Legler</displayname>
+        <affiliation>St. Olaf College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        />
+    <character
+        subject="statistics"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/BeyondMLR"
+        html="https://pretextbooks.github.io/BeyondMLR/"
+        />
+    <onesentence>Applied generalized linear models and multilevel models in R, beyond least squares: likelihoods, distribution theory, Poisson and logistic regression, correlated data, and multilevel models for longitudinal and other data.</onesentence>
+</project>

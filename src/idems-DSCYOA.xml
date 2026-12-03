@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-DSCYOA" updated="2026-12-02">
+    <title>Data and Statistics: A Choose Your Own Adventure</title>
+    <subtitle>An Interactive Journey Through Statistical Concepts</subtitle>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/pretextbooks/choose-your-adventure"
+        html="https://pretextbooks.github.io/choose-your-adventure/"
+        />
+    <onesentence>An interactive journey through statistical concepts in which the reader chooses the path, as in a choose-your-own-adventure book.</onesentence>
+</project>

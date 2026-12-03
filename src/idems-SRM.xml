@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-SRM" updated="2026-12-02">
+    <title>Scientific Research and Methodology</title>
+    <subtitle>An introduction to quantitative research and statistics</subtitle>
+    <author>
+        <displayname>Peter K. Dunn</displayname>
+        <affiliation>University of the Sunshine Coast</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2024"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/SRM-Textbook"
+        html="https://pretextbooks.github.io/SRM-Textbook/"
+        />
+    <onesentence>An introduction to quantitative research and statistics: research questions, research design and ethics, sampling and validity, collecting and summarising data, statistical inference, tests of proportions and means, and correlation and regression.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        reading-questions="yes"
+        videos="yes"
+        />
+</project>

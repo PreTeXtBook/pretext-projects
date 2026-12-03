@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-IDSSPA" updated="2026-12-02">
+    <title>Introduction to Data Science</title>
+    <subtitle>Statistics and Prediction Algorithms Through Case Studies</subtitle>
+    <author>
+        <displayname>Rafael A. Irizarry</displayname>
+        <affiliation>Harvard University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        />
+    <character
+        subject="statistics"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/dsbook-part-2"
+        html="https://pretextbooks.github.io/dsbook-part-2/"
+        />
+    <onesentence>Statistics and prediction algorithms through case studies: summary statistics, probability, statistical inference, linear models, high-dimensional data, and machine learning.</onesentence>
+</project>

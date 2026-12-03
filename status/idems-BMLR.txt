@@ -1,0 +1,20 @@
+# Catalog status of idems-BMLR
+
+entry: idems-BMLR
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/BeyondMLR/
+html-built: 2026-05-07
+html-pages-read: 108
+source: https://github.com/pretextbooks/BeyondMLR
+source-branch: master
+source-commit: 0d2cdd0b84b2da3b5c324849c2788362a7ea79b4
+source-commit-date: 2026-05-07
+source-main: pretext/source/main.ptx
+document-id: beyond-mlr
+licence-as-read: CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0)
+credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
+
+history:
+2026-12-02  added to the catalog from the live book (108 pages) and source at 0d2cdd0; html built 2026-05-07; status OK

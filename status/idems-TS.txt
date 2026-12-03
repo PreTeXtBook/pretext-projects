@@ -1,0 +1,20 @@
+# Catalog status of idems-TS
+
+entry: idems-TS
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/ThinkStats/
+html-built: 2026-06-22
+html-pages-read: 162
+source: https://github.com/pretextbooks/ThinkStats
+source-branch: v3
+source-commit: 09b1674b94a2c70f6c93255dc85ab7d687c6fd1e
+source-commit-date: 2026-06-22
+source-main: pretext/source/main.ptx
+document-id: think-stats-3
+licence-as-read: CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0)
+credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
+
+history:
+2026-12-02  added to the catalog from the live book (162 pages) and source at 09b1674; html built 2026-06-22; status OK

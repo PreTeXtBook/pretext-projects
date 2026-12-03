@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-PSC" updated="2026-12-02">
+    <title>Probability and Statistics Cookbook</title>
+    <subtitle>A Comprehensive Mathematical Reference</subtitle>
+    <author url="mailto:matthias@berkeley.edu">
+        <displayname>Matthias Vallentin</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2017"
+        />
+    <character
+        subject="statistics"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/stat-cookbook"
+        html="https://pretextbooks.github.io/stat-cookbook/"
+        />
+    <onesentence>A compact mathematical reference for probability and statistics: distributions, probability theory, random variables, expectation and variance, inequalities, generating functions, convergence, and statistical and parametric inference and hypothesis testing.</onesentence>
+</project>

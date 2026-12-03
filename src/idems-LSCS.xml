@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-LSCS" updated="2026-12-02">
+    <title>Learning Statistics with CogStat</title>
+    <subtitle>A Tutorial for Psychology Students and Other Beginners</subtitle>
+    <author>
+        <displayname>Danielle J. Navarro</displayname>
+        <affiliation>University of New South Wales</affiliation>
+    </author>
+    <author>
+        <displayname>Róbert Fodor</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2022"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/lsc"
+        html="https://pretextbooks.github.io/lsc/"
+        />
+    <onesentence>A tutorial in statistics with CogStat for psychology students and other beginners: basic concepts, automatic statistical analysis, exploring variables and pairs of variables, probability, sampling and estimation, and hypothesis tests.</onesentence>
+</project>

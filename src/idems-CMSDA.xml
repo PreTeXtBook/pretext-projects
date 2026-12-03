@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-CMSDA" updated="2026-12-02">
+    <title>Crime Mapping and Spatial Data Analysis using R</title>
+    <author>
+        <displayname>Juanjo Medina</displayname>
+    </author>
+    <author>
+        <displayname>Reka Solymosi</displayname>
+    </author>
+    <license
+        code="public"
+        />
+    <character
+        subject="statistics"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/crime_mapping"
+        html="https://pretextbooks.github.io/crime_mapping/"
+        />
+    <onesentence>Crime mapping and spatial data analysis with R: first crime maps, geospatial operations, rates and counts, thematic mapping and cartographic design, time, point patterns, crime along networks, and spatial dependence and regression.</onesentence>
+</project>

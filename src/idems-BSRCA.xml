@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-BSRCA" updated="2026-12-02">
+    <title>Basic Statistics Using R for Crime Analysis</title>
+    <author>
+        <displayname>Jaeyong Choi</displayname>
+        <affiliation>West Chester University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/using-r-for-crime-analysis"
+        html="https://pretextbooks.github.io/using-r-for-crime-analysis/"
+        />
+    <onesentence>Basic statistics for crime analysis in R: crime data and RStudio, graphics, new variables and summaries, central tendency and variability, reliability of scales, chi-squared and t-tests, and analysis of variance.</onesentence>
+</project>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="lynn-FWP" updated="2026-12-02">
+    <title>Fundamentals of Web Programming</title>
+    <subtitle>The PreTeXt Interactive Edition</subtitle>
+    <author>
+        <displayname>Bradley N. Miller</displayname>
+        <affiliation>Runestone Academy</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/melissa-lynn/webfundamentals"
+        html="https://melissa-lynn.github.io/webfundamentals/"
+        />
+    <onesentence>A project-based introduction to web programming: the World Wide Web, HTML, publishing in the cloud, CSS, JavaScript, dynamic web applications, web APIs, CGI, the Flask framework, SQL, and frameworks for database applications.</onesentence>
+</project>

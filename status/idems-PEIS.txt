@@ -1,0 +1,21 @@
+# Catalog status of idems-PEIS
+
+entry: idems-PEIS
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/practical-ext-of-intro-stats-in-psy-using-R/
+html-built: 2026-05-21
+html-pages-read: 21
+source: https://github.com/pretextbooks/practical-ext-of-intro-stats-in-psy-using-R
+source-branch: master
+source-commit: 6b4d25b8af800b2e17afd385534c2b06622373b2
+source-commit-date: 2026-05-21
+source-main: pretext/source/main.ptx
+document-id: practical-ext-of-intro-stats-in-psy-using-r
+licence-as-read: CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0)
+credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
+subtitle-note: the source's subtitle is a sentence describing the book; left out
+
+history:
+2026-12-02  added to the catalog from the live book (21 pages) and source at 6b4d25b; html built 2026-05-21; status OK

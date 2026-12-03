@@ -1,0 +1,20 @@
+# Catalog status of idems-RMDG
+
+entry: idems-RMDG
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/rmarkdown-book/
+html-built: 2026-05-20
+html-pages-read: 39
+source: https://github.com/pretextbooks/rmarkdown-book
+source-branch: main
+source-commit: de0e41febe6d6f0b7a13deece5312e4ea654b448
+source-commit-date: 2026-05-20
+source-main: pretext/source/main.ptx
+document-id: rmarkdown-definitive-guide
+licence-as-read: CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0)
+credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
+
+history:
+2026-12-02  added to the catalog from the live book (39 pages) and source at de0e41f; html built 2026-05-20; status OK

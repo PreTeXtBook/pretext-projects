@@ -1,0 +1,23 @@
+# Catalog status of lynn-FWP
+
+entry: lynn-FWP
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://melissa-lynn.github.io/webfundamentals/
+html-built: 2026-05-23
+html-pages-read: 99
+source: https://github.com/melissa-lynn/webfundamentals
+source-branch: main
+source-commit: c686b1986b62341181dae6d57b05114d81099de5
+source-commit-date: 2026-09-04
+source-main: source/main.ptx
+document-id: changeme
+document-id-clash: diez-AHSS
+licence-as-read: CC BY-SA 4.0 (colophon words and link, ©2020–2024 Brad Miller)
+credits: PreTeXt version on Melissa Lynn's GitHub account (melissa-lynn); the original, in Runestone's earlier format, is runestone.academy/ns/books/published/webfundamentals (RunestoneInteractive/webfundamentals)
+name-note: the title page reads "Brad Miller and Friends"; entered as Bradley N. Miller, as in Bradley N. Miller's other entries
+phase-note: the source keeps the template's document-id "changeme" and website "My Website"; two pages the book links to do not exist
+
+history:
+2026-12-02  added to the catalog from the live book (99 pages) and source at c686b19; html built 2026-05-23; status OK

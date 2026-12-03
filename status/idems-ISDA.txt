@@ -1,0 +1,21 @@
+# Catalog status of idems-ISDA
+
+entry: idems-ISDA
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/introstats/
+html-built: 2026-07-11
+html-pages-read: 9
+source: https://github.com/pretextbooks/introstats
+source-branch: main
+source-commit: 8a7de45a6162c0f307df5e30bf0773409167251d
+source-commit-date: 2026-07-11
+source-main: pretext/source/main.ptx
+document-id: tidy-text-mining
+document-id-clash: clements-IWD
+licence-as-read: CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0)
+credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
+
+history:
+2026-12-02  added to the catalog from the live book (9 pages) and source at 8a7de45; html built 2026-07-11; status OK

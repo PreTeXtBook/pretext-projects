@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-ST21" updated="2026-12-02">
+    <title>Statistical Thinking for the 21st Century</title>
+    <subtitle>A Systematic Way of Thinking About Data</subtitle>
+    <author>
+        <displayname>Russell A. Poldrack</displayname>
+        <affiliation>Stanford University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC"
+        version="4.0"
+        pub-year="2019"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/statsthinking21-core"
+        html="https://pretextbooks.github.io/statsthinking21-core/"
+        />
+    <onesentence>A systematic way of thinking about data: working with, summarizing and visualizing data, fitting models, probability, sampling and resampling, hypothesis testing, effect sizes, Bayesian statistics, and modeling categorical and continuous relationships.</onesentence>
+</project>

@@ -1,0 +1,20 @@
+# Catalog status of idems-CMSDA
+
+entry: idems-CMSDA
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/crime_mapping/
+html-built: 2026-06-26
+html-pages-read: 123
+source: https://github.com/pretextbooks/crime_mapping
+source-branch: master
+source-commit: 743f0136872771c550a60f5cdf6012a799289851
+source-commit-date: 2026-06-26
+source-main: pretext/source/main.ptx
+document-id: crime-mapping-spatial-data-analysis
+licence-as-read: the note on the PreTeXt edition: the original work is licensed under "a Creative Commons 1.0 Universal License", linked to the CC0 1.0 public domain dedication; the colophon keeps the template's CC BY-SA 4.0 words with "2025 Juanjo Medina and Reka Solymosi"
+credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
+
+history:
+2026-12-02  added to the catalog from the live book (123 pages) and source at 743f013; html built 2026-06-26; status OK

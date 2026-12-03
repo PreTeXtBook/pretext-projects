@@ -1,0 +1,20 @@
+# Catalog status of idems-BSRCA
+
+entry: idems-BSRCA
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/using-r-for-crime-analysis/
+html-built: 2026-06-05
+html-pages-read: 69
+source: https://github.com/pretextbooks/using-r-for-crime-analysis
+source-branch: main
+source-commit: c9b25c615cf69b2c9574302be524a34ded3995ff
+source-commit-date: 2026-06-05
+source-main: pretext/source/main.ptx
+document-id: basic-statistics-using-r-crime-analysis
+licence-as-read: CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0)
+credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
+
+history:
+2026-12-02  added to the catalog from the live book (69 pages) and source at c9b25c6; html built 2026-06-05; status OK

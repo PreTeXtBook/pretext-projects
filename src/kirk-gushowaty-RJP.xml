@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kirk-gushowaty-RJP" updated="2026-12-02">
+    <title>Research Judgement in Practice</title>
+    <subtitle>Lessons from Twenty Years of Supporting Agroecological Research in the Sahel</subtitle>
+    <author>
+        <displayname>Rachel Kirk-Gushowaty</displayname>
+    </author>
+    <author>
+        <displayname>Roger Stern</displayname>
+    </author>
+    <author>
+        <displayname>David Stern</displayname>
+    </author>
+    <author>
+        <displayname>Lucie Hazelgrove-Planel</displayname>
+    </author>
+    <author>
+        <displayname>Lily Clements</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="statistics"
+        level="research"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/pretextbooks/Mixed-Research-Methods-for-Agroecology"
+        html="https://pretextbooks.github.io/Mixed-Research-Methods-for-Agroecology/"
+        />
+    <onesentence>Lessons from twenty years of supporting agroecological research in the Sahel: worthwhile questions, design as a choice, comparisons and measurement, levels and variation, adaptive studies, farmer-managed research, and helping researchers take the next step.</onesentence>
+</project>
