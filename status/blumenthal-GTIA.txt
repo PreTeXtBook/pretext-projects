@@ -1,0 +1,20 @@
+# Catalog status of blumenthal-GTIA
+
+entry: blumenthal-GTIA
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://amblumenthal.github.io/GameTheoryDiscoveryApproach/
+html-built: 2026-02-05
+html-pages-read: 19
+source: https://github.com/amblumenthal/GameTheoryDiscoveryApproach
+source-branch: main
+source-commit: 99dee3a35927c7e9ac36fe0ba013d9402645ab40
+source-commit-date: 2026-01-14
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0)
+relation-note: a book of its own beside nordstrom-IGT (Jennifer Firkins Nordstrom's Introduction to Game Theory, still built in 2026): different co-author, structure and subtitle
+
+history:
+2026-12-02  added to the catalog from the live book (19 pages) and source at 99dee3a; html built 2026-02-05; status OK
