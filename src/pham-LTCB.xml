@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="pham-LTCB" updated="2026-12-02" xml:lang="vi-VN">
+    <title>Lập Trình Cơ Bản</title>
+    <subtitle>Dành Cho Người Mới Bắt Đầu</subtitle>
+    <author url="https://github.com/VinhPhmCng">
+        <displayname>Phạm Công Vinh</displayname>
+    </author>
+    <translation of="pham-BP">
+        <translator url="https://github.com/VinhPhmCng">
+            <displayname>Phạm Công Vinh</displayname>
+        </translator>
+    </translation>
+    <license
+        code="GFDL"
+        version="1.3"
+        pub-year="2024"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/vinhphmcng/lap-trinh-co-ban-article"
+        html="https://vinhphmcng.github.io/lap-trinh-co-ban-article/"
+        />
+    <onesentence>Bài viết nhập môn về những khái niệm cơ bản nhất của lập trình dành cho người mới bắt đầu, từ kiểu dữ liệu, câu lệnh điều kiện và vòng lặp đến hàm, cấu trúc dữ liệu và lớp, mỗi phần đều có video. ("Basic Programming: For Complete Beginners")</onesentence>
+    <features
+        videos="yes"
+        />
+</project>
