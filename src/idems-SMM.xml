@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-SMM" updated="2026-12-02">
+    <title>Statistics Minus the Maths</title>
+    <author>
+        <displayname>Nathan Favero</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="4.0"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/minus-the-math"
+        html="https://pretextbooks.github.io/minus-the-math/"
+        />
+    <onesentence>Statistics explained without mathematics: graphs and statistics for describing variables and relationships, estimation, probability and sampling distributions, hypothesis testing, comparing means, and regression.</onesentence>
+</project>
