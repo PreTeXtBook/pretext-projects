@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="loreaux-LMR" updated="2026-12-02">
+    <title>Logic and Mathematical Reasoning</title>
+    <subtitle>an introduction to proof writing</subtitle>
+    <author url="https://www.siue.edu/~jloreau/">
+        <displayname>Jireh Loreaux</displayname>
+        <affiliation>Southern Illinois University Edwardsville</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://www.siue.edu/~jloreau/courses/math-223/notes/intro-proofs-book.html"
+        />
+    <onesentence>Notes for MATH 223, an introduction to proof writing: logic and proofs, set theory, relations and partitions, and functions, with homework, exam reviews and their solutions.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

@@ -1,0 +1,17 @@
+# Catalog status of loreaux-LMR
+
+entry: loreaux-LMR
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://www.siue.edu/~jloreau/courses/math-223/notes/intro-proofs-book.html
+html-built: 2018-04-24
+html-pages-read: 42
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+read-note: read in Chrome on 2026-12-02: the server refuses automated reading (HTTP 403) but serves the book's pages when addressed directly
+author-note: no author on the pages (the front matter is empty); the notes are on Jireh Loreaux's university pages, under the course MATH 223
+
+history:
+2026-12-02  added to the catalog from the live book (42 pages, read in Chrome); html built 2018-04-24; status OK
