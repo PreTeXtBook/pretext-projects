@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="doob-MATH1220" updated="2019-06-20">
-    <title>University of Manitoba Math1220 Linear Algebra</title>
+    <title>Manitoba linear algebra</title>
     <author url="mailto:MichaelDoob@UManitoba.ca">
         <displayname>Michael Doob</displayname>
         <affiliation>U of Manitoba</affiliation>
@@ -16,7 +16,7 @@
         phase="ready"
         />
     <sites
-        html="http://linearalgebra.math.umanitoba.ca/math1220"
+        html="https://mblinalg.math.umanitoba.ca/"
         />
     <onesentence>
         A highly tailored linear algebra book to be used at the University
