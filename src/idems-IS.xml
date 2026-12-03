@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-IS" updated="2026-12-02">
+    <title>Introductory Statistics</title>
+    <author url="mailto:david@openintro.org">
+        <displayname>David M. Diez</displayname>
+    </author>
+    <author url="mailto:mine@openintro.org">
+        <displayname>Mine Çetinkaya-Rundel</displayname>
+        <affiliation>Duke University</affiliation>
+    </author>
+    <author url="mailto:chris@openintro.org">
+        <displayname>Christopher D. Barr</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="3.0"
+        pub-year="2015"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/introductory-statistics"
+        html="https://pretextbooks.github.io/introductory-statistics/"
+        />
+    <onesentence>OpenIntro Statistics, fourth edition, converted from its LaTeX source: data, summarizing data, probability, distributions of random variables, foundations for inference, inference for categorical and numerical data, and linear, multiple and logistic regression.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
