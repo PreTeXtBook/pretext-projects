@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-LSR" updated="2026-12-02">
+    <title>Learning Statistics with R</title>
+    <subtitle>A Tutorial for Psychology Students and Other Beginners</subtitle>
+    <author>
+        <displayname>Danielle J. Navarro</displayname>
+        <affiliation>University of New South Wales</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2011"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/rbook"
+        html="https://pretextbooks.github.io/rbook/"
+        />
+    <onesentence>A tutorial in statistics with R for psychology students and other beginners: research design, getting started with R, descriptive statistics and graphs, data handling and programming, probability and estimation, hypothesis testing, comparing means, regression, ANOVA, and Bayesian statistics.</onesentence>
+</project>
