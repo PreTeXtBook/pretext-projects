@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="uco-KID" updated="2026-12-02">
+    <title>KidsGetMath</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="primary"
+        kind="worksheets"
+        />
+    <sites
+        html="https://ucomath.github.io/ucomo/"
+        />
+    <onesentence>Activities for the KidsGetMath summer program of the University of Central Oklahoma: logic and proofs, a paper airplane experiment, games and other hands-on mathematics.</onesentence>
+</project>
