@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ruff-LSCT" updated="2026-12-02">
+    <title>L&amp;S Cat Theory</title>
+    <subtitle>Attempted solutions to "Conceptual Mathematics" by Lawvere and Schanuel</subtitle>
+    <author url="https://mathstodon.xyz/@suburbanlion">
+        <displayname>Ryan Ruff</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2023"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/rruff82/LS-Categories"
+        html="https://rruff82.github.io/LS-Categories/"
+        />
+    <onesentence>Attempted solutions to the exercises of Lawvere and Schanuel's Conceptual Mathematics: the category of sets, the algebra of composition, categories of structured sets and universal mapping properties.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
