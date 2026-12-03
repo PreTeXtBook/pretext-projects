@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-SIDS" updated="2026-12-02">
+    <title>Statistical Inference via Data Science</title>
+    <subtitle>A ModernDive into R and the Tidyverse (Second Edition)</subtitle>
+    <author url="https://chester.rbind.io/">
+        <displayname>Chester Ismay</displayname>
+    </author>
+    <author url="https://rudeboybert.rbind.io/">
+        <displayname>Albert Y. Kim</displayname>
+    </author>
+    <author>
+        <displayname>Arturo Valdivia</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/ModernDive_book"
+        html="https://pretextbooks.github.io/ModernDive_book/"
+        />
+    <onesentence>ModernDive, second edition: data in R, visualization, wrangling and tidy data, simple and multiple regression, sampling, estimation and bootstrapping, hypothesis testing, inference for regression, and telling stories with data.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>
