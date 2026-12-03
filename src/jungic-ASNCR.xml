@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="jungic-ASNCR" updated="2026-12-02">
+    <title>Adventures of Small Number</title>
+    <subtitle>Classroom Resources</subtitle>
+    <author url="https://www.sfu.ca/~vjungic/">
+        <displayname>Veselin Jungić</displayname>
+        <affiliation>Simon Fraser University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2021"
+        />
+    <character
+        subject="math"
+        level="primary"
+        phase="ready"
+        />
+    <sites
+        html="https://www.sfu.ca/~vjungic/SN-Guide/"
+        />
+    <onesentence>Classroom guides to twelve of the Adventures of Small Number stories of the Math Catcher Outreach Program, each story with ways to use it from elementary school counting puzzles to high school topics such as arithmetic progressions and number bases.</onesentence>
+</project>
