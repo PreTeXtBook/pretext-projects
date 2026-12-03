@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="levin-PFI" updated="2026-12-02">
+    <title>PreTeXt for Instructors</title>
+    <author url="https://math.oscarlevin.com/">
+        <displayname>Oscar Levin</displayname>
+        <affiliation>University of Northern Colorado</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="doc"
+        phase="develop"
+        />
+    <sites
+        html="https://pfi.mathtech.org/tutorial/"
+        />
+    <onesentence>A guide for instructors to making course materials in PreTeXt: setup, workflow, organization, course components, content, publishing, managing a project and converting to PreTeXt.</onesentence>
+</project>
