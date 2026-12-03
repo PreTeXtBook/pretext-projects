@@ -15,5 +15,7 @@ source-main: source/main.ptx
 document-id: changeme
 licence: CC BY-SA 3.0 (the book states no licence; entry left as it was)
 
+name-note: David M. Diez and Christopher D. Barr written in full, as OpenIntro's books give the names (the entry had David Diez and Chris Barr)
 history:
 2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2024-09-02; source at a881354; status OK
+2026-12-02  David M. Diez and Christopher D. Barr written in full, the same as in idems-IS
