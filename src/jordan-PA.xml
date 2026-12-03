@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="jordan-PA" updated="2026-12-02">
+    <title>Palladium Algebra</title>
+    <author url="https://pcc.edu/staff/alex-jordan">
+        <displayname>Alex Jordan</displayname>
+    </author>
+    <license
+        code="all-rights"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/alex-jordan/palladium"
+        html="https://alex-jordan.github.io/palladium/"
+        />
+    <onesentence>An algebra text built from ORCCA content: linear and quadratic equations and functions, rational and radical expressions and equations, and a review of basic algebra, with WeBWorK exercises.</onesentence>
+    <features
+        solutions="yes"
+        reading-questions="yes"
+        webwork="yes"
+        videos="yes"
+        />
+</project>

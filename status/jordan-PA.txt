@@ -1,0 +1,20 @@
+# Catalog status of jordan-PA
+
+entry: jordan-PA
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://alex-jordan.github.io/palladium/
+html-built: 2026-09-11
+html-pages-read: 47
+source: https://github.com/alex-jordan/palladium
+source-branch: main
+source-commit: 656fdc42cad20bdb63d4978327c68b50be643948
+source-commit-date: 2026-07-18
+source-main: src/palladium.ptx
+document-id: none in the source
+licence-as-read: none stated (the copyright notice, 2026 Alex Jordan, says only that the book uses openly licensed content from ORCCA)
+author-note: no author on the title page; the source's copyright notice names Alex Jordan, whose account publishes it
+
+history:
+2026-12-02  added to the catalog from the live book (47 pages) and source at 656fdc4; html built 2026-09-11; status OK
