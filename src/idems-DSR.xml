@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-DSR" updated="2026-12-02">
+    <title>Data Science</title>
+    <subtitle>A First Introduction</subtitle>
+    <author>
+        <displayname>Tiffany Timbers</displayname>
+    </author>
+    <author>
+        <displayname>Trevor Campbell</displayname>
+    </author>
+    <author>
+        <displayname>Melissa Lee</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2022"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/introduction-to-datascience"
+        html="https://pretextbooks.github.io/introduction-to-datascience/"
+        />
+    <onesentence>Data Science: A First Introduction in R and the tidyverse: reading, cleaning and wrangling data, visualization, classification, regression, clustering, statistical inference, and collaboration with version control and Jupyter.</onesentence>
+</project>

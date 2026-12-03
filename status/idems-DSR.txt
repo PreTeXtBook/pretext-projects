@@ -1,0 +1,20 @@
+# Catalog status of idems-DSR
+
+entry: idems-DSR
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/introduction-to-datascience/
+html-built: 2026-06-01
+html-pages-read: 25
+source: https://github.com/pretextbooks/introduction-to-datascience
+source-branch: main
+source-commit: b1c17419345394342870a9325bb3a384c71125df
+source-commit-date: 2026-07-03
+source-main: pretext/source/main.ptx
+document-id: introduction-to-datascience
+licence-as-read: CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0)
+credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
+
+history:
+2026-12-02  added to the catalog from the live book (25 pages) and source at b1c1741; html built 2026-06-01; status OK
