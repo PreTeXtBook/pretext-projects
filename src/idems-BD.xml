@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-BD" updated="2026-12-02">
+    <title>bookdown</title>
+    <subtitle>Authoring Books and Technical Documents with R Markdown</subtitle>
+    <author>
+        <displayname>Yihui Xie</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        />
+    <character
+        subject="cs"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/bookdown"
+        html="https://pretextbooks.github.io/bookdown/"
+        />
+    <onesentence>The guide to the bookdown package for writing books and technical documents with R Markdown: components, output formats, customization, editing and publishing.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
