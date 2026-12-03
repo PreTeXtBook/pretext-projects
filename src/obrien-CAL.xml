@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="obrien-CAL" updated="2026-12-02">
+    <title>Calculus</title>
+    <subtitle>Sequences, series, differentiation and integration</subtitle>
+    <author url="https://www.mmu.ac.uk/science-engineering/staff/computing-maths/staff/profile/dr-killian-obrien">
+        <displayname>Killian O'Brien</displayname>
+        <affiliation>Manchester Metropolitan University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/killianobrien/mycalc"
+        html="https://killianobrien.github.io/mycalc/"
+        />
+    <onesentence>A university calculus text: sequences, series, functions, differentiation and integration.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>
