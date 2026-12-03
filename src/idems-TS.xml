@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-TS" updated="2026-12-02">
+    <title>Think Stats</title>
+    <subtitle>Exploratory Data Analysis in Python</subtitle>
+    <author url="https://allendowney.com/">
+        <displayname>Allen B. Downey</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2014"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/ThinkStats"
+        html="https://pretextbooks.github.io/ThinkStats/"
+        />
+    <onesentence>Exploratory data analysis in Python: distributions, probability mass, cumulative and density functions, modeling distributions, relationships between variables, estimation, hypothesis testing, least squares, multiple regression and time series.</onesentence>
+</project>
