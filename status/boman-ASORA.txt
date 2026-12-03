@@ -5,15 +5,18 @@ kind: book
 status: OK
 checked: 2026-12-01
 html: https://asora.budboman.com/
-html-built: 2026-06-23
+html-built: 2026-11-11 (the same edition at https://ecb5.github.io/ASORA2/; the address entered was built 2026-06-23)
 html-pages-read: 61
-source: https://github.com/ecb5/ASORA
+source: https://github.com/ecb5/ASORA2
 source-branch: main
-source-commit: c5cc91bf306a7e5242aa118d455993d9fa56426a
-source-commit-date: 2024-06-20
-source-main: source/main.ptx
+source-commit: fa58f9a027ee23be030f6c8ffe3c13b90b8e7d6a
+source-commit-date: 2026-11-11
+source-main: not found
 document-id: none in the source
-licence: CC BY-NC-SA 4.0
+licence: CC BY-NC 4.0
+edition: 2.0.2, ISBN 978-1-956862-03-4 (colophon, ©2020–2025 Eugene Boman and Robert Rogers)
+licence-as-read: the colophon's words are the template's (Creative Commons Attribution-ShareAlike 4.0); its link, the author's change from the template, points to CC BY-NC 4.0, so CC BY-NC 4.0 is entered (rule on licences)
 
 history:
 2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2026-06-23; source at c5cc91b; status OK
+2026-12-02  the second edition's title, subtitle, licence and source: the entry had the first edition's (How We Got From There To Here: A Story of Real Analysis, CC BY-NC-SA 4.0, 2014, ecb5/ASORA)
