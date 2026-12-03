@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="beezer-IWT" updated="2026-12-02">
+    <title>Integrating WeBWorK into Textbooks</title>
+    <subtitle>Sample Exercises</subtitle>
+    <author url="https://buzzard.pugetsound.edu/">
+        <displayname>Robert A. Beezer</displayname>
+        <affiliation>U of Puget Sound</affiliation>
+    </author>
+    <author url="https://pcc.edu/staff/alex-jordan">
+        <displayname>Alex Jordan</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="doc"
+        phase="ready"
+        />
+    <sites
+        html="https://runestone.academy/ns/books/published/PTXWW/"
+        />
+    <onesentence>A sample book showing how to integrate WeBWorK homework problems into content written in PreTeXt, with instructive and technical examples.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        webwork="yes"
+        />
+</project>

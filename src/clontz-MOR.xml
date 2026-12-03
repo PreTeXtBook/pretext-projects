@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="clontz-MOR" updated="2026-12-02">
+    <title>Math Outcomes Resource</title>
+    <author url="https://clontz.org">
+        <displayname>Steven Clontz</displayname>
+        <affiliation>University of South Alabama</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/stevenclontz/stem-ed-flc-2023"
+        html="https://stevenclontz.github.io/stem-ed-flc-2023/"
+        />
+    <onesentence>Learning targets for TBIL calculus, made for a STEM education faculty learning community in 2023, each target with videos and interactive examples.</onesentence>
+</project>

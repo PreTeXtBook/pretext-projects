@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kurzweil-IDSYS" updated="2026-12-02">
+    <title>Implementing Data Science in Your School</title>
+    <subtitle>The What, Why, and How</subtitle>
+    <author url="https://www.fortlewis.edu/academics/schools-departments/departments/mathematics-department/about-our-faculty/faculty-details/kurzweil">
+        <displayname>Hannah Kurzweil</displayname>
+        <affiliation>Data Science 4 Everyone</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="statistics"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/ds4e-org/datascienceoverview"
+        html="https://ds4e-org.github.io/datascienceoverview/"
+        />
+    <onesentence>A guide for schools on implementing data science: what it is and why it matters, flexible approaches to implementation, and the Data Science Learning Progressions as a framework.</onesentence>
+</project>

@@ -1,0 +1,20 @@
+# Catalog status of obrien-CAL
+
+entry: obrien-CAL
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://killianobrien.github.io/mycalc/
+html-built: 2026-12-02
+html-pages-read: 37
+source: https://github.com/killianobrien/mycalc
+source-branch: main
+source-commit: 0c4b0b01c9ef9b11e0f05580bdb211d53f7b95ac
+source-commit-date: 2026-12-02
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0)
+phase-note: built 2026-12-02, the day it was read; one exercise so far
+
+history:
+2026-12-02  added to the catalog from the live book (37 pages) and source at 0c4b0b0; html built 2026-12-02; status OK

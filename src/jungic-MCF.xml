@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="jungic-MCF" updated="2026-12-02">
+    <title>Math Catcher Festival</title>
+    <subtitle>2020 Submissions</subtitle>
+    <author url="https://www.sfu.ca/~vjungic/">
+        <displayname>Veselin Jungić</displayname>
+        <affiliation>Simon Fraser University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2021"
+        />
+    <character
+        subject="expository"
+        level="primary"
+        phase="ready"
+        />
+    <sites
+        html="https://www.sfu.ca/~vjungic/MCFestival/Output/"
+        />
+    <onesentence>Submissions to the 2020 Math Catcher Festival, a mathematics outreach program: stories and videos made by school classes, one chapter for each school.</onesentence>
+    <features
+        videos="yes"
+        />
+</project>

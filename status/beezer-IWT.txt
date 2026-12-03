@@ -1,0 +1,15 @@
+# Catalog status of beezer-IWT
+
+entry: beezer-IWT
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://runestone.academy/ns/books/published/PTXWW/
+html-built: unknown
+html-pages-read: 23
+source: none found
+document-id: unknown (no source)
+licence-as-read: all-rights  (none stated)
+
+history:
+2026-12-02  added to the catalog from the live book (23 pages); html built date unknown; status OK

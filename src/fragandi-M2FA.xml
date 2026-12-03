@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fragandi-M2FA" updated="2026-12-02">
+    <title>M2 for all</title>
+    <subtitle>maths and coding tutorials for M2</subtitle>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/fragandi/M2forall"
+        html="https://fragandi.github.io/M2forall/"
+        />
+    <onesentence>Mathematics and coding tutorials for the computer algebra system Macaulay2, with a chapter on invariant theory.</onesentence>
+</project>

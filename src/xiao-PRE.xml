@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="xiao-PRE" updated="2026-12-02">
+    <title>Precalculus</title>
+    <author url="https://xiaopv.com/">
+        <displayname>Xiao Xiao</displayname>
+        <affiliation>Utica University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="worksheets"
+        />
+    <sites
+        html="https://www.utica.edu/faculty_staff/xixiao/public/mat151/article-1.html"
+        />
+    <onesentence>Task-based worksheets for MAT 151, Precalculus: linear, quadratic, exponential and logarithmic functions and their modeling, function transformations and rational functions, and trigonometric functions.</onesentence>
+</project>

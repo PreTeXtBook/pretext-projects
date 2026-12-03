@@ -1,0 +1,20 @@
+# Catalog status of tully-doyle-CR
+
+entry: tully-doyle-CR
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://rtullydo.github.io/calculus/
+html-built: 2026-03-02
+html-pages-read: 22
+source: https://github.com/rtullydo/calculus
+source-branch: main
+source-commit: 3d8846f54865b200bbc64d1a0acb3d6e2d3d9da3
+source-commit-date: 2026-03-02
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0)
+author-note: the title page keeps the template's "You"; the account that publishes it, rtullydo, is Ryan Tully-Doyle's (tully-doyle-MC, tully-doyle-NCA, tully-doyle-NPDE)
+
+history:
+2026-12-02  added to the catalog from the live book (22 pages) and source at 3d8846f; html built 2026-03-02; status OK

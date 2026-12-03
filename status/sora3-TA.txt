@@ -1,0 +1,22 @@
+# Catalog status of sora3-TA
+
+entry: sora3-TA
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://sora-5653.github.io/tetris-and-algebra/
+html-built: 2026-02-14
+html-pages-read: 43
+source: https://github.com/sora-5653/tetris-and-algebra
+source-branch: main
+source-commit: c90f29cb67456dd1e522ef3293988a3e1e7d5c24
+source-commit-date: 2026-02-14
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY 4.0 (stated in Japanese in the colophon, "クリエイティブ・コモンズ 4.0(CC BY 4.0)", with no link)
+document-id-note: the source has the template's placeholder changeme
+name-note: the title page: "著者: Sora3" (author: Sora3)
+lang-note: the source says en-US; the book is in Japanese
+
+history:
+2026-12-02  added to the catalog from the live book (43 pages) and source at c90f29c; html built 2026-02-14; status OK

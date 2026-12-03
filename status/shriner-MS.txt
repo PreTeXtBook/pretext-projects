@@ -1,0 +1,20 @@
+# Catalog status of shriner-MS
+
+entry: shriner-MS
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://jshriner6.github.io/math-of-sustainability/
+html-built: 2025-09-16
+html-pages-read: 119
+source: https://github.com/jshriner6/math-of-sustainability
+source-branch: main
+source-commit: d43c846753866a685574e3b45f759b713a7d5799
+source-commit-date: 2025-09-16
+source-main: source/main.ptx
+document-id: Math 112
+licence-as-read: CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0)
+phase-note: the template's subtitle "Template" left out
+
+history:
+2026-12-02  added to the catalog from the live book (119 pages) and source at d43c846; html built 2025-09-16; status OK

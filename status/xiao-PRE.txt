@@ -1,0 +1,17 @@
+# Catalog status of xiao-PRE
+
+entry: xiao-PRE
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://www.utica.edu/faculty_staff/xixiao/public/mat151/article-1.html
+html-built: 2021-08-27
+html-pages-read: 8
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+read-note: read in Chrome on 2026-12-02: the server refuses automated reading (HTTP 403) but serves the book's pages when addressed directly
+author-note: no author on the pages; the pages sit under the faculty account xixiao, whose home page sends readers to xiaopv.com, the page of Xiao Xiao, Professor of Mathematics at Utica University
+
+history:
+2026-12-02  added to the catalog from the live book (8 pages, read in Chrome); html built 2021-08-27; status OK

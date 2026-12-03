@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="tully-doyle-CR" updated="2026-12-02">
+    <title>Calculus Resources</title>
+    <author url="https://rtullydo.github.io/">
+        <displayname>Ryan Tully-Doyle</displayname>
+        <affiliation>University of New Haven</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/rtullydo/calculus"
+        html="https://rtullydo.github.io/calculus/"
+        />
+    <onesentence>Calculus course resources: notes for chapter 5, quizzes and review material, with quizzes for linear algebra.</onesentence>
+</project>

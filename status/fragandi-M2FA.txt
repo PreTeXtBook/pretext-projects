@@ -1,0 +1,21 @@
+# Catalog status of fragandi-M2FA
+
+entry: fragandi-M2FA
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://fragandi.github.io/M2forall/
+html-built: 2026-09-04
+html-pages-read: 4
+source: https://github.com/fragandi/M2forall
+source-branch: main
+source-commit: 4d6aa9996230d1bde167ec0f7a690cfe9ac57e2e
+source-commit-date: 2026-09-04
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: no author on the pages; entry named for the account that publishes it
+phase-note: three pages, built 2026-09-04
+
+history:
+2026-12-02  added to the catalog from the live book (4 pages) and source at 4d6aa99; html built 2026-09-04; status OK

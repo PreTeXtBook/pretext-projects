@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="austin-AWAMD" updated="2026-12-02">
+    <title>Authoring Web-accessible Mathematical Diagrams</title>
+    <author url="https://davidaustinm.github.io/">
+        <displayname>David Austin</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <author>
+        <displayname>Volker Sorge</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="expository"
+        level="research"
+        phase="ready"
+        />
+    <sites
+        html="https://githubraw.com/zorkow/pretext/w4a2023/w4a2023/"
+        />
+    <onesentence>A paper on authoring mathematical diagrams that are accessible on the web, written for the Web for All conference in 2023.</onesentence>
+</project>

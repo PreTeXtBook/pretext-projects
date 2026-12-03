@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="sora3-TA" updated="2026-12-02" xml:lang="ja-JP">
+    <title>テトリスと代数学</title>
+    <subtitle>Algebra and its application to Tetris</subtitle>
+    <author>
+        <displayname>Sora3</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/sora-5653/tetris-and-algebra"
+        html="https://sora-5653.github.io/tetris-and-algebra/"
+        />
+    <onesentence>テトリスへの応用を題材にした代数学の入門書：集合論、群論、群作用、可換環論、圏論、付録として数学的な言い回しと位相空間論。 ("Algebra and its application to Tetris")</onesentence>
+    <features
+        answers="yes"
+        />
+</project>

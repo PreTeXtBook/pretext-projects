@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="miller-UERA" updated="2026-12-02">
+    <title>Using eBooks with Runestone Academy: The PreTeXt Interactive Edition</title>
+    <author>
+        <displayname>Bradley N. Miller</displayname>
+        <affiliation>Runestone Academy</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="doc"
+        phase="ready"
+        />
+    <sites
+        html="https://guide.runestone.academy/"
+        />
+    <onesentence>A guide for instructors using PreTeXt books on Runestone Academy: registration and courses, the instructor interface, assignments and grading, peer instruction, LTI integration and writing exercises.</onesentence>
+</project>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="walton-DE" updated="2026-12-02">
+    <title>Dynamic Exercises</title>
+    <author url="https://www.jmu.edu/mathstat/people/faculty-full-time/walton-brian.shtml">
+        <displayname>D. Brian Walton</displayname>
+        <affiliation>James Madison University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="doc"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/dbrianwalton/active-exercises"
+        html="https://dbrianwalton.github.io/active-exercises/"
+        />
+    <onesentence>How to mark up dynamic exercises in a PreTeXt document, enabled by Runestone Components in the HTML output.</onesentence>
+</project>

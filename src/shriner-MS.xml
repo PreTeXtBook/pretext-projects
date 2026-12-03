@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="shriner-MS" updated="2026-12-02">
+    <title>Mathematics of Sustainability</title>
+    <author url="mailto:jeffrey.shriner@colostate.edu">
+        <displayname>Jeff Shriner</displayname>
+        <affiliation>Colorado State University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/jshriner6/math-of-sustainability"
+        html="https://jshriner6.github.io/math-of-sustainability/"
+        />
+    <onesentence>A text for a mathematics of sustainability course, organized around measuring, flowing, connecting, changing, risking and deciding, with case studies and in-class worksheets.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

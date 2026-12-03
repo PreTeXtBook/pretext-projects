@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="rocca-OWCLA" updated="2026-12-02">
+    <title>OER - Western CT Linear Algebra</title>
+    <author url="mailto:roccac@wcsu.edu">
+        <displayname>Charles F. Rocca Jr.</displayname>
+        <affiliation>Western Connecticut State University</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.3"
+        pub-year="2017"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://sites.wcsu.edu/mbxml/OER_Linear_Alg/OER_Linear_Alg.html"
+        />
+    <onesentence>Course notes for MAT 272, Introduction to Linear Algebra, at Western Connecticut State University, used beside Hefferon's Linear Algebra: linear systems, vector spaces, linear transformations, and determinants and eigenvalues, with Sage examples and practice exams.</onesentence>
+</project>
