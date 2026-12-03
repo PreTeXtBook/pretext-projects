@@ -2,7 +2,7 @@
 <project xml:id="keller-LA" updated="2026-12-01">
     <title>Linear Algebra</title>
     <subtitle>Notes for MATH 341</subtitle>
-    <author url="http://math.mitchkeller.phd/">
+    <author url="https://appliedcombinatorics.org/appcomb/about-the-authors/">
         <displayname>Mitchel T. Keller</displayname>
         <affiliation>University of Wisconsin-Madison</affiliation>
     </author>

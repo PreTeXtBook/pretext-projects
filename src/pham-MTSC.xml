@@ -2,7 +2,7 @@
 <project xml:id="pham-MTSC" updated="2026-12-01" xml:lang="vi-VN">
     <title>Ma Trận Sơ Cấp</title>
     <subtitle>Trực Quan Hóa Và Một Số Ứng Dụng</subtitle>
-    <author>
+    <author url="https://github.com/VinhPhmCng">
         <displayname>Phạm Công Vinh</displayname>
     </author>
     <author>

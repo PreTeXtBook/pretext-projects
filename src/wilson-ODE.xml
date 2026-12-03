@@ -2,7 +2,7 @@
 <project xml:id="wilson-ODE" updated="2026-12-01">
     <title>Ordinary Differential Equations</title>
     <subtitle>Spring 2027</subtitle>
-    <author url="mailto:cory.g.wilson@occc.edu">
+    <author url="https://github.com/cg2wilson">
         <displayname>Cory Wilson</displayname>
         <affiliation>Oklahoma City Community College</affiliation>
     </author>
