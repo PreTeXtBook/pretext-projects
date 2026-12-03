@@ -1,0 +1,19 @@
+# Catalog status of kirk-gushowaty-RJP
+
+entry: kirk-gushowaty-RJP
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/Mixed-Research-Methods-for-Agroecology/
+html-built: 2026-11-17
+html-pages-read: 71
+source: https://github.com/pretextbooks/Mixed-Research-Methods-for-Agroecology
+source-branch: main
+source-commit: b763f752a49b287c94bb49ab1ba11dd2d4df8367
+source-commit-date: 2026-11-17
+source-main: pretext/source/main.ptx
+document-id: mixed-research-methods-agroecology
+licence-as-read: none stated
+
+history:
+2026-12-02  added to the catalog from the live book (71 pages) and source at b763f75; html built 2026-11-17; status OK
