@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-AQD" updated="2026-12-02">
+    <title>Answering Questions with Data</title>
+    <subtitle>Introductory Statistics for Psychology Students</subtitle>
+    <author>
+        <displayname>Matthew J. C. Crump</displayname>
+    </author>
+    <author>
+        <displayname>Danielle J. Navarro</displayname>
+        <affiliation>University of New South Wales</affiliation>
+    </author>
+    <author>
+        <displayname>Jeffrey Suzuki</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/pretextbooks/statistics"
+        html="https://pretextbooks.github.io/statistics/"
+        />
+    <onesentence>Introductory statistics for psychology students: describing data, correlation, probability, sampling and estimation, foundations of inference, t-tests, ANOVA including repeated measures and factorial designs, and simulating data.</onesentence>
+</project>
