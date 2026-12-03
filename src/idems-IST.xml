@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-IST" updated="2026-12-02">
+    <title>Introduction to Statistical Thinking</title>
+    <author>
+        <displayname>Benjamin Yakir</displayname>
+        <affiliation>The Hebrew University of Jerusalem</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="3.0"
+        pub-year="2011"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/statthink"
+        html="https://pretextbooks.github.io/statthink/"
+        />
+    <onesentence>An introduction to statistical thinking with R: sampling and data structures, descriptive statistics, probability and random variables, the normal distribution, sampling distributions, point estimation, confidence intervals, testing and regression.</onesentence>
+</project>
