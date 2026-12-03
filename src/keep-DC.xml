@@ -2,7 +2,7 @@
 <project xml:id="keep-DC" updated="2026-12-01">
     <title>Discover Calculus</title>
     <subtitle>Single-Variable Calculus Topics with Motivating Activities</subtitle>
-    <author>
+    <author url="https://www.peter-keep.com/">
         <displayname>Peter Keep</displayname>
         <affiliation>Moraine Valley Community College</affiliation>
     </author>

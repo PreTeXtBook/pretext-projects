@@ -2,7 +2,7 @@
 <project xml:id="meyer-CLA" updated="2026-12-01">
     <title>Constructing Linear Algebra</title>
     <subtitle>An Investigative Approach</subtitle>
-    <author>
+    <author url="https://sites.google.com/site/drjeffreysmeyer">
         <displayname>Jeffrey S. Meyer</displayname>
         <affiliation>University of California, Riverside</affiliation>
     </author>
