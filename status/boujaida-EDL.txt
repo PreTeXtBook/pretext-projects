@@ -17,3 +17,4 @@ licence-as-read: CC BY-SA 4.0 (licence page, 2025 Sadik Boujaida)
 
 history:
 2026-12-01  added to the catalog from the live book (15 pages) and source at 664248c; html built 2025-03-10; status OK
+2026-12-02  author link https://texbouja.github.io/ removed: the page no longer loads (GitHub's "Site not found", HTTP 404, checked 2026-12-02)
