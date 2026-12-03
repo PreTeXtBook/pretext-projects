@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-TSDS" updated="2026-12-02">
+    <title>Tidyverse Skills for Data Science</title>
+    <author>
+        <displayname>Carrie Wright</displayname>
+    </author>
+    <author>
+        <displayname>Shannon E. Ellis</displayname>
+    </author>
+    <author>
+        <displayname>Stephanie C. Hicks</displayname>
+    </author>
+    <author>
+        <displayname>Roger D. Peng</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC"
+        version="4.0"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/tidyversecourse"
+        html="https://pretextbooks.github.io/tidyversecourse/"
+        />
+    <onesentence>Data science skills in the tidyverse: importing, wrangling, visualizing and modeling data.</onesentence>
+</project>
