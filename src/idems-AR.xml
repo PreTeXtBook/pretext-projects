@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-AR" updated="2026-12-02">
+    <title>Advanced R</title>
+    <subtitle>Second Edition</subtitle>
+    <author>
+        <displayname>Hadley Wickham</displayname>
+        <affiliation>Posit, PBC</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2019"
+        />
+    <character
+        subject="cs"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/adv-r"
+        html="https://pretextbooks.github.io/adv-r/"
+        />
+    <onesentence>The second edition of Advanced R on how the R language works: names and values, vectors, subsetting, control flow, functions, environments and conditions, functional and object-oriented programming, metaprogramming, debugging, performance, and Rcpp.</onesentence>
+</project>
