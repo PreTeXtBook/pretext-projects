@@ -1,0 +1,20 @@
+# Catalog status of ramsey-LL
+
+entry: ramsey-LL
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://miranda-ramsey.github.io/latex-labs/
+html-built: 2026-02-02
+html-pages-read: 10
+source: https://github.com/miranda-ramsey/latex-labs
+source-branch: main
+source-commit: ef748f50f317910b9b49cfc1d1aacab316c6ae15
+source-commit-date: 2026-02-02
+source-main: source/main.ptx
+document-id: latexlab
+licence-as-read: none stated
+title-note: the title page writes the LaTeX logo, \(\LaTeX\) Labs
+
+history:
+2026-12-02  added to the catalog from the live book (10 pages) and source at ef748f5; html built 2026-02-02; status OK

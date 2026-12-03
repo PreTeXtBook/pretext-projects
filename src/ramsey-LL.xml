@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="ramsey-LL" updated="2026-12-02">
+    <title>LaTeX Labs</title>
+    <author>
+        <displayname>Miranda Jane Ramsey</displayname>
+        <affiliation>Portland Community College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="lab-manual"
+        />
+    <sites
+        source="https://github.com/miranda-ramsey/latex-labs"
+        html="https://miranda-ramsey.github.io/latex-labs/"
+        />
+    <onesentence>Labs introducing LaTeX on Overleaf: typesetting mathematics and symbols, figures, and drawing with TikZ.</onesentence>
+</project>
