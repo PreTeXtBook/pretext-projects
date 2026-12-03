@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="contreras-CNAJS" updated="2026-12-02" xml:lang="es-VE">
+    <title>La Casa Natal de Antonio José de Sucre</title>
+    <subtitle>De la incertidumbre a la geometría del espacio real</subtitle>
+    <author url="mailto:rommel@udo.edu.ve">
+        <displayname>Rommel J. Contreras G.</displayname>
+    </author>
+    <author>
+        <displayname>Alexander R. Castro M.</displayname>
+    </author>
+    <license
+        code="all-rights"
+        pub-year="2015"
+        />
+    <character
+        subject="expository"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://rommeljose.github.io/Casa_Natal_Sucre_22/"
+        />
+    <onesentence>Un estudio geohistórico de la casa natal de Antonio José de Sucre, de la incertidumbre de las fuentes a la geometría del espacio real; segunda edición. ("The Birthplace of Antonio José de Sucre")</onesentence>
+</project>
