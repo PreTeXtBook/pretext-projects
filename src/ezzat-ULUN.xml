@@ -2,7 +2,7 @@
 <project xml:id="ezzat-ULUN" updated="2026-12-01">
     <title>A University-Level Understanding of Number</title>
     <subtitle>with an eye towards elementary education</subtitle>
-    <author>
+    <author url="https://github.com/shannonezzat">
         <displayname>Shannon Ezzat</displayname>
         <affiliation>Cape Breton University</affiliation>
     </author>

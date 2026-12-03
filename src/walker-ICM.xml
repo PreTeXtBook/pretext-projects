@@ -2,7 +2,7 @@
 <project xml:id="walker-ICM" updated="2026-12-01">
     <title>Introduction to Coding for Math</title>
     <subtitle>From Nothing to Mathematics with Python</subtitle>
-    <author>
+    <author url="https://github.com/jerimiannwalker">
         <displayname>Jerimi Ann Walker</displayname>
         <affiliation>Moraine Valley Community College</affiliation>
     </author>

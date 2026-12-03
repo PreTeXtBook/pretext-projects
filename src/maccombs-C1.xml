@@ -2,7 +2,7 @@
 <project xml:id="maccombs-C1" updated="2026-12-01">
     <title>Calculus 1</title>
     <subtitle>MSU MTH132</subtitle>
-    <author>
+    <author url="https://github.com/maccomb1">
         <displayname>Ryan Maccombs</displayname>
         <affiliation>Michigan State University</affiliation>
     </author>
