@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="florit-SNO" updated="2026-12-02" xml:lang="it-IT">
+    <title>Snodi</title>
+    <author>
+        <displayname>Federico Florit</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/fflorit/snodi"
+        html="https://fflorit.github.io/snodi/"
+        />
+    <onesentence>Un testo di matematica in cui teoria e applicazioni procedono insieme: equazioni e disequazioni, funzioni, piano cartesiano, retta e parabola, funzioni esponenziali e logaritmiche, limiti, derivate, studio di funzione e applicazioni all’economia. ("Junctions")</onesentence>
+</project>
