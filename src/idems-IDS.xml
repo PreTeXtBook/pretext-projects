@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-IDS" updated="2026-12-02">
+    <title>Introduction to Data Science</title>
+    <subtitle>Version 3</subtitle>
+    <author>
+        <displayname>Jeffrey Stanton</displayname>
+        <affiliation>Syracuse University</affiliation>
+    </author>
+    <author>
+        <displayname>Robert W. De Graaf</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="3.0"
+        pub-year="2012"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/data-science-r"
+        html="https://pretextbooks.github.io/data-science-r/"
+        />
+    <onesentence>Version 3 of Jeffrey Stanton's introduction to data science with R: about data and its problems, getting started with R and R-Studio, sampling, big data, text and social media data, and maps, models and data mining.</onesentence>
+</project>
