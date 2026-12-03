@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-STAT" updated="2026-12-02">
+    <title>Statistics</title>
+    <subtitle>An OpenStax Resource</subtitle>
+    <author>
+        <displayname>Barbara Illowsky</displayname>
+    </author>
+    <author>
+        <displayname>Susan Dean</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="4.0"
+        pub-year="2013"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/osbooks-statistics"
+        html="https://pretextbooks.github.io/osbooks-statistics/"
+        />
+    <onesentence>The OpenStax statistics text: sampling and data, descriptive statistics, probability, discrete and continuous random variables, the normal distribution and the central limit theorem, confidence intervals, hypothesis testing, chi-square, regression and F distributions.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
