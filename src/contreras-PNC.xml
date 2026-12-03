@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="contreras-PNC" updated="2026-12-02" xml:lang="es-VE">
+    <title>El Problema de los Números Congruentes</title>
+    <subtitle>Controversia no concluida</subtitle>
+    <author url="mailto:rommel@udo.edu.ve">
+        <displayname>Rommel J. Contreras G.</displayname>
+        <affiliation>Universidad de Oriente</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="expository"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        html="https://rommeljose.github.io/numeros_congruentes/"
+        />
+    <onesentence>Un artículo sobre el problema de los números congruentes y su historia, una controversia no concluida. ("The Congruent Number Problem: An Unfinished Controversy")</onesentence>
+</project>
