@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-TB" updated="2026-12-02">
+    <title>Think Bayes</title>
+    <subtitle>Bayesian Statistics in Python</subtitle>
+    <author url="https://allendowney.com/">
+        <displayname>Allen B. Downey</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        pub-year="2021"
+        />
+    <character
+        subject="statistics"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/ThinkBayes2"
+        html="https://pretextbooks.github.io/ThinkBayes2/"
+        />
+    <onesentence>Bayesian statistics in Python: probability and Bayes's theorem, distributions, estimating proportions and counts, odds, mixtures, Poisson processes, decision analysis, testing, classification, inference, and survival analysis.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
