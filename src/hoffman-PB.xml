@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hoffman-PB" updated="2026-12-02">
+    <title>Python Basics</title>
+    <author url="mailto:hoffmanb@elms.edu">
+        <displayname>Beryl Hoffman</displayname>
+        <affiliation>Elms College</affiliation>
+    </author>
+    <author>
+        <displayname>Brian Candido</displayname>
+        <affiliation>Springfield Technical Community College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="cs"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/bhoffman0/pythonBasics"
+        html="https://bhoffman0.github.io/pythonBasics/"
+        />
+    <onesentence>An introduction to Python basics: values and input, control structures, functions, and lists and other data structures, with interactive activities.</onesentence>
+</project>

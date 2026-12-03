@@ -1,0 +1,20 @@
+# Catalog status of hoffman-PB
+
+entry: hoffman-PB
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://bhoffman0.github.io/pythonBasics/
+html-built: 2025-08-13
+html-pages-read: 15
+source: https://github.com/bhoffman0/pythonBasics
+source-branch: main
+source-commit: d0eac01d3c2ce2f0a72b0bd3e51232e7708eb0b8
+source-commit-date: 2025-08-13
+source-main: source/main.ptx
+document-id: pythonbasics
+licence-as-read: none stated
+author-note: the front page: "developed by Beryl Hoffman at Elms College and Brian Candido at Springfield Technical Community College"; Beryl Hoffman as in hoffman-CSA
+
+history:
+2026-12-02  added to the catalog from the live book (15 pages) and source at d0eac01; html built 2025-08-13; status OK
