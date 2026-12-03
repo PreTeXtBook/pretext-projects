@@ -2,7 +2,7 @@
 <project xml:id="schlickewei-M2" updated="2026-12-01">
     <title>Mathematics 2</title>
     <subtitle>Lecture notes</subtitle>
-    <author>
+    <author url="https://github.com/ulischlickewei">
         <displayname>Ulrich Schlickewei</displayname>
         <affiliation>Technische Hochschule Ingolstadt</affiliation>
     </author>
