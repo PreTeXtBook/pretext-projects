@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="giannelli-MS" updated="2026-12-02">
+    <title>Musings on SageMath</title>
+    <author>
+        <displayname>John A Giannelli</displayname>
+        <affiliation>Giannelli Limited</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="4.0"
+        pub-year="2016"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://jagiannelli.github.io/"
+        />
+    <onesentence>Musings on using SageMath across school and university mathematics: basic commands, algebra, the binomial theorem, sequences and series, coordinate geometry, exponential models, differentiation, integration and differential equations.</onesentence>
+</project>
