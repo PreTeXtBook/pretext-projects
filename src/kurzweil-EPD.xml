@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kurzweil-EPD" updated="2026-12-02">
+    <title>Educator Professional Development</title>
+    <subtitle>Onboarding to the Data Science Learning Progressions</subtitle>
+    <author url="https://www.fortlewis.edu/academics/schools-departments/departments/mathematics-department/about-our-faculty/faculty-details/kurzweil">
+        <displayname>Hannah Kurzweil</displayname>
+        <affiliation>Data Science 4 Everyone</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="statistics"
+        level="secondary"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/ds4e-org/onboardlearningprogressions"
+        html="https://ds4e-org.github.io/onboardlearningprogressions/"
+        />
+    <onesentence>Professional development modules for teachers on the Data Science Learning Progressions: data dispositions and responsibilities, creating and curating data, analysis and modeling, and drawing conclusions.</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        videos="yes"
+        />
+</project>
