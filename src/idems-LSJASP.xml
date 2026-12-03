@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-LSJASP" updated="2026-12-02">
+    <title>Learning Statistics with JASP</title>
+    <subtitle>A Tutorial for Psychology Students and Other Beginners</subtitle>
+    <author>
+        <displayname>Danielle J. Navarro</displayname>
+        <affiliation>University of New South Wales</affiliation>
+    </author>
+    <author>
+        <displayname>David R. Foxcroft</displayname>
+    </author>
+    <author>
+        <displayname>Thomas J. Faulkenberry</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2018"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/JASPbook"
+        html="https://pretextbooks.github.io/JASPbook/"
+        />
+    <onesentence>A tutorial in statistics with JASP for psychology students and other beginners: research design, descriptive statistics and graphs, probability and estimation, hypothesis testing, categorical data, comparing means, correlation and regression, and ANOVA.</onesentence>
+</project>
