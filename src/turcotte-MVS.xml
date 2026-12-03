@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="turcotte-MVS" updated="2026-12-02" xml:lang="fr-CA">
+    <title>Les manuels du 21e siècle</title>
+    <author url="mailto:js.turcotte@cgodin.qc.ca">
+        <displayname>Jean-Sébastien Turcotte</displayname>
+        <affiliation>Cégep Gérald-Godin</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="expository"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://jeansebastienturcotte.github.io/lmd21es/"
+        />
+    <onesentence>Le texte d'une présentation sur les manuels du 21e siècle, accompagné de ses diapositives. ("Textbooks of the 21st Century")</onesentence>
+</project>
