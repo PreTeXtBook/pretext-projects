@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-RMC" updated="2026-12-02">
+    <title>R Markdown Cookbook</title>
+    <subtitle>Practical Tips and Tricks for R Markdown</subtitle>
+    <author>
+        <displayname>Yihui Xie</displayname>
+    </author>
+    <author>
+        <displayname>Christophe Dervieux</displayname>
+        <affiliation>Posit, PBC</affiliation>
+    </author>
+    <author>
+        <displayname>Emily Riederer</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        />
+    <character
+        subject="cs"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/rmarkdown-cookbook"
+        html="https://pretextbooks.github.io/rmarkdown-cookbook/"
+        />
+    <onesentence>Practical tips and tricks for R Markdown: document elements and formatting, LaTeX, HTML and Word output, tables, chunk options and hooks, knitr tricks, other languages, and managing projects and workflows.</onesentence>
+</project>
