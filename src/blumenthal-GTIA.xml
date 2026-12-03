@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="blumenthal-GTIA" updated="2026-12-02">
+    <title>Game Theory - An Inquiry Approach</title>
+    <subtitle>Introduction to Combinatorial and Classical Games for Mathematics Majors</subtitle>
+    <author url="https://sites.google.com/view/ablumenthal">
+        <displayname>Adam Blumenthal</displayname>
+        <affiliation>Westminster College</affiliation>
+    </author>
+    <author url="https://www.linfield.edu/faculty/jfirkins.html">
+        <displayname>Jennifer Firkins Nordstrom</displayname>
+        <affiliation>Linfield University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2020"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/amblumenthal/GameTheoryDiscoveryApproach"
+        html="https://amblumenthal.github.io/GameTheoryDiscoveryApproach/"
+        />
+    <onesentence>An inquiry-based introduction to game theory for mathematics majors: combinatorial games, normal play and impartial games, classical games, zero-sum and non-zero-sum games, and voting theory.</onesentence>
+</project>

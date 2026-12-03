@@ -1,0 +1,16 @@
+# Catalog status of hitchman-GCTG
+
+entry: hitchman-GCTG
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://mphitchman.com/gctguide/
+html-built: 2020-12-03
+html-pages-read: 10
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+relation-note: companion to hitchman-GCT (decision 29)
+
+history:
+2026-12-02  added to the catalog from the live book (10 pages); html built 2020-12-03; status OK

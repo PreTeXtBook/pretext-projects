@@ -1,0 +1,21 @@
+# Catalog status of cox-ACMA301
+
+entry: cox-ACMA301
+kind: course materials
+status: OK
+checked: 2026-12-02
+html: https://geoff-cox.github.io/apex-for-ma301/
+html-built: 2026-08-24
+html-pages-read: 222
+source: https://github.com/geoff-cox/apex-for-ma301
+source-branch: main
+source-commit: e416bae3269a4914e3a7ed1e5eb0c43ecf14c52a
+source-commit-date: 2026-08-24
+source-main: source/book.ptx
+document-id: none in the source
+licence-as-read: CC BY-NC 4.0 (words: Creative Commons Attribution-Noncommercial 4.0)
+author-note: the title page names Gregory Hartman and Sean Fitzpatrick (editor), as APEX Calculus does; the preface says the coursebook was pruned for MA 301; the account and the course are Geoffrey W. Cox's (cox-MA301)
+copyright-note: the colophon keeps APEX Calculus' own, ©2021 Gregory Hartman
+
+history:
+2026-12-02  added to the catalog from the live book (222 pages) and source at e416bae; html built 2026-08-24; status OK

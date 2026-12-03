@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fraboni-ACMUE" updated="2026-12-02">
+    <title>APEX Calculus</title>
+    <subtitle>Moravian University Edition</subtitle>
+    <author url="mailto:hartmangn@vmi.edu">
+        <displayname>Gregory Hartman</displayname>
+        <affiliation>Virginia Military Institute</affiliation>
+    </author>
+    <author>
+        <displayname>Michael Fraboni</displayname>
+        <affiliation>Moravian University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/frabonim/APEXCalculus_at_Moravian"
+        html="https://frabonim.github.io/APEXCalculus_at_Moravian/"
+        />
+    <onesentence>Moravian University's edition of APEX Calculus: limits, derivatives and their applications, integration and its techniques and applications, differential equations, sequences and series, curves in the plane, vectors, and multivariable calculus.</onesentence>
+    <features
+        webwork="yes"
+        videos="yes"
+        />
+</project>

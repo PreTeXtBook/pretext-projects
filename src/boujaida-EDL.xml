@@ -2,7 +2,7 @@
 <project xml:id="boujaida-EDL" updated="2026-12-01" xml:lang="fr-FR">
     <title>Equations différentielles linéaires</title>
     <subtitle>Classes MP/MP*</subtitle>
-    <author url="https://texbouja.github.io/">
+    <author>
         <displayname>Sadik Boujaida</displayname>
         <affiliation>CPGE Moulay Youssef</affiliation>
     </author>

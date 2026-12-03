@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="boman-ASORA" updated="2019-11-30">
-    <title>How We Got From There To Here</title>
-    <subtitle>A Story of Real Analysis</subtitle>
+    <title>A Contextual Introduction to Real Analysis</title>
+    <subtitle>How We Got From There To Here</subtitle>
     <author url="https://milneopentextbooks.org/author/robertrogers/">
         <displayname>Robert Rogers</displayname>
         <affiliation>SUNY, Fredonia</affiliation>
@@ -13,8 +13,8 @@
     <affiliation></affiliation>
     <license
         code="CC"
-        variant="BY-NC-SA"
-        pub-year="2014"
+        variant="BY-NC"
+        pub-year="2020"
         version="4.0"
         />
     <character
@@ -24,7 +24,7 @@
         />
     <sites
         landing="https://milneopentextbooks.org/how-we-got-from-there-to-here-a-story-of-real-analysis/"
-        source="https://github.com/ecb5/ASORA"
+        source="https://github.com/ecb5/ASORA2"
         html="https://asora.budboman.com/"
         pdf="https://knightscholar.geneseo.edu/oer-ost/20/"
         print="https://www.amazon.com/dp/195686203X"

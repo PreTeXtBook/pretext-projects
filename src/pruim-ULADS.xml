@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="pruim-ULADS" updated="2026-12-02">
+    <title>Understanding Linear Algebra</title>
+    <subtitle>Data Science Edition</subtitle>
+    <author url="mailto:rpruim@calvin.edu">
+        <displayname>Randall Pruim</displayname>
+        <affiliation>Calvin University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="4.0"
+        pub-year="2023"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/rpruim/ula-ds"
+        html="https://rpruim.github.io/ula-ds/"
+        />
+    <onesentence>A version of David Austin's Understanding Linear Algebra for data science, using Python with the numpy and sympy packages: systems of equations, vectors and matrices, bases, eigenvalues, orthogonality and least squares, and singular value decompositions.</onesentence>
+    <features
+        answers="yes"
+        solutions="yes"
+        />
+</project>

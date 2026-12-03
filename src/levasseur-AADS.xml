@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="levasseur-AADS" updated="2026-12-02">
+    <title>Active Applied Discrete Structures</title>
+    <subtitle>Instructor’s Version</subtitle>
+    <author url="http://faculty.uml.edu/klevasseur">
+        <displayname>Kenneth Levasseur</displayname>
+        <affiliation>University of Massachusetts Lowell</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="3.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        html="https://runestone.academy/ns/books/published/activeads/"
+        />
+    <onesentence>An active-learning version of Applied Discrete Structures: binary representation, sets, counting, logic and structured proofs, and the further topics of discrete mathematics, with reading questions and solutions.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="gilbert-ULAP" updated="2026-12-02">
+    <title>Understanding Linear Algebra (with Python)</title>
+    <author url="https://davidaustinm.github.io/">
+        <displayname>David Austin</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <author url="https://agmath.github.io/">
+        <displayname>Adam Gilbert</displayname>
+        <affiliation>Southern New Hampshire University</affiliation>
+    </author>
+    <author>
+        <displayname>Corrie Spaulding</displayname>
+        <affiliation>Southern New Hampshire University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="4.0"
+        pub-year="2023"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/agmath/Austin_ULA_Python"
+        html="https://agmath.github.io/Austin_ULA_Python/"
+        />
+    <onesentence>David Austin's Understanding Linear Algebra with Python in place of Sage and with embedded MyOpenMath exercises: systems of equations, vectors and matrices, invertibility and bases, eigenvalues and eigenvectors, linear algebra and computing, orthogonality and least squares, and singular value decompositions.</onesentence>
+</project>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="cox-ACMA301" updated="2026-12-02">
+    <title>APEX Calculus (for MA 301)</title>
+    <subtitle>Vector Calculus</subtitle>
+    <author url="mailto:hartmangn@vmi.edu">
+        <displayname>Gregory Hartman</displayname>
+        <affiliation>Virginia Military Institute</affiliation>
+    </author>
+    <author url="http://www.cs.uleth.ca/~fitzpat">
+        <displayname>Sean Fitzpatrick</displayname>
+        <affiliation>University of Lethbridge</affiliation>
+    </author>
+    <author url="mailto:coxgeoff@vmi.edu">
+        <displayname>Geoffrey W. Cox</displayname>
+        <affiliation>Virginia Military Institute</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC"
+        version="4.0"
+        pub-year="2021"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/geoff-cox/apex-for-ma301"
+        html="https://geoff-cox.github.io/apex-for-ma301/"
+        />
+    <onesentence>APEX Calculus pruned for MA 301, Advanced Mathematics for Scientists and Engineers, keeping the multivariable chapters: vectors, vector-valued functions, functions of several variables, multiple integration and vector analysis.</onesentence>
+    <features
+        webwork="yes"
+        videos="yes"
+        />
+</project>
