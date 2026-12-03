@@ -1,0 +1,21 @@
+# Catalog status of gilbert-ULAP
+
+entry: gilbert-ULAP
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://agmath.github.io/Austin_ULA_Python/
+html-built: 2026-09-02
+html-pages-read: 51
+source: https://github.com/agmath/Austin_ULA_Python
+source-branch: master
+source-commit: cf46a2691b3f9f322914aa926b0adafa38242ebb
+source-commit-date: 2026-02-24
+source-main: src/ula.xml
+document-id: ula
+document-id-clash: austin-ula
+licence-as-read: CC BY 4.0 (creativecommons.org/licenses/by/4.0)
+credits: Adam Gilbert, editor (Python conversion); Corrie Spaulding, editor (embedded MyOpenMath exercises); edition "2025 Python and Embedded MyOpenMath Update" of David Austin's Understanding Linear Algebra (austin-ula)
+
+history:
+2026-12-02  added to the catalog from the live book (51 pages) and source at cf46a26; html built 2026-09-02; status OK
