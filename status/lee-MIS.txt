@@ -4,16 +4,18 @@ entry: lee-MIS
 kind: book
 status: OK
 checked: 2026-12-01
-html: https://spot.pcc.edu/math/mathinsociety
-html-built: 2024-07-19
-html-pages-read: 46
-source: https://github.com/vegatron916/MathInSocietyPCC
-source-branch: master
-source-commit: 6efe54f3c90852314cd08a3d3eeee80888d63a8b
-source-commit-date: 2024-02-05
+html: https://pccmathsac.github.io/MathInSocietyPCC/
+html-built: 2026-08-24
+html-pages-read: 54
+source: https://github.com/pccmathsac/MathInSocietyPCC
+source-branch: main
+source-commit: 11a0162afbe79d86af431538d2de312609a94b00
+source-commit-date: 2026-08-24
 source-main: src/index.ptx
-document-id: none in the source
+document-id: PCC-Math In Society
 licence: CC BY-SA 4.0
+edition: Math in Society, 2nd Edition (colophon: Edition 2.0, ©2018-2024 Portland Community College Math Instructors, CC BY-SA 4.0)
 
 history:
 2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2024-07-19; source at 6efe54f; status OK
+2026-12-02  pointed to the second edition (Tools for decision making, built 2026-08-24, source pccmathsac/MathInSocietyPCC); the entry had the first edition at https://spot.pcc.edu/math/mathinsociety (Mathematics for Liberal Arts Majors, built 2024-07-19)

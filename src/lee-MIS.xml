@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xml:id="lee-MIS" updated="2021-02-27">
     <title>Math in Society</title>
-    <subtitle>Mathematics for Liberal Arts Majors</subtitle>
+    <subtitle>Tools for decision making</subtitle>
     <author>
         <displayname>Jess Brooks</displayname>
     </author>
@@ -29,8 +29,8 @@
         />
     <sites
         landing="http://spot.pcc.edu/~caralee/Math_105.html"
-        source="https://github.com/vegatron916/MathInSocietyPCC"
-        html="https://spot.pcc.edu/math/mathinsociety"
+        source="https://github.com/pccmathsac/MathInSocietyPCC"
+        html="https://pccmathsac.github.io/MathInSocietyPCC/"
         pdf=""
         print=""
         />
