@@ -1,0 +1,21 @@
+# Catalog status of idems-DSP
+
+entry: idems-DSP
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/introduction-to-datascience-python/
+html-built: 2026-07-03
+html-pages-read: 26
+source: https://github.com/pretextbooks/introduction-to-datascience-python
+source-branch: main
+source-commit: 12f73e49beba61dc0e071e0e1fa15bf9a086addf
+source-commit-date: 2026-07-03
+source-main: pretext/source/main.ptx
+document-id: introduction-to-datascience
+document-id-clash: idems-DSR
+licence-as-read: CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0)
+credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
+
+history:
+2026-12-02  added to the catalog from the live book (26 pages) and source at 12f73e4; html built 2026-07-03; status OK
