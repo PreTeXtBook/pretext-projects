@@ -1,0 +1,21 @@
+# Catalog status of idems-TMR
+
+entry: idems-TMR
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/tidy-text-mining/
+html-built: 2026-05-13
+html-pages-read: 61
+source: https://github.com/pretextbooks/tidy-text-mining
+source-branch: main
+source-commit: d181bf41abf721c421667960d707e61471e640ee
+source-commit-date: 2026-05-13
+source-main: pretext/source/main.ptx
+document-id: tidy-text-mining
+document-id-clash: clements-IWD
+licence-as-read: CC BY-NC-SA 3.0 United States (the note on the PreTeXt edition)
+credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
+
+history:
+2026-12-02  added to the catalog from the live book (61 pages) and source at d181bf4; html built 2026-05-13; status OK
