@@ -1,0 +1,20 @@
+# Catalog status of idems-IMS
+
+entry: idems-IMS
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/ims/
+html-built: 2026-11-13
+html-pages-read: 43
+source: https://github.com/pretextbooks/ims
+source-branch: main
+source-commit: fdab3777a62dd888665e4ee0479a09c07e1b00d3
+source-commit-date: 2026-11-13
+source-main: pretext/source/main.ptx
+document-id: none in the source
+licence-as-read: CC BY-SA 3.0 United States (the note on the PreTeXt edition, for the original and this derivative)
+credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
+
+history:
+2026-12-02  added to the catalog from the live book (43 pages) and source at fdab377; html built 2026-11-13; status OK

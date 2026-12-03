@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-IMS" updated="2026-12-02">
+    <title>Introduction to Modern Statistics</title>
+    <subtitle>Second Edition</subtitle>
+    <author url="mailto:mine@openintro.org">
+        <displayname>Mine Çetinkaya-Rundel</displayname>
+        <affiliation>Duke University</affiliation>
+    </author>
+    <author>
+        <displayname>Johanna Hardin</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="3.0"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/ims"
+        html="https://pretextbooks.github.io/ims/"
+        />
+    <onesentence>The second edition of Introduction to Modern Statistics: data and study design, exploratory data analysis, regression modeling, foundations of inference by randomization, bootstrapping and mathematical models, and inference for categorical and numerical data and for regression.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>
