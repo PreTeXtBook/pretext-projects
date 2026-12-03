@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="stern-ARRI" updated="2026-12-02">
+    <title>Agricultural Research with R-Instat</title>
+    <author>
+        <displayname>Roger Stern</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="statistics"
+        level="ugud"
+        phase="ready"
+        />
+    <sites
+        source="https://github.com/pretextbooks/r-instat-book"
+        html="https://pretextbooks.github.io/r-instat-book/"
+        />
+    <onesentence>Agricultural research data analysis with R-Instat: getting started, working with real data, R within R-Instat, and taming the analysis of variance.</onesentence>
+</project>
