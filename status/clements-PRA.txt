@@ -1,0 +1,19 @@
+# Catalog status of clements-PRA
+
+entry: clements-PRA
+kind: book
+status: OK
+checked: 2026-12-02
+html: https://pretextbooks.github.io/responsible-ai/
+html-built: 2026-12-01
+html-pages-read: 117
+source: https://github.com/pretextbooks/responsible-ai
+source-branch: main
+source-commit: a09bf4dfa7a4b4df12b8e95ea4d8b4e2891807fb
+source-commit-date: 2026-12-01
+source-main: pretext/source/main.ptx
+document-id: principles-of-responsible-ai
+licence-as-read: none stated
+
+history:
+2026-12-02  added to the catalog from the live book (117 pages) and source at a09bf4d; html built 2026-12-01; status OK
