@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-RRUR" updated="2026-12-02">
+    <title>Reproducible Research Using R</title>
+    <subtitle>An Open Educational Resource</subtitle>
+    <author>
+        <displayname>Christian Martinez</displayname>
+        <affiliation>Brooklyn College, CUNY</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/Reproducible-Research-Using-R"
+        html="https://pretextbooks.github.io/Reproducible-Research-Using-R/"
+        />
+    <onesentence>Reproducible research in R: R and the tidyverse, visualizations, comparing groups with t-tests and ANOVA, categorical data, correlation, linear and logistic regression, and reproducible reporting.</onesentence>
+</project>
