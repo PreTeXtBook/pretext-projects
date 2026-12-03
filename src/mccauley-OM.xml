@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="mccauley-OM" updated="2026-12-02">
+    <title>OER Mathematics</title>
+    <author>
+        <displayname>Charles S. McCauley</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/ambrose-88/OER-Mathematics"
+        html="https://ambrose-88.github.io/OER-Mathematics/"
+        />
+    <onesentence>An open text from a review of arithmetic through intermediate and college algebra: graphing in two dimensions, functions and their properties, and linear, quadratic and polynomial functions.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

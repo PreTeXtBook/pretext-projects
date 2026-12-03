@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="mccauley-OM.xml"/>
     <xi:include href="jordan-PA.xml"/>
     <xi:include href="kokunoyumeto-MAL.xml"/>
     <xi:include href="kokunoyumeto-TPBI.xml"/>
