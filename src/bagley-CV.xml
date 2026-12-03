@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bagley-CV" updated="2026-12-02">
+    <title>Calculus of Variations</title>
+    <author url="https://rhinopotamus.github.io">
+        <displayname>Spencer Bagley</displayname>
+        <affiliation>Westminster University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        phase="develop"
+        />
+    <sites
+        source="https://github.com/rhinopotamus/cov"
+        html="https://rhinopotamus.github.io/cov/"
+        />
+    <onesentence>An activity-based introduction to the calculus of variations through its typical problems: shortest distances, the brachistochrone, and surfaces of revolution of minimum area.</onesentence>
+</project>
