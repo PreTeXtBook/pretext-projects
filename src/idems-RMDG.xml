@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-RMDG" updated="2026-12-02">
+    <title>R Markdown: The Definitive Guide</title>
+    <subtitle>A PreTeXt Edition</subtitle>
+    <author>
+        <displayname>Yihui Xie</displayname>
+    </author>
+    <author>
+        <displayname>J. J. Allaire</displayname>
+        <affiliation>RStudio</affiliation>
+    </author>
+    <author>
+        <displayname>Garrett Grolemund</displayname>
+        <affiliation>RStudio</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
+        />
+    <character
+        subject="cs"
+        level="ugud"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/rmarkdown-book"
+        html="https://pretextbooks.github.io/rmarkdown-book/"
+        />
+    <onesentence>The definitive guide to R Markdown: installation and basics, documents and presentations, and extensions for dashboards, handouts, websites, package documentation, books, journals, and interactive documents.</onesentence>
+</project>
