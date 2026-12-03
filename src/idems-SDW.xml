@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-SDW" updated="2026-12-02">
+    <title>Statistics Done Wrong</title>
+    <subtitle>The Woefully Complete Guide</subtitle>
+    <author>
+        <displayname>Alex Reinhart</displayname>
+        <affiliation>Carnegie Mellon University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY"
+        version="3.0"
+        pub-year="2013"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/statisticsdonewrong"
+        html="https://pretextbooks.github.io/statisticsdonewrong/"
+        />
+    <onesentence>The woefully complete guide to statistical errors in research: statistical power, pseudoreplication, the p value and the base rate fallacy, significance and its misuses, stopping rules, and researcher freedom.</onesentence>
+</project>
