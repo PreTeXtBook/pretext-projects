@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="idems-LSJ" updated="2026-12-02">
+    <title>Learning Statistics with jamovi</title>
+    <subtitle>A Tutorial for Beginners in Statistical Analysis</subtitle>
+    <author>
+        <displayname>Danielle J. Navarro</displayname>
+        <affiliation>University of New South Wales</affiliation>
+    </author>
+    <author>
+        <displayname>David R. Foxcroft</displayname>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2018"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        phase="mature"
+        />
+    <sites
+        source="https://github.com/pretextbooks/lsj-book"
+        html="https://pretextbooks.github.io/lsj-book/"
+        />
+    <onesentence>A tutorial in statistics with jamovi for beginners: research design, descriptive statistics and graphs, probability and estimation, hypothesis testing, categorical data, comparing means, correlation and regression, ANOVA, and Bayesian statistics.</onesentence>
+</project>
