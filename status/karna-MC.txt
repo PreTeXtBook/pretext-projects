@@ -18,3 +18,4 @@ document-id-note: the source has the template's placeholder changeme
 
 history:
 2026-12-01  added to the catalog from the live book (33 pages) and source at 817307c; html built 2026-11-22; status OK
+2026-12-02  affiliation UCU written as in Sunil Karna's other entries, UCU, Barbourville, KY
