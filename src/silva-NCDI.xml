@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="silva-NCDI" updated="2026-12-04" xml:lang="pt-BR">
+    <title>Notas de Cálculo Diferencial e integral</title>
+    <author url="https://ldsufrpe.github.io/">
+        <displayname>Leon Silva</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <author>
+        <displayname>Deibsom Silva</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://ldsufrpe.github.io/calculo/"
+        source="https://github.com/ldsufrpe/calculo"
+        />
+    <onesentence>Aulas de cálculo diferencial e integral na Universidade Federal Rural de Pernambuco: limites, continuidade, derivadas e regras de derivação, regra da cadeia, derivação implícita, taxas relacionadas, regra de L’Hôpital, primitivas, substituição, integral definida, integração por partes e frações parciais, área e volume, integrais trigonométricas, somas de Riemann, integração aproximada e integrais impróprias. ("Notes on Differential and Integral Calculus")</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        solutions="yes"
+        />
+</project>
