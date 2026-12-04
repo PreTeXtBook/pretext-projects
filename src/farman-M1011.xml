@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="farman-M1011" updated="2026-12-03">
+    <title>Math 1011 Syllabus</title>
+    <subtitle>Spring 2024</subtitle>
+    <author url="https://blakefarman.phd">
+        <displayname>Blake Farman</displayname>
+        <affiliation>University of Louisiana at Monroe</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        html="https://www.blakefarman.phd/ulm-syllabi/syllabi/1011/S24/63057/"
+        source="https://github.com/farmanb/ulm-syllabi"
+        />
+    <onesentence>The syllabus of Math 1011 at the University of Louisiana at Monroe, Spring 2024, with a schedule for each of two sections: contact information, course information, standards, evaluation, policies, and academic and student services; the course treats equations and inequalities and functions and their graphs.</onesentence>
+</project>
