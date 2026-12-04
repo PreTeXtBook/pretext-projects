@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="oldroyd-DELN" updated="2026-12-03">
+    <title>Differential Equations Lecture Notes</title>
+    <subtitle>West Virginia Wesleyan College</subtitle>
+    <author url="mailto:oldroyd.j@wvwc.edu">
+        <displayname>Jesse Oldroyd</displayname>
+        <affiliation>West Virginia Wesleyan College</affiliation>
+    </author>
+    <license
+        code="GFDL"
+        version="1.2"
+        pub-year="2016"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        source="https://github.com/j-oldroyd/wvwc-differential-equations"
+        html="https://j-oldroyd.github.io/wvwc-differential-equations/preview/wvwc-differential-equations/"
+        />
+    <onesentence>Lecture notes for differential equations at West Virginia Wesleyan College: first-order equations, constant coefficients, higher-order linear equations, linear systems, series solutions, Laplace transforms, Fourier analysis and partial differential equations.</onesentence>
+</project>
