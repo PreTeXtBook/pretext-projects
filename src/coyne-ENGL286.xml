@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="coyne-ENGL286" updated="2026-12-03">
+    <title>ENGL 286 Fall 2026 Syllabus</title>
+    <author url="mailto:ccoyne1@framingham.edu">
+        <displayname>Colleen Coyne</displayname>
+        <affiliation>Framingham State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="writing"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/colleencoyne-fsu/ENGL286PW"
+        html="https://colleencoyne-fsu.github.io/ENGL286PW/course/"
+        />
+    <onesentence>The syllabus of ENGL 286, Professional Writing, at Framingham State University, Fall 2026: course overview and description, policies, a weekly schedule, and the assignment for a "White Space" presentation, a creative resume.</onesentence>
+</project>
