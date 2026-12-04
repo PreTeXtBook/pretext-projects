@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="atchison-MATH221" updated="2026-12-03">
+    <title>MATH 221 Calculus III Syllabus</title>
+    <subtitle>Spring 2026</subtitle>
+    <author url="https://www.framingham.edu/our-people/benjamin-atchison-phd">
+        <displayname>Ben Atchison</displayname>
+        <affiliation>Framingham State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/batchison/MATH221_Spring2026"
+        html="https://batchison.github.io/MATH221_Spring2026/course/"
+        />
+    <onesentence>The syllabus of MATH 221, Calculus III, at Framingham State University, Spring 2026: course essentials, grading, the NACE career readiness competencies, and additional information.</onesentence>
+</project>
