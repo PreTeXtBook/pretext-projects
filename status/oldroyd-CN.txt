@@ -1,0 +1,19 @@
+# Catalog status of oldroyd-CN
+
+entry: oldroyd-CN
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://j-oldroyd.github.io/wvwc-calculus/preview/wvwc-calculus/
+html-built: 2026-04-29
+html-pages-read: 116
+source: https://github.com/j-oldroyd/wvwc-calculus
+source-branch: main
+source-commit: fe6a80540a1c9af49816f142eb5b1d705f3ddebf
+source-commit-date: 2026-04-29
+source-main: source/wvwc-calculus.ptx
+document-id: none in the source
+licence-as-read: GFDL 1.2 or any later version (colophon)
+
+history:
+2026-12-03  added to the catalog from the live book (116 pages) and source at fe6a805; html built 2026-04-29; status OK
