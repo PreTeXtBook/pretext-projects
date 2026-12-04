@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="staniszewski-M123R" updated="2026-12-03">
+    <title>Introduction to Functions</title>
+    <subtitle>MATH 123R-003 Spring 2026</subtitle>
+    <author url="https://www.framingham.edu/our-people/christopher-staniszewski-phd">
+        <displayname>Christopher Staniszewski</displayname>
+        <affiliation>Framingham State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/christopherstaniszewski/S26MATH123R"
+        html="https://christopherstaniszewski.github.io/S26MATH123R/course/"
+        />
+    <onesentence>The syllabus of MATH 123R, Introduction to Functions, at Framingham State University, Spring 2026: course information, grading and policies.</onesentence>
+</project>
