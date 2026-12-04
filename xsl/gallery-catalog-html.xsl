@@ -34,7 +34,7 @@ interest to the individuals named above.
         <onesentence>An example of applying style to content.</onesentence>
     </exemplar>
     <!--  -->
-    <exemplar ref="austin-ula" best-url="html" poster="https://davidaustinm.github.io/ula/cover.jpg">
+    <exemplar ref="austin-ula" best-url="html" poster="https://understandinglinearalgebra.org/ula-cover.png">
         <onesentence>Applied linear algebra with custom interactive explorations.</onesentence>
     </exemplar>
 
