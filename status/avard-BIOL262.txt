@@ -1,0 +1,19 @@
+# Catalog status of avard-BIOL262
+
+entry: avard-BIOL262
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://rachelavard.github.io/Molecular-Biology-Fall-2026/course/
+html-built: 2026-04-23
+html-pages-read: 19
+source: https://github.com/rachelavard/Molecular-Biology-Fall-2026
+source-branch: main
+source-commit: b668d73e6079845a66febe576be2204fb8dca0d0
+source-commit-date: 2026-04-23
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-03  added to the catalog from the live book (19 pages) and source at b668d73; html built 2026-04-23; status OK

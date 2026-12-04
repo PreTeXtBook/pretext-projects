@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="avard-BIOL262" updated="2026-12-03">
+    <title>Molecular Biology, Fall 2026</title>
+    <subtitle>BIOL 262, Fall 2026</subtitle>
+    <author>
+        <displayname>Rachel Avard</displayname>
+        <affiliation>Framingham State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="biology"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/rachelavard/Molecular-Biology-Fall-2026"
+        html="https://rachelavard.github.io/Molecular-Biology-Fall-2026/course/"
+        />
+    <onesentence>The course site of BIOL 262, Molecular Biology, at Framingham State University, Fall 2026: syllabus, the NACE competencies, eight problems of the day, a guide to writing a lab report, and the first lab, strawberry DNA extraction.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
