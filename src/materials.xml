@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="nordstrom-M170.xml"/>
     <xi:include href="kuo-M117.xml"/>
     <xi:include href="scull-M327.xml"/>
     <xi:include href="nierintz-CPSY975.xml"/>
