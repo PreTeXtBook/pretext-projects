@@ -1,0 +1,21 @@
+# Catalog status of lienert-M430
+
+entry: lienert-M430
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://carllienert.github.io/M311F26/syllabus/
+html-built: 2026-12-01
+html-pages-read: 2
+source: https://github.com/CarlLienert/M311F26
+source-branch: main
+source-commit: 5c6c3ca0eed7e2ef5beab04536ce9f0ff366dcd7
+source-commit-date: 2026-11-18
+source-main: source/syllabus.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: the title page names the Mathematics Department; the syllabus names Carl Lienert
+site-note: the PreTeXt CLI landing page at the root lists syllabus, activities and notes, but only the syllabus is built; the source on main is still Math 311, Matrices and Linear Algebra, Fall 2026, while the live syllabus (built 2026-12-01) is Math 430
+
+history:
+2026-12-03  added to the catalog from the live book (2 pages) and source at 5c6c3ca; html built 2026-12-01; status OK
