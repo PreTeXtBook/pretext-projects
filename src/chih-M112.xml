@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="chih-M112" updated="2026-12-03">
+    <title>Calculus II</title>
+    <subtitle>MATH 112 Spring 2026</subtitle>
+    <author url="https://tienchih.github.io">
+        <displayname>Tien Chih</displayname>
+        <affiliation>Oxford College of Emory University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        html="https://tienchih.github.io/Math112Spring2026/course/"
+        source="https://github.com/TienChih/Math112Spring2026"
+        />
+    <onesentence>The syllabus of MATH 112, Calculus II, at Oxford College of Emory University, Spring 2026: course overview, learning targets and their assessment, class work and decorum, written style, resources, attendance and policies.</onesentence>
+</project>

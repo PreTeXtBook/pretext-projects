@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="nierintz-CPSY975" updated="2026-12-03">
+    <title>Mental Health Counseling Practicum</title>
+    <subtitle>CPSY.975.C01 Fall 2026</subtitle>
+    <author>
+        <displayname>Jodie Nierintz</displayname>
+        <affiliation>Framingham State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="misc"
+        level="grad"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/jnierintz/Practicum-Syllabus"
+        html="https://jnierintz.github.io/Practicum-Syllabus/course/"
+        />
+    <onesentence>The syllabus of CPSY 975, Mental Health Counseling Practicum, in the graduate programme of Framingham State University, Fall 2026: course description, assignments, course policies, an appendix, and the first recorded role play, on client introductions and consent.</onesentence>
+</project>

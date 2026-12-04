@@ -1,0 +1,21 @@
+# Catalog status of chih-M112
+
+entry: chih-M112
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://tienchih.github.io/Math112Spring2026/course/
+html-built: 2026-01-09
+html-pages-read: 5
+source: https://github.com/TienChih/Math112Spring2026
+source-branch: main
+source-commit: 6dedd9594a3af880e80ffa8fe372ec9e70062837
+source-commit-date: 2026-01-09
+source-main: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+source-note: the repository https://github.com/tienchih/Math112Spring2026 holds no PreTeXt source on the branch read
+author-note: the title page reads "Dr. Tien Chih"
+
+history:
+2026-12-03  added to the catalog from the live book (5 pages) and source at 6dedd95; html built 2026-01-09; status OK

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="kuo-M117" updated="2026-12-03">
+    <title>Introduction to Probability and Statistics</title>
+    <subtitle>MATH 117 Spring 2026</subtitle>
+    <author url="mailto:yjkuo@iup.edu">
+        <displayname>Yuju Kuo</displayname>
+        <affiliation>Indiana University of Pennsylvania</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/lkk324437-jpg/MATH117-SP2026"
+        html="https://lkk324437-jpg.github.io/MATH117-SP2026/course/"
+        />
+    <onesentence>The syllabus of MATH 117, Introduction to Probability and Statistics, at Indiana University of Pennsylvania, Spring 2026: course information and office hours, learning outcomes, assessment, expectations, and policies.</onesentence>
+</project>

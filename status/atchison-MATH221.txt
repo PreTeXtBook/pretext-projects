@@ -1,0 +1,20 @@
+# Catalog status of atchison-MATH221
+
+entry: atchison-MATH221
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://batchison.github.io/MATH221_Spring2026/course/
+html-built: 2026-02-07
+html-pages-read: 7
+source: https://github.com/batchison/MATH221_Spring2026
+source-branch: main
+source-commit: aa04702cd93f4dcbc56041dc37449c182895359f
+source-commit-date: 2026-04-15
+source-main: source/main.ptx
+document-id: atchison_math221_S26
+licence-as-read: none stated
+author-note: no author on the title page; the syllabus names Benjamin Atchison (catalog form Ben Atchison)
+
+history:
+2026-12-03  added to the catalog from the live book (7 pages) and source at aa04702; html built 2026-02-07; status OK

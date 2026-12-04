@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="farman-M3040.xml"/>
+    <xi:include href="farman-M1031.xml"/>
+    <xi:include href="farman-M1011.xml"/>
+    <xi:include href="chih-M112.xml"/>
+    <xi:include href="nordstrom-INQS125.xml"/>
+    <xi:include href="nordstrom-M230.xml"/>
+    <xi:include href="nordstrom-M170.xml"/>
+    <xi:include href="kuo-M117.xml"/>
+    <xi:include href="scull-M327.xml"/>
+    <xi:include href="nierintz-CPSY975.xml"/>
+    <xi:include href="bhatt-M1220.xml"/>
+    <xi:include href="coyne-ENGL286.xml"/>
+    <xi:include href="lienert-M430.xml"/>
+    <xi:include href="atchison-MATH221.xml"/>
     <xi:include href="hallas-MTH124.xml"/>
     <xi:include href="wellingb-MTH110.xml"/>
     <xi:include href="soman-AIII.xml"/>

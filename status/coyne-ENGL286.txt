@@ -1,0 +1,20 @@
+# Catalog status of coyne-ENGL286
+
+entry: coyne-ENGL286
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://colleencoyne-fsu.github.io/ENGL286PW/course/
+html-built: 2026-04-24
+html-pages-read: 6
+source: https://github.com/colleencoyne-fsu/ENGL286PW
+source-branch: main
+source-commit: 18a6ebe7c0eca3c9a881762d0d69b3e209dfa1a5
+source-commit-date: 2026-04-24
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: no name on the pages; the syllabus's contact address is ccoyne1@framingham.edu, on the account colleencoyne-fsu
+
+history:
+2026-12-03  added to the catalog from the live book (6 pages) and source at 18a6ebe; html built 2026-04-24; status OK

@@ -1,0 +1,17 @@
+# Catalog status of nordstrom-M170
+
+entry: nordstrom-M170
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://nordstrommath.com/syllabus/calcI/
+html-built: 2026-09-08
+html-pages-read: 15
+source: https://github.com/nordstromjf/syllabus
+document-id: unknown (no source)
+licence-as-read: none stated
+site-note: one of three syllabi built from nordstromjf/syllabus (calcI, discrete, inqs): one entry for each course
+author-note: no author on the title page; the instructor information gives jfirkins@linfield.edu, and the site is on nordstrommath.com
+
+history:
+2026-12-03  added to the catalog from the live book (15 pages); html built 2026-09-08; status OK

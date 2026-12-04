@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="scull-M327" updated="2026-12-03">
+    <title>Differential Equations</title>
+    <subtitle>Math 327 Spring 2026</subtitle>
+    <author url="mailto:scull_l@fortlewis.edu">
+        <displayname>Laura Scull</displayname>
+        <affiliation>Fort Lewis College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="syllabus"
+        />
+    <sites
+        html="https://laurascull.github.io/math327Spring2026/syllabus/"
+        source="https://github.com/laurascull/math327Spring2026"
+        />
+    <onesentence>The syllabus of MATH 327, Differential Equations, at Fort Lewis College, Spring 2026, for two sections: course description and format, materials, office hours, WeBWorK, weekly activities and exams, learning outcomes, and policies.</onesentence>
+</project>
