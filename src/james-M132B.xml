@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="james-M132B" updated="2026-12-03">
+    <title>Biostatistics</title>
+    <subtitle>MATH-132B Fall 2026</subtitle>
+    <author url="https://appsc2.svsu.edu/lookup/bio/kjames13">
+        <displayname>Kohl James</displayname>
+        <affiliation>Saginaw Valley State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/kjamesxyz/PreTeX"
+        html="https://kjamesxyz.github.io/PreTeX/output/Biostats/web_course/"
+        />
+    <onesentence>The course site of MATH 132B, Biostatistics, at Saginaw Valley State University, Fall 2026: syllabus, activities, homework and projects, beside lecture notes on probability, data visualization, probability distributions, hypothesis testing, the chi-squared distribution, analysis of variance, bivariate data and nonparametric tests.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
