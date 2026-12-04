@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="brown-ECM" updated="2026-12-03">
+    <title>Exploring Calculus with Maple</title>
+    <subtitle>Introductory Calculus</subtitle>
+    <author url="mailto:scbrown@okanagan.bc.ca">
+        <displayname>Stephen Brown</displayname>
+        <affiliation>Okanagan College</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="lab-manual"
+        />
+    <sites
+        html="https://stephen-brown.ca/exploring-calculus-with-maple/"
+        />
+    <onesentence>A Maple lab manual for Calculus I and II at Okanagan College: weekly activities on limits, derivatives, optimization, Newton's method, integrals, areas and volumes, differential equations and series, reviews for the lab tests, and tutorials on Maple's environment, syntax, plotting, solvers, and loops and conditionals.</onesentence>
+    <features
+        hints="yes"
+        />
+</project>
