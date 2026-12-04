@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="bhatt-M1220" updated="2026-12-03">
+    <title>MATH 1220: Calculus II</title>
+    <subtitle>Fall 2025 Syllabus</subtitle>
+    <author>
+        <displayname>Harish Bhatt</displayname>
+        <affiliation>Utah Valley University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        html="https://harishbht-24.github.io/Math-1220-syllabus-F25/syllabus/"
+        source="https://github.com/harishbht-24/Math-1220-syllabus-F25"
+        />
+    <onesentence>The syllabus of MATH 1220, Calculus II, at Utah Valley University, Fall 2025: instructor and class information, prerequisites, homework, participation and exams, grading, important dates, and the university's required statements.</onesentence>
+</project>
