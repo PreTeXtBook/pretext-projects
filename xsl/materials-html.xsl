@@ -19,35 +19,8 @@ Robert A. Beezer, David W. Farmer, Alex Jordan
 
 <xsl:import href="gallery-catalog-html.xsl"/>
 
-<!-- Subjects and levels, in the order the page presents them -->
-<xsl:variable name="subjects-rtf">
-    <subject code="math" name="Mathematics"/>
-    <subject code="statistics" name="Statistics"/>
-    <subject code="cs" name="Computer Science"/>
-    <subject code="physics" name="Physics"/>
-    <subject code="chemistry" name="Chemistry"/>
-    <subject code="biology" name="Biology"/>
-    <subject code="earth" name="Earth and Atmospheric Science"/>
-    <subject code="science" name="Science"/>
-    <subject code="engr" name="Engineering"/>
-    <subject code="writing" name="Writing"/>
-    <subject code="language" name="Languages"/>
-    <subject code="music" name="Music"/>
-    <subject code="expository" name="Expository"/>
-    <subject code="doc" name="Documentation"/>
-    <subject code="misc" name="Miscellaneous"/>
-</xsl:variable>
-<xsl:variable name="subjects" select="exsl:node-set($subjects-rtf)/subject"/>
-
-<xsl:variable name="levels-rtf">
-    <level code="primary" name="Primary"/>
-    <level code="secondary" name="Secondary"/>
-    <level code="ugld" name="Lower Division"/>
-    <level code="ugud" name="Upper Division"/>
-    <level code="grad" name="Graduate"/>
-    <level code="research" name="Research"/>
-</xsl:variable>
-<xsl:variable name="levels" select="exsl:node-set($levels-rtf)/level"/>
+<!-- The lists of subjects and levels, in the order the page presents -->
+<!-- them, are in gallery-catalog-html.xsl, shared with the filters.  -->
 
 <xsl:template match="register">
     <xsl:variable name="register" select="."/>
@@ -61,6 +34,8 @@ Robert A. Beezer, David W. Farmer, Alex Jordan
         <body>
             <h3 id="materials">Course Materials</h3>
             <p>Course notes, lab manuals and other materials written for particular courses, authored with PreTeXt.  Textbooks are in the <a href="gallery.html">Gallery and Catalog</a>.</p>
+
+            <xsl:apply-templates select="." mode="filters"/>
 
             <div class="catalog">
                 <div class="projects">
@@ -100,6 +75,7 @@ Robert A. Beezer, David W. Farmer, Alex Jordan
                 <xsl:text>Entries on this page: </xsl:text>
                 <xsl:value-of select="count(project)"/>
             </p>
+            <xsl:call-template name="filter-script"/>
         </body>
     </html>
 </xsl:template>

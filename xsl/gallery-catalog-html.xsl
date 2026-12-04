@@ -19,6 +19,48 @@ interest to the individuals named above.
 >
 
 <!-- ######################## -->
+<!-- Subjects, Levels, Languages -->
+<!-- ######################## -->
+
+<!-- Subjects and levels, in the order the Course Materials page     -->
+<!-- presents them and the filter menus of both pages list them.     -->
+<!-- (The Catalog's sections below are written out in their own      -->
+<!-- order.)  A new subject or level is added here as well.          -->
+<xsl:variable name="subjects-rtf">
+    <subject code="math" name="Mathematics"/>
+    <subject code="statistics" name="Statistics"/>
+    <subject code="cs" name="Computer Science"/>
+    <subject code="physics" name="Physics"/>
+    <subject code="chemistry" name="Chemistry"/>
+    <subject code="biology" name="Biology"/>
+    <subject code="earth" name="Earth and Atmospheric Science"/>
+    <subject code="science" name="Science"/>
+    <subject code="engr" name="Engineering"/>
+    <subject code="writing" name="Writing"/>
+    <subject code="language" name="Languages"/>
+    <subject code="music" name="Music"/>
+    <subject code="expository" name="Expository"/>
+    <subject code="doc" name="Documentation"/>
+    <subject code="misc" name="Miscellaneous"/>
+</xsl:variable>
+<xsl:variable name="subjects" select="exsl:node-set($subjects-rtf)/subject"/>
+
+<xsl:variable name="levels-rtf">
+    <level code="primary" name="Primary"/>
+    <level code="secondary" name="Secondary"/>
+    <level code="ugld" name="Lower Division"/>
+    <level code="ugud" name="Upper Division"/>
+    <level code="grad" name="Graduate"/>
+    <level code="research" name="Research"/>
+</xsl:variable>
+<xsl:variable name="levels" select="exsl:node-set($levels-rtf)/level"/>
+
+<!-- Projects by language: the first part of xml:lang ("fr" for both -->
+<!-- "fr-FR" and "fr-CA"); a project with no xml:lang is in English  -->
+<xsl:key name="lang-code" match="project[@xml:lang]"
+         use="substring-before(concat(@xml:lang, '-'), '-')"/>
+
+<!-- ######################## -->
 <!-- Gallery Exemplar Entries -->
 <!-- ######################## -->
 
@@ -128,6 +170,8 @@ interest to the individuals named above.
             <h3 id="catalog">Catalog</h3>
             <p>Many books authored in PreTeXt, as contributed by their authors.</p>
 
+            <xsl:apply-templates select="." mode="filters"/>
+
             <div class="catalog">
                 <div class="projects">
                     <xsl:apply-templates select="." mode="subject-level">
@@ -227,6 +271,8 @@ interest to the individuals named above.
                 <xsl:apply-templates select="." mode="summary-stats"/>
             </div>
 
+            <xsl:call-template name="filter-script"/>
+
         </body>
     </html>
 </xsl:template>
@@ -311,6 +357,183 @@ interest to the individuals named above.
 </xsl:template>
 
 
+<!-- ############ -->
+<!-- Filter Menus -->
+<!-- ############ -->
+
+<!-- Three menus above the list: subject, level, language.  Each     -->
+<!-- offers "All" and then only the values that occur on the page,   -->
+<!-- with how many entries have each.  The form is hidden until the  -->
+<!-- script below shows it, so without JavaScript the page lists     -->
+<!-- everything, as it always has.  Each project's div carries its   -->
+<!-- values as data-subject, data-level and data-lang; an entry that -->
+<!-- gives more than one level, separated by commas, matches each.  -->
+<xsl:template match="register" mode="filters">
+    <xsl:variable name="register" select="."/>
+    <form class="catalog-filters" hidden="hidden" aria-label="Filter the list">
+        <label>
+            <xsl:text>Subject </xsl:text>
+            <select name="subject">
+                <option value="">All subjects</option>
+                <xsl:for-each select="$subjects">
+                    <xsl:variable name="n" select="count($register/project[character/@subject = current()/@code])"/>
+                    <xsl:if test="$n > 0">
+                        <option value="{@code}">
+                            <xsl:value-of select="concat(@name, ' (', $n, ')')"/>
+                        </option>
+                    </xsl:if>
+                </xsl:for-each>
+            </select>
+        </label>
+        <label>
+            <xsl:text>Level </xsl:text>
+            <select name="level">
+                <option value="">All levels</option>
+                <xsl:for-each select="$levels">
+                    <!-- an entry may give more than one level: "ugud,grad,research" -->
+                    <xsl:variable name="n" select="count($register/project[contains(concat(',', translate(character/@level, ' ', ','), ','), concat(',', current()/@code, ','))])"/>
+                    <xsl:if test="$n > 0">
+                        <option value="{@code}">
+                            <xsl:value-of select="concat(@name, ' (', $n, ')')"/>
+                        </option>
+                    </xsl:if>
+                </xsl:for-each>
+            </select>
+        </label>
+        <label>
+            <xsl:text>Language </xsl:text>
+            <select name="lang">
+                <option value="">All languages</option>
+                <xsl:variable name="english" select="count(project[not(@xml:lang) or starts-with(@xml:lang, 'en')])"/>
+                <xsl:if test="$english > 0">
+                    <option value="en">
+                        <xsl:value-of select="concat('English (', $english, ')')"/>
+                    </option>
+                </xsl:if>
+                <!-- one project per language (the first in the key), -->
+                <!-- then the languages sorted by their English names  -->
+                <xsl:variable name="languages-rtf">
+                    <xsl:for-each select="project[@xml:lang and not(starts-with(@xml:lang, 'en'))]
+                                                 [generate-id() = generate-id(key('lang-code', substring-before(concat(@xml:lang, '-'), '-'))[1])]">
+                        <xsl:variable name="code" select="substring-before(concat(@xml:lang, '-'), '-')"/>
+                        <language code="{$code}" count="{count(key('lang-code', $code))}">
+                            <xsl:attribute name="name">
+                                <xsl:apply-templates select="." mode="language-name"/>
+                            </xsl:attribute>
+                        </language>
+                    </xsl:for-each>
+                </xsl:variable>
+                <xsl:for-each select="exsl:node-set($languages-rtf)/language">
+                    <xsl:sort select="@name"/>
+                    <option value="{@code}">
+                        <xsl:value-of select="concat(@name, ' (', @count, ')')"/>
+                    </option>
+                </xsl:for-each>
+            </select>
+        </label>
+        <button type="button" class="catalog-filters-clear">Show all</button>
+    </form>
+    <p class="catalog-filters-count" aria-live="polite" hidden="hidden"/>
+</xsl:template>
+
+<!-- The styles and script for the menus, placed after the list.     -->
+<!-- On each change the script hides every entry that does not match -->
+<!-- all three menus, then every section (div.category, heading      -->
+<!-- included) with no entry left showing.  The choices are kept in  -->
+<!-- the page's address (?subject=math&level=grad&lang=fr), so a     -->
+<!-- filtered list can be linked, and are read back when the page    -->
+<!-- loads.  A link inside the page to a hidden entry (a             -->
+<!-- translation's link to its original) clears the menus first.     -->
+<!-- The site's catalog.css shades every second entry, counting      -->
+<!-- hidden ones, so the shading is redone for the entries showing,  -->
+<!-- in browsers that can count only the entries showing.            -->
+<!-- Plain JavaScript, no libraries.                                 -->
+<xsl:template name="filter-script">
+    <style>
+        <xsl:text><![CDATA[
+.catalog-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5em 1.5em; margin: 0.5em 0 1em 0; }
+.catalog-filters .catalog-filters-clear { display: inline-block; margin: 0; padding: 0.1em 0.8em; border: 1px solid #888; border-radius: 3px; background: #f4f4f4; font: inherit; font-size: 90%; }
+.catalog-filters-count { font-style: italic; }
+.catalog-filters[hidden], .catalog-filters-count[hidden] { display: none; }
+.catalog .projects .category[hidden], .catalog .projects .book-summary[hidden] { display: none; }
+@supports selector(:nth-child(2n of .x)) {
+  .catalog .projects .book-summary:nth-of-type(even) { background: none; }
+  .catalog .projects .book-summary:nth-child(even of .book-summary:not([hidden])) { background: #efe; }
+}
+]]></xsl:text>
+    </style>
+    <script>
+        <xsl:text><![CDATA[
+(function () {
+  var form = document.querySelector('form.catalog-filters');
+  var list = document.querySelector('.catalog .projects');
+  var count = document.querySelector('.catalog-filters-count');
+  if (!form || !list || !count) { return; }
+  var keys = ['subject', 'level', 'lang'];
+  var entries = Array.prototype.slice.call(list.querySelectorAll('.book-summary'));
+  var sections = Array.prototype.slice.call(list.querySelectorAll('.category'));
+
+  function choices() {
+    var c = {};
+    keys.forEach(function (k) { c[k] = form.elements[k].value; });
+    return c;
+  }
+
+  function apply(record) {
+    var c = choices();
+    var shown = 0;
+    entries.forEach(function (e) {
+      var ok = keys.every(function (k) {
+        return !c[k] || (e.dataset[k] || '').split(/[\s,]+/).indexOf(c[k]) >= 0;
+      });
+      e.hidden = !ok;
+      if (ok) { shown += 1; }
+    });
+    sections.forEach(function (s) {
+      s.hidden = !s.querySelector('.book-summary:not([hidden])');
+    });
+    var all = keys.every(function (k) { return !c[k]; });
+    count.hidden = all;
+    count.textContent = shown === 0 ? 'No entries match.'
+                        : 'Showing ' + shown + ' of ' + entries.length + ' entries.';
+    if (record) {
+      var q = new URLSearchParams(window.location.search);
+      keys.forEach(function (k) { if (c[k]) { q.set(k, c[k]); } else { q.delete(k); } });
+      var s = q.toString();
+      window.history.replaceState(null, '', window.location.pathname + (s ? '?' + s : '') + window.location.hash);
+    }
+  }
+
+  function clear() {
+    keys.forEach(function (k) { form.elements[k].value = ''; });
+    apply(true);
+  }
+
+  var q = new URLSearchParams(window.location.search);
+  keys.forEach(function (k) {
+    var v = q.get(k);
+    var menu = form.elements[k];
+    if (v && Array.prototype.some.call(menu.options, function (o) { return o.value === v; })) {
+      menu.value = v;
+    }
+  });
+
+  form.addEventListener('change', function () { apply(true); });
+  form.querySelector('.catalog-filters-clear').addEventListener('click', clear);
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest ? ev.target.closest('a[href^="#"]') : null;
+    if (!a) { return; }
+    var t = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));
+    if (t && t.closest('[hidden]')) { clear(); }
+  });
+
+  form.hidden = false;
+  apply(false);
+})();
+]]></xsl:text>
+    </script>
+</xsl:template>
+
 <!-- ############### -->
 <!-- Single Projects -->
 <!-- ############### -->
@@ -351,8 +574,20 @@ interest to the individuals named above.
             </xsl:otherwise>
         </xsl:choose>
     </xsl:variable>
-    <!-- project's div -->
-    <div class="book-summary" id="{@xml:id}">
+    <!-- project's div, with its subject, level and language for the -->
+    <!-- filter menus (see the "filters" templates below)            -->
+    <div class="book-summary" id="{@xml:id}"
+         data-subject="{character/@subject}" data-level="{character/@level}">
+        <xsl:attribute name="data-lang">
+            <xsl:choose>
+                <xsl:when test="@xml:lang">
+                    <xsl:value-of select="substring-before(concat(@xml:lang, '-'), '-')"/>
+                </xsl:when>
+                <xsl:otherwise>
+                    <xsl:text>en</xsl:text>
+                </xsl:otherwise>
+            </xsl:choose>
+        </xsl:attribute>
         <div class="biblio">
             <!-- Title as hyperlink if there is -->
             <!-- a rational URL, else plain     -->
