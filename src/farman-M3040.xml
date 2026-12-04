@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="farman-M3040" updated="2026-12-03">
+    <title>Math 3040 Syllabus</title>
+    <subtitle>Spring 2024</subtitle>
+    <author url="https://blakefarman.phd">
+        <displayname>Blake Farman</displayname>
+        <affiliation>University of Louisiana at Monroe</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="syllabus"
+        />
+    <sites
+        html="https://www.blakefarman.phd/ulm-syllabi/syllabi/3040/S24/"
+        source="https://github.com/farmanb/ulm-syllabi"
+        />
+    <onesentence>The syllabus of Math 3040 at the University of Louisiana at Monroe, Spring 2024, with its schedule: contact information, course information, evaluation, policies, and academic and student services; the course continues MATH 2040 with abstract algebra and real analysis.</onesentence>
+</project>
