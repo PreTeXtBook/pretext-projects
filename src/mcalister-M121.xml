@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="mcalister-M121" updated="2026-12-03">
+    <title>Pre-Calculus</title>
+    <subtitle>Math 121 Fall 2026</subtitle>
+    <author url="mailto:mcalister_e@fortlewis.edu">
+        <displayname>Erich McAlister</displayname>
+        <affiliation>Fort Lewis College</affiliation>
+    </author>
+    <author url="mailto:dfhunter@fortlewis.edu">
+        <displayname>Dana Hunter</displayname>
+        <affiliation>Fort Lewis College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        html="https://eamcalister.github.io/FLCMath121Fall/"
+        source="https://github.com/eamcalister/FLCMath121Fall"
+        />
+    <onesentence>The course site of Math 121, Pre-Calculus, at Fort Lewis College, Fall 2026: syllabus, notes on applications of the angle sum identities, and weekly in-class activities in algebra and trigonometry.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
