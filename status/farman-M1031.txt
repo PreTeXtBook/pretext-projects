@@ -1,0 +1,18 @@
+# Catalog status of farman-M1031
+
+entry: farman-M1031
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://www.blakefarman.phd/ulm-syllabi/syllabi/1031/S24/
+html-built: 2025-12-21
+html-pages-read: 10
+source: https://github.com/farmanb/ulm-syllabi
+document-id: unknown (no source)
+licence-as-read: none stated
+site-note: farmanb/ulm-syllabi builds a syllabus and a schedule for each course of Spring 2024 (1011 in two sections, 63057 and 63167; 1031; 3040): one entry for each course, at its syllabus
+author-note: no author on the title page; the contact page names Dr. Blake Farman
+title-note: the title page reads "Syllabus" over "Math 1031 — 63789 — Spring 2024"
+
+history:
+2026-12-03  added to the catalog from the live book (10 pages); html built 2025-12-21; status OK
