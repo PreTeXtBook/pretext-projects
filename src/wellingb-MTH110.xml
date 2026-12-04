@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="wellingb-MTH110" updated="2026-12-03">
+    <title>Intermediate Algebra</title>
+    <subtitle>MATH 110 2026</subtitle>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/wellingb/GVSU-Mth110"
+        html="https://wellingb.github.io/GVSU-Mth110/course/"
+        />
+    <onesentence>The course site of MATH 110, Intermediate Algebra, at Grand Valley State University: in-class activities and tasks for each learning target, on graphs and interval notation, linear patterns, equations and regression, exponential growth and decay, logarithms and inverse functions, and quadratic applications and regression, with answers.</onesentence>
+    <features
+        answers="yes"
+        worksheets="yes"
+        />
+</project>
