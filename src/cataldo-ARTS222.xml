@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="cataldo-ARTS222" updated="2026-12-03">
+    <title>Color and Design</title>
+    <subtitle>Fall 2026</subtitle>
+    <author url="mailto:mcataldo3@framingham.edu">
+        <displayname>Melanie Cataldo</displayname>
+        <affiliation>Framingham State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="misc"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/mcataldo3/FSU.Color.Design"
+        html="https://mcataldo3.github.io/FSU.Color.Design/course/"
+        />
+    <onesentence>The course site of ARTS 222, Color and Design, at Framingham State University, Fall 2026: syllabus and four studio projects, on positive and negative space, an imagined landscape, shape and color composition, and a self portrait.</onesentence>
+</project>

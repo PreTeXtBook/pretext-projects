@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="cwarnockgt-MATH1554" updated="2026-12-03">
+    <title>MATH 1554 Linear Algebra</title>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/cwarnockgt/MATH-1554"
+        html="https://cwarnockgt.github.io/MATH-1554/course/"
+        />
+    <onesentence>Studio worksheets for MATH 1554, Linear Algebra, at the Georgia Institute of Technology, Spring 2026, section by section from systems of linear equations through matrix algebra, determinants, Markov chains, eigenvalues and orthogonality, with hints and solutions, and problems from the Fall 2025 and Spring 2026 exams.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

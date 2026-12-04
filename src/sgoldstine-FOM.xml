@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="sgoldstine-FOM" updated="2026-12-03">
+    <title>Foundations of Mathematics</title>
+    <subtitle>Spring 2026</subtitle>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/sgoldstine-smcm/FOM-S26"
+        html="https://sgoldstine-smcm.github.io/FOM-S26/course/"
+        />
+    <onesentence>Worksheets for a course in the foundations of mathematics, Spring 2026: homework sets, proof practice, evaluating and revising proofs, and quiz reviews with solutions, on proofs about integers, divisibility and congruences.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

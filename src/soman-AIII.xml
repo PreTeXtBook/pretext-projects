@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="soman-AIII" updated="2026-12-03">
+    <title>Algebra-III</title>
+    <subtitle>MM 505</subtitle>
+    <author url="https://sites.google.com/uohyd.ac.in/abhay-soman/home">
+        <displayname>Abhay Soman</displayname>
+        <affiliation>University of Hyderabad</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="grad"
+        kind="course-site"
+        />
+    <sites
+        html="https://suohyd.github.io/Algebra-III/"
+        source="https://github.com/suohyd/Algebra-III"
+        />
+    <onesentence>The course site of MM 505, Algebra-III, an introduction to Galois theory in the M.Sc. at the University of Hyderabad: syllabus, eleven tutorials, and notes on polynomials, the characteristic of a ring, prime subfields, F-algebras, field extensions, normal extensions and splitting fields.</onesentence>
+</project>

@@ -1,0 +1,19 @@
+# Catalog status of morabito-MA123
+
+entry: morabito-MA123
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://morabitom1985.github.io/MA-123-S26/course/
+html-built: 2026-04-22
+html-pages-read: 8
+source: https://github.com/morabitom1985/MA-123-S26
+source-branch: main
+source-commit: 90dd54c31e480b3692ca6b296db82d24a29d0aa0
+source-commit-date: 2026-04-22
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-03  added to the catalog from the live book (8 pages) and source at 90dd54c; html built 2026-04-22; status OK

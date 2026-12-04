@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="williams-MATH340" updated="2026-12-03">
+    <title>Intro to (Ordinary) Differential Equations</title>
+    <subtitle>MATH 340 Fall 2026</subtitle>
+    <author>
+        <displayname>Dwight Anderson Williams II</displayname>
+        <affiliation>Morgan State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/mathdwight/ODE"
+        html="https://mathdwight.github.io/ODE/course/"
+        />
+    <onesentence>The course site of MATH 340, Introduction to Ordinary Differential Equations, at Morgan State University, Fall 2026: syllabus, grading examples and schedule, and day-by-day plans in modules on recognizing differential equations and their solutions, numerical methods, analytic methods for first- and second-order equations, and systems and symmetries, with projects.</onesentence>
+</project>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="silva-CNII" updated="2026-12-03" xml:lang="pt-BR">
+    <title>Cálculo N II</title>
+    <author url="https://ldsufrpe.github.io/">
+        <displayname>Leon Silva</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <author>
+        <displayname>Deibsom Silva</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <author>
+        <displayname>Lorena Brizza</displayname>
+        <affiliation>Universidade Federal Rural de Pernambuco</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="notes"
+        />
+    <sites
+        html="https://ldsufrpe.github.io/calculon2/"
+        source="https://github.com/ldsufrpe/calculon2"
+        />
+    <onesentence>Aulas de Cálculo N II na Universidade Federal Rural de Pernambuco: primitivas, substituição, integral definida, integração por partes e frações parciais, área e volume, integrais impróprias, derivadas parciais, extremos e otimização, e multiplicadores de Lagrange. ("Calculus N II")</onesentence>
+    <features
+        hints="yes"
+        answers="yes"
+        />
+</project>

@@ -1,5 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="hallas-MTH124.xml"/>
+    <xi:include href="wellingb-MTH110.xml"/>
+    <xi:include href="soman-AIII.xml"/>
+    <xi:include href="brown-ECM.xml"/>
+    <xi:include href="sgoldstine-FOM.xml"/>
+    <xi:include href="avard-BIOL262.xml"/>
+    <xi:include href="morabito-MA123.xml"/>
+    <xi:include href="cataldo-ARTS222.xml"/>
+    <xi:include href="williams-MATH340.xml"/>
+    <xi:include href="silva-CNII.xml"/>
+    <xi:include href="cwarnockgt-MATH1554.xml"/>
     <xi:include href="james-M132B.xml"/>
     <xi:include href="hallas-MTH110.xml"/>
     <xi:include href="miller-M351.xml"/>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="hallas-MTH124" updated="2026-12-03">
+    <title>Precalculus</title>
+    <subtitle>MTH 124 Fall 2026</subtitle>
+    <author>
+        <displayname>Jamie Hallas</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/jay-hallas/gvsu-mth124-precalculus"
+        html="https://jay-hallas.github.io/gvsu-mth124-precalculus/course/"
+        />
+    <onesentence>The course site of MTH 124, Precalculus, at Grand Valley State University, Fall 2026: in-class activities on functions, average rate of change, linear, exponential and logarithmic functions, practice for each learning target from function notation to concavity, writing assignments and a midterm review.</onesentence>
+    <features
+        answers="yes"
+        worksheets="yes"
+        />
+</project>

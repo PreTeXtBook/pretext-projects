@@ -1,0 +1,20 @@
+# Catalog status of sgoldstine-FOM
+
+entry: sgoldstine-FOM
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://sgoldstine-smcm.github.io/FOM-S26/course/
+html-built: 2026-04-20
+html-pages-read: 13
+source: https://github.com/sgoldstine-smcm/FOM-S26
+source-branch: main
+source-commit: fad1f9a2e60c9a17a0ff9e13d2d23a05612e5635
+source-commit-date: 2026-04-20
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: no author on the pages or in the source; account sgoldstine-smcm
+
+history:
+2026-12-03  added to the catalog from the live book (13 pages) and source at fad1f9a; html built 2026-04-20; status OK
