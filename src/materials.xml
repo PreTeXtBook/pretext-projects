@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="bailey-MTH401.xml"/>
     <xi:include href="keough-MTH204.xml"/>
     <xi:include href="keough-MTH210.xml"/>
     <xi:include href="cox-ACMA301.xml"/>

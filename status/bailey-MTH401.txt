@@ -1,0 +1,20 @@
+# Catalog status of bailey-MTH401
+
+entry: bailey-MTH401
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://baileylo-wq.github.io/MTH401-Fall2026/course/
+html-built: 2026-11-30
+html-pages-read: 67
+source: https://github.com/baileylo-wq/MTH401-Fall2026
+source-branch: main
+source-commit: 39d858e80e7d317b036fb4ebb1325c9c1f6a33af
+source-commit-date: 2026-11-30
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+copy-note: a fork at davidaustinm/MTH401-Fall2026 (https://davidaustinm.github.io/MTH401-Fall2026/course/), last built 2026-05-12, is not entered; this entry points to Lora Bailey's own repository, built 2026-11-30
+
+history:
+2026-12-03  added to the catalog from the live book (67 pages) and source at 39d858e; html built 2026-11-30; status OK
