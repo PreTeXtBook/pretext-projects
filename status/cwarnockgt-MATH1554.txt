@@ -1,0 +1,20 @@
+# Catalog status of cwarnockgt-MATH1554
+
+entry: cwarnockgt-MATH1554
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://cwarnockgt.github.io/MATH-1554/course/
+html-built: 2026-10-13
+html-pages-read: 64
+source: https://github.com/cwarnockgt/MATH-1554
+source-branch: main
+source-commit: 9327bec1ece3779c41eba36f3968ad1aafa68820
+source-commit-date: 2026-11-20
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: no author on the pages or in the source; the syllabus is the template's; account cwarnockgt
+
+history:
+2026-12-03  added to the catalog from the live book (64 pages) and source at 9327bec; html built 2026-10-13; status OK
