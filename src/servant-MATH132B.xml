@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="servant-MATH132B" updated="2026-12-03">
+    <title>Biostatistics</title>
+    <subtitle>MATH 132B Fall 2026</subtitle>
+    <author url="mailto:cservant@svsu.edu">
+        <displayname>Christopher Servant</displayname>
+        <affiliation>Saginaw Valley State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/cservant03/MATH-132B-02-F26"
+        html="https://cservant03.github.io/MATH-132B-02-F26/course/"
+        />
+    <onesentence>The course site of MATH 132B, Biostatistics, at Saginaw Valley State University, Fall 2026: notes on probability, categorical and numerical data, linear regression, and inference on categorical and numerical data.</onesentence>
+</project>
