@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="servant-MATH125" updated="2026-12-03">
+    <title>Contemporary Mathematics</title>
+    <subtitle>MATH 125 01 Fall 2026</subtitle>
+    <author url="mailto:cservant@svsu.edu">
+        <displayname>Christopher Servant</displayname>
+        <affiliation>Saginaw Valley State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/cservant03/MATH-125-01-F26"
+        html="https://cservant03.github.io/MATH-125-01-F26/course/"
+        />
+    <onesentence>The course site of MATH 125, Contemporary Mathematics, at Saginaw Valley State University, Fall 2026: notes on voting methods and weighted voting, apportionment, graphs, Euler and Hamiltonian circuits, spanning trees and scheduling, interest, annuities and loans, sets, statistics, probability and fractals.</onesentence>
+</project>

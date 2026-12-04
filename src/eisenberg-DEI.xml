@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="eisenberg-DEI" updated="2026-12-03">
+    <title>Differential Equations I</title>
+    <subtitle>MATH 2041 Spring 2026</subtitle>
+    <author url="https://cst.temple.edu/directory/andrew-eisenberg">
+        <displayname>Andy Eisenberg</displayname>
+        <affiliation>Temple University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/andyeisenberg/Sp-2026-Math-2041"
+        html="https://andyeisenberg.github.io/Sp-2026-Math-2041/course/"
+        />
+    <onesentence>The course site of MATH 2041, Differential Equations I, at Temple University, Spring 2026: course notes day by day, quizzes, exams and exam reviews, recitations and homework.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

@@ -1,5 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="james-M132B.xml"/>
+    <xi:include href="hallas-MTH110.xml"/>
+    <xi:include href="miller-M351.xml"/>
+    <xi:include href="oldroyd-DELN.xml"/>
+    <xi:include href="oldroyd-CN.xml"/>
+    <xi:include href="mcalister-M330.xml"/>
+    <xi:include href="mcalister-M327.xml"/>
+    <xi:include href="mcalister-M325.xml"/>
+    <xi:include href="mcalister-M319.xml"/>
+    <xi:include href="mcalister-M121.xml"/>
+    <xi:include href="walton-CFII.xml"/>
+    <xi:include href="walton-CFI.xml"/>
+    <xi:include href="davis-MATH317.xml"/>
+    <xi:include href="austin-MTH204.xml"/>
+    <xi:include href="austin-MTH202.xml"/>
+    <xi:include href="servant-QT.xml"/>
+    <xi:include href="servant-MATH132B.xml"/>
+    <xi:include href="servant-MATH125.xml"/>
+    <xi:include href="staniszewski-M123R.xml"/>
+    <xi:include href="eisenberg-DEI.xml"/>
+    <xi:include href="eisenberg-IPSLS.xml"/>
     <xi:include href="bailey-MTH401.xml"/>
     <xi:include href="keough-MTH204.xml"/>
     <xi:include href="keough-MTH210.xml"/>

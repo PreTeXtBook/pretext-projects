@@ -1,0 +1,19 @@
+# Catalog status of hallas-MTH110
+
+entry: hallas-MTH110
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://jay-hallas.github.io/gvsu-math110-S26/course/
+html-built: 2026-07-28
+html-pages-read: 60
+source: https://github.com/jay-hallas/gvsu-math110-S26
+source-branch: main
+source-commit: 24e840eef00576f4bf721a1c057fcc2ae3950dd3
+source-commit-date: 2026-07-28
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-03  added to the catalog from the live book (60 pages) and source at 24e840e; html built 2026-07-28; status OK

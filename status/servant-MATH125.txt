@@ -1,0 +1,20 @@
+# Catalog status of servant-MATH125
+
+entry: servant-MATH125
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://cservant03.github.io/MATH-125-01-F26/course/
+html-built: 2026-12-01
+html-pages-read: 26
+source: https://github.com/cservant03/MATH-125-01-F26
+source-branch: main
+source-commit: 4cea3ec241fe24cf9b4df8777332ec26fc03a45a
+source-commit-date: 2026-12-01
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: the title page gives only "Christopher"; the syllabus names Christopher Servant
+
+history:
+2026-12-03  added to the catalog from the live book (26 pages) and source at 4cea3ec; html built 2026-12-01; status OK

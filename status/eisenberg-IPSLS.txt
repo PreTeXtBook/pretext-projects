@@ -1,0 +1,19 @@
+# Catalog status of eisenberg-IPSLS
+
+entry: eisenberg-IPSLS
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://andyeisenberg.github.io/Sp-2026-Math-1044/course/
+html-built: 2026-04-23
+html-pages-read: 34
+source: https://github.com/andyeisenberg/Sp-2026-Math-1044
+source-branch: main
+source-commit: cb0ac0ae922b4840096bcc5c8fc3d86d841ea74e
+source-commit-date: 2026-04-23
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-03  added to the catalog from the live book (34 pages) and source at cb0ac0a; html built 2026-04-23; status OK

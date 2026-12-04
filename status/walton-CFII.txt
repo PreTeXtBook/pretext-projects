@@ -1,0 +1,19 @@
+# Catalog status of walton-CFII
+
+entry: walton-CFII
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://dbrianwalton.github.io/math232-fa26/course/
+html-built: 2026-12-01
+html-pages-read: 42
+source: https://github.com/dbrianwalton/math232-fa26
+source-branch: main
+source-commit: 20d92fe5208d95fe80c10012e5198b8f9f980037
+source-commit-date: 2026-12-01
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-03  added to the catalog from the live book (42 pages) and source at 20d92fe; html built 2026-12-01; status OK

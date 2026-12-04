@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="austin-MTH204" updated="2026-12-03">
+    <title>MTH 204: Linear Algebra I</title>
+    <subtitle>Winter 2026</subtitle>
+    <author url="https://davidaustinm.github.io/">
+        <displayname>David Austin</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/davidaustinm/ptx-course"
+        html="https://davidaustinm.github.io/ptx-course/course/"
+        />
+    <onesentence>The course site of MTH 204, Linear Algebra I, at Grand Valley State University, Winter 2026: course outline, learning targets, homework expectations, a course calendar, weekly summaries, in-class activities and written homework.</onesentence>
+</project>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="servant-QT" updated="2026-12-03">
+    <title>Quizzes and Tests</title>
+    <subtitle>Fall 2026</subtitle>
+    <author url="mailto:cservant@svsu.edu">
+        <displayname>Christopher Servant</displayname>
+        <affiliation>Saginaw Valley State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/cservant03/Quizzes-and-Tests"
+        html="https://cservant03.github.io/Quizzes-and-Tests/course/"
+        />
+    <onesentence>Quizzes and tests, several versions of each, for MATH 132B, Biostatistics, and MATH 125, Contemporary Mathematics, at Saginaw Valley State University, Fall 2026: probability, describing data, sampling distributions, spanning trees, scheduling, and interest.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>

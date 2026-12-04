@@ -1,0 +1,19 @@
+# Catalog status of austin-MTH204
+
+entry: austin-MTH204
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://davidaustinm.github.io/ptx-course/course/
+html-built: 2026-05-13
+html-pages-read: 17
+source: https://github.com/davidaustinm/ptx-course
+source-branch: main
+source-commit: 899d7a7ac9466394908f2b06e28aaaff570d75c4
+source-commit-date: 2026-05-13
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-03  added to the catalog from the live book (17 pages) and source at 899d7a7; html built 2026-05-13; status OK

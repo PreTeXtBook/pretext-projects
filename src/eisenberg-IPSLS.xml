@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="eisenberg-IPSLS" updated="2026-12-03">
+    <title>Introduction to Probability and Statistics for the Life Sciences</title>
+    <subtitle>Spring 2026 MATH 1044</subtitle>
+    <author url="https://cst.temple.edu/directory/andrew-eisenberg">
+        <displayname>Andy Eisenberg</displayname>
+        <affiliation>Temple University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="statistics"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/andyeisenberg/Sp-2026-Math-1044"
+        html="https://andyeisenberg.github.io/Sp-2026-Math-1044/course/"
+        />
+    <onesentence>The course site of MATH 1044, Introduction to Probability and Statistics for the Life Sciences, at Temple University, Spring 2026: class notes day by day, quizzes, exams and exam reviews, and recitations.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>

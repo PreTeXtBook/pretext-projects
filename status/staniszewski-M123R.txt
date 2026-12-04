@@ -1,0 +1,19 @@
+# Catalog status of staniszewski-M123R
+
+entry: staniszewski-M123R
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://christopherstaniszewski.github.io/S26MATH123R/course/
+html-built: 2026-04-06
+html-pages-read: 2
+source: https://github.com/christopherstaniszewski/S26MATH123R
+source-branch: main
+source-commit: 59d4ab9f90324be9790273239be49021284d41cf
+source-commit-date: 2026-04-06
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+
+history:
+2026-12-03  added to the catalog from the live book (2 pages) and source at 59d4ab9; html built 2026-04-06; status OK

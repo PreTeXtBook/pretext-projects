@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="miller-M351" updated="2026-12-03">
+    <title>Real Analysis</title>
+    <subtitle>MATH 351 Spring 2026</subtitle>
+    <author url="https://www.jasonemiller.org/">
+        <displayname>Jason E. Miller</displayname>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="notes"
+        />
+    <sites
+        html="https://www.jasonemiller.org/M351Sp26/course/"
+        />
+    <onesentence>Outlines of each class day of MATH 351, Real Analysis, Spring 2026: agendas, assigned exercises, and the day's definitions and proofs, from sequences and their limits to continuity.</onesentence>
+</project>

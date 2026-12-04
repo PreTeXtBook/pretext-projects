@@ -1,0 +1,19 @@
+# Catalog status of oldroyd-DELN
+
+entry: oldroyd-DELN
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://j-oldroyd.github.io/wvwc-differential-equations/preview/wvwc-differential-equations/
+html-built: 2025-08-18
+html-pages-read: 58
+source: https://github.com/j-oldroyd/wvwc-differential-equations
+source-branch: main
+source-commit: faaafe0ab691f69dcd9465fb56971d2006748ed2
+source-commit-date: 2025-08-18
+source-main: source/wvwc-differential-equations.ptx
+document-id: none in the source
+licence-as-read: GFDL 1.2 or any later version (colophon)
+
+history:
+2026-12-03  added to the catalog from the live book (58 pages) and source at faaafe0; html built 2025-08-18; status OK

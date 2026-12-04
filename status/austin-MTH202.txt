@@ -1,0 +1,20 @@
+# Catalog status of austin-MTH202
+
+entry: austin-MTH202
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://davidaustinm.github.io/m202-fall26/MTH202-02/
+html-built: 2026-12-03
+html-pages-read: 59
+source: https://github.com/davidaustinm/m202-fall26
+source-branch: main
+source-commit: 22fbda5080fe11aab9ecef092469aabc9368b24e
+source-commit-date: 2026-11-24
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+builds-note: three builds of one source: MTH202-02 (entered, a student version), MTH202-04 and instructor; davidaustinm MTH201-Fall26 (built 2026-05-10) is an earlier copy
+
+history:
+2026-12-03  added to the catalog from the live book (59 pages) and source at 22fbda5; html built 2026-12-03; status OK

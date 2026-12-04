@@ -1,0 +1,21 @@
+# Catalog status of james-M132B
+
+entry: james-M132B
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://kjamesxyz.github.io/PreTeX/output/Biostats/web_course/
+html-built: 2026-11-23
+html-pages-read: 40
+source: https://github.com/kjamesxyz/PreTeX
+source-branch: main
+source-commit: 7ca6fc415abdfb3e070e63b7111bbf90732a6ba0
+source-commit-date: 2026-12-01
+source-main: courses/Biostats/source/main_course.ptx
+document-id: none in the source
+licence-as-read: none stated
+title-note: the title pages write "Biostatics"
+site-note: one of four parts of kjamesxyz/PreTeX (Biostats-html, Biostats-notes, Diffeq-html, Diffeq-notes); the lecture notes are at https://kjamesxyz.github.io/PreTeX/output/Biostats/web_notes/
+
+history:
+2026-12-03  added to the catalog from the live book (40 pages) and source at 7ca6fc4; html built 2026-11-23; status OK

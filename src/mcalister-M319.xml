@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="mcalister-M319" updated="2026-12-03">
+    <title>Engineering Statistics</title>
+    <subtitle>Math 319 Spring 2026</subtitle>
+    <author url="mailto:mcalister_e@fortlewis.edu">
+        <displayname>Erich McAlister</displayname>
+        <affiliation>Fort Lewis College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="statistics"
+        level="ugud"
+        kind="course-site"
+        />
+    <sites
+        html="https://eamcalister.github.io/Math319Spring2026/"
+        source="https://github.com/eamcalister/Math319Spring2026"
+        />
+    <onesentence>The course site of Math 319, Engineering Statistics, at Fort Lewis College, Spring 2026: syllabus and in-class activities on pooled testing, discrete random variable models and hypothesis testing.</onesentence>
+</project>

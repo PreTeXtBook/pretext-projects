@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="mcalister-M327" updated="2026-12-03">
+    <title>Differential Equations</title>
+    <subtitle>Math 327 Fall 2025</subtitle>
+    <author url="mailto:mcalister_e@fortlewis.edu">
+        <displayname>Erich McAlister</displayname>
+        <affiliation>Fort Lewis College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="course-site"
+        />
+    <sites
+        html="https://eamcalister.github.io/Math327Fall2025/"
+        source="https://github.com/eamcalister/Math327Fall2025"
+        />
+    <onesentence>The course site of Math 327, Differential Equations, at Fort Lewis College, Fall 2025: syllabus, notes on solution techniques (first-order linear and separable equations, numerical methods, second-order linear equations, Laplace transforms) and modeling activities in Insightmaker.</onesentence>
+</project>

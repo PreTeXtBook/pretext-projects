@@ -1,0 +1,17 @@
+# Catalog status of miller-M351
+
+entry: miller-M351
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://www.jasonemiller.org/M351Sp26/course/
+html-built: 2026-04-21
+html-pages-read: 30
+source: none found
+document-id: unknown (no source)
+licence-as-read: none stated
+author-note: no author on the pages, and the syllabus is the template's; the site is on jasonemiller.org, the home page of Jason E. Miller
+title-note: the subtitle reads "MATH 351 Semester 2026", the template's word "Semester" left in; the notes are dated January to April 2026
+
+history:
+2026-12-03  added to the catalog from the live book (30 pages); html built 2026-04-21; status OK
