@@ -1,0 +1,20 @@
+# Catalog status of cataldo-ARTS222
+
+entry: cataldo-ARTS222
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://mcataldo3.github.io/FSU.Color.Design/course/
+html-built: 2026-04-25
+html-pages-read: 10
+source: https://github.com/mcataldo3/FSU.Color.Design
+source-branch: main
+source-commit: d92cc97c2f0b8b64b57848e4e1108ec68b0d2d9e
+source-commit-date: 2026-04-25
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: the title page reads "Instructor Cataldo"; the syllabus names Melanie Cataldo
+
+history:
+2026-12-03  added to the catalog from the live book (10 pages) and source at d92cc97; html built 2026-04-25; status OK
