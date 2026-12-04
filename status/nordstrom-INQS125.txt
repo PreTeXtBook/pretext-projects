@@ -1,0 +1,16 @@
+# Catalog status of nordstrom-INQS125
+
+entry: nordstrom-INQS125
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://nordstrommath.com/syllabus/inqs/
+html-built: 2026-08-25
+html-pages-read: 15
+source: https://github.com/nordstromjf/syllabus
+document-id: unknown (no source)
+licence-as-read: none stated
+site-note: one of three syllabi built from nordstromjf/syllabus (calcI, discrete, inqs): one entry for each course
+
+history:
+2026-12-03  added to the catalog from the live book (15 pages); html built 2026-08-25; status OK

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="nordstrom-INQS125" updated="2026-12-03">
+    <title>INQS 125 Game Theory in Popular Culture</title>
+    <author url="https://www.linfield.edu/faculty/jfirkins.html">
+        <displayname>Jennifer Firkins Nordstrom</displayname>
+        <affiliation>Linfield University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        html="https://nordstrommath.com/syllabus/inqs/"
+        source="https://github.com/nordstromjf/syllabus"
+        />
+    <onesentence>The syllabus of INQS 125, Game Theory in Popular Culture, an inquiry seminar at Linfield University: instructor information, course description, objectives and topics, materials, writing and technology, grading, the final exam, dates and policies.</onesentence>
+</project>
