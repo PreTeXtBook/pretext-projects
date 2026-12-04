@@ -1,0 +1,20 @@
+# Catalog status of servant-QT
+
+entry: servant-QT
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://cservant03.github.io/Quizzes-and-Tests/course/
+html-built: 2026-12-02
+html-pages-read: 75
+source: https://github.com/cservant03/Quizzes-and-Tests
+source-branch: main
+source-commit: dde3a284b046cb6240f0e8889dfdcb357a2ed1e7
+source-commit-date: 2026-12-02
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: no author on the pages; the site is on the account cservant03 of servant-MATH125 and servant-MATH132B, whose syllabi name Christopher Servant
+
+history:
+2026-12-03  added to the catalog from the live book (75 pages) and source at dde3a28; html built 2026-12-02; status OK
