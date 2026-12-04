@@ -3,17 +3,18 @@
 entry: moynihan-M180
 kind: course materials
 status: OK
-checked: 2026-12-01
-html: https://mmoynihan5.github.io/MATH180003Spring2026/course/
-html-built: 2026-04-14
+checked: 2026-12-04
+html: https://mmoynihan5.github.io/MATH180Fall2026/course/
+html-built: 2026-11-15
 html-pages-read: 2
-source: https://github.com/mmoynihan5/MATH180003Spring2026
+source: https://github.com/mmoynihan5/MATH180Fall2026
 source-branch: main
-source-commit: 2ad5931a4c628773c069884cd9e66d77b40f6259
-source-commit-date: 2026-04-09
+source-commit: 657ed1921a37ccec653bb34df594a5f02510a04c
+source-commit-date: 2026-11-15
 source-main: source/main.ptx
 document-id: none in the source
-licence-as-read: none stated
+licence-as-read: none stated (the repository's LICENSE is the MIT licence of PreTeXtBook/pretext-codespace, the template the repository was made from, copyright Oscar Levin; decision 285)
 
 history:
 2026-12-01  added to the catalog from the live book (2 pages) and source at 2ad5931; html built 2026-04-14; status OK
+2026-12-04  pointed to the Fall 2026 offering (MATH 180, built 2026-11-15, source mmoynihan5/MATH180Fall2026); the entry had MATH 180-003, Spring 2026, at https://mmoynihan5.github.io/MATH180003Spring2026/course/ (built 2026-04-14) (decision 263)

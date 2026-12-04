@@ -1,0 +1,22 @@
+# Catalog status of silva-NCDI
+
+entry: silva-NCDI
+kind: course materials
+status: OK
+checked: 2026-12-04
+html: https://ldsufrpe.github.io/calculo/
+html-built: 2024-02-15
+html-pages-read: 106
+source: https://github.com/ldsufrpe/calculo
+source-branch: master
+source-commit: f1bcc8c8e41a67dcc9a4976cdc9cef796e535d5d
+source-commit-date: 2024-09-12
+source-main: N1/N1.xml
+document-id: none in the source
+licence-as-read: none stated (the lessons' source files carry only the GPL header of PreTeXt's sample files)
+site-note: the portal, a Jekyll page, links eleven differential calculus lessons at ldsufrpe.github.io/calculon1 (N1 to N11, Leon Silva, built 2022; source ldsufrpe/calculon1 at a93ad13, 2022-08-08) and ten integral calculus lessons at calculo (N1 to N10, Leon Silva and Deibsom Silva, built 2021 to 2024), each its own PreTeXt article; the ten precalculus lessons and N12 of the differential part are marked as under construction and lead to a missing page; entered at the portal (decisions 139, 273)
+overlap-note: the integral lessons N1 to N5 and N10 are also linked from the portal of silva-CNII; the portal of calculon1 (Cálculo NI, 2021.2) is not entered, its lessons being linked from this portal (decision 284)
+author-note: the portal: por Leon Silva e Deibsom Silva; the differential lessons name Leon Silva, the integral lessons Leon Silva and Deibsom Silva
+
+history:
+2026-12-04  added to the catalog from the live lessons (106 pages) and source at f1bcc8c; html built 2024-02-15; status OK
