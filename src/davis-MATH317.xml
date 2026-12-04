@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="davis-MATH317" updated="2026-12-03">
+    <title>Real Analysis II</title>
+    <subtitle>MATH 317 Spring 2026</subtitle>
+    <author>
+        <displayname>Chris Davis</displayname>
+        <affiliation>University of Wisconsin-Eau Claire</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/daviscwatuwec/LearningPreText2"
+        html="https://daviscwatuwec.github.io/LearningPreText2/course/"
+        />
+    <onesentence>The course site of MATH 317, Real Analysis II, at the University of Wisconsin-Eau Claire, Spring 2026: notes introducing measure theory and proving the Riemann-Lebesgue theorem on integrability, with optional homework.</onesentence>
+    <features
+        solutions="yes"
+        />
+</project>

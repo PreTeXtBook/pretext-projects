@@ -1,0 +1,21 @@
+# Catalog status of davis-MATH317
+
+entry: davis-MATH317
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://daviscwatuwec.github.io/LearningPreText2/course/
+html-built: 2026-04-23
+html-pages-read: 12
+source: https://github.com/daviscwatuwec/LearningPreText2
+source-branch: main
+source-commit: 3c7f410409eb4c18a58a11ff068badeda1e811ab
+source-commit-date: 2026-04-17
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: the title page reads "Instructor Chris Davis"
+title-note: the title page writes "Real analysis II"
+
+history:
+2026-12-03  added to the catalog from the live book (12 pages) and source at 3c7f410; html built 2026-04-23; status OK
