@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="walton-CFI" updated="2026-12-03">
+    <title>Calculus with Functions I</title>
+    <subtitle>MATH 231-0002 Fall 2026</subtitle>
+    <author url="https://www.jmu.edu/mathstat/people/faculty-full-time/walton-brian.shtml">
+        <displayname>D. Brian Walton</displayname>
+        <affiliation>James Madison University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/dbrianwalton/math231-fa26"
+        html="https://dbrianwalton.github.io/math231-fa26/course/"
+        />
+    <onesentence>The course site of MATH 231, Calculus with Functions I, at James Madison University, Fall 2026: syllabus, learning objectives, weekly plans, and in-class activities on linear relations, inequalities, functions and their inverses, and limits and continuity, with handouts and homework.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
