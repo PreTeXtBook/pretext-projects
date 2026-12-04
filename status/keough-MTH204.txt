@@ -1,0 +1,20 @@
+# Catalog status of keough-MTH204
+
+entry: keough-MTH204
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://davidaustinm.github.io/MTH204-Fall26/course/
+html-built: 2026-12-02
+html-pages-read: 101
+source: https://github.com/davidaustinm/MTH204-Fall26
+source-branch: main
+source-commit: fcb017ed294afcb28bb12de874f9e90c0ffc270c
+source-commit-date: 2026-12-02
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: the title page gives nicknames only (DocK and Dr. Maggie); the section syllabi name the instructors: Professor Keough (section 03) and Prof. Regan, "Dr./Prof. Maggie" (sections 01 and 02); the repository is on David Austin's account
+
+history:
+2026-12-03  added to the catalog from the live book (101 pages) and source at fcb017e; html built 2026-12-02; status OK

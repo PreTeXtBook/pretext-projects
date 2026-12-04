@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="keough-MTH204" updated="2026-12-03">
+    <title>Linear Algebra 1</title>
+    <subtitle>MATH 204 Fall 2026</subtitle>
+    <author url="https://sites.google.com/view/laurenkeough">
+        <displayname>Lauren Keough</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <author url="mailto:reganmar@gvsu.edu">
+        <displayname>Maggie Regan</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/davidaustinm/MTH204-Fall26"
+        html="https://davidaustinm.github.io/MTH204-Fall26/course/"
+        />
+    <onesentence>The course site of MATH 204, Linear Algebra 1, at Grand Valley State University, Fall 2026: syllabi for three sections and course policies, activity worksheets following Understanding Linear Algebra, handouts, labs and written homework.</onesentence>
+    <features
+        solutions="yes"
+        worksheets="yes"
+        />
+</project>
