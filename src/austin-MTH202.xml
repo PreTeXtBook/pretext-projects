@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="austin-MTH202" updated="2026-12-03">
+    <title>Calculus II</title>
+    <subtitle>MATH 202, Fall 2026</subtitle>
+    <author url="https://davidaustinm.github.io/">
+        <displayname>David Austin</displayname>
+        <affiliation>Grand Valley State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/davidaustinm/m202-fall26"
+        html="https://davidaustinm.github.io/m202-fall26/MTH202-02/"
+        />
+    <onesentence>The course site of MATH 202, Calculus II, at Grand Valley State University, Fall 2026: course outlines for two sections, learning targets, exam preparation, and in-class activities and labs on antiderivatives and the Fundamental Theorem, integration techniques, area, volume, mass and work, numerical techniques, and probability.</onesentence>
+    <features
+        solutions="yes"
+        worksheets="yes"
+        />
+</project>
