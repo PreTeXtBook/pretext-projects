@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="morabito-MA123" updated="2026-12-03">
+    <title>Intro to Functions</title>
+    <subtitle>MA 123: Spring 2026</subtitle>
+    <author url="mailto:mmorabito1@framingham.edu">
+        <displayname>Mark Morabito</displayname>
+        <affiliation>Framingham State University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/morabitom1985/MA-123-S26"
+        html="https://morabitom1985.github.io/MA-123-S26/course/"
+        />
+    <onesentence>The course site of MA 123, Intro to Functions, at Framingham State University, Spring 2026: syllabus, the NACE career readiness competencies, a syllabus quiz and a practice exam with answers.</onesentence>
+    <features
+        answers="yes"
+        />
+</project>
