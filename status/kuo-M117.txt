@@ -1,0 +1,21 @@
+# Catalog status of kuo-M117
+
+entry: kuo-M117
+kind: course materials
+status: OK
+checked: 2026-12-03
+html: https://lkk324437-jpg.github.io/MATH117-SP2026/course/
+html-built: 2026-01-27
+html-pages-read: 4
+source: https://github.com/lkk324437-jpg/MATH117-SP2026
+source-branch: main
+source-commit: ed0b187569c58ce9f8b08fe8fa45402faceb2656
+source-commit-date: 2026-01-27
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+author-note: no author on the title page; the syllabus names Yuju Kuo; published from another account than kuo-M105
+title-note: the title page reads "Spring 2026 MATH 117" over "Introduction to Probability and Statistics"
+
+history:
+2026-12-03  added to the catalog from the live book (4 pages) and source at ed0b187; html built 2026-01-27; status OK
