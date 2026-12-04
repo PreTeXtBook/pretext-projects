@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="walton-CFII" updated="2026-12-03">
+    <title>Calculus with Functions II</title>
+    <subtitle>MATH 232-0002 Fall 2026</subtitle>
+    <author url="https://www.jmu.edu/mathstat/people/faculty-full-time/walton-brian.shtml">
+        <displayname>D. Brian Walton</displayname>
+        <affiliation>James Madison University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="course-site"
+        />
+    <sites
+        source="https://github.com/dbrianwalton/math232-fa26"
+        html="https://dbrianwalton.github.io/math232-fa26/course/"
+        />
+    <onesentence>The course site of MATH 232, Calculus with Functions II, at James Madison University, Fall 2026: syllabus, learning outcomes, weekly plans, supplemental readings, and in-class activities on accumulation, Riemann sums and the definite integral, the Fundamental Theorem, antiderivatives, and the logarithm defined by an integral, with homework.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
