@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project xml:id="moynihan-M180" updated="2026-12-01">
+<project xml:id="moynihan-M180" updated="2026-12-04">
     <title>Precalculus</title>
-    <subtitle>MATH 180-003 Spring 2026</subtitle>
+    <subtitle>MATH 180 Fall 2026</subtitle>
     <author url="mailto:mmoynihan5@framingham.edu">
         <displayname>Matthew Moynihan</displayname>
         <affiliation>Framingham State University</affiliation>
@@ -15,8 +15,8 @@
         kind="syllabus"
         />
     <sites
-        source="https://github.com/mmoynihan5/MATH180003Spring2026"
-        html="https://mmoynihan5.github.io/MATH180003Spring2026/course/"
+        source="https://github.com/mmoynihan5/MATH180Fall2026"
+        html="https://mmoynihan5.github.io/MATH180Fall2026/course/"
         />
-    <onesentence>The syllabus of MATH 180-003, Precalculus, at Framingham State University, Spring 2026.</onesentence>
+    <onesentence>The syllabus of MATH 180, Precalculus, at Framingham State University, Fall 2026.</onesentence>
 </project>
