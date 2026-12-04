@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="mcalister-M325" updated="2026-12-03">
+    <title>History of Mathematics</title>
+    <subtitle>Math 325 Fall 2026</subtitle>
+    <author url="mailto:mcalister_e@fortlewis.edu">
+        <displayname>Erich McAlister</displayname>
+        <affiliation>Fort Lewis College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="course-site"
+        />
+    <sites
+        html="https://eamcalister.github.io/Math325Fall26/"
+        source="https://github.com/eamcalister/Math325Fall26"
+        />
+    <onesentence>The course site of Math 325, History of Mathematics, at Fort Lewis College, Fall 2026: syllabus, homework sets, and mini-projects on Euclid and Archimedes.</onesentence>
+    <features
+        worksheets="yes"
+        />
+</project>
