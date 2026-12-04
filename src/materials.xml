@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="williams-MATH340.xml"/>
     <xi:include href="silva-CNII.xml"/>
     <xi:include href="cwarnockgt-MATH1554.xml"/>
     <xi:include href="james-M132B.xml"/>
