@@ -168,7 +168,7 @@ interest to the individuals named above.
             <!-- Catalog  -->
             <!-- ======= -->
             <h3 id="catalog">Catalog</h3>
-            <p>Many books authored in PreTeXt, as contributed by their authors.</p>
+            <p>Many books authored in PreTeXt.  Course notes, lab manuals and other materials written for particular courses are in <a href="materials.html">Course Materials</a>.</p>
 
             <xsl:apply-templates select="." mode="filters"/>
 
