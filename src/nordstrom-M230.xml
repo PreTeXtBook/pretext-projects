@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="nordstrom-M230" updated="2026-12-03">
+    <title>MATH 230 Discrete Math</title>
+    <author url="https://www.linfield.edu/faculty/jfirkins.html">
+        <displayname>Jennifer Firkins Nordstrom</displayname>
+        <affiliation>Linfield University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        html="https://nordstrommath.com/syllabus/discrete/"
+        source="https://github.com/nordstromjf/syllabus"
+        />
+    <onesentence>The syllabus of MATH 230, Discrete Math, at Linfield University: instructor information, course description and objectives, materials, grading, the final exam, the schedule, policies, community and advising.</onesentence>
+</project>
