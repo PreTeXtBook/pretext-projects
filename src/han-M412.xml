@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project xml:id="han-M412" updated="2026-12-01">
+<project xml:id="han-M412" updated="2026-12-08">
     <title>Math412 Notes</title>
     <subtitle>Select Topics in Mathematical Analysis of Functions of One or Several Variables</subtitle>
     <author url="mailto:zchan@rutgers.edu">
         <displayname>Zheng-Chao Han</displayname>
     </author>
     <license
-        code="all-rights"
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
         />
     <character
         subject="math"

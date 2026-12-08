@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project xml:id="clontz-MOR" updated="2026-12-02">
+<project xml:id="clontz-MOR" updated="2026-12-08">
     <title>Math Outcomes Resource</title>
     <author url="https://clontz.org">
         <displayname>Steven Clontz</displayname>
         <affiliation>University of South Alabama</affiliation>
     </author>
     <license
-        code="all-rights"
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
         />
     <character
         subject="math"

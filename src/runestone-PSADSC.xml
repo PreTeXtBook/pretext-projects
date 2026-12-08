@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project xml:id="runestone-PSADSC" updated="2026-12-02">
+<project xml:id="runestone-PSADSC" updated="2026-12-08">
     <title>Problem Solving with Algorithms and Data Structures using C++</title>
     <license
-        code="all-rights"
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
         />
     <character
         subject="cs"
