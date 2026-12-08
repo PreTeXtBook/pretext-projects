@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fu-STRS" updated="2026-12-08">
+    <title>Sites, topoi, and ringed structures</title>
+    <author url="https://fujiemath.com">
+        <displayname>Jie Fu</displayname>
+        <affiliation>Tsinghua University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="grad"
+        />
+    <sites
+        source="https://github.com/vegetablefj/homepage"
+        html="https://fujiemath.com/notes/sheaves-sites/"
+        />
+    <onesentence>Notes on sites and topoi: Grothendieck topologies, sheafification, morphisms of topoi, ringed topoi and their modules, descent, hypercovers and the étale topology.</onesentence>
+</project>
