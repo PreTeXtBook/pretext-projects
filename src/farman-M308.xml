@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="farman-M308" updated="2026-12-08">
+    <title>Syllabus</title>
+    <subtitle>Math 308 – 001 – Winter 2025</subtitle>
+    <author url="https://blakefarman.phd">
+        <displayname>Blake Farman</displayname>
+        <affiliation>Louisiana Tech University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/farmanb/syllabus-308-001-W25"
+        html="https://www.blakefarman.phd/syllabus-308-001-W25/"
+        />
+    <onesentence>The syllabus of Math 308, Linear Algebra, at Louisiana Tech University, Winter 2025: contact information, course information, standards, evaluation, policies, a schedule, and student services.</onesentence>
+</project>
