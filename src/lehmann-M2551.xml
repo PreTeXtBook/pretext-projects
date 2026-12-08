@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="lehmann-M2551" updated="2026-12-08">
+    <title>MATH 2551 Resources</title>
+    <author url="https://hunterlehmann.github.io">
+        <displayname>Hunter Lehmann</displayname>
+        <affiliation>Georgia Institute of Technology</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="worksheets"
+        />
+    <sites
+        source="https://github.com/hunterlehmann/MATH-2551-Resources"
+        html="https://hunterlehmann.github.io/MATH-2551-Resources/"
+        />
+    <onesentence>Learning targets, pre-lecture activities with short videos and practice questions, and worksheets for MATH 2551, multivariable calculus: three-dimensional geometry, lines and planes, vector functions, arc length and curvature.</onesentence>
+</project>

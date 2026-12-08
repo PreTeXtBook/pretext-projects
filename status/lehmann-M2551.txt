@@ -1,0 +1,23 @@
+# Catalog status of lehmann-M2551
+
+entry: lehmann-M2551
+kind: course materials
+status: OK
+checked: 2026-12-08
+html: https://hunterlehmann.github.io/MATH-2551-Resources/
+html-built: 2026-12-04
+html-pages-read: 20
+source: https://github.com/hunterlehmann/MATH-2551-Resources
+source-branch: main
+source-commit: 5074db46529aaa99683f935260e89589edfd531d
+source-commit-date: 2026-12-08
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated in the material; the repository's LICENSE is MIT, 2026 Hunter Lehmann
+robots-meta: none (https://hunterlehmann.github.io/MATH-2551-Resources/math-2551-resources.html, 2026-12-08)
+licence-statement: explicit (the repository's LICENSE file: MIT, 2026 Hunter Lehmann)
+listing: listed (licence stated)
+author-note: the site names no author; the account hunterlehmann is Hunter Lehmann's, and the repository's LICENSE names him
+
+history:
+2026-12-08  added to the catalog from the live book (20 pages) and source at 5074db4; html built 2026-12-04; status OK; robots meta none; licence statement explicit; listed (licence stated)
