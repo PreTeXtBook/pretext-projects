@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fu-STSC" updated="2026-12-08">
+    <title>Sheaves on topological spaces and cohomology</title>
+    <author url="https://fujiemath.com">
+        <displayname>Jie Fu</displayname>
+        <affiliation>Tsinghua University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="grad"
+        />
+    <sites
+        source="https://github.com/vegetablefj/homepage"
+        html="https://fujiemath.com/notes/sheaves-topological/"
+        />
+    <onesentence>Notes on sheaves on topological spaces: sheafification, direct and inverse images, local systems, derived operations, cohomology, Čech cohomology and the comparison with singular cohomology.</onesentence>
+</project>
