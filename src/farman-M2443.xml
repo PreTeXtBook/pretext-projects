@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="farman-M2443" updated="2026-12-08">
+    <title>Syllabus</title>
+    <subtitle>Math 2443 – 005 – Winter 2027</subtitle>
+    <author url="https://blakefarman.phd">
+        <displayname>Blake Farman</displayname>
+        <affiliation>Louisiana Tech University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2027"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/farmanb/syllabus-2443-W27"
+        html="https://www.blakefarman.phd/syllabus-2443-W27/"
+        />
+    <onesentence>The syllabus of Math 2443 at Louisiana Tech University, Winter 2027: contact information, course information, evaluation, policies, a schedule, and student services; the course treats multivariable and vector calculus, and sequences and series.</onesentence>
+</project>

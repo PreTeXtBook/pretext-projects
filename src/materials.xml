@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="farman-M2443.xml"/>
     <xi:include href="clifton-M4353.xml"/>
     <xi:include href="farman-M3040.xml"/>
     <xi:include href="farman-M1031.xml"/>
