@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fu-NTG" updated="2026-12-08">
+    <title>Notes on toric geometry</title>
+    <author url="https://fujiemath.com">
+        <displayname>Jie Fu</displayname>
+        <affiliation>Tsinghua University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="grad"
+        />
+    <sites
+        source="https://github.com/vegetablefj/homepage"
+        html="https://fujiemath.com/notes/toric-geometry/"
+        />
+    <onesentence>Notes on toric geometry, from cones and fans through divisors, intersection theory, Cox coordinates and toric surfaces to toric vector bundles and tropicalization.</onesentence>
+</project>
