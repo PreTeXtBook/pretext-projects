@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="fu-NHA.xml"/>
     <xi:include href="fu-NCFKS.xml"/>
     <xi:include href="fu-NHG.xml"/>
     <xi:include href="fu-NTG.xml"/>
