@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fu-N1CT" updated="2026-12-08">
+    <title>Notes on 1-category theory</title>
+    <author url="https://fujiemath.com">
+        <displayname>Jie Fu</displayname>
+        <affiliation>Tsinghua University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="grad"
+        />
+    <sites
+        source="https://github.com/vegetablefj/homepage"
+        html="https://fujiemath.com/notes/category-theory/"
+        />
+    <onesentence>Notes on ordinary category theory, from categories, functors and the Yoneda lemma through limits, adjunctions, Kan extensions, monads, localizations and presentable categories.</onesentence>
+</project>
