@@ -4,22 +4,23 @@ entry: lienert-M430
 kind: course materials
 status: OK
 checked: 2026-12-08
-html: https://carllienert.github.io/M311F26/syllabus/
+html: https://carllienert.github.io/Spring2027ComplexVariables/syllabus/
 html-built: 2026-12-01
 html-pages-read: 2
-source: https://github.com/CarlLienert/M311F26
+source: https://github.com/CarlLienert/Spring2027ComplexVariables
 source-branch: main
-source-commit: 5c6c3ca0eed7e2ef5beab04536ce9f0ff366dcd7
-source-commit-date: 2026-11-18
+source-commit: 573344359994b0e8ac66ff5bf7c7085c5ba4e750
+source-commit-date: 2026-12-01
 source-main: source/syllabus.ptx
 document-id: none in the source
 licence-as-read: none stated
-robots-meta: none (https://carllienert.github.io/M311F26/syllabus/syllabus.html, 2026-12-08)
+robots-meta: none (https://carllienert.github.io/Spring2027ComplexVariables/syllabus/syllabus.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
 listing: unlisted (no licence stated)
 author-note: the title page names the Mathematics Department; the syllabus names Carl Lienert
-site-note: the PreTeXt CLI landing page at the root lists syllabus, activities and notes, but only the syllabus is built; the source on main is still Math 311, Matrices and Linear Algebra, Fall 2026, while the live syllabus (built 2026-12-01) is Math 430
+site-note: the syllabus has its own repository, Spring2027ComplexVariables, since 2026-12-01; the same syllabus was first built from the repository M311F26, whose source is Math 311
 
 history:
 2026-12-03  added to the catalog from the live book (2 pages) and source at 5c6c3ca; html built 2026-12-01; status OK
 2026-12-08  checked: robots meta none; html built 2026-12-01; licence statement none; unlisted (no licence stated)
+2026-12-08  moved to the repository Spring2027ComplexVariables, found by the search of 2026-12-08 (2 pages read, html built 2026-12-01, source at 5733443; the source's document-id is the template's placeholder MATH12345-Spring2037)

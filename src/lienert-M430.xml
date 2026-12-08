@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project xml:id="lienert-M430" updated="2026-12-03">
+<project xml:id="lienert-M430" updated="2026-12-08">
     <title>Complex Variables</title>
     <subtitle>Math 430 Spring 2027</subtitle>
     <author url="mailto:lienert_c@fortlewis.edu">
@@ -15,8 +15,8 @@
         kind="syllabus"
         />
     <sites
-        html="https://carllienert.github.io/M311F26/syllabus/"
-        source="https://github.com/CarlLienert/M311F26"
+        html="https://carllienert.github.io/Spring2027ComplexVariables/syllabus/"
+        source="https://github.com/CarlLienert/Spring2027ComplexVariables"
         />
     <onesentence>The syllabus of MATH 430, Complex Variables, at Fort Lewis College, Spring 2027: course description and format, materials, homework, quizzes and exams, policies, learning outcomes, and a weekly schedule.</onesentence>
 </project>

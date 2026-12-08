@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project xml:id="zhao-MTH252" updated="2026-12-01">
-    <title>MTH 252 Calculus II</title>
-    <subtitle>Summer 2025</subtitle>
+<project xml:id="zhao-MTH252" updated="2026-12-08">
+    <title>MTH 252Z Integral Calculus</title>
+    <subtitle>Winter 2027</subtitle>
     <author>
         <displayname>Richard Zhao</displayname>
-        <affiliation>Portland State University</affiliation>
+        <affiliation>Portland Community College</affiliation>
     </author>
     <license
         code="CC"
         variant="BY-SA"
         version="4.0"
-        pub-year="2025"
+        pub-year="2026"
         />
     <character
         subject="math"
@@ -18,10 +18,10 @@
         kind="worksheets"
         />
     <sites
-        source="https://github.com/richardzhao-math/MTH252-Sum23"
-        html="https://richardzhao-math.github.io/MTH252-Sum23/"
+        source="https://github.com/RichardZhao-math/MTH252Z-Winter27"
+        html="https://richardzhao-math.github.io/MTH252Z-Winter27/"
         />
-    <onesentence>Weekly activities for MTH 252, Calculus II, at Portland State University, Summer 2025.</onesentence>
+    <onesentence>Class activities for MTH 252Z, Integral Calculus, at Portland Community College, Winter 2027: the definite integral, its applications, and techniques of integration.</onesentence>
     <features
         solutions="yes"
         />
