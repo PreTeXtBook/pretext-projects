@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fu-NRCF" updated="2026-12-08">
+    <title>Notes on rationality of cubic fourfolds</title>
+    <author url="https://fujiemath.com">
+        <displayname>Jie Fu</displayname>
+        <affiliation>Tsinghua University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="research"
+        />
+    <sites
+        source="https://github.com/vegetablefj/homepage"
+        html="https://fujiemath.com/notes/cubic-fourfolds/"
+        />
+    <onesentence>Notes on the rationality problem for cubic fourfolds: classical constructions, Hassett divisors and associated K3 surfaces, Hodge atoms, and the atom of a cubic fourfold.</onesentence>
+</project>
