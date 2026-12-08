@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="farman-M4083" updated="2026-12-08">
+    <title>Syllabus</title>
+    <subtitle>Math 4083 – 001 – Fall 2026</subtitle>
+    <author url="https://blakefarman.phd">
+        <displayname>Blake Farman</displayname>
+        <affiliation>Louisiana Tech University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/farmanb/syllabus-4083-F26"
+        html="https://www.blakefarman.phd/syllabus-4083-F26/"
+        />
+    <onesentence>The syllabus of Math 4083 at Louisiana Tech University, Fall 2026: contact information, course information, evaluation, policies, a schedule, and student services; the course treats rings, modules and groups.</onesentence>
+</project>
