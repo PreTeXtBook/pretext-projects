@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project xml:id="chih-FMT" updated="2026-12-01">
+<project xml:id="chih-FMT" updated="2026-12-08">
     <title>Finite Mathematics: A Tour</title>
     <author url="https://tienchih.github.io">
         <displayname>Tien Chih</displayname>
@@ -17,7 +17,6 @@
         />
     <sites
         source="https://github.com/tienchih/finitemath"
-        html="https://tienchih.github.io/finitemath/"
         />
     <onesentence>A tour of finite mathematics for a finite or business mathematics course: logic, sets and probability, counting, statistics, linear functions and programming, matrices and Markov chains, finance, and calculus.</onesentence>
     <features
