@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <register xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="keller-AAAC.xml"/>
     <xi:include href="lynn-FWP.xml"/>
     <xi:include href="idems-BSRCA.xml"/>
     <xi:include href="idems-TMWR.xml"/>

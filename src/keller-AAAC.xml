@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="keller-AAAC" updated="2026-12-08">
+    <title>Activities to Accompany Applied Combinatorics</title>
+    <author url="https://appliedcombinatorics.org/appcomb/about-the-authors/">
+        <displayname>Mitchel T. Keller</displayname>
+        <affiliation>University of Wisconsin-Madison</affiliation>
+    </author>
+    <author url="https://trotter.math.gatech.edu/">
+        <displayname>William T. Trotter</displayname>
+        <affiliation>Georgia Institute of Technology</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        />
+    <sites
+        source="https://github.com/mitchkeller/applied-combinatorics"
+        html="http://math.mitchkeller.phd/applied-combinatorics/activities/"
+        />
+    <onesentence>Classroom activities to accompany the chapters of the textbook Applied Combinatorics, from counting and induction through graphs, partially ordered sets, generating functions and network flows, many with solutions.</onesentence>
+    <features
+        solutions="yes"
+        worksheets="yes"
+        />
+</project>
