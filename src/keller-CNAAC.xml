@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="keller-CNAAC" updated="2026-12-08">
+    <title>In-Class Notes to Accompany Applied Combinatorics</title>
+    <author url="https://appliedcombinatorics.org/appcomb/about-the-authors/">
+        <displayname>Mitchel T. Keller</displayname>
+        <affiliation>University of Wisconsin-Madison</affiliation>
+    </author>
+    <author url="https://trotter.math.gatech.edu/">
+        <displayname>William T. Trotter</displayname>
+        <affiliation>Georgia Institute of Technology</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        />
+    <sites
+        source="https://github.com/mitchkeller/applied-combinatorics"
+        html="http://math.mitchkeller.phd/applied-combinatorics/notes/"
+        />
+    <onesentence>Notes for use in class with the textbook Applied Combinatorics, chapter by chapter; an annotated version of the notes is online beside them.</onesentence>
+</project>
