@@ -1,0 +1,23 @@
+# Catalog status of lienert-M319
+
+entry: lienert-M319
+kind: course materials
+status: OK
+checked: 2026-12-08
+html: https://carllienert.github.io/Spring2027Stats/syllabus/
+html-built: 2026-12-02
+html-pages-read: 2
+source: https://github.com/carllienert/Spring2027Stats
+source-branch: main
+source-commit: 512696427e2d4c800a8711a39f7821d32d77fe83
+source-commit-date: 2026-12-02
+source-main: source/syllabus.ptx
+document-id: none in the source
+licence-as-read: none stated
+robots-meta: none (https://carllienert.github.io/Spring2027Stats/syllabus/syllabus.html, 2026-12-08)
+licence-statement: none (nothing stated in the material; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
+author-note: the title page names the Mathematics Department; the syllabus names Carl Lienert
+
+history:
+2026-12-08  added to the catalog from the live book (2 pages) and source at 5126964; html built 2026-12-02; status OK; robots meta none; licence statement none; unlisted (no licence stated)
