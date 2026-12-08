@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fu-NOSPNS" updated="2026-12-08">
+    <title>Notes on OpenAI’s proofs of Nagata’s conjecture and maximal multipoint Seshadri constants</title>
+    <author url="https://fujiemath.com">
+        <displayname>Jie Fu</displayname>
+        <affiliation>Tsinghua University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="research"
+        />
+    <sites
+        source="https://github.com/vegetablefj/homepage"
+        html="https://fujiemath.com/notes/nagata/"
+        />
+    <onesentence>Notes working through OpenAI's proofs of Nagata's conjecture and of results on maximal multipoint Seshadri constants, from finite jets and elliptic coefficient spaces to interpolation and jet separation.</onesentence>
+</project>
