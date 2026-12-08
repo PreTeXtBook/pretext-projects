@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="clifton-M4353" updated="2026-12-08">
+    <title>Syllabus</title>
+    <subtitle>Math 4353 – 001 – Winter 2026–2027</subtitle>
+    <author url="mailto:aclifton@latech.edu">
+        <displayname>Ann Clifton</displayname>
+        <affiliation>Louisiana Tech University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2026"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/ann-clifton/syllabus-4353-5353-W27"
+        html="http://www.annclifton.phd/syllabus-4353-5353-W27/4353/"
+        />
+    <onesentence>The syllabus of Math 4353, an introduction to graph theory, at Louisiana Tech University, Winter 2026–2027: contact information, course information, evaluation, policies, and student services.</onesentence>
+</project>
