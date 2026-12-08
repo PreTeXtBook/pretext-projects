@@ -1,0 +1,23 @@
+# Catalog status of jackeloperabbits-M125
+
+entry: jackeloperabbits-M125
+kind: course materials
+status: OK
+checked: 2026-12-08
+html: https://jackelope-rabbits.github.io/calculus2_website/
+html-built: 2026-12-08
+html-pages-read: 12
+source: https://github.com/jackelope-rabbits/calculus2_website
+source-branch: main
+source-commit: 6fbbc4c01f27a2647e46a6ed28ea2e00f3de7406
+source-commit-date: 2026-12-08
+source-main: source/main.ptx
+document-id: none in the source
+licence-as-read: none stated
+robots-meta: none (https://jackelope-rabbits.github.io/calculus2_website/calc2-problems-2.html, 2026-12-08)
+licence-statement: none (nothing stated in the material or its repository)
+listing: unlisted (no licence stated)
+author-note: no author named in the material, the source or the README; entered under the account jackelope-rabbits
+
+history:
+2026-12-08  added to the catalog from the live book (12 pages) and source at 6fbbc4c; html built 2026-12-08; status OK; robots meta none; licence statement none; unlisted (no licence stated)
