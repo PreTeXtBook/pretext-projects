@@ -41,7 +41,8 @@ How the Catalog Is Organized
   template `doc/model-project-entry.xml`, which **is** the documentation.
   Entry files carry no comments; their history is in `git`.
 * `src/projects.xml` lists the books and `src/materials.xml` the course
-  materials; each page is built from its list.
+  materials; each page is built from its list.  `src/unlisted.xml` holds the
+  entries that are not listed on the pages (below).
 * `status/` holds one plain-text file per project: where the book and its
   source were last found, the source's commit and the build date seen at the
   last check, the project's `document-id`, and a line for every check.
@@ -51,6 +52,33 @@ How the Catalog Is Organized
   xsltproc -o gallery.html --xinclude xsl/gallery-catalog-html.xsl src/projects.xml
   xsltproc -o materials.html --xinclude xsl/materials-html.xsl src/materials.xml
   ```
+
+
+Listed and Unlisted Projects
+============================
+
+Every project the catalog finds gets an entry, but only some entries are
+listed on the pages.
+
+* A project whose pages carry a `<meta name="robots">` element has made a
+  choice about search engines, and the catalog follows the choice: `index`
+  lists the project, `noindex` leaves the project unlisted.  PreTeXt can
+  write this element from the publication file
+  ([PreTeXtBook/pretext#3339](https://github.com/PreTeXtBook/pretext/pull/3339)).
+* Without that element, a project is listed when its author states its
+  terms: a licence named in the book, in its source, or in its repository's
+  licence file, or an explicit "All rights reserved".  A project that states
+  nothing (no licence, only a copyright line, a licence left commented out
+  in the source, or the template's licence with its copyright holder still
+  "You") is not listed.
+
+Unlisted entries are kept in `src/unlisted.xml` and checked with all the
+others.  An entry returns to its list when its project states a licence or
+asks to be listed.  Each status file records what was found, under
+`robots-meta`, `licence-statement` and `listing`.
+
+To have a project listed, give it a licence (in a PreTeXt book, the
+colophon is the usual place) and open an issue.
 
 
 The `document-id`
