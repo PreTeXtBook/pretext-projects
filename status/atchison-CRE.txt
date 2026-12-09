@@ -3,9 +3,9 @@
 entry: atchison-CRE
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://batchison.github.io/Calculus_Project/
-html-built: 2026-11-25
+html-built: 2026-12-02
 html-pages-read: 10
 source: https://github.com/batchison/Calculus_Project
 source-branch: main
@@ -15,6 +15,10 @@ source-main: ptx/apex.ptx
 document-id: APEXPROTEUS
 document-id-clash: hartman-APEX
 licence-as-read: CC BY-NC 4.0 (colophon, 2026)
+robots-meta: none (https://batchison.github.io/Calculus_Project/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC 4.0)
+listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (10 pages) and source at 6e57fba; html built 2026-11-25; status OK
+2026-12-08  checked: robots meta none; html built 2026-12-02; licence statement explicit; listed (licence stated)

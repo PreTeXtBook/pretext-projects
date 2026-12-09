@@ -3,13 +3,17 @@
 entry: beezer-IWT
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://runestone.academy/ns/books/published/PTXWW/
 html-built: unknown
 html-pages-read: 23
 source: none found
 document-id: unknown (no source)
 licence-as-read: all-rights  (none stated)
+robots-meta: none (https://runestone.academy/ns/books/published/PTXWW/, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-02  added to the catalog from the live book (23 pages); html built date unknown; status OK
+2026-12-08  checked: robots meta none; html built unknown; licence statement none; unlisted (no licence stated)

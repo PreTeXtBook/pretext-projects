@@ -3,7 +3,7 @@
 entry: eisworth-NPT
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://toddeisworth.github.io/dummies/
 html-built: 2024-11-02
 html-pages-read: 15
@@ -14,6 +14,10 @@ source-commit-date: 2024-11-02
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://toddeisworth.github.io/dummies/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the source's licence text is commented out; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (15 pages) and source at 0568371; html built 2024-11-02; status OK
+2026-12-08  checked: robots meta none; html built 2024-11-02; licence statement none; unlisted (no licence stated)

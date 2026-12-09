@@ -3,7 +3,7 @@
 entry: beezer-FCLA
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: http://linear.pugetsound.edu/fcla/
 html-built: 2021-01-14
 html-pages-read: 108
@@ -14,6 +14,10 @@ source-commit-date: 2026-11-24
 source-main: src2/fcla.xml
 document-id: fcla
 licence: GFDL 1.2
+robots-meta: none (https://linear.pugetsound.edu/fcla/front-matter.html, 2026-12-08)
+licence-statement: explicit (GFDL 1.2)
+listing: listed (licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2021-01-14; source at 80047cc; status OK
+2026-12-08  checked: robots meta none; html built 2021-01-14; licence statement explicit; listed (licence stated)

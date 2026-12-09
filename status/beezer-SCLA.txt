@@ -3,13 +3,17 @@
 entry: beezer-SCLA
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://linear.pugetsound.edu/scla/html/
 html-built: 2020-03-09
 html-pages-read: 31
 source: none listed
 document-id: unknown (no source)
 licence: GFDL 1.2
+robots-meta: none (https://linear.pugetsound.edu/scla/html/frontmatter.html, 2026-12-08)
+licence-statement: explicit (GFDL 1.2)
+listing: listed (licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2020-03-09; status OK
+2026-12-08  checked: robots meta none; html built 2020-03-09; licence statement explicit; listed (licence stated)

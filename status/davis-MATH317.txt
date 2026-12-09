@@ -3,7 +3,7 @@
 entry: davis-MATH317
 kind: course materials
 status: OK
-checked: 2026-12-03
+checked: 2026-12-08
 html: https://daviscwatuwec.github.io/LearningPreText2/course/
 html-built: 2026-04-23
 html-pages-read: 12
@@ -14,8 +14,12 @@ source-commit-date: 2026-04-17
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://daviscwatuwec.github.io/LearningPreText2/course/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 author-note: the title page reads "Instructor Chris Davis"
 title-note: the title page writes "Real analysis II"
 
 history:
 2026-12-03  added to the catalog from the live book (12 pages) and source at 3c7f410; html built 2026-04-23; status OK
+2026-12-08  checked: robots meta none; html built 2026-04-23; licence statement none; unlisted (no licence stated)

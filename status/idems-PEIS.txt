@@ -3,7 +3,7 @@
 entry: idems-PEIS
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://pretextbooks.github.io/practical-ext-of-intro-stats-in-psy-using-R/
 html-built: 2026-05-21
 html-pages-read: 21
@@ -14,8 +14,12 @@ source-commit-date: 2026-05-21
 source-main: pretext/source/main.ptx
 document-id: practical-ext-of-intro-stats-in-psy-using-r
 licence-as-read: CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0)
+robots-meta: none (https://pretextbooks.github.io/practical-ext-of-intro-stats-in-psy-using-R/meta-front.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA 4.0)
+listing: listed (licence stated)
 credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
 subtitle-note: the source's subtitle is a sentence describing the book; left out
 
 history:
 2026-12-02  added to the catalog from the live book (21 pages) and source at 6b4d25b; html built 2026-05-21; status OK
+2026-12-08  checked: robots meta none; html built 2026-05-21; licence statement explicit; listed (licence stated)

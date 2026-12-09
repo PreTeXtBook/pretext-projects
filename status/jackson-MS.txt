@@ -3,14 +3,18 @@
 entry: jackson-MS
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://mathforsociety.org/
-html-built: 2026-12-01
+html-built: 2026-12-04
 html-pages-read: 35
 source: none found
 document-id: unknown (no source)
 licence-as-read: CC BY-SA 4.0 except components on the attributions page (colophon, 2025-2026)
+robots-meta: none (https://mathforsociety.org/math-for-society.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 edition: 1.1
 
 history:
 2026-12-01  added to the catalog from the live book (35 pages); html built 2026-12-01; status OK
+2026-12-08  checked: robots meta none; html built 2026-12-04; licence statement explicit; listed (licence stated)

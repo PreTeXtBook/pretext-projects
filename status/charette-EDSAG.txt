@@ -3,7 +3,7 @@
 entry: charette-EDSAG
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://rel-math.communaute.usherbrooke.ca/relcalc-4/
 html-built: 2025-11-08
 html-pages-read: 45
@@ -14,8 +14,12 @@ source-commit-date: 2023-08-11
 source-main: Pretext/source/main.ptx
 document-id: none in the source
 licence-as-read: CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0)
+robots-meta: none (https://rel-math.communaute.usherbrooke.ca/relcalc-4/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA 4.0)
+listing: listed (licence stated)
 source-note: the colophon links github.com/JCBustamante/RELCALC-4, last commit 2023-08-11, older than the live build of 2025-11-08; the source gives no copyright line, so no year
 translation-note: the title page names Virginie Charette and "auteur original Jiří Lebl"; the preface calls the book a translation, the colophon an adaptation; four of the original's chapters and its linear algebra appendix, the appendix still in English; authors as in lebl-DIFFYQS
 
 history:
 2026-12-02  added to the catalog from the live book (45 pages) and source at 250baff; html built 2025-11-08; status OK
+2026-12-08  checked: robots meta none; html built 2025-11-08; licence statement explicit; listed (licence stated)

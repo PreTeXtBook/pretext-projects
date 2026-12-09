@@ -3,13 +3,17 @@
 entry: beezer-EEFFS
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://buzzard.pugetsound.edu/papers/2014-extended-echelon-form/html/index.html
 html-built: 2015-03-08
 html-pages-read: 4
 source: none listed
 document-id: unknown (no source)
 licence: all-rights (the book states no licence; entry left as it was)
+robots-meta: none (https://buzzard.pugetsound.edu/papers/2014-extended-echelon-form/html/index.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2015-03-08; status OK
+2026-12-08  checked: robots meta none; html built 2015-03-08; licence statement none; unlisted (no licence stated)

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project xml:id="oseledets-MVC" updated="2026-12-01">
+<project xml:id="oseledets-MVC" updated="2026-12-08">
     <title>Multi-Variable Calculus</title>
     <subtitle>From Vectors to Differential Forms</subtitle>
     <author>
@@ -7,7 +7,9 @@
         <affiliation>Richard J. Daley College</affiliation>
     </author>
     <license
-        code="all-rights"
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
         pub-year="2025"
         />
     <character

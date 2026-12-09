@@ -3,7 +3,7 @@
 entry: meyer-CLA
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://drjeffreysmeyer.github.io/linearalgebra/
 html-built: 2026-09-21
 html-pages-read: 64
@@ -14,6 +14,10 @@ source-commit-date: 2026-09-21
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated (copyright 2016-2026 Jeffrey S. Meyer in the source)
+robots-meta: none (https://drjeffreysmeyer.github.io/linearalgebra/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the source's licence text is commented out; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (64 pages) and source at d4803cb; html built 2026-09-21; status OK
+2026-12-08  checked: robots meta none; html built 2026-09-21; licence statement none; unlisted (no licence stated)

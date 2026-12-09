@@ -3,7 +3,7 @@
 entry: patnott-QSR
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://mpatnott.github.io/qsr/
 html-built: 2026-10-07
 html-pages-read: 60
@@ -14,7 +14,11 @@ source-commit-date: 2026-10-07
 source-main: source/main.ptx
 document-id: qsrworkbook
 licence-as-read: CC BY-NC 4.0 (colophon, 2024 Megan Patnott; adapted from Quantway and other open texts)
+robots-meta: none (https://mpatnott.github.io/qsr/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC 4.0)
+listing: listed (licence stated)
 source-note: adapted from Carnegie Math Pathways' Quantway and other open texts listed in the colophon
 
 history:
 2026-12-02  added to the catalog from the live book (60 pages) and source at 688e69f; html built 2026-10-07; status OK
+2026-12-08  checked: robots meta none; html built 2026-10-07; licence statement explicit; listed (licence stated)

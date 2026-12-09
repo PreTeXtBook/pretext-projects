@@ -3,7 +3,7 @@
 entry: cvernier0-MAT
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://cvernier0.github.io/MPS2_chap1_matrices/
 html-built: 2026-02-19
 html-pages-read: 5
@@ -14,8 +14,12 @@ source-commit-date: 2026-02-19
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://cvernier0.github.io/MPS2_chap1_matrices/al1-recap_chap2_matrices.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 author-note: no author on the pages; entry named for the account that publishes it
 phase-note: three sections, built 2026-02-19
 
 history:
 2026-12-02  added to the catalog from the live book (5 pages) and source at 21382fb; html built 2026-02-19; status OK
+2026-12-08  checked: robots meta none; html built 2026-02-19; licence statement none; unlisted (no licence stated)

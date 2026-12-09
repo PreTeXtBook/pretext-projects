@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project xml:id="williams-MATH340" updated="2026-12-03">
+<project xml:id="williams-MATH340" updated="2026-12-08">
     <title>Intro to (Ordinary) Differential Equations</title>
     <subtitle>MATH 340 Fall 2026</subtitle>
     <author>
@@ -7,7 +7,9 @@
         <affiliation>Morgan State University</affiliation>
     </author>
     <license
-        code="all-rights"
+        code="CC"
+        variant="BY-NC-SA"
+        version="4.0"
         pub-year="2026"
         />
     <character

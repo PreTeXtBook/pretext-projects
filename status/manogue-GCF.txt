@@ -3,14 +3,18 @@
 entry: manogue-GCF
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://books.physics.oregonstate.edu/GCF/
 html-built: 2026-06-23
 html-pages-read: 131
 source: none found
 document-id: unknown (no source)
 licence-as-read: CC BY-NC-ND 3.0 (colophon, 2009-2025)
+robots-meta: none (https://books.physics.oregonstate.edu/GCF/GCF.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-ND 3.0)
+listing: listed (licence stated)
 author-note: author links as in manogue-GVC
 
 history:
 2026-12-01  added to the catalog from the live book (131 pages); html built 2026-06-23; status OK
+2026-12-08  checked: robots meta none; html built 2026-06-23; licence statement explicit; listed (licence stated)

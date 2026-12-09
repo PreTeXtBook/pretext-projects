@@ -3,15 +3,19 @@
 entry: levasseur-AADS
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://runestone.academy/ns/books/published/activeads/
 html-built: unknown
 html-pages-read: 168
 source: none found
 document-id: unknown (no source)
 licence-as-read: CC BY-NC-SA 3.0 (words: Creative Commons Attribution-NonCommercial-ShareAlike 3.0)
+robots-meta: none (https://runestone.academy/ns/books/published/activeads/, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA 3.0)
+listing: listed (licence stated)
 licence-note: CC BY-NC-SA 3.0 United States, as levasseur-ADS
 relation-note: a separate book from levasseur-ADS, with its own structure; edition version 2.0
 
 history:
 2026-12-02  added to the catalog from the live book (168 pages); html built date unknown; status OK
+2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)

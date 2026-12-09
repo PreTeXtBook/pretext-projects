@@ -3,7 +3,7 @@
 entry: kokunoyumeto-MAL
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://kokunoyumeto.github.io/understanding-linear-algebra-id/
 html-built: 2026-08-14
 html-pages-read: 65
@@ -15,7 +15,11 @@ source-main: src/ula.xml
 document-id: ula
 document-id-clash: austin-ula
 licence-as-read: CC BY 4.0 (colophon)
+robots-meta: none (https://kokunoyumeto.github.io/understanding-linear-algebra-id/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY 4.0)
+listing: listed (licence stated)
 translation-note: Indonesian translation of the 2026 update edition, from the original's revision d60f8a2; machine translation: the edition note says the edition was "diproduksi dan dipelihara secara independen melalui alur kerja AI berbasis sumber" (produced and maintained independently through a source-based AI workflow); the source's production component has document-id ula, two other components ula-proteus and ula-proteus-playground; no translator named; entry named for the account, KokunoYumeto; authors as in austin-ula
 
 history:
 2026-12-02  added to the catalog from the live book (65 pages) and source at ba08915; html built 2026-08-14; status OK
+2026-12-08  checked: robots meta none; html built 2026-08-14; licence statement explicit; listed (licence stated)

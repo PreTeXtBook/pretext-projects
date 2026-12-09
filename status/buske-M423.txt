@@ -3,7 +3,7 @@
 entry: buske-M423
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://drbuske.github.io/Math423/course/
 html-built: 2026-09-14
 html-pages-read: 10
@@ -14,7 +14,11 @@ source-commit-date: 2026-09-14
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://drbuske.github.io/Math423/course/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 author-note: affiliation as Buske's other entries
 
 history:
 2026-12-01  added to the catalog from the live book (10 pages) and source at b46b83c; html built 2026-09-14; status OK
+2026-12-08  checked: robots meta none; html built 2026-09-14; licence statement none; unlisted (no licence stated)

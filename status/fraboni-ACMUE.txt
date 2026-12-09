@@ -3,7 +3,7 @@
 entry: fraboni-ACMUE
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://frabonim.github.io/APEXCalculus_at_Moravian/
 html-built: 2026-08-19
 html-pages-read: 143
@@ -15,8 +15,12 @@ source-main: ptx/apex-moravian.ptx
 document-id: APEXPROTEUS
 document-id-clash: hartman-APEX
 licence-as-read: CC BY-NC 4.0 (words: Creative Commons Attribution-Noncommercial 4.0)
+robots-meta: none (https://frabonim.github.io/APEXCalculus_at_Moravian/apex-calculus.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC 4.0)
+listing: listed (licence stated)
 credits: Michael Fraboni, editor of the Moravian University Edition; Sean Fitzpatrick, Alex Jordan and Carly Vollet, contributors to the 5th edition (colophon)
 author-note: the colophon names Gregory Hartman as author of APEX Calculus and Michael Fraboni as editor of this edition; the title page names no one
 
 history:
 2026-12-02  added to the catalog from the live book (143 pages) and source at 97a9300; html built 2026-08-19; status OK
+2026-12-08  checked: robots meta none; html built 2026-08-19; licence statement explicit; listed (licence stated)

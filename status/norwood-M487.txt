@@ -3,7 +3,7 @@
 entry: norwood-M487
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://znorwood2.github.io/math487notes/
 html-built: 2023-12-12
 html-pages-read: 20
@@ -14,6 +14,10 @@ source-commit-date: 2023-12-12
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon, 2020-2023 Zach Norwood)
+robots-meta: none (https://znorwood2.github.io/math487notes/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (20 pages) and source at 83589c0; html built 2023-12-12; status OK
+2026-12-08  checked: robots meta none; html built 2023-12-12; licence statement explicit; listed (licence stated)

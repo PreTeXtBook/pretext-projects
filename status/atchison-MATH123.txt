@@ -3,7 +3,7 @@
 entry: atchison-MATH123
 kind: course materials
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://batchison.github.io/FSU-MATH-123/
 html-built: 2026-08-31
 html-pages-read: 5
@@ -14,7 +14,11 @@ source-commit-date: 2026-08-31
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://batchison.github.io/FSU-MATH-123/root-1-2.html, 2026-12-08)
+licence-statement: explicit (the repository's LICENSE file: GNU GPL 3.0)
+listing: listed (licence stated)
 author-note: no author on the pages; the site is on batchison.github.io, the account of his entry atchison-CRE, and its repository is FSU-MATH-123, so entered under him with that entry's affiliation
 
 history:
 2026-12-02  added to the catalog from the live book (5 pages) and source at c8f81d4; html built 2026-08-31; status OK
+2026-12-08  checked: robots meta none; html built 2026-08-31; licence statement explicit; listed (licence stated)

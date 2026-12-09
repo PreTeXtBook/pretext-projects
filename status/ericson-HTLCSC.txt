@@ -3,16 +3,20 @@
 entry: ericson-HTLCSC
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://runestone.academy/ns/books/published/thinkcpp2/
 html-built: unknown
 html-pages-read: 237
 source: none found
 document-id: unknown (no source)
 licence-as-read: CC BY-NC 4.0 (licence page)
+robots-meta: none (https://runestone.academy/ns/books/published/thinkcpp2/, 2026-12-08)
+licence-statement: explicit (CC BY-NC 4.0)
+listing: listed (licence stated)
 credits: Jason L. Wright (Idaho State University) is named as editor
 author-link-note: Ericson's email as printed in CSAwesome2 (hoffman-CSA)
 source-note: the repository https://github.com/pearcej/thinkcpp2 holds another book (Welcome to Programming and Data Structures)
 
 history:
 2026-12-01  added to the catalog from the live book (237 pages); html built date unknown; status OK
+2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)

@@ -3,9 +3,9 @@
 entry: dayantsolmon-CA
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://dayan2781.github.io/Complex-Analysis/
-html-built: 2026-12-01
+html-built: 2026-12-08
 html-pages-read: 140
 source: https://github.com/dayan2781/Complex-Analysis
 source-branch: main
@@ -14,6 +14,10 @@ source-commit-date: 2026-11-25
 source-main: source/main.ptx
 document-id: complex-analysis
 licence-as-read: none stated
+robots-meta: none (https://dayan2781.github.io/Complex-Analysis/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (140 pages) and source at 7d0c1d8; html built 2026-12-01; status OK
+2026-12-08  checked: robots meta none; html built 2026-12-08; licence statement none; unlisted (no licence stated)

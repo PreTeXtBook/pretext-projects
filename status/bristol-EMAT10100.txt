@@ -3,7 +3,7 @@
 entry: bristol-EMAT10100
 kind: course materials
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://ecartee.github.io/engmaths1-workshops/
 html-built: 2026-12-01
 html-pages-read: 2
@@ -14,8 +14,12 @@ source-commit-date: 2026-12-01
 source-main: source/worksheet01.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://ecartee.github.io/engmaths1-workshops/, 2026-12-08)
+licence-statement: explicit (the repository's LICENSE file: MIT, 2026 Elliot Cartee (the README points to it))
+listing: listed (licence stated)
 author-note: no author on the pages; entry named for the university the worksheets name
 source-note: entered at the site's front page, which lists the workshops; the queue held workshop 1
 
 history:
 2026-12-02  added to the catalog from the live book (2 pages) and source at 6ed733b; html built 2026-12-01; status OK
+2026-12-08  checked: robots meta none; html built 2026-12-01; licence statement explicit; listed (licence stated)

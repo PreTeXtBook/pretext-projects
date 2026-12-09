@@ -3,14 +3,18 @@
 entry: travis-EMF
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://math.mc.edu/travis/mathbook/AppliedCollegeAlgebra/
 html-built: 2020-11-06
 html-pages-read: 33
 source: none found
 document-id: unknown (no source)
 licence-as-read: GFDL 1.2 or any later version (colophon, 2015-today)
+robots-meta: none (https://math.mc.edu/travis/mathbook/AppliedCollegeAlgebra/mainpage.html, 2026-12-08)
+licence-statement: explicit (GFDL 1.2)
+listing: listed (licence stated)
 address-note: the preface names FinancialMath/FinancialMath.html, a directory that now also holds a build of the probability book; the complete finance build at AppliedCollegeAlgebra/ is entered
 
 history:
 2026-12-01  added to the catalog from the live book (33 pages); html built 2020-11-06; status OK
+2026-12-08  checked: robots meta none; html built 2020-11-06; licence statement explicit; listed (licence stated)

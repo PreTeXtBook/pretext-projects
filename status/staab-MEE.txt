@@ -3,7 +3,7 @@
 entry: staab-MEE
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://pstaabp.github.io/math-for-elementary-education-book/
 html-built: 2026-06-26
 html-pages-read: 58
@@ -14,8 +14,12 @@ source-commit-date: 2026-03-16
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; copyright 2020-2026 Peter L. Staab, the start year the template's, so no year recorded)
+robots-meta: none (https://pstaabp.github.io/math-for-elementary-education-book/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 document-id-note: the source has the template's placeholder changeme
 author-note: the source's bibinfo still has the template's You; the live title page names Peter Staab
 
 history:
 2026-12-01  added to the catalog from the live book (58 pages) and source at a692bf3; html built 2026-06-26; status OK
+2026-12-08  checked: robots meta none; html built 2026-06-26; licence statement explicit; listed (licence stated)

@@ -3,14 +3,18 @@
 entry: upenn-DIC
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://www2.math.upenn.edu/~ancoop/103/
 html-built: 2021-11-29
 html-pages-read: 18
 source: none found
 document-id: unknown (no source)
 licence-as-read: none stated on any page
+robots-meta: none (https://www2.math.upenn.edu/~ancoop/103/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 course-note: the address is the Math 103 course directory (~ancoop/103/)
 
 history:
 2026-12-01  added to the catalog from the live book (18 pages); html built 2021-11-29; status OK
+2026-12-08  checked: robots meta none; html built 2021-11-29; licence statement none; unlisted (no licence stated)

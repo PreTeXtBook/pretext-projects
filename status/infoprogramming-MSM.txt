@@ -3,15 +3,19 @@
 entry: infoprogramming-MSM
 kind: course materials
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://info-programming.github.io/math-resume/
 html-built: unknown
 html-pages-read: 35
 source: none found
 document-id: unknown (no source)
 licence-as-read: none stated
+robots-meta: none (https://info-programming.github.io/math-resume/sample-book.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 source-note: the repository https://github.com/info-programming/math-resume holds no PreTeXt source on the branch read
 author-note: no author on the pages; entry named for the account that publishes it
 
 history:
 2026-12-02  added to the catalog from the live book (35 pages); html built date unknown; status OK
+2026-12-08  checked: robots meta none; html built unknown; licence statement none; unlisted (no licence stated)

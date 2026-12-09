@@ -3,7 +3,7 @@
 entry: han-M412
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://zhengchao-han-math.github.io/math412/
 html-built: 2026-04-28
 html-pages-read: 53
@@ -13,7 +13,11 @@ source-commit: f28175974f56bea80cb8a59f94b1c85b53e5f1a6
 source-commit-date: 2026-04-28
 source-main: source/main.ptx
 document-id: none in the source
-licence-as-read: none stated
+licence-as-read: CC BY-SA 4.0 (the source's front matter, copyright Zheng-Chao Han; read 2026-12-08)
+robots-meta: none (https://zhengchao-han-math.github.io/math412/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0: the source's front matter, copyright Zheng-Chao Han)
+listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (53 pages) and source at f281759; html built 2026-04-28; status OK
+2026-12-08  checked: robots meta none; html built 2026-04-28; licence statement explicit; listed (licence stated); licence now CC BY-SA 4.0 (the source's front matter, copyright Zheng-Chao Han)

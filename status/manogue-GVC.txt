@@ -3,15 +3,19 @@
 entry: manogue-GVC
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://books.physics.oregonstate.edu/GVC/
 html-built: 2026-11-14
 html-pages-read: 143
 source: none found
 document-id: unknown (no source)
 licence-as-read: CC BY-NC-ND 3.0 (colophon)
+robots-meta: none (https://books.physics.oregonstate.edu/GVC/GVC.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-ND 3.0)
+listing: listed (licence stated)
 title-note: the book prints its title in capitals
 author-link-note: Manogue's email as printed in Differential Calculus (dray-DC); Dray's link as in the catalog's dray-MNEG entry
 
 history:
 2026-12-01  added to the catalog from the live book (143 pages); html built 2026-11-14; status OK
+2026-12-08  checked: robots meta none; html built 2026-11-14; licence statement explicit; listed (licence stated)

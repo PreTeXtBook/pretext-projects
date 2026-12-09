@@ -3,7 +3,7 @@
 entry: lahn-RA
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://maxlahn.github.io/real-analysis-an-undergraduate-notebook/
 html-built: 2026-08-03
 html-pages-read: 66
@@ -14,7 +14,11 @@ source-commit-date: 2026-08-03
 source-main: source/main.ptx
 document-id: lahnrealanalysis
 licence-as-read: CC BY-SA 4.0 (colophon)
+robots-meta: none (https://maxlahn.github.io/real-analysis-an-undergraduate-notebook/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 features-note: answers and solutions are in the source but not shown to readers
 
 history:
 2026-12-01  added to the catalog from the live book (66 pages) and source at 9929667; html built 2026-08-03; status OK
+2026-12-08  checked: robots meta none; html built 2026-08-03; licence statement explicit; listed (licence stated)

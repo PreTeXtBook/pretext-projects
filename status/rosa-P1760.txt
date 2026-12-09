@@ -3,7 +3,7 @@
 entry: rosa-P1760
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://amrosa.github.io/focused-physics/course/
 html-built: 2026-10-30
 html-pages-read: 73
@@ -14,6 +14,10 @@ source-commit-date: 2026-10-30
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://amrosa.github.io/focused-physics/course/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (73 pages) and source at 072cd62; html built 2026-10-30; status OK
+2026-12-08  checked: robots meta none; html built 2026-10-30; licence statement none; unlisted (no licence stated)

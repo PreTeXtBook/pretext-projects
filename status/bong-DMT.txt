@@ -3,7 +3,7 @@
 entry: bong-DMT
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://nhbong-udel.github.io/NRS/
 html-built: 2026-10-27
 html-pages-read: 65
@@ -14,7 +14,11 @@ source-commit-date: 2026-10-27
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; copyright line left as the template's 2020-2024 You, so no year recorded)
+robots-meta: none (https://nhbong-udel.github.io/NRS/frontmatter.html, 2026-12-08)
+licence-statement: none (only the template's CC BY-SA 4.0, its copyright holder left as "You")
+listing: unlisted (template licence, holder not filled in)
 phase-note: subtitle An attempt to write a book; no exercises yet
 
 history:
 2026-12-01  added to the catalog from the live book (65 pages) and source at f86f1c3; html built 2026-10-27; status OK
+2026-12-08  checked: robots meta none; html built 2026-10-27; licence statement none; unlisted (template licence, holder not filled in)

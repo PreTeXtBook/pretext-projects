@@ -3,7 +3,7 @@
 entry: mayer-LA
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://mihirmalladi44.github.io/math1554lecturenotes/course/
 html-built: 2026-10-19
 html-pages-read: 55
@@ -13,8 +13,12 @@ source-commit: c6e308321ea9437d6ff39dab5f671cd4691a1fce
 source-commit-date: 2026-10-19
 source-main: source/main.ptx
 document-id: none in the source
-licence-as-read: none stated
+licence-as-read: CC BY-NC-SA 4.0 (the source's section 0.2, Copyright; read 2026-12-08)
+robots-meta: none (https://mihirmalladi44.github.io/math1554lecturenotes/course/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA 4.0: the source's section 0.2, Copyright)
+listing: listed (licence stated)
 author-note: published from another person's GitHub account (mihirmalladi44); the title page names Greg Mayer
 
 history:
 2026-12-01  added to the catalog from the live book (55 pages) and source at c6e3083; html built 2026-10-19; status OK
+2026-12-08  checked: robots meta none; html built 2026-10-19; licence statement explicit; listed (licence stated); licence now CC BY-NC-SA 4.0 (the source's section 0.2, Copyright)

@@ -3,15 +3,20 @@
 entry: loreaux-LMR
 kind: course materials
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://www.siue.edu/~jloreau/courses/math-223/notes/intro-proofs-book.html
 html-built: 2018-04-24
 html-pages-read: 42
 source: none found
 document-id: unknown (no source)
 licence-as-read: none stated
+robots-meta: none (https://www.siue.edu/~jloreau/courses/math-223/notes/intro-proofs-book.html, 2026-12-08)
+robots-header: noindex, nofollow, noarchive (HTTP header from https://www.siue.edu/~jloreau/courses/math-223/notes/intro-proofs-book.html, 2026-12-08; not acted on)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 read-note: read in Chrome on 2026-12-02: the server refuses automated reading (HTTP 403) but serves the book's pages when addressed directly
 author-note: no author on the pages (the front matter is empty); the notes are on Jireh Loreaux's university pages, under the course MATH 223
 
 history:
 2026-12-02  added to the catalog from the live book (42 pages, read in Chrome); html built 2018-04-24; status OK
+2026-12-08  checked: robots meta none; html built 2018-04-24; licence statement none; unlisted (no licence stated)

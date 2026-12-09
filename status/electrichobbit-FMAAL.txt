@@ -3,7 +3,7 @@
 entry: electrichobbit-FMAAL
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://electrichobbit.github.io/fmfa/
 html-built: 2026-10-06
 html-pages-read: 184
@@ -14,9 +14,13 @@ source-commit-date: 2026-10-06
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://electrichobbit.github.io/fmfa/financial-math.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the source has only the template's licence for "You", which the book does not show; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 author-note: no author named on the pages or in the source; entered without one (Rob, 2026-12-02)
 name-note: named for the GitHub account that publishes it
 phase-note: no title page; the source's front matter is still the template's
 
 history:
 2026-12-02  added to the catalog from the live book (184 pages) and source at efc9f77; html built 2026-10-06; status OK
+2026-12-08  checked: robots meta none; html built 2026-10-06; licence statement none; unlisted (no licence stated)

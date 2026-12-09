@@ -3,13 +3,16 @@
 entry: callahan-CC
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://calcvids.org/calculus_in_context/
 html-built: 2026-07-30
 html-pages-read: 103
 source: none found
 document-id: unknown (no source)
 licence-as-read: CC BY-SA 4.0 (colophon; copyright 1994, 2008 and 2026 Five Colleges, Inc.)
+robots-meta: none (https://calcvids.org/calculus_in_context/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 credits: converted to PreTeXt by Aaron Weinberg from the 2008 edition
 phase-note: the book's note on the PreTeXt edition says only the first six chapters are converted so far
 name-note: the title page spells "Harriet Pollastek"; her Mount Holyoke College profile spells Pollatsek
@@ -17,3 +20,4 @@ name-note: the title page spells "Harriet Pollastek"; her Mount Holyoke College 
 history:
 2026-12-01  added to the catalog from the live book (103 pages); html built 2026-07-30; status OK
 2026-12-02  Harriet Pollatsek's name corrected from the title page's "Pollastek"
+2026-12-08  checked: robots meta none; html built 2026-07-30; licence statement explicit; listed (licence stated)

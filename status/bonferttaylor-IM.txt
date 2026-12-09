@@ -3,7 +3,7 @@
 entry: bonferttaylor-IM
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://petrabt.github.io/Matlab/
 html-built: 2025-06-30
 html-pages-read: 110
@@ -14,7 +14,11 @@ source-commit-date: 2025-06-30
 source-main: source/main.ptx
 document-id: bonfert-taylor-ICP
 licence-as-read: CC BY-SA 4.0 (colophon, 2021-2022)
+robots-meta: none (https://petrabt.github.io/Matlab/meta_frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 credits: coding windows by Benjamin Servoz; special thanks to Simon Oster (title page)
 
 history:
 2026-12-01  added to the catalog from the live book (110 pages) and source at ac249a6; html built 2025-06-30; status OK
+2026-12-08  checked: robots meta none; html built 2025-06-30; licence statement explicit; listed (licence stated)

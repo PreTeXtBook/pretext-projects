@@ -3,7 +3,7 @@
 entry: bowman-MC
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://lnbowman.github.io/UAFMath253/course/
 html-built: 2026-07-10
 html-pages-read: 31
@@ -14,6 +14,10 @@ source-commit-date: 2026-07-10
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://lnbowman.github.io/UAFMath253/course/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (31 pages) and source at 1ebb7cb; html built 2026-07-10; status OK
+2026-12-08  checked: robots meta none; html built 2026-07-10; licence statement none; unlisted (no licence stated)

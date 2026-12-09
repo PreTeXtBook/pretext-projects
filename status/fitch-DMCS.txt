@@ -3,7 +3,7 @@
 entry: fitch-DMCS
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: http://www.math.uaa.alaska.edu/~afmaf/classes/math261/text
 html-built: 2025-11-17
 html-pages-read: 41
@@ -14,6 +14,10 @@ source-commit-date: 2021-04-19
 source-main: discrete_cs.xml
 document-id: none in the source
 licence: GFDL 1.2
+robots-meta: none (http://www.math.uaa.alaska.edu/~afmaf/classes/math261/text/discrete-cs-book-2.html, 2026-12-08)
+licence-statement: explicit (GFDL 1.2)
+listing: listed (licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2025-11-17; source at 34d94e4; status OK
+2026-12-08  checked: robots meta none; html built 2025-11-17; licence statement explicit; listed (licence stated)

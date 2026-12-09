@@ -3,7 +3,7 @@
 entry: scholer-WPDS
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://runestone.academy/ns/books/published/welcomeprogramming/
 html-built: unknown
 html-pages-read: 600
@@ -14,7 +14,11 @@ source-commit-date: 2026-11-13
 source-main: source/main.ptx
 document-id: welcomeprogramming
 licence-as-read: CC BY-NC 4.0 (colophon)
+robots-meta: none (https://runestone.academy/ns/books/published/welcomeprogramming/, 2026-12-08)
+licence-statement: explicit (CC BY-NC 4.0)
+listing: listed (licence stated)
 source-note: found by name: ascholerChemeketa/welcomeprogramming, document-id welcomeprogramming matches the address
 
 history:
 2026-12-01  added to the catalog from the live book (600 pages) and source at 15dd4b9; html built date unknown; status OK
+2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)

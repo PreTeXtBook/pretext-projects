@@ -3,7 +3,7 @@
 entry: kydoniatis-CIIIN
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://kostaskydoniatis-lang.github.io/PreText-Calculus-III--test/
 html-built: 2026-11-12
 html-pages-read: 210
@@ -14,6 +14,10 @@ source-commit-date: 2026-11-13
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon, 2025-2026)
+robots-meta: none (https://kostaskydoniatis-lang.github.io/PreText-Calculus-III--test/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (210 pages) and source at 2601aac; html built 2026-11-12; status OK
+2026-12-08  checked: robots meta none; html built 2026-11-12; licence statement explicit; listed (licence stated)

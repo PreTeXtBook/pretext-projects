@@ -3,7 +3,7 @@
 entry: marcioadames-ALCP
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://marcioadames.github.io/ALcomPython/
 html-built: 2025-11-28
 html-pages-read: 12
@@ -14,8 +14,12 @@ source-commit-date: 2025-11-28
 source-main: minimal.xml
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://marcioadames.github.io/ALcomPython/minimal-2.html, 2026-12-08)
+licence-statement: explicit (reservation: the repository's LICENSE and the source: "Todos os direitos reservados. All rights reserved.")
+listing: listed (reservation stated)
 author-note: no author on the pages; entry named for the account that publishes it
 phase-note: the source is the template's minimal.xml
 
 history:
 2026-12-02  added to the catalog from the live book (12 pages) and source at 1762fe3; html built 2025-11-28; status OK
+2026-12-08  checked: robots meta none; html built 2025-11-28; licence statement explicit; listed (reservation stated)

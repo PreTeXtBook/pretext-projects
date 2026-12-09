@@ -3,7 +3,7 @@
 entry: haisley-CGEG
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://phil-a-sophist.github.io/concise-guide-english-grammar/
 html-built: 2026-04-27
 html-pages-read: 253
@@ -14,6 +14,10 @@ source-commit-date: 2026-06-11
 source-main: pretext/source/main.ptx
 document-id: concise-guide-english-grammar
 licence-as-read: CC BY 4.0 (colophon)
+robots-meta: none (https://phil-a-sophist.github.io/concise-guide-english-grammar/concise-guide-english-grammar.html, 2026-12-08)
+licence-statement: explicit (CC BY 4.0)
+listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (253 pages) and source at b033830; html built 2026-04-27; status OK
+2026-12-08  checked: robots meta none; html built 2026-04-27; licence statement explicit; listed (licence stated)

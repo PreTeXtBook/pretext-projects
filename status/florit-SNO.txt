@@ -3,7 +3,7 @@
 entry: florit-SNO
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://fflorit.github.io/snodi/
 html-built: 2026-07-12
 html-pages-read: 30
@@ -14,8 +14,12 @@ source-commit-date: 2026-07-30
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0)
+robots-meta: none (https://fflorit.github.io/snodi/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA 4.0)
+listing: listed (licence stated)
 credits: Federico Florit, curatore (editor)
 phase-note: fourteen chapters, seven sections written; subtitle "TBD" left out
 
 history:
 2026-12-02  added to the catalog from the live book (30 pages) and source at 46711c4; html built 2026-07-12; status OK
+2026-12-08  checked: robots meta none; html built 2026-07-12; licence statement explicit; listed (licence stated)

@@ -3,15 +3,19 @@
 entry: jungic-ASN
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: http://www.sfu.ca/~vjungic/Small-Number
-html-built: 2026-06-02
+html-built: 2025-04-23
 html-pages-read: 144
 source: none listed
 document-id: unknown (no source)
 licence: CC BY-NC-SA 4.0
+robots-meta: none (http://www.sfu.ca/~vjungic/Small-Number/frontmatter-1.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA 4.0)
+listing: listed (licence stated)
 name-note: Veselin Jungić, as the home page https://www.sfu.ca/~vjungic/ and the Small Number guide (jungic-ASNCR) write it
 
 history:
 2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2026-06-02; status OK
 2026-12-02  Veselin Jungić's name written with its accent, as on the home page
+2026-12-08  checked: robots meta none; html built 2025-04-23; licence statement explicit; listed (licence stated)

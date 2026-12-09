@@ -3,13 +3,17 @@
 entry: crisman-NTIC
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: http://math.gordon.edu/ntic/ntic
 html-built: 2024-06-26
 html-pages-read: 204
 source: none listed
 document-id: unknown (no source)
 licence: CC BY-ND 4.0
+robots-meta: none (https://math.gordon.edu/ntic/ntic/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-ND 4.0)
+listing: listed (licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2024-06-26; status OK
+2026-12-08  checked: robots meta none; html built 2024-06-26; licence statement explicit; listed (licence stated)

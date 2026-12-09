@@ -3,9 +3,9 @@
 entry: innodems-G11M
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://innodems.github.io/CBC-Grade-11-Maths/student/
-html-built: unknown
+html-built: 2026-11-26
 html-pages-read: 264
 source: https://github.com/innodems/CBC-Grade-11-Maths
 source-branch: main
@@ -14,8 +14,12 @@ source-commit-date: 2026-11-27
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: CC BY-NC-SA 4.0 (source copyright line; no year, as innodems-G10M)
+robots-meta: none (https://innodems.github.io/CBC-Grade-11-Maths/student/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA 4.0)
+listing: listed (licence stated)
 document-id-note: the source has the template's placeholder changeme
 editions: teachers' book (web) and lesson plans (plans), listed on the landing page
 
 history:
 2026-12-01  added to the catalog from the live book (264 pages) and source at a827e63; html built date unknown; status OK
+2026-12-08  checked: robots meta none; html built 2026-11-26; licence statement explicit; listed (licence stated)

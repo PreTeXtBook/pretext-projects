@@ -3,7 +3,7 @@
 entry: sora3-TA
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://sora-5653.github.io/tetris-and-algebra/
 html-built: 2026-02-14
 html-pages-read: 43
@@ -14,9 +14,13 @@ source-commit-date: 2026-02-14
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: CC BY 4.0 (stated in Japanese in the colophon, "クリエイティブ・コモンズ 4.0(CC BY 4.0)", with no link)
+robots-meta: none (https://sora-5653.github.io/tetris-and-algebra/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY 4.0)
+listing: listed (licence stated)
 document-id-note: the source has the template's placeholder changeme
 name-note: the title page: "著者: Sora3" (author: Sora3)
 lang-note: the source says en-US; the book is in Japanese
 
 history:
 2026-12-02  added to the catalog from the live book (43 pages) and source at c90f29c; html built 2026-02-14; status OK
+2026-12-08  checked: robots meta none; html built 2026-02-14; licence statement explicit; listed (licence stated)

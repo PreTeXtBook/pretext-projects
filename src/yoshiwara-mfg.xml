@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project xml:id="yoshiwara-mfg" updated="2019-03-03">
+<project xml:id="yoshiwara-mfg" updated="2026-12-08">
     <title>Modeling, Functions, and Graphs</title>
     <subtitle>Algebra for College Students</subtitle>
     <author url="https://yoshiwarabooks.org/">
@@ -10,9 +10,9 @@
     </author>
     <license
         code="GFDL"
+        version="1.3"
         pub-year="2018"
         price="$42.00"
-        version="1.2"
         />
     <character
         subject="math"

@@ -3,7 +3,7 @@
 entry: boman-ECE
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://ecb5.github.io/EPADEL-Centennial/
 html-built: 2025-10-24
 html-pages-read: 23
@@ -14,7 +14,11 @@ source-commit-date: 2025-08-13
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: the colophon's words say CC BY-SA 4.0, its link is CC BY-NC 4.0; the conditions of both kept, BY-NC-SA 4.0, the licence of his other two books in the catalog
+robots-meta: none (https://ecb5.github.io/EPADEL-Centennial/FrontMatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA 4.0)
+listing: listed (licence stated)
 edition: First
 
 history:
 2026-12-01  added to the catalog from the live book (23 pages) and source at f0a65d5; html built 2025-10-24; status OK
+2026-12-08  checked: robots meta none; html built 2025-10-24; licence statement explicit; listed (licence stated)

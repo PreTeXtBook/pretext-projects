@@ -3,14 +3,18 @@
 entry: demirbas-PLP
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://personal.math.ubc.ca/~PLP/book/
 html-built: 2026-01-26
 html-pages-read: 87
 source: none found
 document-id: unknown (no source)
 licence-as-read: none stated in the pages read
+robots-meta: none (https://personal.math.ubc.ca/~PLP/book/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 credits: exercises by Hannah Kohut and Charlotte Trainor (title page)
 
 history:
 2026-12-01  added to the catalog from the live book (87 pages); html built 2026-01-26; status OK
+2026-12-08  checked: robots meta none; html built 2026-01-26; licence statement none; unlisted (no licence stated)

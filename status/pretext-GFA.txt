@@ -3,9 +3,9 @@
 entry: pretext-GFA
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://pretextbook.org/doc/gfa/html/
-html-built: 2026-11-26
+html-built: 2026-12-04
 html-pages-read: 58
 source: https://github.com/BooksHTML/gfa
 source-branch: master
@@ -14,6 +14,10 @@ source-commit-date: 2025-12-29
 source-main: src/gfa.xml
 document-id: none in the source
 licence: GFDL 1.3
+robots-meta: none (https://pretextbook.org/doc/gfa/html/git-for-authors-2.html, 2026-12-08)
+licence-statement: explicit (GFDL 1.3)
+listing: listed (licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2026-11-26; source at bd1707c; status OK
+2026-12-08  checked: robots meta none; html built 2026-12-04; licence statement explicit; listed (licence stated)

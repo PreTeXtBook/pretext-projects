@@ -3,7 +3,7 @@
 entry: eisenberg-DEI
 kind: course materials
 status: OK
-checked: 2026-12-03
+checked: 2026-12-08
 html: https://andyeisenberg.github.io/Sp-2026-Math-2041/course/
 html-built: 2026-04-23
 html-pages-read: 43
@@ -14,6 +14,10 @@ source-commit-date: 2026-04-23
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://andyeisenberg.github.io/Sp-2026-Math-2041/course/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-03  added to the catalog from the live book (43 pages) and source at bee6d0f; html built 2026-04-23; status OK
+2026-12-08  checked: robots meta none; html built 2026-04-23; licence statement none; unlisted (no licence stated)

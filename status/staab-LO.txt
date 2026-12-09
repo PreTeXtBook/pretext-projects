@@ -3,7 +3,7 @@
 entry: staab-LO
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://pstaabp.github.io/linear-optimization-book/
 html-built: 2025-11-29
 html-pages-read: 53
@@ -14,6 +14,10 @@ source-commit-date: 2025-12-19
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; copyright line 2020-20xx with the template's My Website, so no year); as his other entries
+robots-meta: none (https://pstaabp.github.io/linear-optimization-book/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (53 pages) and source at c1b6bdb; html built 2025-11-29; status OK
+2026-12-08  checked: robots meta none; html built 2025-11-29; licence statement explicit; listed (licence stated)

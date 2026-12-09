@@ -3,7 +3,7 @@
 entry: leingang-M122
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://nyumathclinic.github.io/coursedocs-0122-1258-public/
 html-built: 2026-01-14
 html-pages-read: 55
@@ -14,7 +14,11 @@ source-commit-date: 2026-01-14
 source-main: source/syllabus.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://nyumathclinic.github.io/coursedocs-0122-1258-public/, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 course-note: found as its Worksheets part; the site's front page, which lists the parts, is entered (decision 139)
 
 history:
 2026-12-01  added to the catalog from the live book (55 pages) and source at c14fa29; html built 2026-01-14; status OK
+2026-12-08  checked: robots meta none; html built 2026-01-14; licence statement none; unlisted (no licence stated)

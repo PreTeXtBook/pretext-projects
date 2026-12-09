@@ -3,18 +3,23 @@
 entry: zhao-MTH252
 kind: course materials
 status: OK
-checked: 2026-12-01
-html: https://richardzhao-math.github.io/MTH252-Sum23/
-html-built: 2025-08-24
-html-pages-read: 22
-source: https://github.com/richardzhao-math/MTH252-Sum23
+checked: 2026-12-08
+html: https://richardzhao-math.github.io/MTH252Z-Winter27/
+html-built: 2026-12-05
+html-pages-read: 31
+source: https://github.com/RichardZhao-math/MTH252Z-Winter27
 source-branch: main
-source-commit: c9ee9303e011787057dc60bc3b18a9032ce555e4
-source-commit-date: 2025-08-24
+source-commit: aedd9c0946590064b1571971b4f13307a377a9a2
+source-commit-date: 2026-12-05
 source-main: source/main.ptx
 document-id: none in the source
-licence-as-read: CC BY-SA 4.0 (colophon, 2025 Richard Zhao)
+licence-as-read: CC BY-SA 4.0 (colophon, 2026-2027 Richard Zhao)
+robots-meta: none (https://richardzhao-math.github.io/MTH252Z-Winter27/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 document-id-note: the source has the template's placeholder changeme
 
 history:
 2026-12-01  added to the catalog from the live book (22 pages) and source at c9ee930; html built 2025-08-24; status OK
+2026-12-08  checked: robots meta none; html built 2025-08-24; licence statement explicit; listed (licence stated)
+2026-12-08  moved to the Winter 2027 offering, MTH 252Z Integral Calculus (the Oregon common course number of MTH 252), found by the search of 2026-12-08: 31 pages read, html built 2026-12-05, source at aedd9c0; the title page now names Portland Community College; the Summer 2025 site, MTH252-Sum23, stays online

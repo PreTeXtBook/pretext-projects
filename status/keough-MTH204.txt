@@ -3,7 +3,7 @@
 entry: keough-MTH204
 kind: course materials
 status: OK
-checked: 2026-12-03
+checked: 2026-12-08
 html: https://davidaustinm.github.io/MTH204-Fall26/course/
 html-built: 2026-12-02
 html-pages-read: 101
@@ -14,7 +14,11 @@ source-commit-date: 2026-12-02
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://davidaustinm.github.io/MTH204-Fall26/course/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 author-note: the title page gives nicknames only (DocK and Dr. Maggie); the section syllabi name the instructors: Professor Keough (section 03) and Prof. Regan, "Dr./Prof. Maggie" (sections 01 and 02); the repository is on David Austin's account
 
 history:
 2026-12-03  added to the catalog from the live book (101 pages) and source at fcb017e; html built 2026-12-02; status OK
+2026-12-08  checked: robots meta none; html built 2026-12-02; licence statement none; unlisted (no licence stated)

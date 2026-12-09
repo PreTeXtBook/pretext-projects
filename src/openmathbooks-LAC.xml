@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project xml:id="openmathbooks-LAC" updated="2026-12-02">
+<project xml:id="openmathbooks-LAC" updated="2026-12-08">
     <title>The Linear Algebra Companion</title>
     <license
-        code="all-rights"
+        code="CC"
+        variant="BY"
+        version="4.0"
         />
     <character
         subject="math"

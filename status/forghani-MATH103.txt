@@ -3,7 +3,7 @@
 entry: forghani-MATH103
 kind: course materials
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://entropy-rw.github.io/MATH103-S26/
 html-built: 2026-03-13
 html-pages-read: 15
@@ -14,7 +14,11 @@ source-commit-date: 2026-03-13
 source-main: source/main.ptx
 document-id: Forghani-syllabusmath103
 licence-as-read: none stated
+robots-meta: none (https://entropy-rw.github.io/MATH103-S26/syllabus.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 author-note: no author on the pages; the source's document-id is Forghani-syllabusmath103 and the site is on entropy-rw.github.io, the account of his entry forghani-L (MATH 103 Logic), so entered under him
 
 history:
 2026-12-02  added to the catalog from the live book (15 pages) and source at 6b3fe4c; html built 2026-03-13; status OK
+2026-12-08  checked: robots meta none; html built 2026-03-13; licence statement none; unlisted (no licence stated)

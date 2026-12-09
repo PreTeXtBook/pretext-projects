@@ -3,7 +3,7 @@
 entry: clontz-CTBIL
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://library.tbil.org/2026/calculus/
 html-built: 2026-07-28
 html-pages-read: 85
@@ -14,9 +14,13 @@ source-commit-date: 2026-11-13
 source-main: source/calculus/source/main.ptx
 document-id: tbilcal
 licence-as-read: CC BY-NC-SA 4.0 (the repository's LICENSE.md, linked from the colophon, which says freely available for noncommercial use)
+robots-meta: none (https://library.tbil.org/2026/calculus/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA 4.0)
+listing: listed (licence stated)
 edition: 2026 Edition (the 2024 edition is also online)
 credits: the title page names the TBIL Community as author, Steven Clontz and Drew Lewis as editors, and contributing authors
 author-link-note: links as in the catalog's TBIL-LA entry
 
 history:
 2026-12-01  added to the catalog from the live book (85 pages) and source at 72a7a94; html built 2026-07-28; status OK
+2026-12-08  checked: robots meta none; html built 2026-07-28; licence statement explicit; listed (licence stated)

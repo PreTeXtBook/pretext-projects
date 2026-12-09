@@ -3,11 +3,15 @@
 entry: hansen-DLD
 kind: book
 status: Missing
-checked: 2026-12-01
+checked: 2026-12-08
 html: none
 source: none listed
 document-id: unknown (no source)
 licence: undecided (the book states no licence; entry left as it was)
+robots-meta: not read (refused or unknown host)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-01  licence, features and phase pass (pull request #76): no copy of the book found online; status Missing
+2026-12-08  checked: robots meta not read; html built unknown; licence statement none; unlisted (no licence stated)

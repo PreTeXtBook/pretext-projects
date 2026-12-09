@@ -3,7 +3,7 @@
 entry: bagley-CV
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://rhinopotamus.github.io/cov/
 html-built: 2025-12-26
 html-pages-read: 34
@@ -14,8 +14,12 @@ source-commit-date: 2026-08-13
 source-main: source/main.ptx
 document-id: calculus of variations
 licence-as-read: CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0)
+robots-meta: none (https://rhinopotamus.github.io/cov/frontmatter.html, 2026-12-08)
+licence-statement: none (only the template's CC BY-SA 4.0, its copyright holder left as "You")
+listing: unlisted (template licence, holder not filled in)
 author-note: the title page keeps the template's "You"; the account that publishes it, rhinopotamus, is Spencer Bagley's (doree-JEA links Spencer Bagley to rhinopotamus.github.io)
 copyright-note: the copyright line is the template's "2020-2024 You": no year
 
 history:
 2026-12-02  added to the catalog from the live book (34 pages) and source at b75d76d; html built 2025-12-26; status OK
+2026-12-08  checked: robots meta none; html built 2025-12-26; licence statement none; unlisted (template licence, holder not filled in)

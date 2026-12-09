@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project xml:id="pong-ES" updated="2026-12-01">
+<project xml:id="pong-ES" updated="2026-12-08">
     <title>Elementary Statistics</title>
     <author>
         <displayname>Wai Yan Pong</displayname>
     </author>
     <license
-        code="all-rights"
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
         pub-year="2026"
         />
     <character

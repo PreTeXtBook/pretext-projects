@@ -3,7 +3,7 @@
 entry: soman-AIII
 kind: course materials
 status: OK
-checked: 2026-12-03
+checked: 2026-12-08
 html: https://suohyd.github.io/Algebra-III/
 html-built: 2025-11-07
 html-pages-read: 11
@@ -14,7 +14,11 @@ source-commit-date: 2026-07-17
 source-main: source/syllabus.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://suohyd.github.io/Algebra-III/, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 site-note: three parts (syllabus, worksheets: tutorials, notes) under the PreTeXt CLI's front page; entered at the front page (decision 139)
 
 history:
 2026-12-03  added to the catalog from the live book (11 pages) and source at 4a63907; html built 2025-11-07; status OK
+2026-12-08  checked: robots meta none; html built 2025-11-07; licence statement none; unlisted (no licence stated)

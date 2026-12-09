@@ -3,7 +3,7 @@
 entry: pahlow-M163
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://michael-f-pahlow.github.io/Math163/
 html-built: 2026-07-19
 html-pages-read: 31
@@ -14,6 +14,10 @@ source-commit-date: 2026-07-19
 source-main: source/main.ptx
 document-id: pahlow-Math163Notes
 licence-as-read: none stated
+robots-meta: none (https://michael-f-pahlow.github.io/Math163/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (31 pages) and source at 6de587e; html built 2026-07-19; status OK
+2026-12-08  checked: robots meta none; html built 2026-07-19; licence statement none; unlisted (no licence stated)
