@@ -71,11 +71,15 @@ listed on the pages.
   nothing (no licence, only a copyright line, a licence left commented out
   in the source, or the template's licence with its copyright holder still
   "You") is not listed.
+* Without that element, a project is also not listed when its pages cannot
+  load their CSS: the stylesheet the pages link to is no longer found, as
+  with the stylesheets of MathBook XML once served from aimath.org.
+  Rebuilding the project with a current version of PreTeXt fixes the CSS.
 
 Unlisted entries are kept in `src/unlisted.xml` and checked with all the
-others.  An entry returns to its list when its project states a licence or
-asks to be listed.  Each status file records what was found, under
-`robots-meta`, `licence-statement` and `listing`.
+others.  An entry returns to its list when its project states a licence,
+loads its CSS, or asks to be listed.  Each status file records what was
+found, under `robots-meta`, `licence-statement`, `css` and `listing`.
 
 To have a project listed, give it a licence (in a PreTeXt book, the
 colophon is the usual place) and open an issue.
