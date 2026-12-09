@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: none stated (no copyright or licence in the source or the live book)
 robots-meta: none (https://drchscott.github.io/calculus/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://drchscott.github.io/calculus/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (34 pages) and source at 709bc2c; html built 2026-09-01; status OK
 2026-12-08  checked: robots meta none; html built 2026-09-01; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

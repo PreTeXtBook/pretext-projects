@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence-as-read: CC BY-NC-SA 4.0 (colophon, "2021-2020": the template's 2020 left after the author's 2021)
 robots-meta: none (https://www.sfu.ca/~vjungic/Precalculus/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: CSS version 0.31 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.31/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 edition: Second Edition
 name-note: Veselin Jungić, as the home page https://www.sfu.ca/~vjungic/ and the Small Number guide (jungic-ASNCR) write it
@@ -20,3 +21,4 @@ history:
 2026-12-01  added to the catalog from the live book (38 pages); html built 2021-08-16; status OK
 2026-12-02  Veselin Jungić's name written with its accent, as on the home page
 2026-12-08  checked: robots meta none; html built 2021-08-16; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.31 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

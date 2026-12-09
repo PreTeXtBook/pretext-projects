@@ -12,9 +12,11 @@ document-id: unknown (no source)
 licence-as-read: CC BY-SA 4.0 (back matter link)
 robots-meta: none (https://pfi.mathtech.org/tutorial/meta-frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://pfi.mathtech.org/tutorial/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 phase-note: three sections read "Coming soon."
 
 history:
 2026-12-02  added to the catalog from the live book (51 pages); html built 2026-08-06; status OK
 2026-12-08  checked: robots meta none; html built 2026-08-06; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

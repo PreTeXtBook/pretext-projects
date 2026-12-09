@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon, 2026-2027 Julien Giol)
 robots-meta: none (https://gj026621.github.io/stats/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://gj026621.github.io/stats/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 phase-note: one chapter, one section and an appendix, built 2026-11 (decision 85)
 course-note: the subtitle names the institution only (decision 107)
@@ -23,3 +24,4 @@ course-note: the subtitle names the institution only (decision 107)
 history:
 2026-12-01  added to the catalog from the live book (10 pages) and source at e0fe47d; html built 2026-11-06; status OK
 2026-12-08  checked: robots meta none; html built 2026-11-06; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

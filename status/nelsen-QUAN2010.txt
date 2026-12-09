@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon, 2020-2025 Lauren M. Nelsen)
 robots-meta: none (https://laurennelsen.github.io/QUAN2010/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://laurennelsen.github.io/QUAN2010/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 document-id-note: the source has the template's placeholder changeme
 
 history:
 2026-12-01  added to the catalog from the live book (70 pages) and source at e5197f8; html built 2026-04-26; status OK
 2026-12-08  checked: robots meta none; html built 2026-04-26; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

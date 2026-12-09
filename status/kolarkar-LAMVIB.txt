@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; copyright 2024-2025 kolarkar)
 robots-meta: none (https://kolarkar.github.io/libart_math_vibs/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://kolarkar.github.io/libart_math_vibs/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 document-id-note: the source has the template's placeholder changeme
 author-note: the title page names Dr. Ameya S. Kolarkar, Center for the Advancement of Teaching; the source's bibinfo names Dr. Angie Harris
@@ -23,3 +24,4 @@ author-note: the title page names Dr. Ameya S. Kolarkar, Center for the Advancem
 history:
 2026-12-01  added to the catalog from the live book (18 pages) and source at 71a2254; html built 2025-05-28; status OK
 2026-12-08  checked: robots meta none; html built 2025-05-28; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

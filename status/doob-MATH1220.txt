@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence: CC BY-SA (the book states no licence; entry left as it was)
 robots-meta: none (https://mblinalg.math.umanitoba.ca/Frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA)
+css: CSS version 0.31 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.31/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 edition-note: the same book as http://linearalgebra.math.umanitoba.ca/math1220 (built 2021-01-26), reorganised, retitled Manitoba linear algebra and built later
 
@@ -19,3 +20,4 @@ history:
 2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2021-01-26; status OK
 2026-12-02  pointed to the later build of the same book, https://mblinalg.math.umanitoba.ca/ (Manitoba linear algebra, built 2021-08-31); the entry had University of Manitoba Math1220 Linear Algebra, built 2021-01-26
 2026-12-08  checked: robots meta none; html built 2021-08-31; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.31 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

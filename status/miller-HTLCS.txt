@@ -16,6 +16,7 @@ document-id: httlacs
 licence-as-read: GFDL 1.3 (the repository's LICENSE.txt; the live book states no licence)
 robots-meta: none (https://runestone.academy/ns/books/published/httlacs/, 2026-12-08)
 licence-statement: explicit (GFDL 1.3)
+css: theme CSS of PreTeXt, loads (https://runestone.academy/ns/books/published/httlacs/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 credits: the interactive edition by Brad Miller and David Ranum, from the book by Jeffrey Elkner, Allen B. Downey and Chris Meyers (the prefaces)
 source-note: repository found by its name; its document-id httlacs matches the live book's address
@@ -23,3 +24,4 @@ source-note: repository found by its name; its document-id httlacs matches the l
 history:
 2026-12-01  added to the catalog from the live book (272 pages) and source at b783f54; html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

@@ -16,6 +16,7 @@ document-id: dwrcn160
 licence-as-read: CC BY-SA 4.0 (colophon, 2024 David W. Rosoff)
 robots-meta: none (https://daverosoff.github.io/cn160/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: CSS version 0.83 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.83/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 author-note: the title page writes "Dave Rosoff"; the colophon and his other entry "David W. Rosoff"
 course-note: cn160 only in the address (decision 55)
@@ -23,3 +24,4 @@ course-note: cn160 only in the address (decision 55)
 history:
 2026-12-01  added to the catalog from the live book (20 pages) and source at f49fd92; html built 2024-01-24; status OK
 2026-12-08  checked: robots meta none; html built 2024-01-24; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.83 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

@@ -16,8 +16,10 @@ document-id: none in the source
 licence: CC BY-NC-SA 4.0
 robots-meta: none (https://electrichobbit.github.io/math4thepeople/math-for-the-people-front-matter.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://electrichobbit.github.io/math4thepeople/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2025-07-31; source at 9bf0183; status OK
 2026-12-08  checked: robots meta none; html built 2025-07-31; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

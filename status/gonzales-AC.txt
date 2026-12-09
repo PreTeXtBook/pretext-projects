@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence-as-read: CC BY-SA 4.0 (colophon); copyright University of Nebraska-Lincoln, Department of Mathematics, 2018-2021
 robots-meta: none (https://mathbooks.unl.edu/AppliedCalculus/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: separate CSS files of PreTeXt (2024), loads (https://mathbooks.unl.edu/AppliedCalculus/_static/pretext/css/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 edition: 2021
 credits: title page: modified from Coordinated Calculus by Nathan Wakefield et al., based upon Active Calculus by Matthew Boelkins; contributing authors listed there
@@ -19,3 +20,4 @@ credits: title page: modified from Coordinated Calculus by Nathan Wakefield et a
 history:
 2026-12-01  added to the catalog from the live book (47 pages); html built 2024-08-30; status OK
 2026-12-08  checked: robots meta none; html built 2024-08-30; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: separate CSS files of PreTeXt (2024), loads; listed (licence stated)

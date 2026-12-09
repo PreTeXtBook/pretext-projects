@@ -12,9 +12,11 @@ document-id: unknown (no source)
 licence-as-read: none stated
 robots-meta: none (https://math.oscarlevin.com/math130-fall25/math130.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: theme CSS of PreTeXt, loads (https://math.oscarlevin.com/math130-fall25/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: the title page names no author; the syllabus names the instructor
 
 history:
 2026-12-01  added to the catalog from the live book (9 pages); html built 2025-10-09; status OK
 2026-12-08  checked: robots meta none; html built 2025-10-09; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

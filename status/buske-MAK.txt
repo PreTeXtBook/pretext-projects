@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence-as-read: CC BY-NC-SA 4.0 (colophon words, copyright 2020-2025 Dale Buske; the BY-SA link is with the Active Calculus credit)
 robots-meta: none (https://drbuske.github.io/mykinematics/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: separate CSS files of PreTeXt (2024), loads (https://drbuske.github.io/mykinematics/_static/pretext/css/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 source-note: github.com/drbuske/mykinematics holds the built pages, no PreTeXt source
 credits: some work adapted from Steve Schlicker's Active Calculus - Multivariable (acknowledgements)
@@ -19,3 +20,4 @@ credits: some work adapted from Steve Schlicker's Active Calculus - Multivariabl
 history:
 2026-12-01  added to the catalog from the live book (36 pages); html built 2024-11-25; status OK
 2026-12-08  checked: robots meta none; html built 2024-11-25; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: separate CSS files of PreTeXt (2024), loads; listed (licence stated)

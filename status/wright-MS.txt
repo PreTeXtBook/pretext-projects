@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon, 2026 Sarah Wright)
 robots-meta: none (https://ohsewright.github.io/MathInSociety/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://ohsewright.github.io/MathInSociety/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 credits: an expansion of Mathematics in Society, compiled by Nermin Bayazit, Catherine Buell and Ben Levy in 2018 (colophon)
 
 history:
 2026-12-01  added to the catalog from the live book (58 pages) and source at bdb2ad8; html built 2026-08-31; status OK
 2026-12-08  checked: robots meta none; html built 2026-08-31; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

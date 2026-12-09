@@ -17,9 +17,11 @@ document-id-clash: idems-DSR
 licence-as-read: CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0)
 robots-meta: none (https://pretextbooks.github.io/introduction-to-datascience-python/meta-front.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://pretextbooks.github.io/introduction-to-datascience-python/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
 
 history:
 2026-12-02  added to the catalog from the live book (26 pages) and source at 12f73e4; html built 2026-07-03; status OK
 2026-12-08  checked: robots meta none; html built 2026-07-03; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

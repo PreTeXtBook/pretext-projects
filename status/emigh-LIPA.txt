@@ -12,9 +12,11 @@ document-id: unknown (no source)
 licence-as-read: none stated on any page (colophon: This book was authored in PreTeXt)
 robots-meta: none (https://lipa.physics.oregonstate.edu/meta_frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: theme CSS of PreTeXt, loads (https://lipa.physics.oregonstate.edu/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 credits: additional contributions from Grant Sherer and Josiah Chan (acknowledgements)
 
 history:
 2026-12-01  added to the catalog from the live book (424 pages); html built 2026-11-13; status OK
 2026-12-08  checked: robots meta none; html built 2026-11-13; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

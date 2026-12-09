@@ -16,8 +16,10 @@ document-id: nusinglediffcalc
 licence-as-read: CC BY-SA 4.0 (colophon; the template's 2024-2025 You, so no year)
 robots-meta: none (https://agreicius.github.io/220-1/frontmatter.html, 2026-12-08)
 licence-statement: none (only the template's CC BY-SA 4.0, its copyright holder left as "You")
+css: separate CSS files of PreTeXt (2024), loads (https://agreicius.github.io/220-1/_static/pretext/css/pretext.css, 2026-12-09)
 listing: unlisted (template licence, holder not filled in)
 
 history:
 2026-12-01  added to the catalog from the live book (37 pages) and source at 38dcac8; html built 2024-12-04; status OK
 2026-12-08  checked: robots meta none; html built 2024-12-04; licence statement none; unlisted (template licence, holder not filled in)
+2026-12-09  CSS checked: separate CSS files of PreTeXt (2024), loads; unlisted (template licence, holder not filled in)

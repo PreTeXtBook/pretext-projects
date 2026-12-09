@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon, 2020-2024 Gabriel Kerr; repository created 2023, so no year, decision 86)
 robots-meta: none (https://gabekerr.github.io/scholars4/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://gabekerr.github.io/scholars4/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (35 pages) and source at 4c2de99; html built 2025-05-09; status OK
 2026-12-08  checked: robots meta none; html built 2025-05-09; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

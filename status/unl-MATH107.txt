@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://brummerjd.github.io/OERSupplement/my-great-book.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the source has only the template's licence for "You", which the book does not show)
+css: theme CSS of PreTeXt, loads (https://brummerjd.github.io/OERSupplement/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 document-id-note: the source has the template's placeholder changeme
 author-note: no author on the pages; entry named for the university its title names
@@ -23,3 +24,4 @@ author-note: no author on the pages; entry named for the university its title na
 history:
 2026-12-02  added to the catalog from the live book (6 pages) and source at c49cb3c; html built 2026-04-29; status OK
 2026-12-08  checked: robots meta none; html built 2026-04-29; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

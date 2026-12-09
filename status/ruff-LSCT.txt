@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0)
 robots-meta: none (https://rruff82.github.io/LS-Categories/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://rruff82.github.io/LS-Categories/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 author-note: the title page gives "SuburbanLion, Mathstodon.xyz" in place of an affiliation; the colophon's website, Ryan Ruff's Mathstodon page, is the author link
 
 history:
 2026-12-02  added to the catalog from the live book (100 pages) and source at c21b1af; html built 2025-01-11; status OK
 2026-12-08  checked: robots meta none; html built 2025-01-11; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

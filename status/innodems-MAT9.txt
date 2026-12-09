@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; copyright line the template's 2020-2024 You, so no year)
 robots-meta: none (https://innodems.github.io/Grade_9_Ethiopian_text_book/frontmatter.html, 2026-12-08)
 licence-statement: none (only the template's CC BY-SA 4.0, its copyright holder left as "You")
+css: theme CSS of PreTeXt, loads (https://innodems.github.io/Grade_9_Ethiopian_text_book/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (template licence, holder not filled in)
 document-id-note: the source has the template's placeholder changeme
 name-note: one-word title MATHEMATICS: MAT, with the grade, 9, so later grades do not clash
@@ -23,3 +24,4 @@ name-note: one-word title MATHEMATICS: MAT, with the grade, 9, so later grades d
 history:
 2026-12-01  added to the catalog from the live book (72 pages) and source at 59ae25d; html built 2025-08-03; status OK
 2026-12-08  checked: robots meta none; html built 2025-08-03; licence statement none; unlisted (template licence, holder not filled in)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (template licence, holder not filled in)

@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 or CC BY-NC-SA 4.0 (colophon, 2008-2021 Jiří Lebl); the first is entered
 robots-meta: none (https://web.uvic.ca/~tbazett/diffyqs/frontmatter-1.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: CSS version 0.7 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.7/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 source-note: the source found first, jirilebl/diffyqs, is the original's; Bazett's fork tbazett/diffyqs is LaTeX converted to PreTeXt, with no PreTeXt main file
 author-note: the title page names no author; the colophon says the book is Lebl's, forked and adapted by Bazett, most of it Lebl's
@@ -23,3 +24,4 @@ author-note: the title page names no author; the colophon says the book is Lebl'
 history:
 2026-12-01  added to the catalog from the live book (71 pages) and source at c4be459; html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.7 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

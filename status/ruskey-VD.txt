@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; copyright 20??–2025)
 robots-meta: none (https://ruskey-frank.github.io/VD_Book/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0 (colophon; the holder is filled in, "Frank Ruskey (and Mark Weston?)", only the start year is "20??"))
+css: theme CSS of PreTeXt, loads (https://ruskey-frank.github.io/VD_Book/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 document-id-note: the source has the template's placeholder changeme
 credits: the title page reads Frank Ruskey (and Mark Weston?)
@@ -24,3 +25,4 @@ phase-note: question marks left in the title page and the copyright years
 history:
 2026-12-01  added to the catalog from the live book (53 pages) and source at 1482710; html built 2025-04-02; status OK
 2026-12-08  checked: robots meta none; html built 2025-04-02; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

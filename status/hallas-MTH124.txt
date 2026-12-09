@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://jay-hallas.github.io/gvsu-mth124-precalculus/course/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://jay-hallas.github.io/gvsu-mth124-precalculus/course/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: the title page and syllabus are the template's ("Instructor Lastname"); the site is on jay-hallas, the account of hallas-MTH110, whose title page names Jamie Hallas
 title-note: the title page is the template's ("Course Name (change me)"); title and course from the repository name gvsu-mth124-precalculus, term from the midterm review (Fall 2026)
@@ -23,3 +24,4 @@ title-note: the title page is the template's ("Course Name (change me)"); title 
 history:
 2026-12-03  added to the catalog from the live book (32 pages) and source at 8aea3b8; html built 2026-11-12; status OK
 2026-12-08  checked: robots meta none; html built 2026-12-06; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

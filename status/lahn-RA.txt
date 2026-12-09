@@ -16,9 +16,11 @@ document-id: lahnrealanalysis
 licence-as-read: CC BY-SA 4.0 (colophon)
 robots-meta: none (https://maxlahn.github.io/real-analysis-an-undergraduate-notebook/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://maxlahn.github.io/real-analysis-an-undergraduate-notebook/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 features-note: answers and solutions are in the source but not shown to readers
 
 history:
 2026-12-01  added to the catalog from the live book (66 pages) and source at 9929667; html built 2026-08-03; status OK
 2026-12-08  checked: robots meta none; html built 2026-08-03; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

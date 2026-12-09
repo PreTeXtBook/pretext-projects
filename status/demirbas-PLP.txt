@@ -12,9 +12,11 @@ document-id: unknown (no source)
 licence-as-read: none stated in the pages read
 robots-meta: none (https://personal.math.ubc.ca/~PLP/book/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: theme CSS of PreTeXt, loads (https://personal.math.ubc.ca/~PLP/book/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 credits: exercises by Hannah Kohut and Charlotte Trainor (title page)
 
 history:
 2026-12-01  added to the catalog from the live book (87 pages); html built 2026-01-26; status OK
 2026-12-08  checked: robots meta none; html built 2026-01-26; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

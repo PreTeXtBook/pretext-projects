@@ -16,9 +16,11 @@ document-id: intro-numerical-methods
 licence-as-read: CC BY-NC-SA 4.0 (colophon; 2020-2026, but the source repository was created in 2026, so no year: decision 86)
 robots-meta: none (https://data-ohio.github.io/intro-numerical-methods/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://data-ohio.github.io/intro-numerical-methods/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 history-note: the preface says the notes began in a course for civil engineering majors in 2002-2004
 
 history:
 2026-12-01  added to the catalog from the live book (57 pages) and source at 07a7567; html built 2026-08-21; status OK
 2026-12-08  checked: robots meta none; html built 2026-08-21; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

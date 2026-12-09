@@ -16,9 +16,11 @@ document-id: frcccalciii
 licence-as-read: CC BY-SA 4.0 (colophon; the template's 2020-2024 You, so no year)
 robots-meta: none (https://blue17echo1.github.io/pretext/frontmatter.html, 2026-12-08)
 licence-statement: none (only the template's CC BY-SA 4.0, its copyright holder left as "You")
+css: separate CSS files of PreTeXt (2024), loads (https://blue17echo1.github.io/pretext/_static/pretext/css/pretext.css, 2026-12-09)
 listing: unlisted (template licence, holder not filled in)
 author-note: the title page misspells Community
 
 history:
 2026-12-01  added to the catalog from the live book (14 pages) and source at 196d45b; html built 2025-06-15; status OK
 2026-12-08  checked: robots meta none; html built 2025-06-15; licence statement none; unlisted (template licence, holder not filled in)
+2026-12-09  CSS checked: separate CSS files of PreTeXt (2024), loads; unlisted (template licence, holder not filled in)

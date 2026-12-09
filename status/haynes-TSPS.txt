@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://whaynes.github.io/NSMV/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: theme CSS of PreTeXt, loads (https://whaynes.github.io/NSMV/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (120 pages) and source at ff4355a; html built 2025-01-02; status OK
 2026-12-08  checked: robots meta none; html built 2025-01-02; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

@@ -16,6 +16,7 @@ document-id: qw2
 licence-as-read: CC BY 4.0 (colophon and source; the other links are for borrowed material)
 robots-meta: none (https://mathatgrace.github.io/qw2/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY 4.0)
+css: theme CSS of PreTeXt, loads (https://mathatgrace.github.io/qw2/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 edition: 2nd Edition
 edition-note: the first edition is at https://mathatgrace.github.io/qw, the colophon's website
@@ -23,3 +24,4 @@ edition-note: the first edition is at https://mathatgrace.github.io/qw, the colo
 history:
 2026-12-01  added to the catalog from the live book (49 pages) and source at 6491f3a; html built 2025-12-09; status OK
 2026-12-08  checked: robots meta none; html built 2025-12-09; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

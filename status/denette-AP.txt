@@ -12,9 +12,11 @@ document-id: unknown (no source)
 licence-as-read: CC BY-NC-ND 4.0 (colophon, 2020-2026)
 robots-meta: none (https://runestone.academy/ns/books/published/applied-precalculus/, 2026-12-08)
 licence-statement: explicit (CC BY-NC-ND 4.0)
+css: theme CSS of PreTeXt, loads (https://runestone.academy/ns/books/published/applied-precalculus/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 credits: Kyle Monette, collaborator for the online version (title page)
 
 history:
 2026-12-01  added to the catalog from the live book (70 pages); html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

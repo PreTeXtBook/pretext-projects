@@ -13,10 +13,12 @@ document-id: none in the source
 licence-as-read: GFDL 1.3 or any later version (colophon)
 robots-meta: none (https://osj1961.github.io/gila/html/GILA.html, 2026-12-08)
 licence-statement: explicit (GFDL 1.3)
-listing: listed (licence stated)
+css: CSS of MathBook XML, does not load: answers 404 (https://aimath.org/mathbook/stylesheets/mathbook-3.css, 2026-12-09)
+listing: unlisted (CSS does not load)
 edition: version 0.1
 html-note: the queue's address /gila/html/ gives 404; the book is at /gila/html/GILA.html, linked from the project page /gila/
 
 history:
 2026-12-01  added to the catalog from the live book (47 pages); html built 2017-05-26; status OK
 2026-12-08  checked: robots meta none; html built 2017-05-26; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS of MathBook XML, does not load: answers 404; unlisted (CSS does not load)

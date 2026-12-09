@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://drhorner7hills.github.io/DQLA_2026-2027/, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: theme CSS of PreTeXt, loads (https://drhorner7hills.github.io/DQLA_2026-2027/course/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 name-note: the source names "Dr. Horner" of The Seven Hills School; no given name is shown
 source-note: entered at the course's front page, which lists the slides; the queue held the slides of 2026-08-26
@@ -23,3 +24,4 @@ source-note: entered at the course's front page, which lists the slides; the que
 history:
 2026-12-02  added to the catalog from the live book (1 pages) and source at 32c15e8; html built 2026-08-26; status OK
 2026-12-08  checked: robots meta none; html built 2026-08-26; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

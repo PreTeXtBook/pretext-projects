@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://dejongj.github.io/Pre-Requisite-Math/math1080.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the source has only the template's licence for "You", which the book does not show; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://dejongj.github.io/Pre-Requisite-Math/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: no author on the pages; entry named for the account that publishes it
 
 history:
 2026-12-02  added to the catalog from the live book (15 pages) and source at b26b96a; html built 2026-09-09; status OK
 2026-12-08  checked: robots meta none; html built 2026-09-09; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

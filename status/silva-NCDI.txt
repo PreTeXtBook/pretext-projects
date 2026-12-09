@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none stated (the lessons' source files carry only the GPL header of PreTeXt's sample files)
 robots-meta: none (https://ldsufrpe.github.io/calculo/, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: CSS version 0.82 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.82/pretext.css, 2026-12-09)
 listing: unlisted (no licence stated)
 site-note: the portal, a Jekyll page, links eleven differential calculus lessons at ldsufrpe.github.io/calculon1 (N1 to N11, Leon Silva, built 2022; source ldsufrpe/calculon1 at a93ad13, 2022-08-08) and ten integral calculus lessons at calculo (N1 to N10, Leon Silva and Deibsom Silva, built 2021 to 2024), each its own PreTeXt article; the ten precalculus lessons and N12 of the differential part are marked as under construction and lead to a missing page; entered at the portal (decisions 139, 273)
 overlap-note: the integral lessons N1 to N5 and N10 are also linked from the portal of silva-CNII; the portal of calculon1 (Cálculo NI, 2021.2) is not entered, its lessons being linked from this portal (decision 284)
@@ -24,3 +25,4 @@ author-note: the portal: por Leon Silva e Deibsom Silva; the differential lesson
 history:
 2026-12-04  added to the catalog from the live lessons (106 pages) and source at f1bcc8c; html built 2024-02-15; status OK
 2026-12-08  checked: robots meta none; html built 2024-02-15; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: CSS version 0.82 of PreTeXt, from pretextbook.org, loads; unlisted (no licence stated)

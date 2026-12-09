@@ -12,8 +12,10 @@ document-id: unknown (no source)
 licence-as-read: CC BY-SA 4.0 (colophon; the template's You, so no year)
 robots-meta: none (https://ericabernstein.github.io/Linearalgebra-Activityworkbook/frontmatter.html, 2026-12-08)
 licence-statement: none (only the template's CC BY-SA 4.0, its copyright holder left as "You")
+css: separate CSS files of PreTeXt (2024), loads (https://ericabernstein.github.io/Linearalgebra-Activityworkbook/_static/pretext/css/pretext.css, 2026-12-09)
 listing: unlisted (template licence, holder not filled in)
 
 history:
 2026-12-01  added to the catalog from the live book (54 pages); html built 2026-03-31; status OK
 2026-12-08  checked: robots meta none; html built 2026-03-31; licence statement none; unlisted (template licence, holder not filled in)
+2026-12-09  CSS checked: separate CSS files of PreTeXt (2024), loads; unlisted (template licence, holder not filled in)

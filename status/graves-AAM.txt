@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: GFDL 1.3 or any later version (colophon)
 robots-meta: none (https://sj-graves.github.io/algorithms-book/frontmatter.html, 2026-12-08)
 licence-statement: explicit (GFDL 1.3)
+css: separate CSS files of PreTeXt (2024), loads (https://sj-graves.github.io/algorithms-book/_static/pretext/css/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (44 pages) and source at c720348; html built 2024-02-07; status OK
 2026-12-08  checked: robots meta none; html built 2024-02-07; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: separate CSS files of PreTeXt (2024), loads; listed (licence stated)

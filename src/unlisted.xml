@@ -307,4 +307,13 @@
     <xi:include href="upenn-DIC.xml"/>
     <xi:include href="giol-CA.xml"/>
     <xi:include href="touikan-ICGGT.xml"/>
+    <xi:include href="marcioadames-ALCP.xml"/>
+    <xi:include href="pham-MTSC.xml"/>
+    <xi:include href="fields-GILA.xml"/>
+    <xi:include href="grassl-MDM.xml"/>
+    <xi:include href="dray-DC.xml"/>
+    <xi:include href="ted-analysis.xml"/>
+    <xi:include href="sklar-FSAA.xml"/>
+    <xi:include href="godsil-EAGTS.xml"/>
+    <xi:include href="bogart-CTGD.xml"/>
 </register>

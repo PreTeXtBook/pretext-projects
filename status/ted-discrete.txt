@@ -12,8 +12,10 @@ document-id: unknown (no source)
 licence: CC (the book states no licence; entry left as it was)
 robots-meta: none (https://www.jiblm.org/mahavier/discrete/html/frontmatter-1.html, 2026-12-08)
 licence-statement: explicit (CC)
+css: CSS version 0.31 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.31/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2021-02-10; status OK
 2026-12-08  checked: robots meta none; html built 2021-02-10; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.31 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

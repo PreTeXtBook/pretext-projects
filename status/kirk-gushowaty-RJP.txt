@@ -16,8 +16,10 @@ document-id: mixed-research-methods-agroecology
 licence-as-read: none stated
 robots-meta: none (https://pretextbooks.github.io/Mixed-Research-Methods-for-Agroecology/meta-front.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: theme CSS of PreTeXt, loads (https://pretextbooks.github.io/Mixed-Research-Methods-for-Agroecology/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 
 history:
 2026-12-02  added to the catalog from the live book (71 pages) and source at b763f75; html built 2026-11-17; status OK
 2026-12-08  checked: robots meta none; html built 2026-11-17; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

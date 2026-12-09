@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence-as-read: none stated
 robots-meta: none (https://www.blakefarman.phd/ulm-syllabi/syllabi/1011/S24/63057/syllabus.html, 2026-12-08)
 licence-statement: explicit (the repository's LICENSE file: GNU GPL 3.0)
+css: theme CSS of PreTeXt, loads (https://www.blakefarman.phd/ulm-syllabi/syllabi/1011/S24/63057/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 site-note: farmanb/ulm-syllabi builds a syllabus and a schedule for each course of Spring 2024 (1011 in two sections, 63057 and 63167; 1031; 3040): one entry for each course, at its syllabus
 author-note: no author on the title page; the contact page names Dr. Blake Farman
@@ -20,3 +21,4 @@ title-note: the title page reads "Syllabus" over "Math 1011 — Spring 2024"
 history:
 2026-12-03  added to the catalog from the live book (10 pages); html built 2025-12-21; status OK
 2026-12-08  checked: robots meta none; html built 2025-12-21; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

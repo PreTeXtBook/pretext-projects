@@ -16,9 +16,11 @@ document-id: Calc1Stephenson
 licence-as-read: CC BY-SA 4.0 (source; the template's 2020-2024 You, so no year)
 robots-meta: none (https://bcs173.github.io/Calculus-1-Materials-/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://bcs173.github.io/Calculus-1-Materials-/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 phase-note: one chapter, one section, built 2026-08
 
 history:
 2026-12-01  added to the catalog from the live book (7 pages) and source at 2104a50; html built 2026-08-11; status OK
 2026-12-08  checked: robots meta none; html built 2026-08-11; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

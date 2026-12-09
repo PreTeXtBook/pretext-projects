@@ -16,6 +16,7 @@ document-id: tidy-text-mining
 licence-as-read: none stated on any page or in the source (two images carry their own CC licences)
 robots-meta: none (https://pretextbooks.github.io/iwd/meta-front.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: theme CSS of PreTeXt, loads (https://pretextbooks.github.io/iwd/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 edition-note: IDEMS International's Foundational Data Skills (idemsinternational.github.io/foundational-data-skills/) says the book has moved here
 phase-note: the source's README: chapters 1 to 4 complete, 5 to 10 in progress
@@ -24,3 +25,4 @@ source-note: the commit date is the day only (2026-11-06); the old address's sou
 history:
 2026-12-01  added to the catalog from the live book (76 pages) and source at b42eeb5; html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built 2026-11-06; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

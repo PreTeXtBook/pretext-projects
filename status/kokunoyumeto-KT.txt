@@ -17,9 +17,11 @@ document-id-clash: keller-AC
 licence-as-read: CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0)
 robots-meta: none (https://kokunoyumeto.github.io/applied-combinatorics-id/app-comb-2.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://kokunoyumeto.github.io/applied-combinatorics-id/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 translation-note: Indonesian translation and localisation of edition 2017.3, from the original's commit 33b20df; machine translation: the colophon reads "Bantuan sistem untuk terjemahan, pelokalan, backend, dan metadata: OpenAI Codex gpt-5.6-sol, Ultra"; no translator named; entry named for the account, KokunoYumeto; authors as in keller-AC
 
 history:
 2026-12-02  added to the catalog from the live book (190 pages) and source at b6cfafd; html built 2026-08-22; status OK
 2026-12-08  checked: robots meta none; html built 2026-08-22; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

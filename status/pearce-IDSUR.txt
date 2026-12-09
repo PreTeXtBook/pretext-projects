@@ -16,9 +16,11 @@ document-id: intro2datasci
 licence-as-read: CC BY-NC-SA 4.0 (colophon, 2025-present)
 robots-meta: none (https://runestone.academy/ns/books/published/intro2datasci/, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://runestone.academy/ns/books/published/intro2datasci/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 credits: Jan Pearce, editor; from Jeffrey Stanton's Introduction to Data Science (Syracuse University), with Berea College student interns (preface and acknowledgements)
 
 history:
 2026-12-01  added to the catalog from the live book (84 pages) and source at aa8ee2f; html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

@@ -12,8 +12,10 @@ document-id: unknown (no source)
 licence-as-read: CC BY-SA 4.0 (colophon)
 robots-meta: none (https://www.ece.tufts.edu/en/1EK/textbook/meta_frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://www.ece.tufts.edu/en/1EK/textbook/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (45 pages); html built 2025-11-10; status OK
 2026-12-08  checked: robots meta none; html built 2025-11-10; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

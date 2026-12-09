@@ -12,9 +12,11 @@ document-id: unknown (no source)
 licence-as-read: GFDL 1.2 or any later version (colophon, 2015-today)
 robots-meta: none (https://math.mc.edu/travis/mathbook/Probability/mainpage.html, 2026-12-08)
 licence-statement: explicit (GFDL 1.2)
+css: CSS version 0.7 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.7/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 edition-note: builds of 2021 (FinancialMath/), 2023 (HTML/) and 2025 (Probability/) are on the author's site; the newest, Probability/, is entered
 
 history:
 2026-12-01  added to the catalog from the live book (104 pages); html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built 2025-01-16; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.7 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

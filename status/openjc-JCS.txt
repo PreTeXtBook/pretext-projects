@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: none stated on any page or in the source
 robots-meta: none (https://ronandownes.github.io/jcscience/jc-science-3.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: theme CSS of PreTeXt, loads (https://ronandownes.github.io/jcscience/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: the title page names only the Open JC Science Project (decision 59); the repository is Ronan Downes's (downes-JM)
 
 history:
 2026-12-01  added to the catalog from the live book (203 pages) and source at f175d59; html built 2026-08-19; status OK
 2026-12-08  checked: robots meta none; html built 2026-08-19; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

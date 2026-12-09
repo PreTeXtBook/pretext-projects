@@ -16,9 +16,11 @@ document-id: Calcul Libre
 licence-as-read: CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0)
 robots-meta: none (https://rel-math.communaute.usherbrooke.ca/relcalc-3/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://rel-math.communaute.usherbrooke.ca/relcalc-3/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 translation-note: second edition, October 2026; the colophon calls the book a translated and adapted version of CLP-3 and CLP-4 (FRY-CLP3, FRY-CLP4); the title page names Juan Carlos Bustamante, entered as translator; authors as in FRY-CLP3
 
 history:
 2026-12-02  added to the catalog from the live book (104 pages) and source at 9d8e35e; html built 2026-11-27; status OK
 2026-12-08  checked: robots meta none; html built 2026-12-06; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

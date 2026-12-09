@@ -16,7 +16,8 @@ document-id: none in the source
 licence-as-read: GFDL 1.3 or any later version (Bản Quyền page)
 robots-meta: none (https://vinhphmcng.github.io/ma-tran-so-cap/frontmatter.html, 2026-12-08)
 licence-statement: explicit (GFDL 1.3)
-listing: listed (licence stated)
+css: separate CSS files of PreTeXt (2024), does not load: answers 404 (https://vinhphmcng.github.io/ma-tran-so-cap/_static/pretext/css/pretext.css, 2026-12-09)
+listing: unlisted (CSS does not load)
 document-id-note: the source has the template's placeholder changeme
 phase-note: 10 of the 41 pages are marked draft
 name-note: Vietnamese names put the family name first: Phạm
@@ -24,3 +25,4 @@ name-note: Vietnamese names put the family name first: Phạm
 history:
 2026-12-01  added to the catalog from the live book (41 pages) and source at 23932ca; html built 2024-08-12; status OK
 2026-12-08  checked: robots meta none; html built 2024-08-12; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: separate CSS files of PreTeXt (2024), does not load: answers 404; unlisted (CSS does not load)

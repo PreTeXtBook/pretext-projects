@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: CC BY-NC-SA 4.0 (colophon, 2023 Mong Kon Mo)
 robots-meta: none (https://mongkonmo.github.io/math10ABbook/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: CSS version 0.6 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.6/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 phase-note: 52 of 87 pages marked draft
 
 history:
 2026-12-01  added to the catalog from the live book (87 pages) and source at c7f5272; html built 2023-05-19; status OK
 2026-12-08  checked: robots meta none; html built 2023-05-19; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.6 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

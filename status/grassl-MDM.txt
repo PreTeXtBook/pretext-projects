@@ -12,9 +12,11 @@ document-id: unknown (no source)
 licence-as-read: GFDL 1.3 or any later version (colophon)
 robots-meta: none (https://discrete.openmathbooks.org/more/mdm/mdm.html, 2026-12-08)
 licence-statement: explicit (GFDL 1.3)
-listing: listed (licence stated)
+css: CSS of MathBook XML, does not load: answers 404 (https://aimath.org/mathbook/stylesheets/mathbook-1.css, 2026-12-09)
+listing: unlisted (CSS does not load)
 html-note: the queue had https://discrete.openmathbooks.org/more/mdm/, a directory listing of a copy; the book itself is at /more/, the colophon's website
 
 history:
 2026-12-01  added to the catalog from the live book (40 pages); html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built 2018-07-10; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS of MathBook XML, does not load: answers 404; unlisted (CSS does not load)

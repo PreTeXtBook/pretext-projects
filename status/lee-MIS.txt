@@ -16,6 +16,7 @@ document-id: PCC-Math In Society
 licence: CC BY-SA 4.0
 robots-meta: none (https://pccmathsac.github.io/MathInSocietyPCC/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://pccmathsac.github.io/MathInSocietyPCC/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 edition: Math in Society, 2nd Edition (colophon: Edition 2.0, ©2018-2024 Portland Community College Math Instructors, CC BY-SA 4.0)
 
@@ -23,3 +24,4 @@ history:
 2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2024-07-19; source at 6efe54f; status OK
 2026-12-02  pointed to the second edition (Tools for decision making, built 2026-08-24, source pccmathsac/MathInSocietyPCC); the entry had the first edition at https://spot.pcc.edu/math/mathinsociety (Mathematics for Liberal Arts Majors, built 2024-07-19)
 2026-12-08  checked: robots meta none; html built 2026-08-24; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

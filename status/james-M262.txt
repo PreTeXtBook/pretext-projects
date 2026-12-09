@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://kjamesxyz.github.io/PreTeX/output/DifferentialEquations/web_course/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: theme CSS of PreTeXt, loads (https://kjamesxyz.github.io/PreTeX/output/DifferentialEquations/web_course/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 site-note: one of four parts of kjamesxyz/PreTeX (Biostats-html, Biostats-notes, Diffeq-html, Diffeq-notes); the lecture notes are at https://kjamesxyz.github.io/PreTeX/output/DifferentialEquations/web_notes/ (31 pages, built 2026-11-23)
 
@@ -23,3 +24,4 @@ history:
 2026-12-01  added to the catalog from the live book (6 pages) and source at 7ae5fca; html built 2026-08-12; status OK
 2026-12-04  pointed to the Fall 2026 offering (MATH-262-001, course site built 2026-11-30, source kjamesxyz/PreTeX; worksheets on 29 pages); the entry had the Summer 2026 offering at https://kjamesxyz.github.io/KJDiffEqPtx/ (MATH 262, course documents and exams, source kjamesxyz/KJDiffEqPtx, built 2026-08-12) (decision 263)
 2026-12-08  checked: robots meta none; html built 2026-11-30; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

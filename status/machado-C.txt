@@ -12,8 +12,10 @@ document-id: unknown (no source)
 licence-as-read: none stated
 robots-meta: none (https://prof-ricardomachado.github.io/notas-comb-poti/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: CSS version 0.6 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.6/pretext.css, 2026-12-09)
 listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (15 pages); html built 2026-06-24; status OK
 2026-12-08  checked: robots meta none; html built 2026-06-24; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: CSS version 0.6 of PreTeXt, from pretextbook.org, loads; unlisted (no licence stated)

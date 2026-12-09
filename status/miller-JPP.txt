@@ -16,6 +16,7 @@ document-id: java4py2
 licence-as-read: CC BY-NC-SA 4.0 (the repository's LICENSE.txt; the live book states no licence)
 robots-meta: none (https://runestone.academy/ns/books/published/java4py2/meta_frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://runestone.academy/ns/books/published/java4py2/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 edition: Edition 2
 source-note: repository found by its name; its document-id java4py2 matches the live book's address
@@ -23,3 +24,4 @@ source-note: repository found by its name; its document-id java4py2 matches the 
 history:
 2026-12-01  added to the catalog from the live book (72 pages) and source at d7f8a12; html built 2026-11-22; status OK
 2026-12-08  checked: robots meta none; html built 2026-12-05; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

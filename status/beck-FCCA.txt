@@ -16,6 +16,7 @@ document-id: fcca
 licence-as-read: CC BY 4.0 (colophon)
 robots-meta: none (https://davidaustinm.github.io/fcca/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY 4.0)
+css: theme CSS of PreTeXt, loads (https://davidaustinm.github.io/fcca/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 edition: 1.6 (August 2025)
 credits: PreTeXt conversion by David Austin and Christina Safranski
@@ -24,3 +25,4 @@ features-note: answers to 147 of 292 exercises, shown on 8 of the 11 pages with 
 history:
 2026-12-01  added to the catalog from the live book (69 pages) and source at 87f2c25; html built 2025-08-14; status OK
 2026-12-08  checked: robots meta none; html built 2025-08-14; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

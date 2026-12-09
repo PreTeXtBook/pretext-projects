@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; the copyright holder is given as ??, so no year)
 robots-meta: none (https://clb314.github.io/MTH-264b-textbook-temp/frontmatter.html, 2026-12-08)
 licence-statement: none (only the template's CC BY-SA 4.0, its copyright holder left as "??")
+css: CSS version 0.7 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.7/pretext.css, 2026-12-09)
 listing: unlisted (template licence, holder not filled in)
 phase-note: the repository is named MTH-264b-textbook-temp and the copyright holder is ??
 
 history:
 2026-12-01  added to the catalog from the live book (13 pages) and source at 4415ff7; html built 2023-08-30; status OK
 2026-12-08  checked: robots meta none; html built 2023-08-30; licence statement none; unlisted (template licence, holder not filled in)
+2026-12-09  CSS checked: CSS version 0.7 of PreTeXt, from pretextbook.org, loads; unlisted (template licence, holder not filled in)

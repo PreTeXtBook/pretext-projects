@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: none stated (the repository's LICENSE is the MIT licence of PreTeXtBook/pretext-codespace, the template the repository was made from, copyright Oscar Levin; decision 285)
 robots-meta: none (https://mmoynihan5.github.io/MATH180Fall2026/course/root-1-2.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://mmoynihan5.github.io/MATH180Fall2026/course/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (2 pages) and source at 2ad5931; html built 2026-04-14; status OK
 2026-12-04  pointed to the Fall 2026 offering (MATH 180, built 2026-11-15, source mmoynihan5/MATH180Fall2026); the entry had MATH 180-003, Spring 2026, at https://mmoynihan5.github.io/MATH180003Spring2026/course/ (built 2026-04-14) (decision 263)
 2026-12-08  checked: robots meta none; html built 2026-11-15; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

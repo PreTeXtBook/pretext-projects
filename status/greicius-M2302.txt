@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon, 2020-2023 Aaron Greicius; decision 94)
 robots-meta: none (https://agreicius.github.io/kursobjekt/meta_frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: CSS version 0.4 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.4/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (33 pages) and source at 21d2ee8; html built 2022-12-06; status OK
 2026-12-08  checked: robots meta none; html built 2022-12-06; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.4 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

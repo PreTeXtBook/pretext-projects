@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://jackelope-rabbits.github.io/calculus2_website/calc2-problems-2.html, 2026-12-08)
 licence-statement: none (nothing stated in the material or its repository)
+css: theme CSS of PreTeXt, loads (https://jackelope-rabbits.github.io/calculus2_website/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: no author named in the material, the source or the README; entered under the account jackelope-rabbits
 
 history:
 2026-12-08  added to the catalog from the live book (12 pages) and source at 6fbbc4c; html built 2026-12-08; status OK; robots meta none; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

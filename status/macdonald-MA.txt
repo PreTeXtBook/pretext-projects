@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon)
 robots-meta: none (https://smakdonald.github.io/Modern-Algebra/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: separate CSS files of PreTeXt (2024), loads (https://smakdonald.github.io/Modern-Algebra/_static/pretext/css/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 source-note: the repository's default branch, gh-pages, holds the built pages; the source is on main
 phase-note: draft marking on 22 pages ("Justification pending")
@@ -23,3 +24,4 @@ phase-note: draft marking on 22 pages ("Justification pending")
 history:
 2026-12-01  added to the catalog from the live book (118 pages) and source at 1107add; html built 2024-12-12; status OK
 2026-12-08  checked: robots meta none; html built 2024-12-12; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: separate CSS files of PreTeXt (2024), loads; listed (licence stated)

@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://dccmath.github.io/mth-350-modern-algebra-notes/course/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: theme CSS of PreTeXt, loads (https://dccmath.github.io/mth-350-modern-algebra-notes/course/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 credits: David Clark, editor (title page)
 
 history:
 2026-12-01  added to the catalog from the live book (27 pages) and source at ada3895; html built 2026-11-25; status OK
 2026-12-08  checked: robots meta none; html built 2026-11-25; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

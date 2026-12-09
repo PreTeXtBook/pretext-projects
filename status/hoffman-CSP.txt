@@ -11,6 +11,7 @@ document-id: unknown (no source)
 licence-as-read: CC BY-NC-SA 4.0 (the introduction's Copyright section, 2026 Beryl Hoffman)
 robots-meta: not read (no html address)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: not read (no html address, 2026-12-09)
 listing: listed (licence stated)
 author-note: named only as the copyright holder, in the introduction; affiliation and link as in her other entries
 title-note: the live title is "CSPossible: AP CSP in Python (beta)"; "(beta)" left out
@@ -19,3 +20,4 @@ phase-note: a beta
 history:
 2026-12-02  added to the catalog from the live book (90 pages); html built date unknown; status OK
 2026-12-08  checked: robots meta not read; html built unknown; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: not read; listed (licence stated)

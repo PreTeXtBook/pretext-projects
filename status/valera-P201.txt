@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://valeraml.github.io/phys201notes/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: separate CSS files of PreTeXt (2024), loads (https://valeraml.github.io/phys201notes/_static/pretext/css/pretext.css, 2026-12-09)
 listing: unlisted (no licence stated)
 document-id-note: the source has the template's placeholder changeme
 
 history:
 2026-12-01  added to the catalog from the live book (28 pages) and source at 9f47787; html built 2024-04-12; status OK
 2026-12-08  checked: robots meta none; html built 2024-04-12; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: separate CSS files of PreTeXt (2024), loads; unlisted (no licence stated)

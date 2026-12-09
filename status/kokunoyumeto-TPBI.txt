@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: CC BY-NC-SA 3.0 for the translated text, "treated conservatively" because the original's metadata disagree on the licence version; the edition's own companion material CC BY 4.0 (edition note)
 robots-meta: none (https://kokunoyumeto.github.io/topology-an-inquiry-based-approach-id/, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 3.0)
+css: CSS version 0.7 of PreTeXt, from a copy in the project, loads (https://kokunoyumeto.github.io/topology-an-inquiry-based-approach-id/reader/complete/external/vendor/pretext/css/0.7/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 translation-note: all twenty chapters (the complete reader; a reader of chapters 1 to 17 is kept as a historical release), from the original's commit 0c2d8f6, with a self-study companion and C90 supplement of the edition's own; machine translation: the edition note records model-assisted production by "OpenAI Codex gpt-5.6-sol, Ultra"; no translator named; entry named for the account, KokunoYumeto; authors as in schlicker-TOP
 
 history:
 2026-12-02  added to the catalog from the live book (248 pages) and source at 6abb46b; html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.7 of PreTeXt, from a copy in the project, loads; listed (licence stated)

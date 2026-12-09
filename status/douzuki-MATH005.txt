@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://douzuki.github.io/005/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the source's licence text is commented out; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: CSS version 0.7 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.7/pretext.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: the source's author element is empty; entry named for the account that publishes it
 
 history:
 2026-12-02  added to the catalog from the live book (11 pages) and source at 497f7c2; html built 2023-08-07; status OK
 2026-12-08  checked: robots meta none; html built 2023-08-07; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: CSS version 0.7 of PreTeXt, from pretextbook.org, loads; unlisted (no licence stated)

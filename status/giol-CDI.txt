@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon, in French)
 robots-meta: none (https://gj026621.github.io/cdi/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://gj026621.github.io/cdi/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 document-id-note: the source has the template's placeholder changeme
 phase-note: chapters 4 to 7 have no sections yet
@@ -24,3 +25,4 @@ author-link-note: the same address as giol-MAA
 history:
 2026-12-01  added to the catalog from the live book (23 pages) and source at c576dd7; html built 2026-05-22; status OK
 2026-12-08  checked: robots meta none; html built 2026-05-22; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

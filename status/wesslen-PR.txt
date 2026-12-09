@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-NC-SA 4.0 (colophon, Maria Wesslen, no year)
 robots-meta: none (https://wesslenm.github.io/precalculus/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://wesslenm.github.io/precalculus/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 document-id-note: the source has the template's placeholder changeme
 credits: Mike Pitocco, contributing editor (title page)
@@ -24,3 +25,4 @@ phase-note: some pages are marked as drafts
 history:
 2026-12-02  added to the catalog from the live book (26 pages) and source at dfd88af; html built 2026-09-23; status OK
 2026-12-08  checked: robots meta none; html built 2026-09-23; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

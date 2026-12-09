@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence-as-read: CC BY-NC-SA 4.0 (ficha técnica, 2023 Alexandre Lymberopoulos)
 robots-meta: none (https://users.ime.usp.br/~lymber/teaching/2453-gabaritos/meta_frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: separate CSS files of PreTeXt (2024), loads (https://users.ime.usp.br/~lymber/teaching/2453-gabaritos/_static/pretext/css/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 credits: compiled by Alexandre Lymberopoulos (ficha técnica)
 author-note: the title page names the course's teaching teams
@@ -19,3 +20,4 @@ author-note: the title page names the course's teaching teams
 history:
 2026-12-01  added to the catalog from the live book (19 pages); html built 2024-04-25; status OK
 2026-12-08  checked: robots meta none; html built 2024-04-25; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: separate CSS files of PreTeXt (2024), loads; listed (licence stated)

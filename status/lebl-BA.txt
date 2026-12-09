@@ -14,6 +14,7 @@ document-id: none in the source
 licence-as-read: dual CC BY-NC-SA 4.0 and CC BY-SA 4.0 (colophon); recorded as BY-SA 4.0, as for lebl-DIFFYQS
 robots-meta: none (https://www.jirka.org/ra/html/ra-3.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://www.jirka.org/ra/html/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 source-note: LaTeX, converted to PreTeXt by the author's own script; not cloned
 edition: 6th, update 3 (version 6.3)
@@ -22,3 +23,4 @@ html-built-note: the build comment carries no date
 history:
 2026-12-01  added to the catalog from the live book (81 pages) and source at 25e3a7a; html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

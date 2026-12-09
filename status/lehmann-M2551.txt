@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: none stated in the material; the repository's LICENSE is MIT, 2026 Hunter Lehmann
 robots-meta: none (https://hunterlehmann.github.io/MATH-2551-Resources/math-2551-resources.html, 2026-12-08)
 licence-statement: explicit (the repository's LICENSE file: MIT, 2026 Hunter Lehmann)
+css: theme CSS of PreTeXt, loads (https://hunterlehmann.github.io/MATH-2551-Resources/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 author-note: the site names no author; the account hunterlehmann is Hunter Lehmann's, and the repository's LICENSE names him
 
 history:
 2026-12-08  added to the catalog from the live book (20 pages) and source at 5074db4; html built 2026-12-04; status OK; robots meta none; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

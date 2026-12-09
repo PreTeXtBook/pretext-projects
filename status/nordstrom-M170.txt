@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence-as-read: none stated
 robots-meta: none (https://nordstrommath.com/syllabus/calcI/CalcI_syllabus.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://nordstrommath.com/syllabus/calcI/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 site-note: one of three syllabi built from nordstromjf/syllabus (calcI, discrete, inqs): one entry for each course
 author-note: no author on the title page; the instructor information gives jfirkins@linfield.edu, and the site is on nordstrommath.com
@@ -19,3 +20,4 @@ author-note: no author on the title page; the instructor information gives jfirk
 history:
 2026-12-03  added to the catalog from the live book (15 pages); html built 2026-09-08; status OK
 2026-12-08  checked: robots meta none; html built 2026-09-08; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

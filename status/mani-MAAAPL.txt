@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (source; the live book shows no colophon; copyright 2020-2024 Murali Mani, the start year the template's, so no year)
 robots-meta: none (https://umresearcher.github.io/DataStructuresBook/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://umresearcher.github.io/DataStructuresBook/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 phase-note: two chapters, seven sections
 
 history:
 2026-12-01  added to the catalog from the live book (14 pages) and source at 54fe150; html built 2025-08-10; status OK
 2026-12-08  checked: robots meta none; html built 2025-08-10; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

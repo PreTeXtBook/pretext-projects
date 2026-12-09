@@ -12,9 +12,11 @@ document-id: unknown (no source)
 licence-as-read: none stated on any page
 robots-meta: none (https://www2.math.upenn.edu/~ancoop/103/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: CSS version 0.31 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.31/pretext.css, 2026-12-09)
 listing: unlisted (no licence stated)
 course-note: the address is the Math 103 course directory (~ancoop/103/)
 
 history:
 2026-12-01  added to the catalog from the live book (18 pages); html built 2021-11-29; status OK
 2026-12-08  checked: robots meta none; html built 2021-11-29; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: CSS version 0.31 of PreTeXt, from pretextbook.org, loads; unlisted (no licence stated)

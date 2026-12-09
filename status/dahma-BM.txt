@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; copyright line left as the template's 2020-2023 You, so no year recorded)
 robots-meta: none (https://alfydahma.github.io/Business-Mathematics/frontmatter.html, 2026-12-08)
 licence-statement: none (only the template's CC BY-SA 4.0, its copyright holder left as "You")
+css: CSS version 0.6 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.6/pretext.css, 2026-12-09)
 listing: unlisted (template licence, holder not filled in)
 
 history:
 2026-12-01  added to the catalog from the live book (36 pages) and source at 2f58126; html built 2024-04-10; status OK
 2026-12-08  checked: robots meta none; html built 2024-04-10; licence statement none; unlisted (template licence, holder not filled in)
+2026-12-09  CSS checked: CSS version 0.6 of PreTeXt, from pretextbook.org, loads; unlisted (template licence, holder not filled in)

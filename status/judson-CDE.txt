@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence-as-read: GFDL 1.2 or any later version (colophon, 2019-2022 Thomas W. Judson)
 robots-meta: none (https://mathbooks.unl.edu/DifferentialEquations/frontmatter.html, 2026-12-08)
 licence-statement: explicit (GFDL 1.2)
+css: separate CSS files of PreTeXt (2024), loads (https://mathbooks.unl.edu/DifferentialEquations/_static/pretext/css/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 edition: Preliminary Edition
 source-note: the source found, twjudson/odeproject-public, is the original book's; this adaptation's source was not found
@@ -20,3 +21,4 @@ credits: adapted from Thomas W. Judson's The Ordinary Differential Equations Pro
 history:
 2026-12-01  added to the catalog from the live book (74 pages); html built 2024-09-10; status OK
 2026-12-08  checked: robots meta none; html built 2024-09-10; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: separate CSS files of PreTeXt (2024), loads; listed (licence stated)

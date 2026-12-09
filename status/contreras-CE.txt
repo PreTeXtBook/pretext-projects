@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence-as-read: none stated (colophon: edition 2024, Hecho el Depósito de Ley SU2023000007)
 robots-meta: none (https://rommeljose.github.io/Curvas_Elipticas/frontmatter.html, 2026-12-08)
 licence-statement: none (copyright line only)
+css: CSS version 0.83 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.83/pretext.css, 2026-12-09)
 listing: unlisted (no licence stated)
 source-note: github.com/rommeljose/Curvas_Elipticas holds the built pages, no PreTeXt source
 edition: 2da 2024
@@ -20,3 +21,4 @@ credits: RJCG, editor and producer (colophon)
 history:
 2026-12-01  added to the catalog from the live book (39 pages); html built 2024-04-07; status OK
 2026-12-08  checked: robots meta none; html built 2024-04-07; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: CSS version 0.83 of PreTeXt, from pretextbook.org, loads; unlisted (no licence stated)

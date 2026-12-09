@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://carllienert.github.io/Spring2027ComplexVariables/syllabus/syllabus.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://carllienert.github.io/Spring2027ComplexVariables/syllabus/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: the title page names the Mathematics Department; the syllabus names Carl Lienert
 site-note: the syllabus has its own repository, Spring2027ComplexVariables, since 2026-12-01; the same syllabus was first built from the repository M311F26, whose source is Math 311
@@ -24,3 +25,4 @@ history:
 2026-12-03  added to the catalog from the live book (2 pages) and source at 5c6c3ca; html built 2026-12-01; status OK
 2026-12-08  checked: robots meta none; html built 2026-12-01; licence statement none; unlisted (no licence stated)
 2026-12-08  moved to the repository Spring2027ComplexVariables, found by the search of 2026-12-08 (2 pages read, html built 2026-12-01, source at 5733443; the source's document-id is the template's placeholder MATH12345-Spring2037)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

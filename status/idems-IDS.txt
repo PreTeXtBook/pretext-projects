@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-NC-SA 3.0 (creativecommons.org/licenses/by-nc-sa/3.0)
 robots-meta: none (https://pretextbooks.github.io/data-science-r/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 3.0)
+css: theme CSS of PreTeXt, loads (https://pretextbooks.github.io/data-science-r/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
 relation-note: pearce-IDSUR is Jan Pearce's separate Runestone edition of the same original
@@ -23,3 +24,4 @@ relation-note: pearce-IDSUR is Jan Pearce's separate Runestone edition of the sa
 history:
 2026-12-02  added to the catalog from the live book (146 pages) and source at 870241a; html built 2026-11-12; status OK
 2026-12-08  checked: robots meta none; html built 2026-11-12; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

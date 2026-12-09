@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; 2020-2024 with the template's My Website, so no year)
 robots-meta: none (https://mike-git02.github.io/Grade-7-Maths/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://mike-git02.github.io/Grade-7-Maths/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 document-id-note: the source has the template's placeholder changeme
 name-note: the title page writes the names family name first in capitals (MURUNGA DANIEL); entered given name first, as the same people appear on the title page of moshe-BMNS
@@ -24,3 +25,4 @@ copy-note: GHAIDEMS's copy at https://ghaidems.github.io/Grade-7-Maths/ has the 
 history:
 2026-12-01  added to the catalog from the live book (33 pages) and source at 8a0bdbd; html built 2025-05-09; status OK
 2026-12-08  checked: robots meta none; html built 2025-05-09; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; the copyright line names CCSA-4.0, not a holder, so no year)
 robots-meta: none (https://mpcharnley.github.io/diff-eqs-eng-book-pretext/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://mpcharnley.github.io/diff-eqs-eng-book-pretext/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (61 pages) and source at cf25a38; html built 2026-08-07; status OK
 2026-12-08  checked: robots meta none; html built 2026-08-07; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://eamcalister.github.io/Math121DailyWorksheets/worksheets/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://eamcalister.github.io/Math121DailyWorksheets/worksheets/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 course-note: Math121 only in the address (decision 55)
 author-note: the title page names the department and no person
@@ -23,3 +24,4 @@ author-note: the title page names the department and no person
 history:
 2026-12-02  added to the catalog from the live book (89 pages) and source at 0e77460; html built 2026-11-02; status OK
 2026-12-08  checked: robots meta none; html built 2026-11-02; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon)
 robots-meta: none (https://math.oscarlevin.com/MathSuccess/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: CSS version 0.7 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.7/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 credits: Oscar Levin and Sarah Sparks, editors (title page)
 source-note: found by name: oscarlevin/MathSuccess; no document-id, accepted because its title, editors and copyright line match the live book
@@ -23,3 +24,4 @@ source-note: found by name: oscarlevin/MathSuccess; no document-id, accepted bec
 history:
 2026-12-01  added to the catalog from the live book (54 pages) and source at 63c1b0f; html built 2023-08-22; status OK
 2026-12-08  checked: robots meta none; html built 2023-08-22; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.7 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

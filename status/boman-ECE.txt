@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: the colophon's words say CC BY-SA 4.0, its link is CC BY-NC 4.0; the conditions of both kept, BY-NC-SA 4.0, the licence of his other two books in the catalog
 robots-meta: none (https://ecb5.github.io/EPADEL-Centennial/FrontMatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://ecb5.github.io/EPADEL-Centennial/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 edition: First
 
 history:
 2026-12-01  added to the catalog from the live book (23 pages) and source at f0a65d5; html built 2025-10-24; status OK
 2026-12-08  checked: robots meta none; html built 2025-10-24; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

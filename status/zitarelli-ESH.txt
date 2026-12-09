@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://ecb5.github.io/EPaDelHistoryZit/FrontMatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: CSS version 0.6 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.6/pretext.css, 2026-12-09)
 listing: unlisted (no licence stated)
 credits: converted to PreTeXt by Eugene C. Boman, Penn State Harrisburg (title page)
 
 history:
 2026-12-01  added to the catalog from the live book (80 pages) and source at 8d7d524; html built 2023-06-10; status OK
 2026-12-08  checked: robots meta none; html built 2023-06-10; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: CSS version 0.6 of PreTeXt, from pretextbook.org, loads; unlisted (no licence stated)

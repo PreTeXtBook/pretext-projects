@@ -16,6 +16,7 @@ document-id: College Preparatory Mathematics for Texas HB5
 licence-as-read: CC BY-SA 4.0 (colophon, 2020-2023 Andras Balogh; repository created 2023, so no year: decision 86)
 robots-meta: none (https://utrgv-smss.github.io/collegeprepmath/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://utrgv-smss.github.io/collegeprepmath/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 credits: the HTML version is edited by Andras Balogh (title page)
 author-note: the source lists the PDF link as an author; left out
@@ -23,3 +24,4 @@ author-note: the source lists the PDF link as an author; left out
 history:
 2026-12-01  added to the catalog from the live book (91 pages) and source at 73aa448; html built 2025-09-05; status OK
 2026-12-08  checked: robots meta none; html built 2025-09-05; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

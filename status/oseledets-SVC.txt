@@ -16,8 +16,10 @@ document-id: svcalcbook
 licence-as-read: none stated (no copyright or licence in the source or the live book)
 robots-meta: none (https://kirill57.github.io/SV-Calculus/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the source has only the template's licence for "You", which the book does not show; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://kirill57.github.io/SV-Calculus/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (249 pages) and source at 0ec5d43; html built 2026-10-17; status OK
 2026-12-08  checked: robots meta none; html built 2026-10-17; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

@@ -16,9 +16,11 @@ document-id: foppff
 licence-as-read: GFDL 1.3 (copyright notice and the licence's text in an appendix)
 robots-meta: none (https://runestone.academy/ns/books/published/foppff/, 2026-12-08)
 licence-statement: explicit (GFDL 1.3)
+css: theme CSS of PreTeXt, loads (https://runestone.academy/ns/books/published/foppff/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 credits: adapted from Foundations of Python Programming by Brad Miller and Paul Resnick (Runestone Academy) and others
 
 history:
 2026-12-01  added to the catalog from the live book (190 pages) and source at 771cca3; html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

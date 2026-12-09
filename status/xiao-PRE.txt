@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence-as-read: none stated
 robots-meta: none (https://www.utica.edu/faculty_staff/xixiao/public/mat151/article-1.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: CSS version 0.31 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.31/pretext.css, 2026-12-09)
 listing: unlisted (no licence stated)
 read-note: read in Chrome on 2026-12-02: the server refuses automated reading (HTTP 403) but serves the book's pages when addressed directly
 author-note: no author on the pages; the pages sit under the faculty account xixiao, whose home page sends readers to xiaopv.com, the page of Xiao Xiao, Professor of Mathematics at Utica University
@@ -19,3 +20,4 @@ author-note: no author on the pages; the pages sit under the faculty account xix
 history:
 2026-12-02  added to the catalog from the live book (8 pages, read in Chrome); html built 2021-08-27; status OK
 2026-12-08  checked: robots meta none; html built 2021-08-27; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: CSS version 0.31 of PreTeXt, from pretextbook.org, loads; unlisted (no licence stated)

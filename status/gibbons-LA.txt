@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://crgibbons.github.io/LinearAlgebra-S26/, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: theme CSS of PreTeXt, loads (https://crgibbons.github.io/LinearAlgebra-S26/syllabus/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 course-note: found as its In-Class Activities part (homework/); the site's front page, which lists the parts, is entered (decision 139)
 
 history:
 2026-12-01  added to the catalog from the live book (9 pages) and source at 16fcb16; html built 2026-02-17; status OK
 2026-12-08  checked: robots meta none; html built 2026-02-17; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://feiqimath.github.io/DU-Math2070/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the source's licence text is commented out; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://feiqimath.github.io/DU-Math2070/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 document-id-note: the source has the template's placeholder changeme
 course-note: the address names the University of Denver's Math 2070, but the preface calls this a textbook, an alternative to commercial ones
@@ -24,3 +25,4 @@ history:
 2026-12-01  added to the catalog from the live book (37 pages) and source at 1bac86b; html built 2025-07-01; status OK
 title-note: the title page has "Differential Equation"; corrected
 2026-12-08  checked: robots meta none; html built 2025-07-01; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

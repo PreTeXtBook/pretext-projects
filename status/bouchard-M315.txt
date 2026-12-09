@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://vincentbouc.github.io/MATH315/front.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: CSS version 0.4 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.4/pretext.css, 2026-12-09)
 listing: unlisted (no licence stated)
 edition-note: the same notes for MATH 215 (2023, sites.ualberta.ca/~vbouchar/MATH215/) are the older offering, skipped
 
 history:
 2026-12-01  added to the catalog from the live book (53 pages) and source at d05406f; html built 2024-03-05; status OK
 2026-12-08  checked: robots meta none; html built 2024-03-05; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: CSS version 0.4 of PreTeXt, from pretextbook.org, loads; unlisted (no licence stated)
