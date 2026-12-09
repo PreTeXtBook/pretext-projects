@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fu-NHA" updated="2026-12-08">
+    <title>Notes on homological algebra</title>
+    <author url="https://fujiemath.com">
+        <displayname>Jie Fu</displayname>
+        <affiliation>Tsinghua University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="grad"
+        />
+    <sites
+        source="https://github.com/vegetablefj/homepage"
+        html="https://fujiemath.com/notes/homological-algebra/"
+        />
+    <onesentence>Notes on homological algebra, from abelian categories, resolutions, Ext and Tor and spectral sequences to triangulated and derived categories, t-structures and compact generation.</onesentence>
+</project>

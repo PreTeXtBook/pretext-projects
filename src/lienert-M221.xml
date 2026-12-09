@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="lienert-M221" updated="2026-12-08">
+    <title>Calculus I Syllabus</title>
+    <subtitle>Math 221 - Spring 2027</subtitle>
+    <author url="mailto:lienert_c@fortlewis.edu">
+        <displayname>Carl Lienert</displayname>
+        <affiliation>Fort Lewis College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="ugld"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/carllienert/Spring2027CalcOne"
+        html="https://carllienert.github.io/Spring2027CalcOne/syllabus/"
+        />
+    <onesentence>The syllabus of MATH 221, Calculus I, at Fort Lewis College, Spring 2027: course information, requirements and grading, expectations and policies, campus policies, learning outcomes, and a weekly schedule.</onesentence>
+</project>

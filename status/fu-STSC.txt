@@ -1,0 +1,23 @@
+# Catalog status of fu-STSC
+
+entry: fu-STSC
+kind: book
+status: OK
+checked: 2026-12-08
+html: https://fujiemath.com/notes/sheaves-topological/
+html-built: 2026-12-07
+html-pages-read: 18
+source: https://github.com/vegetablefj/homepage
+source-branch: main
+source-commit: 9168dbb4782c09e5436b6086fdb455ecaa98611b
+source-commit-date: 2026-12-07
+source-main: source/notes/sheaves-topological/sheaves-topological.ptx
+document-id: none in the source
+licence-as-read: all rights reserved (not stated in these notes; the pages of fujiemath.com, built from the same repository, say "© 2026 Jie Fu. All rights reserved.")
+robots-meta: none (https://fujiemath.com/notes/sheaves-topological/sheaves-topological-notes.html, 2026-12-08)
+licence-statement: explicit (reservation: the pages of fujiemath.com, built from the same repository, "© 2026 Jie Fu. All rights reserved."; nothing in these notes)
+listing: listed (reservation stated)
+site-note: one of twelve sets of notes on fujiemath.com, all built from the repository vegetablefj/homepage
+
+history:
+2026-12-08  added to the catalog from the live book (18 pages) and source at 9168dbb; html built 2026-12-07; status OK; robots meta none; licence statement explicit; listed (reservation stated)

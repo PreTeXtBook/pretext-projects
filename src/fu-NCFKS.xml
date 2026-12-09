@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fu-NCFKS" updated="2026-12-08">
+    <title>Notes on cubic fourfolds and K3 structures</title>
+    <author url="https://fujiemath.com">
+        <displayname>Jie Fu</displayname>
+        <affiliation>Tsinghua University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="research"
+        />
+    <sites
+        source="https://github.com/vegetablefj/homepage"
+        html="https://fujiemath.com/notes/cubic-k3/"
+        />
+    <onesentence>Notes on cubic fourfolds and their K3 structures: lines, the Torelli theorem and the period map, special cubic fourfolds and associated K3 surfaces, the Kuznetsov component, and rationality constructions.</onesentence>
+</project>

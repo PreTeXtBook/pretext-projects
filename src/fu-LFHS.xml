@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fu-LFHS" updated="2026-12-08">
+    <title>Lagrangian fibrations and hyperkähler SYZ</title>
+    <author url="https://fujiemath.com">
+        <displayname>Jie Fu</displayname>
+        <affiliation>Tsinghua University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="research"
+        />
+    <sites
+        source="https://github.com/vegetablefj/homepage"
+        html="https://fujiemath.com/notes/hyperkahler-syz/"
+        />
+    <onesentence>Notes on Lagrangian fibrations of hyperkähler manifolds: their geometry, their bases and multiple fibres, and the hyperkähler SYZ theorem.</onesentence>
+</project>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="fu-NHG" updated="2026-12-08">
+    <title>Notes on hyperkähler geometry</title>
+    <author url="https://fujiemath.com">
+        <displayname>Jie Fu</displayname>
+        <affiliation>Tsinghua University</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="math"
+        level="grad"
+        />
+    <sites
+        source="https://github.com/vegetablefj/homepage"
+        html="https://fujiemath.com/notes/hyperkahler/"
+        />
+    <onesentence>Notes on compact hyperkähler manifolds: the BBF form, twistor families, periods and the Torelli theorems, Kähler cones, moduli of sheaves, Lagrangian fibrations and the LLV algebra.</onesentence>
+</project>

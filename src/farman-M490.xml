@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="farman-M490" updated="2026-12-08">
+    <title>Syllabus</title>
+    <subtitle>Math 490 – 001 – Spring 2025</subtitle>
+    <author url="https://blakefarman.phd">
+        <displayname>Blake Farman</displayname>
+        <affiliation>Louisiana Tech University</affiliation>
+    </author>
+    <license
+        code="CC"
+        variant="BY-SA"
+        version="4.0"
+        pub-year="2025"
+        />
+    <character
+        subject="math"
+        level="ugud"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/farmanb/syllabus-490-S25"
+        html="https://www.blakefarman.phd/syllabus-490-S25/"
+        />
+    <onesentence>The syllabus of Math 490 at Louisiana Tech University, Spring 2025: contact information, course information, evaluation, policies, a schedule, and student services; the course introduces formal verification and computer-assisted proof with the Lean theorem prover.</onesentence>
+</project>

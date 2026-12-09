@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xml:id="lienert-M319" updated="2026-12-08">
+    <title>Engineering Statistics</title>
+    <subtitle>Math 319 - Spring 2027</subtitle>
+    <author url="mailto:lienert_c@fortlewis.edu">
+        <displayname>Carl Lienert</displayname>
+        <affiliation>Fort Lewis College</affiliation>
+    </author>
+    <license
+        code="all-rights"
+        />
+    <character
+        subject="statistics"
+        level="ugud"
+        kind="syllabus"
+        />
+    <sites
+        source="https://github.com/carllienert/Spring2027Stats"
+        html="https://carllienert.github.io/Spring2027Stats/syllabus/"
+        />
+    <onesentence>The syllabus of MATH 319, Engineering Statistics, at Fort Lewis College, Spring 2027: course information, requirements and grading, expectations and policies, campus policies, learning outcomes, and a tentative schedule.</onesentence>
+</project>
