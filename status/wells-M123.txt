@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://wellsc.github.io/123course/course/frontmatter.html, 2026-12-08)
 licence-statement: explicit (the repository's LICENSE file: GNU GPL 3.0)
+css: theme CSS of PreTeXt, loads (https://wellsc.github.io/123course/course/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (101 pages) and source at 6cf5205; html built 2026-12-01; status OK
 2026-12-08  checked: robots meta none; html built 2026-12-07; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

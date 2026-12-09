@@ -16,8 +16,10 @@ document-id: College Math Through Games and Programming
 licence-as-read: CC BY-SA 4.0 (colophon)
 robots-meta: none (https://aaronwongnsc.github.io/MathThroughGamesAndProgramming/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: separate CSS files of PreTeXt (2024), loads (https://aaronwongnsc.github.io/MathThroughGamesAndProgramming/_static/pretext/css/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (56 pages) and source at cdc78b2; html built 2024-09-10; status OK
 2026-12-08  checked: robots meta none; html built 2024-09-10; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: separate CSS files of PreTeXt (2024), loads; listed (licence stated)

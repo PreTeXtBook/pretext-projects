@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://lkk324437-jpg.github.io/MATH117-SP2026/course/root-1-2.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://lkk324437-jpg.github.io/MATH117-SP2026/course/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: no author on the title page; the syllabus names Yuju Kuo; published from another account than kuo-M105
 title-note: the title page reads "Spring 2026 MATH 117" over "Introduction to Probability and Statistics"
@@ -23,3 +24,4 @@ title-note: the title page reads "Spring 2026 MATH 117" over "Introduction to Pr
 history:
 2026-12-03  added to the catalog from the live book (4 pages) and source at ed0b187; html built 2026-01-27; status OK
 2026-12-08  checked: robots meta none; html built 2026-01-27; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

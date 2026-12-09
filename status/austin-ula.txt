@@ -16,8 +16,10 @@ document-id: ula
 licence: CC BY 4.0
 robots-meta: none (https://understandinglinearalgebra.org/ula.html, 2026-12-08)
 licence-statement: explicit (CC BY 4.0)
+css: theme CSS of PreTeXt, loads (https://understandinglinearalgebra.org/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built unknown; source at b6ea263; status OK
 2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

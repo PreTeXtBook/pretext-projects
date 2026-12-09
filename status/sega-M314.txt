@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; the template's 2020-2024 You, so no year)
 robots-meta: none (https://slianam-debug.github.io/MATH_314/frontmatter.html, 2026-12-08)
 licence-statement: none (only the template's CC BY-SA 4.0, its copyright holder left as "You")
+css: theme CSS of PreTeXt, loads (https://slianam-debug.github.io/MATH_314/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (template licence, holder not filled in)
 author-note: the title page's affiliation is the template's "Your UMKC"; UMKC as sega-M5509
 
 history:
 2026-12-01  added to the catalog from the live book (22 pages) and source at 4db3c72; html built 2026-11-11; status OK
 2026-12-08  checked: robots meta none; html built 2026-12-03; licence statement none; unlisted (template licence, holder not filled in)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (template licence, holder not filled in)

@@ -16,8 +16,10 @@ document-id: math-anal-1
 licence-as-read: none stated
 robots-meta: none (https://dayan2781.github.io/Math1/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the source has only the template's licence for "You", which the book does not show)
+css: theme CSS of PreTeXt, loads (https://dayan2781.github.io/Math1/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (151 pages) and source at d25296e; html built 2026-12-01; status OK
 2026-12-08  checked: robots meta none; html built 2026-12-08; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

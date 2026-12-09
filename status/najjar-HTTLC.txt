@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence-as-read: GFDL 1.3 (appendix; copyright Brad Miller, Paul Resnick and others)
 robots-meta: none (https://runestone.academy/ns/books/published/fopp-ff-itsc1212/, 2026-12-08)
 licence-statement: explicit (GFDL 1.3)
+css: theme CSS of PreTeXt, loads (https://runestone.academy/ns/books/published/fopp-ff-itsc1212/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 source-note: the source found, MRU-COMP1701-dev/fopp-pretext, is another adaptation's; this one's source was not found
 credits: adapted from Foundations of Python Programming by Brad Miller, Paul Resnick and others (title page, copyright notice)
@@ -19,3 +20,4 @@ credits: adapted from Foundations of Python Programming by Brad Miller, Paul Res
 history:
 2026-12-01  added to the catalog from the live book (226 pages); html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

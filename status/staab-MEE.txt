@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; copyright 2020-2026 Peter L. Staab, the start year the template's, so no year recorded)
 robots-meta: none (https://pstaabp.github.io/math-for-elementary-education-book/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://pstaabp.github.io/math-for-elementary-education-book/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 document-id-note: the source has the template's placeholder changeme
 author-note: the source's bibinfo still has the template's You; the live title page names Peter Staab
@@ -23,3 +24,4 @@ author-note: the source's bibinfo still has the template's You; the live title p
 history:
 2026-12-01  added to the catalog from the live book (58 pages) and source at a692bf3; html built 2026-06-26; status OK
 2026-12-08  checked: robots meta none; html built 2026-06-26; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

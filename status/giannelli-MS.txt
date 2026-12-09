@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence-as-read: CC BY 4.0 (creativecommons.org/licenses/by/4.0)
 robots-meta: none (https://jagiannelli.github.io/jagbook.html, 2026-12-08)
 licence-statement: explicit (CC BY 4.0)
+css: theme CSS of PreTeXt, loads (https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.54/dist/_static/pretext/css/theme-default-modern.min.css, 2026-12-09)
 listing: listed (licence stated)
 source-note: the repository https://github.com/jagiannelli/jagiannelli.github.io holds no PreTeXt source on the branch read
 credits: Anna J Giannelli, collaborator
@@ -19,3 +20,4 @@ credits: Anna J Giannelli, collaborator
 history:
 2026-12-02  added to the catalog from the live book (66 pages); html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

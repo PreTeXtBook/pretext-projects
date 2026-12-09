@@ -12,9 +12,11 @@ document-id: unknown (no source)
 licence-as-read: CC BY-SA 4.0 (colophon)
 robots-meta: none (https://neuralcoder3.github.io/prog2-book/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: CSS version 0.6 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.6/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 source-note: the repository https://github.com/neuralcoder3/prog2-book holds no PreTeXt source on its default branch
 
 history:
 2026-12-01  added to the catalog from the live book (116 pages); html built 2024-08-04; status OK
 2026-12-08  checked: robots meta none; html built 2024-08-04; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.6 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

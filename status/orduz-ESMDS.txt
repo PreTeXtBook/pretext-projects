@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon, 2022-2023 JO)
 robots-meta: none (https://jaorduz.github.io/StatisticalForDS/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: CSS version 0.7 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.7/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 author-note: the title page's affiliation is EC; the email is earlham.com and the colophon's website jaorduz.org
 phase-note: three chapters, six sections, last built 2023-09
@@ -23,3 +24,4 @@ phase-note: three chapters, six sections, last built 2023-09
 history:
 2026-12-01  added to the catalog from the live book (18 pages) and source at 2613eb7; html built 2023-09-11; status OK
 2026-12-08  checked: robots meta none; html built 2023-09-11; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.7 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

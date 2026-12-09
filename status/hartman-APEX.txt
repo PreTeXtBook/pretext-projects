@@ -16,6 +16,7 @@ document-id: APEXPROTEUS
 licence: CC BY-NC 4.0
 robots-meta: none (https://opentext.uleth.ca/apex-calculus/apex-calculus.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC 4.0)
+css: theme CSS of PreTeXt, loads (https://opentext.uleth.ca/apex-calculus/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 credits: Sean Fitzpatrick, Alex Jordan and Carly Vollet, editors (the entry's names carried "(Editor)" until 2026-12-02)
 
@@ -23,3 +24,4 @@ history:
 2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2026-08-25; source at 34a5869; status OK
 2026-12-02  "(Editor)" removed from the author names, one name per person; the role recorded under credits; Sean Fitzpatrick given the link of his other entries
 2026-12-08  checked: robots meta none; html built 2026-08-25; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

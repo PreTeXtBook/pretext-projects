@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; copyright 2020-2025 J.W., the start year the template's, so no year recorded)
 robots-meta: none (https://jerimiannwalker.github.io/IntroCodingforMath/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://jerimiannwalker.github.io/IntroCodingforMath/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 document-id-note: the source has the template's placeholder changeme
 phase-note: four chapters and nine sections, source changed 2026-11-29
@@ -23,3 +24,4 @@ phase-note: four chapters and nine sections, source changed 2026-11-29
 history:
 2026-12-01  added to the catalog from the live book (19 pages) and source at 2794ea0; html built 2025-12-12; status OK
 2026-12-08  checked: robots meta none; html built 2025-12-12; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

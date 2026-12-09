@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://jasonahardin.github.io/MA-132-Spring-2026/course/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://jasonahardin.github.io/MA-132-Spring-2026/course/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (23 pages) and source at 6695a4d; html built 2026-03-01; status OK
 2026-12-08  checked: robots meta none; html built 2026-03-01; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

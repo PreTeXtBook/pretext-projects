@@ -16,8 +16,10 @@ document-id: none in the source
 licence: GFDL 1.3
 robots-meta: none (https://openmathbooks.org/ecm/ecm/ecm.html, 2026-12-08)
 licence-statement: explicit (GFDL 1.3)
+css: CSS version 0.2 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.2/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2019-11-23; source at c082e39; status OK
 2026-12-08  checked: robots meta none; html built 2019-11-23; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.2 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

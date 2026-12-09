@@ -16,9 +16,11 @@ document-id: probas-25
 licence-as-read: none stated
 robots-meta: none (https://texbouja.github.io/cpge-probas/proba-disc.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the source has only the template's licence for "You", which the book does not show; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://texbouja.github.io/cpge-probas/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: no author on the pages; the material is on texbouja.github.io, the account in the author link of boujaida-EDL, and has the same subtitle, Classes MP/MP*, so entered under him with that entry's affiliation; no link, since https://texbouja.github.io/ gives GitHub's "Site not found"
 
 history:
 2026-12-02  added to the catalog from the live book (18 pages) and source at b414c49; html built 2025-03-03; status OK
 2026-12-08  checked: robots meta none; html built 2025-03-03; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

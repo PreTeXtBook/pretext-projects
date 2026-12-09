@@ -12,9 +12,11 @@ document-id: unknown (no source)
 licence: CC BY 4.0
 robots-meta: none (https://web.archive.org/web/20260911184033/https://spot.pcc.edu/slc/mathresources/output/html/, 2026-12-08)
 licence-statement: explicit (CC BY 4.0)
+css: CSS version 0.2 of PreTeXt, from web.archive.org, loads (https://web.archive.org/web/20260911184033cs_/https://pretextbook.org/css/0.2/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 features-note: features not evaluated in pull request #76 (the archived copy was read after it)
 
 history:
 2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2021-04-26; status Archived
 2026-12-08  checked: robots meta none; html built 2021-04-26; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.2 of PreTeXt, from web.archive.org, loads; listed (licence stated)

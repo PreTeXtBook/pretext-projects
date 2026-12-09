@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; the template's You, so no year)
 robots-meta: none (https://trinh.github.io/MA30351_Fluids/frontmatter.html, 2026-12-08)
 licence-statement: none (only the template's CC BY-SA 4.0, its copyright holder left as "You")
+css: theme CSS of PreTeXt, loads (https://trinh.github.io/MA30351_Fluids/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (template licence, holder not filled in)
 author-note: named on the title page as the 2025-26 delivery; the source names none
 
 history:
 2026-12-01  added to the catalog from the live book (18 pages) and source at 3ee3450; html built 2025-09-01; status OK
 2026-12-08  checked: robots meta none; html built 2025-09-01; licence statement none; unlisted (template licence, holder not filled in)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (template licence, holder not filled in)

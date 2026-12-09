@@ -16,9 +16,11 @@ document-id: electronics.thuecks
 licence-as-read: CC BY-SA 4.0 (colophon: the work and all project source files)
 robots-meta: none (https://dthuecks.github.io/ElectronicsTextbook/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://dthuecks.github.io/ElectronicsTextbook/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 phase-note: subtitle Version 0.1 (In Active Development)
 
 history:
 2026-12-01  added to the catalog from the live book (81 pages) and source at e348eda; html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

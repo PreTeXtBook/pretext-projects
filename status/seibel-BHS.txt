@@ -16,6 +16,7 @@ document-id: BHSawesome2
 licence-as-read: CC BY-NC-SA 4.0 (the CSAwesome2 preface, which the book's preface points to; the repository's LICENSE.txt is the GFDL 1.3)
 robots-meta: none (https://runestone.academy/ns/books/published/BHSawesome2/, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://runestone.academy/ns/books/published/BHSawesome2/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 credits: derived from CSAwesome2 (Beryl Hoffman, Barbara Ericson); the copyright lines name Barbara Ericson 2014, Beryl Hoffman 2019 and Peter Seibel 2023
 source-note: repository found by its name; its document-id BHSawesome2 matches the live book's address
@@ -24,3 +25,4 @@ features-note: hints and solutions are in the source but shown on only 1 to 3 pa
 history:
 2026-12-01  added to the catalog from the live book (119 pages) and source at dbd6c03; html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

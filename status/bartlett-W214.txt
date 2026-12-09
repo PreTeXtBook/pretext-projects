@@ -14,8 +14,10 @@ document-id: none in the source
 licence: undecided (the book states no licence; entry left as it was)
 robots-meta: not read (refused or unknown host)
 licence-statement: none (nothing stated in the book)
+css: not read (no html address, 2026-12-09)
 listing: unlisted (no licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the source (pull request #76); source at c652e36; status Source only
 2026-12-08  checked: robots meta not read; html built unknown; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: not read; unlisted (no licence stated)

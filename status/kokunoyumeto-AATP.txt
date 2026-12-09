@@ -16,9 +16,11 @@ document-id: AATA-ID
 licence-as-read: GFDL 1.3 or any later version (colophon, modified-version notice; the original's notice, GFDL 1.2 or any later version, kept beside it)
 robots-meta: none (https://kokunoyumeto.github.io/abstract-algebra-theory-and-applications-id/aata.html, 2026-12-08)
 licence-statement: explicit (GFDL 1.3)
+css: theme CSS of PreTeXt, loads (https://kokunoyumeto.github.io/abstract-algebra-theory-and-applications-id/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 translation-note: Indonesian edition 2026, an unofficial modified version of the Annual Edition 2026; machine translation: the colophon reads "Catatan produksi terjemahan: OpenAI Codex gpt-5.6-sol, Ultra" and claims no copyright for "the machine-generated translation"; no translator named; entry named for the account, KokunoYumeto; authors as in judson-AATA
 
 history:
 2026-12-02  added to the catalog from the live book (218 pages) and source at f8923e5; html built 2026-08-22; status OK
 2026-12-08  checked: robots meta none; html built 2026-08-22; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

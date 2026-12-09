@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence-as-read: CC BY-SA 3.0 United States (colophon, 2018 UNL); the other links are in credits
 robots-meta: none (https://mathbooks.unl.edu/PreCalculus/fm.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 3.0)
+css: theme CSS of PreTeXt, loads (https://mathbooks.unl.edu/PreCalculus/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 credits: supported by The Mabel Elizabeth Kelly Fund (title page)
 course-note: the subtitle names the institution only, no course (decision 55)
@@ -19,3 +20,4 @@ course-note: the subtitle names the institution only, no course (decision 55)
 history:
 2026-12-01  added to the catalog from the live book (128 pages); html built 2026-10-29; status OK
 2026-12-08  checked: robots meta none; html built 2026-10-29; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

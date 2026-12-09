@@ -16,6 +16,7 @@ document-id: MATH1220-Fall25
 licence-as-read: none stated
 robots-meta: none (https://harishbht-24.github.io/Math-1220-syllabus-F25/syllabus/math1220-syllabus.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: theme CSS of PreTeXt, loads (https://harishbht-24.github.io/Math-1220-syllabus-F25/syllabus/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: no author on the title page; the syllabus names Dr. Harish Bhatt
 title-note: title and subtitle swapped: the title page reads "Fall 2025 Syllabus" over "MATH 1220: Calculus II"
@@ -24,3 +25,4 @@ site-note: the PreTeXt CLI landing page lists syllabus and worksheets; only the 
 history:
 2026-12-03  added to the catalog from the live book (2 pages) and source at afc5a08; html built 2025-08-21; status OK
 2026-12-08  checked: robots meta none; html built 2025-08-21; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

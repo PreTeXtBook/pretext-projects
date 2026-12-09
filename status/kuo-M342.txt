@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://lkk324437-jpg.github.io/MATH-342-Spring-2026/course/root-1-2.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://lkk324437-jpg.github.io/MATH-342-Spring-2026/course/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: named as instructor in the syllabus; the title page names nobody; published from another account (lkk324437-jpg)
 
 history:
 2026-12-01  added to the catalog from the live book (13 pages) and source at 95aae0e; html built 2026-04-08; status OK
 2026-12-08  checked: robots meta none; html built 2026-04-08; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

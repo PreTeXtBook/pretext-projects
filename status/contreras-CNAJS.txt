@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence-as-read: none stated (©2015–2022 Rommel Contreras, ISBN 978-980-12-9997-4)
 robots-meta: none (https://rommeljose.github.io/Casa_Natal_Sucre_22/frontmatter_ajs.html, 2026-12-08)
 licence-statement: none (copyright line only; the GPL named in the book is the licence of software it uses)
+css: CSS version 0.4 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.4/pretext.css, 2026-12-09)
 listing: unlisted (no licence stated)
 source-note: the repository https://github.com/rommeljose/Casa_Natal_Sucre_22 holds no PreTeXt source on the branch read
 edition: second edition, 2022, rewritten in PreTeXt from the original of 2015
@@ -19,3 +20,4 @@ edition: second edition, 2022, rewritten in PreTeXt from the original of 2015
 history:
 2026-12-02  added to the catalog from the live book (39 pages); html built 2022-04-10; status OK
 2026-12-08  checked: robots meta none; html built 2022-04-10; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: CSS version 0.4 of PreTeXt, from pretextbook.org, loads; unlisted (no licence stated)

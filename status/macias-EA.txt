@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon, 2020-2024 Josue Macias)
 robots-meta: none (https://josue-ma1.github.io/estructuras-algebra/my-great-book.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://josue-ma1.github.io/estructuras-algebra/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 phase-note: two chapters so far, built 2026-11
 
 history:
 2026-12-01  added to the catalog from the live book (15 pages) and source at 58671be; html built 2026-11-22; status OK
 2026-12-08  checked: robots meta none; html built 2026-11-22; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

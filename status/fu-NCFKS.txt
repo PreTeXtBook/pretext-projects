@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: all rights reserved (not stated in these notes; the pages of fujiemath.com, built from the same repository, say "© 2026 Jie Fu. All rights reserved.")
 robots-meta: none (https://fujiemath.com/notes/cubic-k3/cubic-k3-notes.html, 2026-12-08)
 licence-statement: explicit (reservation: the pages of fujiemath.com, built from the same repository, "© 2026 Jie Fu. All rights reserved."; nothing in these notes)
+css: theme CSS of PreTeXt, loads (https://fujiemath.com/notes/cubic-k3/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (reservation stated)
 site-note: one of twelve sets of notes on fujiemath.com, all built from the repository vegetablefj/homepage
 
 history:
 2026-12-08  added to the catalog from the live book (15 pages) and source at 9168dbb; html built 2026-12-07; status OK; robots meta none; licence statement explicit; listed (reservation stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (reservation stated)

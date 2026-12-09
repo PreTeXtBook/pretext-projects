@@ -16,6 +16,7 @@ document-id: thuat-ngu-toan-roi-rac
 licence-as-read: CC BY-NC-SA 4.0 (colophon, in Vietnamese)
 robots-meta: none (https://hoanganhduc.github.io/dm-concepts-vi/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://hoanganhduc.github.io/dm-concepts-vi/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 affiliation-note: the title page gives Trường Đại học Khoa học Tự nhiên, ĐHQGHN
 name-note: entry name from the English part of the subtitle, Selected Terms in Discrete Mathematics and Computer Science
@@ -23,3 +24,4 @@ name-note: entry name from the English part of the subtitle, Selected Terms in D
 history:
 2026-12-01  added to the catalog from the live book (36 pages) and source at 662d805; html built 2026-06-29; status OK
 2026-12-08  checked: robots meta none; html built 2026-06-29; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

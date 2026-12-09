@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://javierac2023.github.io/Jacobian_Conjecture_book/root-1-1.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the source has only the template's licence for "You", which the book does not show)
+css: theme CSS of PreTeXt, loads (https://javierac2023.github.io/Jacobian_Conjecture_book/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: no author named on the pages or in the source; entered without one (Rob, 2026-12-02)
 name-note: named for the GitHub account that publishes it
@@ -23,3 +24,4 @@ name-note: named for the GitHub account that publishes it
 history:
 2026-12-02  added to the catalog from the live book (20 pages) and source at a4940a8; html built 2026-05-12; status OK
 2026-12-08  checked: robots meta none; html built 2026-05-12; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

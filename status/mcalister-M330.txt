@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://eamcalister.github.io/Math483Spring2026/, 2026-12-08)
 licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://eamcalister.github.io/Math483Spring2026/syllabus/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 site-note: a site of three parts (syllabus, notes, worksheets) under the PreTeXt CLI's front page; entered at the front page with the syllabus's title and instructors (decision 139); eamcalister Math330Spring2026 is an earlier copy
 author-note: the title pages name the Mathematics Department; the syllabus names Erich McAlister
@@ -23,3 +24,4 @@ author-note: the title pages name the Mathematics Department; the syllabus names
 history:
 2026-12-03  added to the catalog from the live book (10 pages) and source at 66e5a1e; html built 2026-04-06; status OK
 2026-12-08  checked: robots meta none; html built 2026-04-06; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

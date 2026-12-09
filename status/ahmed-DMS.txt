@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY 4.0 (colophon)
 robots-meta: none (https://sagemathoer-ccc.github.io/sage-discrete-math/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY 4.0)
+css: theme CSS of PreTeXt, loads (https://sagemathoer-ccc.github.io/sage-discrete-math/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 document-id-note: the source has the template's placeholder changeme
 credits: written by undergraduate students at Wright College in Hellen Colman's Math 299 class (preface)
@@ -24,3 +25,4 @@ isbn: 979-8-9971037-0-5
 history:
 2026-12-01  added to the catalog from the live book (67 pages) and source at 458a2dd; html built 2026-11-16; status OK
 2026-12-08  checked: robots meta none; html built 2026-11-16; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

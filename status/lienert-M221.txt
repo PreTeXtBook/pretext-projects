@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://carllienert.github.io/Spring2027CalcOne/syllabus/syllabus.html, 2026-12-08)
 licence-statement: none (nothing stated in the material; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://carllienert.github.io/Spring2027CalcOne/syllabus/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: the title page names the Mathematics Department; the syllabus names Carl Lienert
 
 history:
 2026-12-08  added to the catalog from the live book (2 pages) and source at 6507515; html built 2026-12-02; status OK; robots meta none; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

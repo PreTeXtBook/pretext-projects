@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://msu-cmse-courses.github.io/CMSE381-F26/course/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated for the course; one worksheet credits its author under CC BY-NC 4.0)
+css: theme CSS of PreTeXt, loads (https://msu-cmse-courses.github.io/CMSE381-F26/course/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 credits: Fall 2026 instructors: Firas A. Khasawneh (section 001) and Lianzhang Bao (section 002), with teaching assistants Siyu Guo and Christy Lu (course information)
 author-note: the title page writes "CMSE faculty, Computational Mathematics, Science, and Engineering (CMSE)"
@@ -23,3 +24,4 @@ author-note: the title page writes "CMSE faculty, Computational Mathematics, Sci
 history:
 2026-12-01  added to the catalog from the live book (88 pages) and source at e7517e5; html built 2026-11-28; status OK
 2026-12-08  checked: robots meta none; html built 2026-12-07; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

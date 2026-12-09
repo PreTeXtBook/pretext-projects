@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none: the colophon says Licensing TBD
 robots-meta: none (https://shaunramsey.github.io/ToC-Book/frontmatter.html, 2026-12-08)
 licence-statement: none (the colophon says "Licensing TBD")
+css: CSS version 0.82 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.82/pretext.css, 2026-12-09)
 listing: unlisted (no licence stated)
 credits: Shaun D. Ramsey, Jr., contributor (title page)
 phase-note: the colophon says versioning check 0.102
@@ -23,3 +24,4 @@ phase-note: the colophon says versioning check 0.102
 history:
 2026-12-01  added to the catalog from the live book (36 pages) and source at 843deff; html built 2023-10-29; status OK
 2026-12-08  checked: robots meta none; html built 2023-10-29; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: CSS version 0.82 of PreTeXt, from pretextbook.org, loads; unlisted (no licence stated)

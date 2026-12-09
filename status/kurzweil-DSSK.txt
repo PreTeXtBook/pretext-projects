@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: CC BY-NC-SA 4.0 (colophon: names BY-SA 4.0 but says the licence does not allow commercial use, so the conditions of both are kept; copyright line the template's 2020-2024 You, no year)
 robots-meta: none (https://hkurzweil.github.io/DS_StarterKit/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0 (colophon: the template's holder "You", but the author added that the licence does not allow commercial use))
+css: theme CSS of PreTeXt, loads (https://hkurzweil.github.io/DS_StarterKit/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (223 pages) and source at 29b7243; html built 2025-07-08; status OK
 2026-12-08  checked: robots meta none; html built 2025-07-08; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

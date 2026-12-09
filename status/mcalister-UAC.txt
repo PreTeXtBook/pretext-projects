@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-NC-SA 4.0 (colophon words and link; the words also say "even commercially", left from the template)
 robots-meta: none (https://eamcalister.github.io/113Book/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://eamcalister.github.io/113Book/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 edition: Summer 2024
 course-note: the address is 113Book; no course named on the pages (decision 55)
@@ -23,3 +24,4 @@ course-note: the address is 113Book; no course named on the pages (decision 55)
 history:
 2026-12-01  added to the catalog from the live book (45 pages) and source at 76b3420; html built 2026-09-29; status OK
 2026-12-08  checked: robots meta none; html built 2026-09-29; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

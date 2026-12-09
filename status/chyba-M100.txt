@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; the template's You, so no year)
 robots-meta: none (https://sarahwidipost.github.io/Math100Text/frontmatter.html, 2026-12-08)
 licence-statement: none (only the template's CC BY-SA 4.0, its copyright holder left as "You")
+css: CSS version 0.83 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.83/pretext.css, 2026-12-09)
 listing: unlisted (template licence, holder not filled in)
 document-id-note: the source has the template's placeholder changeme
 author-note: the title page writes the university "Hawai`i Mānoa"
@@ -23,3 +24,4 @@ author-note: the title page writes the university "Hawai`i Mānoa"
 history:
 2026-12-01  added to the catalog from the live book (11 pages) and source at a491f59; html built 2024-01-20; status OK
 2026-12-08  checked: robots meta none; html built 2024-01-20; licence statement none; unlisted (template licence, holder not filled in)
+2026-12-09  CSS checked: CSS version 0.83 of PreTeXt, from pretextbook.org, loads; unlisted (template licence, holder not filled in)

@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence-as-read: the book states none; the landing page says CC BY 4.0, (c) Russell W. Howell, 2024; recorded as CC BY 4.0
 robots-meta: none (https://complexanalysis.org/web/root-1-2-2.html, 2026-12-08)
 licence-statement: explicit (CC BY 4.0)
+css: theme CSS of PreTeXt, loads (https://complexanalysis.org/web/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 recognition-note: the landing page says the HTML version is endorsed by the American Institute of Mathematics Open Textbook Initiative
 html-built-note: the title page says Last Update: August 22, 2025
@@ -19,3 +20,4 @@ html-built-note: the title page says Last Update: August 22, 2025
 history:
 2026-12-01  added to the catalog from the live book (91 pages); html built 2026-10-09; status OK
 2026-12-08  checked: robots meta none; html built 2026-10-09; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

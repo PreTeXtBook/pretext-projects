@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: GFDL 1.2 or any later version (colophon; ©2017 Georgia Institute of Technology, ©2020 University of British Columbia)
 robots-meta: none (https://personal.math.ubc.ca/~tbjw/ila/, 2026-12-08)
 licence-statement: explicit (GFDL 1.2)
+css: the project's own CSS, loads (https://personal.math.ubc.ca/~tbjw/ila/css/ila.css?vers=0dad89, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (53 pages) and source at 3db2ea1; html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: the project's own CSS, loads; listed (licence stated)

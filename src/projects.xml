@@ -84,7 +84,6 @@
     <xi:include href="judsonbooks-AATA.xml"/>
     <xi:include href="behn-AATA.xml"/>
     <xi:include href="frabonim-ESR.xml"/>
-    <xi:include href="marcioadames-ALCP.xml"/>
     <xi:include href="openmathbooks-LAC.xml"/>
     <xi:include href="runestone-PSADSC.xml"/>
     <xi:include href="hoffman-CSP.xml"/>
@@ -188,7 +187,6 @@
     <xi:include href="scott-LCM.xml"/>
     <xi:include href="safranski-MC.xml"/>
     <xi:include href="eagle-MAGPV.xml"/>
-    <xi:include href="pham-MTSC.xml"/>
     <xi:include href="lyons-LMAMC.xml"/>
     <xi:include href="greicius-LA.xml"/>
     <xi:include href="boughrira-LAS.xml"/>
@@ -205,7 +203,6 @@
     <xi:include href="alayont-IBILAA.xml"/>
     <xi:include href="bustamante-ALGV.xml"/>
     <xi:include href="vandegeijn-ALA.xml"/>
-    <xi:include href="fields-GILA.xml"/>
     <xi:include href="vycegripz-KV.xml"/>
     <xi:include href="frisbie-EFAHC.xml"/>
     <xi:include href="boman-ECE.xml"/>
@@ -240,7 +237,6 @@
     <xi:include href="rich-REA.xml"/>
     <xi:include href="lyons-NJC.xml"/>
     <xi:include href="hoang-STDMCS.xml"/>
-    <xi:include href="grassl-MDM.xml"/>
     <xi:include href="turcotte-MD.xml"/>
     <xi:include href="gibbons-LLA.xml"/>
     <xi:include href="jungic-IRT.xml"/>
@@ -285,7 +281,6 @@
     <xi:include href="oseledets-MVC.xml"/>
     <xi:include href="goldstein-FDC.xml"/>
     <xi:include href="keep-DC.xml"/>
-    <xi:include href="dray-DC.xml"/>
     <xi:include href="schlicker-CMC.xml"/>
     <xi:include href="wakefield-CC.xml"/>
     <xi:include href="callahan-CC.xml"/>
@@ -323,7 +318,6 @@
     <xi:include href="hammond-M321.xml"/>
     <xi:include href="ted-discrete.xml"/>
     <xi:include href="ted-calculus.xml"/>
-    <xi:include href="ted-analysis.xml"/>
     <xi:include href="janssen-MA.xml"/>
     <xi:include href="judson-AAFT.xml"/>
     <xi:include href="boman-CPT.xml"/>
@@ -337,7 +331,6 @@
     <xi:include href="boman-ASORA.xml"/>
     <xi:include href="levin-ECM.xml"/>
     <xi:include href="seeburger-CP3D.xml"/>
-    <xi:include href="sklar-FSAA.xml"/>
     <xi:include href="sylvestre-EF.xml"/>
     <xi:include href="green-MHPC.xml"/>
     <xi:include href="beezer-SCLA.xml"/>
@@ -364,8 +357,6 @@
     <xi:include href="austin-ula.xml"/>
     <xi:include href="sylvestre-DLA.xml"/>
     <xi:include href="simonds-CLM.xml"/>
-    <xi:include href="godsil-EAGTS.xml"/>
-    <xi:include href="bogart-CTGD.xml"/>
     <xi:include href="levin-DMOI.xml"/>
     <xi:include href="pugetsound-SW.xml"/>
     <xi:include href="hutchinson-mt21c.xml"/>

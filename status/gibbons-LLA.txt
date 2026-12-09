@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon)
 robots-meta: none (https://crgibbons.github.io/LogicForLinearAlgebra/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://crgibbons.github.io/LogicForLinearAlgebra/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 document-id-note: the source has the template's placeholder changeme
 author-link-note: the colophon's website, crgibbons.github.io
@@ -23,3 +24,4 @@ author-link-note: the colophon's website, crgibbons.github.io
 history:
 2026-12-01  added to the catalog from the live book (30 pages) and source at 65bfa51; html built 2025-04-08; status OK
 2026-12-08  checked: robots meta none; html built 2025-04-08; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

@@ -12,8 +12,10 @@ document-id: unknown (no source)
 licence: CC BY-ND 4.0
 robots-meta: none (https://math.gordon.edu/ntic/ntic/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-ND 4.0)
+css: separate CSS files of PreTeXt (2024), loads (https://math.gordon.edu/ntic/ntic/_static/pretext/css/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2024-06-26; status OK
 2026-12-08  checked: robots meta none; html built 2024-06-26; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: separate CSS files of PreTeXt (2024), loads; listed (licence stated)

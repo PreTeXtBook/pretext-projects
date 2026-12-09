@@ -16,9 +16,11 @@ document-id: dmalaps
 licence-as-read: CC BY-NC-SA 4.0 (colophon)
 robots-meta: none (https://mitch-hamidi.github.io/discretemath/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: separate CSS files of PreTeXt (2024), loads (https://mitch-hamidi.github.io/discretemath/_static/pretext/css/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 credits: a remix of open textbooks, among them Understanding Linear Algebra by David Austin
 
 history:
 2026-12-01  added to the catalog from the live book (162 pages) and source at 0c5d201; html built 2024-11-12; status OK
 2026-12-08  checked: robots meta none; html built 2024-11-12; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: separate CSS files of PreTeXt (2024), loads; listed (licence stated)

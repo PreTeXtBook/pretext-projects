@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: CC BY-NC-SA 4.0 (the repository's LICENSE.md, for all but software; read 2026-12-08)
 robots-meta: none (https://stevenclontz.github.io/stem-ed-flc-2023/math-outcomes.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0: the repository's LICENSE.md, for all but software)
+css: CSS version 0.83 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.83/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 author-note: no author on the pages; the account that publishes it, stevenclontz, is Steven Clontz's, as Steven Clontz's other entries show
 
 history:
 2026-12-02  added to the catalog from the live book (9 pages) and source at ba44f8b; html built 2023-11-09; status OK
 2026-12-08  checked: robots meta none; html built 2023-11-09; licence statement explicit; listed (licence stated); licence now CC BY-NC-SA 4.0 (the repository's LICENSE.md, for all but software)
+2026-12-09  CSS checked: CSS version 0.83 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

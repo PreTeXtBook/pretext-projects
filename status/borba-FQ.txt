@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: CC BY-NC-SA 4.0 (pages)
 robots-meta: none (https://leonardocosbor.github.io/Fun-o-Quadr-tica/minimal-2.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: CSS version 0.83 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.83/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-02  added to the catalog from the live book (7 pages) and source at 36298ed; html built 2025-11-24; status OK
 2026-12-08  checked: robots meta none; html built 2025-11-24; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.83 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

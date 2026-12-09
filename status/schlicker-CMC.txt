@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence-as-read: CC BY-NC-SA 4.0 (colophon words; its link is to BY-SA 4.0, so the conditions of both are kept)
 robots-meta: none (https://mathbooks.unl.edu/MultiVarCalc/root-1-2-2.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://mathbooks.unl.edu/MultiVarCalc/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 edition: 2024 Edition
 credits: based on Active Calculus Multivariable
@@ -20,3 +21,4 @@ author-link-note: links as in the catalog's other entries for these authors
 history:
 2026-12-01  added to the catalog from the live book (52 pages); html built 2025-09-15; status OK
 2026-12-08  checked: robots meta none; html built 2025-09-15; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

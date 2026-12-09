@@ -12,8 +12,10 @@ document-id: unknown (no source)
 licence: CC (the book states no licence; entry left as it was)
 robots-meta: none (https://www.jiblm.org/mahavier/analysis/html/index.html, 2026-12-08)
 licence-statement: explicit (CC)
-listing: listed (licence stated)
+css: CSS of MathBook XML, does not load: answers 404 (https://aimath.org/mathbook/stylesheets/mathbook-3.css, 2026-12-09)
+listing: unlisted (CSS does not load)
 
 history:
 2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2019-02-28; status OK
 2026-12-08  checked: robots meta none; html built 2019-02-28; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS of MathBook XML, does not load: answers 404; unlisted (CSS does not load)

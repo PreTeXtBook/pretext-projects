@@ -16,6 +16,7 @@ document-id: ringsFirst
 licence-as-read: CC BY-SA 4.0 (colophon); copyright 2024-2030
 robots-meta: none (https://rf-tawny.vercel.app/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://rf-tawny.vercel.app/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 source-note: found by a GitHub search for the title; the built pages are in bronson-cade/rf
 credits: adapted from Rings with Inquiry by Michael Janssen and Melissa Lindsey
@@ -23,3 +24,4 @@ credits: adapted from Rings with Inquiry by Michael Janssen and Melissa Lindsey
 history:
 2026-12-01  added to the catalog from the live book (30 pages) and source at dbb001f; html built 2025-08-28; status OK
 2026-12-08  checked: robots meta none; html built 2025-08-28; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

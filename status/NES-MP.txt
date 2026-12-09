@@ -12,8 +12,10 @@ document-id: unknown (no source)
 licence: all-rights (the book states no licence; entry left as it was)
 robots-meta: none (https://web.archive.org/web/20220817012750/http://sections.maa.org/northeastern/fa18/, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: CSS of MathBook XML, loads (https://web.archive.org/web/20220817012750cs_/https://aimath.org/mathbook/stylesheets/mathbook-3.css, 2026-12-09)
 listing: unlisted (no licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2018-11-14; status Archived
 2026-12-08  checked: robots meta none; html built 2018-11-14; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: CSS of MathBook XML, loads; unlisted (no licence stated)

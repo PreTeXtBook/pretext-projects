@@ -16,6 +16,7 @@ document-id: tbilprecal
 licence-as-read: as clontz-CTBIL: BY-NC-SA 4.0, 2021 (colophon: freely available for noncommercial use, and the license at GitHub)
 robots-meta: none (https://library.tbil.org/2026/precalculus/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://library.tbil.org/2026/precalculus/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 edition: 2026 Edition
 author-note: authors and links as clontz-CTBIL; the title page names the TBIL Community with editors
@@ -24,3 +25,4 @@ edition-note: the 2024 edition is at library.tbil.org/2024/precalculus/
 history:
 2026-12-01  added to the catalog from the live book (65 pages) and source at 72a7a94; html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built 2026-07-28; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

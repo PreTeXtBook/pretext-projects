@@ -16,7 +16,9 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (the source's copyright, 2025 Blake Farman, and the repository's LICENSE; the built syllabus does not show it)
 robots-meta: none (https://www.blakefarman.phd/syllabus-490-S25/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0: the source's copyright, 2025 Blake Farman, and the repository's LICENSE)
+css: theme CSS of PreTeXt, loads (https://www.blakefarman.phd/syllabus-490-S25/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-08  added to the catalog from the live book (9 pages) and source at a5c5e20; html built 2026-12-03; status OK; robots meta none; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

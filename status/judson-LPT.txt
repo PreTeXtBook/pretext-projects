@@ -16,9 +16,11 @@ document-id: none in the source
 licence: GFDL 1.2
 robots-meta: none (https://web.archive.org/web/20240310010711/https://faculty.sfasu.edu/judsontw/lpt/html/, 2026-12-08)
 licence-statement: explicit (GFDL 1.2)
+css: CSS version 0.2 of PreTeXt, from web.archive.org, loads (https://web.archive.org/web/20240310010711cs_/https://pretextbook.org/css/0.2/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 features-note: features not evaluated in pull request #76 (the archived copy was read after it)
 
 history:
 2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2019-10-24; source at 0e9059f; status Archived
 2026-12-08  checked: robots meta none; html built 2019-10-24; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.2 of PreTeXt, from web.archive.org, loads; listed (licence stated)

@@ -12,8 +12,10 @@ document-id: unknown (no source)
 licence-as-read: none stated on any page
 robots-meta: none (https://kskedlaya.org/cft/root-1-2-2.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: theme CSS of PreTeXt, loads (https://kskedlaya.org/cft/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (48 pages); html built 2025-12-18; status OK
 2026-12-08  checked: robots meta none; html built 2025-12-18; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

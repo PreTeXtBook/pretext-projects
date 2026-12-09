@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; copyright line the template's 2020-2023 You, so no year)
 robots-meta: none (https://malcolmjonroberts.github.io/Taxicab-Geometry/frontmatter.html, 2026-12-08)
 licence-statement: none (only the template's CC BY-SA 4.0, its copyright holder left as "You")
+css: separate CSS files of PreTeXt (2024), loads (https://malcolmjonroberts.github.io/Taxicab-Geometry/_static/pretext/css/pretext.css, 2026-12-09)
 listing: unlisted (template licence, holder not filled in)
 document-id-note: the source has the template's placeholder changeme
 
 history:
 2026-12-01  added to the catalog from the live book (20 pages) and source at 78771a9; html built 2024-08-02; status OK
 2026-12-08  checked: robots meta none; html built 2024-08-02; licence statement none; unlisted (template licence, holder not filled in)
+2026-12-09  CSS checked: separate CSS files of PreTeXt (2024), loads; unlisted (template licence, holder not filled in)

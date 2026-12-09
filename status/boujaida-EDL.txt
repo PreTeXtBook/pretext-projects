@@ -16,9 +16,11 @@ document-id: equadiff-25
 licence-as-read: CC BY-SA 4.0 (licence page, 2025 Sadik Boujaida)
 robots-meta: none (https://texbouja.github.io/cpge-eqdiff/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://texbouja.github.io/cpge-eqdiff/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (15 pages) and source at 664248c; html built 2025-03-10; status OK
 2026-12-02  author link https://texbouja.github.io/ removed: the page no longer loads (GitHub's "Site not found", HTTP 404, checked 2026-12-02)
 2026-12-08  checked: robots meta none; html built 2025-03-10; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

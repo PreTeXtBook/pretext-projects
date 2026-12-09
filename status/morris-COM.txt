@@ -12,9 +12,11 @@ document-id: unknown (no source)
 licence-as-read: CC BY-NC-SA 2.0 (title page words and link)
 robots-meta: none (https://opentext.uleth.ca/Combinatorics/frontmatter-1.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 2.0)
+css: CSS version 0.31 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.31/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 edition: Version 2.1 of July 2022
 
 history:
 2026-12-01  added to the catalog from the live book (115 pages); html built 2022-08-02; status OK
 2026-12-08  checked: robots meta none; html built 2022-08-02; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.31 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://ecartee.github.io/math152-hogu-sp26/, 2026-12-08)
 licence-statement: none (copyright line only; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://ecartee.github.io/math152-hogu-sp26/session1/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: no author on the pages; entry named for the account that publishes it
 source-note: entered at the site's front page, which lists the sessions; the queue held session 1
@@ -23,3 +24,4 @@ source-note: entered at the site's front page, which lists the sessions; the que
 history:
 2026-12-02  added to the catalog from the live book (2 pages) and source at 308b0e9; html built 2026-08-05; status OK
 2026-12-08  checked: robots meta none; html built 2026-08-05; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

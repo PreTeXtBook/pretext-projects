@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://rtullydo.github.io/cryptography-notes/frontmatter-1.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: CSS version 0.31 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.31/pretext.css, 2026-12-09)
 listing: unlisted (no licence stated)
 course-note: the front page and preface say the notes are for a class first taught as an experimental section in Spring 2019; no course number
 
 history:
 2026-12-01  added to the catalog from the live book (44 pages) and source at 4ad8ba0; html built 2021-08-20; status OK
 2026-12-08  checked: robots meta none; html built 2021-08-20; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: CSS version 0.31 of PreTeXt, from pretextbook.org, loads; unlisted (no licence stated)

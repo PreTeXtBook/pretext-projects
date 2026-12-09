@@ -16,9 +16,11 @@ document-id: comp-sys-sec
 licence-as-read: CC BY-NC-SA 4.0 (colophon words; the other Creative Commons links on the pages are image credits)
 robots-meta: none (https://runestone.academy/ns/books/published/comp-sys-sec/, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://runestone.academy/ns/books/published/comp-sys-sec/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 credits: Jan Pearce is named as editor
 
 history:
 2026-12-01  added to the catalog from the live book (93 pages) and source at c21c8e6; html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

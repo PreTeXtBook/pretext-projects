@@ -16,8 +16,10 @@ document-id: Math160CSUFA2025
 licence-as-read: CC BY-SA 4.0 (colophon; the template's You, so no year)
 robots-meta: none (https://hilarytf.github.io/improved-octo-pretext-2025/frontmatter.html, 2026-12-08)
 licence-statement: none (only the template's CC BY-SA 4.0, its copyright holder left as "You")
+css: theme CSS of PreTeXt, loads (https://hilarytf.github.io/improved-octo-pretext-2025/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (template licence, holder not filled in)
 
 history:
 2026-12-01  added to the catalog from the live book (23 pages) and source at a70fd42; html built 2025-10-09; status OK
 2026-12-08  checked: robots meta none; html built 2025-10-09; licence statement none; unlisted (template licence, holder not filled in)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (template licence, holder not filled in)

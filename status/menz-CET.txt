@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence-as-read: CC BY-NC-SA 4.0 (link on the pages; no copyright line read)
 robots-meta: none (https://www.sfu.ca/math-coursenotes/Math%20157%20Course%20Notes/frontmatter-1.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: CSS version 0.2 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.2/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 course-note: the address is math-coursenotes/Math 157 Course Notes
 credits: an SFU Open Educational Resources Grant; converted to PreTeXt with help from David Farmer (acknowledgements)
@@ -19,3 +20,4 @@ credits: an SFU Open Educational Resources Grant; converted to PreTeXt with help
 history:
 2026-12-01  added to the catalog from the live book (67 pages); html built 2020-07-13; status OK
 2026-12-08  checked: robots meta none; html built 2020-07-13; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.2 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

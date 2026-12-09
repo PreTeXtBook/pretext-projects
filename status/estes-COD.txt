@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; copyright line left as the template's 2020-2024 You, so no year recorded)
 robots-meta: none (https://johnestesmath.github.io/codewavepython/frontmatter.html, 2026-12-08)
 licence-statement: none (only the template's CC BY-SA 4.0, its copyright holder left as "You")
+css: theme CSS of PreTeXt, loads (https://johnestesmath.github.io/codewavepython/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (template licence, holder not filled in)
 document-id-note: the source has the template's placeholder changeme
 affiliation-note: the title page says Student of the OMSCS Program, Georgia Institue of Technology (spelling corrected)
@@ -23,3 +24,4 @@ affiliation-note: the title page says Student of the OMSCS Program, Georgia Inst
 history:
 2026-12-01  added to the catalog from the live book (39 pages) and source at 6d60d08; html built 2025-04-27; status OK
 2026-12-08  checked: robots meta none; html built 2025-04-27; licence statement none; unlisted (template licence, holder not filled in)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (template licence, holder not filled in)

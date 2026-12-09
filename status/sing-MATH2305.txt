@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon, 2020-2024 Bernd Sing)
 robots-meta: none (https://bernardo1975.github.io/DifferentialEquations/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: separate CSS files of PreTeXt (2024), loads (https://bernardo1975.github.io/DifferentialEquations/_static/pretext/css/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 document-id-note: the source has the template's placeholder changeme
 note: a second chapter is still the template's "Chapter Title"
@@ -23,3 +24,4 @@ note: a second chapter is still the template's "Chapter Title"
 history:
 2026-12-01  added to the catalog from the live book (28 pages) and source at ef03e88; html built 2024-07-30; status OK
 2026-12-08  checked: robots meta none; html built 2024-07-30; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: separate CSS files of PreTeXt (2024), loads; listed (licence stated)

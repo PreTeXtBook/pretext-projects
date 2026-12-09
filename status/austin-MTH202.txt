@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://davidaustinm.github.io/m202-fall26/MTH202-02/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: theme CSS of PreTeXt, loads (https://davidaustinm.github.io/m202-fall26/MTH202-02/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 builds-note: three builds of one source: MTH202-02 (entered, a student version), MTH202-04 and instructor; davidaustinm MTH201-Fall26 (built 2026-05-10) is an earlier copy
 
 history:
 2026-12-03  added to the catalog from the live book (59 pages) and source at 22fbda5; html built 2026-12-03; status OK
 2026-12-08  checked: robots meta none; html built 2026-12-08; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

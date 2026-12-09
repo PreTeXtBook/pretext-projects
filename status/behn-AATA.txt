@@ -17,9 +17,11 @@ document-id-clash: judson-AATA
 licence-as-read: GFDL 1.2 or any later version (colophon)
 robots-meta: none (https://afbehn.github.io/aata-es/indice.html, 2026-12-08)
 licence-statement: explicit (GFDL 1.2)
+css: CSS version 0.7 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.7/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 translation-note: Spanish edition 2017 of judson-AATA; the source's title page credits Antonio Behn under "Traducción al español"; authors as in judson-AATA
 
 history:
 2026-12-02  added to the catalog from the live book (217 pages) and source at 556eaf5; html built 2023-08-27; status OK
 2026-12-08  checked: robots meta none; html built 2023-08-27; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.7 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

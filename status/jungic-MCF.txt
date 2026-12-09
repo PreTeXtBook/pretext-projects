@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence-as-read: CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0)
 robots-meta: none (https://www.sfu.ca/~vjungic/MCFestival/Output/frontmatter-1.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: CSS version 0.31 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.31/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 credits: Veselin Jungic, production editor
 name-note: Veselin Jungić, as the home page https://www.sfu.ca/~vjungic/ writes it (the book has Jungic)
@@ -19,3 +20,4 @@ name-note: Veselin Jungić, as the home page https://www.sfu.ca/~vjungic/ writes
 history:
 2026-12-02  added to the catalog from the live book (22 pages); html built 2021-04-21; status OK
 2026-12-08  checked: robots meta none; html built 2021-04-21; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.31 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

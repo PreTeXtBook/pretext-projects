@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://cservant03.github.io/MATH-132B-02-F26/course/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: theme CSS of PreTeXt, loads (https://cservant03.github.io/MATH-132B-02-F26/course/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: the title page gives "Instructor Christopher"; the syllabus names Christopher Servant
 title-note: the subtitle reads "MATH 132B Semester Fall 2026", the template's word "Semester" left in
@@ -23,3 +24,4 @@ title-note: the subtitle reads "MATH 132B Semester Fall 2026", the template's wo
 history:
 2026-12-03  added to the catalog from the live book (43 pages) and source at c249481; html built 2026-11-29; status OK
 2026-12-08  checked: robots meta none; html built 2026-12-06; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

@@ -12,9 +12,11 @@ document-id: unknown (no source)
 licence-as-read: CC BY-NC 4.0 (colophon words, 2024 Authors as indicated above)
 robots-meta: none (https://opentext.uleth.ca/Math1410/math-1410.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC 4.0)
+css: theme CSS of PreTeXt, loads (https://opentext.uleth.ca/Math1410/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 credits: Sean Fitzpatrick, editor; from Stitz and Zeager's Precalculus, Hartman's APEX Calculus and Fundamentals of Matrix Algebra (colophon)
 
 history:
 2026-12-01  added to the catalog from the live book (53 pages); html built 2026-05-23; status OK
 2026-12-08  checked: robots meta none; html built 2026-05-23; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

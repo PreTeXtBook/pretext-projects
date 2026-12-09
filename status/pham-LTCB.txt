@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: GFDL 1.3 (1.3, ?)
 robots-meta: none (https://vinhphmcng.github.io/lap-trinh-co-ban-article/frontmatter.html, 2026-12-08)
 licence-statement: explicit (GFDL 1.3)
+css: CSS version 0.83 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.83/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 translation-note: the author's own Vietnamese version of pham-BP (the colophon links the two languages)
 lang-note: the source says en-US; the article is in Vietnamese
@@ -23,3 +24,4 @@ lang-note: the source says en-US; the article is in Vietnamese
 history:
 2026-12-02  added to the catalog from the live book (28 pages) and source at 7cd0f63; html built 2024-04-17; status OK
 2026-12-08  checked: robots meta none; html built 2024-04-17; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.83 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

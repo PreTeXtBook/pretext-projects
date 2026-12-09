@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://nyumathclinic.github.io/coursedocs-0122-1258-public/, 2026-12-08)
 licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://nyumathclinic.github.io/coursedocs-0122-1258-public/syllabus/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 course-note: found as its Worksheets part; the site's front page, which lists the parts, is entered (decision 139)
 
 history:
 2026-12-01  added to the catalog from the live book (55 pages) and source at c14fa29; html built 2026-01-14; status OK
 2026-12-08  checked: robots meta none; html built 2026-01-14; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

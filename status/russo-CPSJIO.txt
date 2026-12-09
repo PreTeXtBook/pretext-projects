@@ -12,8 +12,10 @@ document-id: unknown (no source)
 licence-as-read: CC BY-NC-SA 4.0 (title page and colophon)
 robots-meta: none (https://tcnj-mark-russo.github.io/javaog/javaog.html, 2026-12-08)
 licence-statement: explicit (CC BY-NC-SA 4.0)
+css: CSS version 0.7 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.7/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (152 pages); html built 2023-11-01; status OK
 2026-12-08  checked: robots meta none; html built 2023-11-01; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.7 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

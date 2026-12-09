@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon)
 robots-meta: none (https://tjmagnus.github.io/polyomino/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://tjmagnus.github.io/polyomino/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 html-note: the address the queue had is the CLI's landing page, which links Web to itself; the book opens at frontmatter.html; an instructor's version is at /polyomino/instructor/
 
 history:
 2026-12-01  added to the catalog from the live book (123 pages) and source at 3c02025; html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

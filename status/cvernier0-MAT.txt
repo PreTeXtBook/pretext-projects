@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://cvernier0.github.io/MPS2_chap1_matrices/al1-recap_chap2_matrices.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://cvernier0.github.io/MPS2_chap1_matrices/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: no author on the pages; entry named for the account that publishes it
 phase-note: three sections, built 2026-02-19
@@ -23,3 +24,4 @@ phase-note: three sections, built 2026-02-19
 history:
 2026-12-02  added to the catalog from the live book (5 pages) and source at 21382fb; html built 2026-02-19; status OK
 2026-12-08  checked: robots meta none; html built 2026-02-19; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

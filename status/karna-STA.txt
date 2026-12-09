@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; copyright line the template's 2024-2025 You, so no year)
 robots-meta: none (https://sklkarn.github.io/stat230/frontmatter.html, 2026-12-08)
 licence-statement: none (only the template's CC BY-SA 4.0, its copyright holder left as "You")
+css: theme CSS of PreTeXt, loads (https://sklkarn.github.io/stat230/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (template licence, holder not filled in)
 document-id-note: the source has the template's placeholder changeme
 phase-note: chapter 5 is the template's "Chapter Title"
@@ -25,3 +26,4 @@ author-note: affiliation as Karna's other entries (decision 97)
 history:
 2026-12-01  added to the catalog from the live book (33 pages) and source at ec8ec89; html built 2026-04-30; status OK
 2026-12-08  checked: robots meta none; html built 2026-04-30; licence statement none; unlisted (template licence, holder not filled in)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (template licence, holder not filled in)

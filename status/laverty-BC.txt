@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (source; the template's 2020-2023 You, so no year; no colophon on the live pages)
 robots-meta: none (https://seanteachesmath.github.io/biocalculus/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://seanteachesmath.github.io/biocalculus/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 author-note: affiliation as laverty-AA
 subtitle-note: the source's subtitle says Fall 2023; the live title page's Fall 2025 is entered
@@ -23,3 +24,4 @@ subtitle-note: the source's subtitle says Fall 2023; the live title page's Fall 
 history:
 2026-12-01  added to the catalog from the live book (13 pages) and source at 1794294; html built 2025-10-14; status OK
 2026-12-08  checked: robots meta none; html built 2025-10-14; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

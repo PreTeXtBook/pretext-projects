@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://morrisqa.github.io/analysis-prep/frontmatter.html, 2026-12-08)
 licence-statement: explicit (reservation: the repository's README: "No license has been chosen yet, so all rights are reserved by the author.")
+css: theme CSS of PreTeXt, loads (https://morrisqa.github.io/analysis-prep/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (reservation stated)
 
 history:
 2026-12-01  added to the catalog from the live book (67 pages) and source at 4fc3e8e; html built 2026-10-06; status OK
 2026-12-08  checked: robots meta none; html built 2026-10-06; licence statement explicit; listed (reservation stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (reservation stated)

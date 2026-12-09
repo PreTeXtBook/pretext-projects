@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://florianbreuer.github.io/MATH1120/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the source's licence text is commented out; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://florianbreuer.github.io/MATH1120/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: the title page writes "Edited by: Florian Breuer" and names no other author
 
 history:
 2026-12-01  added to the catalog from the live book (26 pages) and source at eaf9194; html built 2026-08-18; status OK
 2026-12-08  checked: robots meta none; html built 2026-08-18; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

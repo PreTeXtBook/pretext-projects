@@ -16,9 +16,11 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://skiadas.github.io/dw-course-site/main.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: theme CSS of PreTeXt, loads (https://skiadas.github.io/dw-course-site/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: no author on the pages; the site is on skiadas.github.io, the account of his entries skiadas-IR, skiadas-OSCG and skiadas-RAN, so entered under him with the affiliation of those entries
 
 history:
 2026-12-02  added to the catalog from the live book (27 pages) and source at b7d3032; html built 2025-05-20; status OK
 2026-12-08  checked: robots meta none; html built 2025-05-20; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

@@ -16,8 +16,10 @@ document-id: pahlow-Math163Notes
 licence-as-read: none stated
 robots-meta: none (https://michael-f-pahlow.github.io/Math163/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://michael-f-pahlow.github.io/Math163/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (31 pages) and source at 6de587e; html built 2026-07-19; status OK
 2026-12-08  checked: robots meta none; html built 2026-07-19; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

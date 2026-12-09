@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon, "trademarked under" sic)
 robots-meta: not read (404)
 licence-statement: explicit (CC BY-SA 4.0)
+css: not read (no html address, 2026-12-09)
 listing: listed (licence stated)
 edition: 2020
 author-note: the colophon's website, a Montana State University Billings faculty page, refuses automated reading; the title page's email is used
@@ -23,3 +24,4 @@ author-note: the colophon's website, a Montana State University Billings faculty
 history:
 2026-12-01  added to the catalog from the live book (72 pages) and source at 8221aa8; html built 2021-08-23; status OK
 2026-12-08  checked: robots meta not read; html built 2021-08-23; licence statement explicit; listed (licence stated); the html address answered 404; dropped from the entry; status Source only
+2026-12-09  CSS checked: not read; listed (licence stated)

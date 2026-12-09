@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://petrabt.github.io/ENGS28Guide/ENGS-28-C-Programming-Guide.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: theme CSS of PreTeXt, loads (https://petrabt.github.io/ENGS28Guide/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: no author on the pages; the guide is on petrabt.github.io, the account of her entry bonferttaylor-IM, and serves ENGS 28, the course of her entry bonferttaylor-ES, so entered under her with the affiliation and link of those entries
 phase-note: two sections with ten subsections, last built 2025-06-26: a short finished supplement, not a stub
@@ -23,3 +24,4 @@ phase-note: two sections with ten subsections, last built 2025-06-26: a short fi
 history:
 2026-12-02  added to the catalog from the live book (13 pages) and source at 2fb3f77; html built 2025-06-26; status OK
 2026-12-08  checked: robots meta none; html built 2025-06-26; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

@@ -16,8 +16,10 @@ document-id: orcca
 licence: CC BY 4.0
 robots-meta: none (https://spot.pcc.edu/math/orcca/ed2/html/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY 4.0)
+css: CSS version 0.2 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.2/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2019-09-08; source at 466b462; status OK
 2026-12-08  checked: robots meta none; html built 2019-09-08; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.2 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

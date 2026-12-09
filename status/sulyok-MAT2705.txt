@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none on the page; the source keeps the template's colophon ("You"), not entered
 robots-meta: none (https://carasulyok.github.io/MAT2705-DEs-with-Linear-Algebra/syllabus/MAT2705-syllabus.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the source has only the template's licence for "You", which the book does not show; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://carasulyok.github.io/MAT2705-DEs-with-Linear-Algebra/syllabus/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 document-id-note: the source has the template's placeholder changeme
 author-note: the syllabus names the professor; the title page names none
@@ -24,3 +25,4 @@ source-note: the source's title misspells Algebra and gives Fall 2025; the live 
 history:
 2026-12-01  added to the catalog from the live book (2 pages) and source at 903075b; html built 2026-01-10; status OK
 2026-12-08  checked: robots meta none; html built 2026-01-10; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0)
 robots-meta: none (https://ds4e-org.github.io/onboardlearningprogressions/frontmatter.html, 2026-12-08)
 licence-statement: none (only the template's CC BY-SA 4.0, its copyright holder left as "You")
+css: theme CSS of PreTeXt, loads (https://ds4e-org.github.io/onboardlearningprogressions/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (template licence, holder not filled in)
 document-id-note: the source has the template's placeholder changeme
 copyright-note: the copyright line is the template's "2020-2024 You": no year
@@ -23,3 +24,4 @@ copyright-note: the copyright line is the template's "2020-2024 You": no year
 history:
 2026-12-02  added to the catalog from the live book (64 pages) and source at 1acaf7f; html built 2025-09-09; status OK
 2026-12-08  checked: robots meta none; html built 2025-09-09; licence statement none; unlisted (template licence, holder not filled in)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (template licence, holder not filled in)

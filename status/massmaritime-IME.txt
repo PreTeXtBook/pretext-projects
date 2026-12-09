@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://whaynes.github.io/IME/frontmatter.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the source's licence text is commented out)
+css: separate CSS files of PreTeXt (2024), loads (https://whaynes.github.io/IME/_static/pretext/css/pretext.css, 2026-12-09)
 listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (276 pages) and source at 04c777b; html built 2024-11-21; status OK
 2026-12-08  checked: robots meta none; html built 2024-11-21; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: separate CSS files of PreTeXt (2024), loads; unlisted (no licence stated)

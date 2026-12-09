@@ -12,6 +12,7 @@ document-id: unknown (no source)
 licence-as-read: GFDL 1.3 or any later version (colophon, ©2017–Present Charles F. Rocca Jr)
 robots-meta: none (https://sites.wcsu.edu/mbxml/OER_Linear_Alg/OER_Linear_Alg.html, 2026-12-08)
 licence-statement: explicit (GFDL 1.3)
+css: CSS version 0.2 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.2/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 read-note: read in Chrome on 2026-12-02: the server refuses automated reading (HTTP 403) but serves the book's pages when addressed directly
 kind-note: the introduction: "the backbone of a section of MAT 272 ... The primary text for the course is Linear Algebra by Jim Hefferon"
@@ -19,3 +20,4 @@ kind-note: the introduction: "the backbone of a section of MAT 272 ... The prima
 history:
 2026-12-02  added to the catalog from the live book (42 pages, read in Chrome); html built 2019-05-30; status OK
 2026-12-08  checked: robots meta none; html built 2019-05-30; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.2 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

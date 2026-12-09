@@ -16,8 +16,10 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://stevenclontz.github.io/exploring-math-technology/frontmatter.html, 2026-12-08)
 licence-statement: explicit (the repository's LICENSE file: MIT, 2021 Steven Clontz)
+css: CSS version 0.4 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.4/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-02  added to the catalog from the live book (36 pages) and source at dd35724; html built 2022-06-15; status OK
 2026-12-08  checked: robots meta none; html built 2022-06-15; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.4 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

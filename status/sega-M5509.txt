@@ -16,8 +16,10 @@ document-id: MATH 5509
 licence-as-read: CC BY-SA 4.0 (source; the template's 2020-2024 You, so no year; the live pages show no colophon)
 robots-meta: none (https://slianam-debug.github.io/learn3/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: theme CSS of PreTeXt, loads (https://slianam-debug.github.io/learn3/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (18 pages) and source at 93f9f3a; html built 2025-12-04; status OK
 2026-12-08  checked: robots meta none; html built 2025-12-04; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

@@ -16,6 +16,7 @@ document-id: javajavajava
 licence-as-read: CC BY 4.0 (the preface's link for the open licence; no year stated)
 robots-meta: none (https://runestone.academy/ns/books/published/javajavajava/, 2026-12-08)
 licence-statement: explicit (CC BY 4.0)
+css: theme CSS of PreTeXt, loads (https://runestone.academy/ns/books/published/javajavajava/_static/pretext/css/theme.css, 2026-12-09)
 listing: listed (licence stated)
 edition: 2024E
 source-note: found by name: RunestoneInteractive/javajavajava, document-id javajavajava matches the address
@@ -23,3 +24,4 @@ source-note: found by name: RunestoneInteractive/javajavajava, document-id javaj
 history:
 2026-12-01  added to the catalog from the live book (274 pages) and source at bb0a38d; html built date unknown; status OK
 2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; listed (licence stated)

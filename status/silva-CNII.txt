@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: none stated
 robots-meta: none (https://ldsufrpe.github.io/calculon2/, 2026-12-08)
 licence-statement: none (nothing stated in the book)
+css: theme CSS of PreTeXt, loads (https://ldsufrpe.github.io/calculon2/s6/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 site-note: the portal links six lessons at ldsufrpe.github.io/calculo (N1 to N5 and N10, Leon Silva and Deibsom Silva, 2023) and four at calculon2 (S6 to S9, Leon Silva and Lorena Brizza, 2026), each its own PreTeXt article; entered at the portal (decision 139)
 author-note: the portal names the department; authors from the lessons' title pages
@@ -23,3 +24,4 @@ author-note: the portal names the department; authors from the lessons' title pa
 history:
 2026-12-03  added to the catalog from the live book (5 pages) and source at 9aa09c6; html built 2026-06-16; status OK
 2026-12-08  checked: robots meta none; html built 2026-06-16; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)

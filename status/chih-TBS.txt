@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon, Edition 2020, 2020 Tien Chih)
 robots-meta: none (https://tienchih.github.io/tbil-stats/frontmatter-1.html, 2026-12-08)
 licence-statement: explicit (CC BY-SA 4.0)
+css: CSS version 0.4 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.4/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 edition: 2020
 author-note: as chih-FMT: the title page's email (decisions 93, 94)
@@ -23,3 +24,4 @@ author-note: as chih-FMT: the title page's email (decisions 93, 94)
 history:
 2026-12-01  added to the catalog from the live book (45 pages) and source at 7828998; html built 2023-05-10; status OK
 2026-12-08  checked: robots meta none; html built 2023-05-10; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.4 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

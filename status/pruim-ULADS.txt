@@ -16,6 +16,7 @@ document-id: none in the source
 licence-as-read: CC BY 4.0 (creativecommons.org/licenses/by/4.0)
 robots-meta: none (https://rpruim.github.io/ula-ds/frontmatter.html, 2026-12-08)
 licence-statement: explicit (CC BY 4.0)
+css: CSS version 0.7 of PreTeXt, from pretextbook.org, loads (https://pretextbook.org/css/0.7/pretext.css, 2026-12-09)
 listing: listed (licence stated)
 credits: derived from David Austin's Understanding Linear Algebra (austin-ula), as the colophon says
 phase-note: a subsection, "Fitting linear models with standard tools", reads "Coming soon."
@@ -23,3 +24,4 @@ phase-note: a subsection, "Fitting linear models with standard tools", reads "Co
 history:
 2026-12-02  added to the catalog from the live book (58 pages) and source at 51e3e19; html built 2023-11-26; status OK
 2026-12-08  checked: robots meta none; html built 2023-11-26; licence statement explicit; listed (licence stated)
+2026-12-09  CSS checked: CSS version 0.7 of PreTeXt, from pretextbook.org, loads; listed (licence stated)

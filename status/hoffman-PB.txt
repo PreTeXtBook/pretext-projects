@@ -16,9 +16,11 @@ document-id: pythonbasics
 licence-as-read: none stated
 robots-meta: none (https://bhoffman0.github.io/pythonBasics/pythonbasics.html, 2026-12-08)
 licence-statement: none (nothing stated in the book; the source's licence text is commented out; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+css: theme CSS of PreTeXt, loads (https://bhoffman0.github.io/pythonBasics/_static/pretext/css/theme.css, 2026-12-09)
 listing: unlisted (no licence stated)
 author-note: the front page: "developed by Beryl Hoffman at Elms College and Brian Candido at Springfield Technical Community College"; Beryl Hoffman as in hoffman-CSA
 
 history:
 2026-12-02  added to the catalog from the live book (15 pages) and source at d0eac01; html built 2025-08-13; status OK
 2026-12-08  checked: robots meta none; html built 2025-08-13; licence statement none; unlisted (no licence stated)
+2026-12-09  CSS checked: theme CSS of PreTeXt, loads; unlisted (no licence stated)
