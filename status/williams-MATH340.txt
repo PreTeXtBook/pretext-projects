@@ -3,7 +3,7 @@
 entry: williams-MATH340
 kind: course materials
 status: OK
-checked: 2026-12-03
+checked: 2026-12-08
 html: https://mathdwight.github.io/ODE/course/
 html-built: 2026-08-14
 html-pages-read: 171
@@ -13,8 +13,12 @@ source-commit: d2c92015200b6762d04e271b16034b8a30c22136
 source-commit-date: 2026-08-16
 source-main: source/main.ptx
 document-id: none in the source
-licence-as-read: none stated
+licence-as-read: CC BY-NC-SA 4.0 (the source's colophon and docinfo, the README and the LICENSE file; read 2026-12-08)
+robots-meta: none (https://mathdwight.github.io/ODE/course/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA 4.0: the source's colophon and docinfo, the README and the LICENSE file)
+listing: listed (licence stated)
 author-note: the title page reads "Dwight Anderson Williams II, PhD"
 
 history:
 2026-12-03  added to the catalog from the live book (171 pages) and source at d2c9201; html built 2026-08-14; status OK
+2026-12-08  checked: robots meta none; html built 2026-08-14; licence statement explicit; listed (licence stated); licence now CC BY-NC-SA 4.0 (the source's colophon and docinfo, the README and the LICENSE file)

@@ -3,13 +3,17 @@
 entry: vdG-myers-parikh-LAFF-On-PfHP
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://www.cs.utexas.edu/~flame/laff/pfhp/LAFF-On-PfHP.html
 html-built: 2021-11-25
 html-pages-read: 163
 source: none listed
 document-id: unknown (no source)
 licence: GFDL 1.2
+robots-meta: none (https://www.cs.utexas.edu/~flame/laff/pfhp/LAFF-On-PfHP.html, 2026-12-08)
+licence-statement: explicit (GFDL 1.2)
+listing: listed (licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2021-11-25; status OK
+2026-12-08  checked: robots meta none; html built 2021-11-25; licence statement explicit; listed (licence stated)

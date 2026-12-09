@@ -3,7 +3,7 @@
 entry: kuo-M342
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://lkk324437-jpg.github.io/MATH-342-Spring-2026/course/
 html-built: 2026-04-08
 html-pages-read: 13
@@ -14,7 +14,11 @@ source-commit-date: 2026-04-19
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://lkk324437-jpg.github.io/MATH-342-Spring-2026/course/root-1-2.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 author-note: named as instructor in the syllabus; the title page names nobody; published from another account (lkk324437-jpg)
 
 history:
 2026-12-01  added to the catalog from the live book (13 pages) and source at 95aae0e; html built 2026-04-08; status OK
+2026-12-08  checked: robots meta none; html built 2026-04-08; licence statement none; unlisted (no licence stated)

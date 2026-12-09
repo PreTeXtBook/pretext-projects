@@ -3,14 +3,18 @@
 entry: morris-COM
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://opentext.uleth.ca/Combinatorics/
 html-built: 2022-08-02
 html-pages-read: 115
 source: none found
 document-id: unknown (no source)
 licence-as-read: CC BY-NC-SA 2.0 (title page words and link)
+robots-meta: none (https://opentext.uleth.ca/Combinatorics/frontmatter-1.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA 2.0)
+listing: listed (licence stated)
 edition: Version 2.1 of July 2022
 
 history:
 2026-12-01  added to the catalog from the live book (115 pages); html built 2022-08-02; status OK
+2026-12-08  checked: robots meta none; html built 2022-08-02; licence statement explicit; listed (licence stated)

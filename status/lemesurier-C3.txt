@@ -3,14 +3,18 @@
 entry: lemesurier-C3
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://lemesurierb.people.charleston.edu/math221-notes-and-study-guide/
 html-built: 2025-04-28
 html-pages-read: 61
 source: none found
 document-id: unknown (no source)
 licence-as-read: CC BY-SA 4.0 (colophon, 1998-2025 Brenton LeMesurier, College of Charleston)
+robots-meta: none (https://lemesurierb.people.charleston.edu/math221-notes-and-study-guide/math221-notes-and-study-guide-frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 edition: Spring 2025
 
 history:
 2026-12-01  added to the catalog from the live book (61 pages); html built 2025-04-28; status OK
+2026-12-08  checked: robots meta none; html built 2025-04-28; licence statement explicit; listed (licence stated)

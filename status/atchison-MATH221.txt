@@ -3,7 +3,7 @@
 entry: atchison-MATH221
 kind: course materials
 status: OK
-checked: 2026-12-03
+checked: 2026-12-08
 html: https://batchison.github.io/MATH221_Spring2026/course/
 html-built: 2026-02-07
 html-pages-read: 7
@@ -14,7 +14,11 @@ source-commit-date: 2026-04-15
 source-main: source/main.ptx
 document-id: atchison_math221_S26
 licence-as-read: none stated
+robots-meta: none (https://batchison.github.io/MATH221_Spring2026/course/MATH221_S26.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 author-note: no author on the title page; the syllabus names Benjamin Atchison (catalog form Ben Atchison)
 
 history:
 2026-12-03  added to the catalog from the live book (7 pages) and source at aa04702; html built 2026-02-07; status OK
+2026-12-08  checked: robots meta none; html built 2026-02-07; licence statement none; unlisted (no licence stated)

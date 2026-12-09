@@ -3,7 +3,7 @@
 entry: hoang-STDMCS
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://hoanganhduc.github.io/dm-concepts-vi/
 html-built: 2026-06-29
 html-pages-read: 36
@@ -14,8 +14,12 @@ source-commit-date: 2026-06-29
 source-main: source/main.ptx
 document-id: thuat-ngu-toan-roi-rac
 licence-as-read: CC BY-NC-SA 4.0 (colophon, in Vietnamese)
+robots-meta: none (https://hoanganhduc.github.io/dm-concepts-vi/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA 4.0)
+listing: listed (licence stated)
 affiliation-note: the title page gives Trường Đại học Khoa học Tự nhiên, ĐHQGHN
 name-note: entry name from the English part of the subtitle, Selected Terms in Discrete Mathematics and Computer Science
 
 history:
 2026-12-01  added to the catalog from the live book (36 pages) and source at 662d805; html built 2026-06-29; status OK
+2026-12-08  checked: robots meta none; html built 2026-06-29; licence statement explicit; listed (licence stated)

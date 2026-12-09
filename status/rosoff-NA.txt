@@ -3,7 +3,7 @@
 entry: rosoff-NA
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://daverosoff.github.io/cn160/
 html-built: 2024-01-24
 html-pages-read: 20
@@ -14,8 +14,12 @@ source-commit-date: 2025-12-10
 source-main: source/main.ptx
 document-id: dwrcn160
 licence-as-read: CC BY-SA 4.0 (colophon, 2024 David W. Rosoff)
+robots-meta: none (https://daverosoff.github.io/cn160/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 author-note: the title page writes "Dave Rosoff"; the colophon and his other entry "David W. Rosoff"
 course-note: cn160 only in the address (decision 55)
 
 history:
 2026-12-01  added to the catalog from the live book (20 pages) and source at f49fd92; html built 2024-01-24; status OK
+2026-12-08  checked: robots meta none; html built 2024-01-24; licence statement explicit; listed (licence stated)

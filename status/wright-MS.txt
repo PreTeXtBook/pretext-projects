@@ -3,7 +3,7 @@
 entry: wright-MS
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://ohsewright.github.io/MathInSociety/
 html-built: 2026-08-31
 html-pages-read: 58
@@ -14,7 +14,11 @@ source-commit-date: 2026-08-31
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon, 2026 Sarah Wright)
+robots-meta: none (https://ohsewright.github.io/MathInSociety/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 credits: an expansion of Mathematics in Society, compiled by Nermin Bayazit, Catherine Buell and Ben Levy in 2018 (colophon)
 
 history:
 2026-12-01  added to the catalog from the live book (58 pages) and source at bdb2ad8; html built 2026-08-31; status OK
+2026-12-08  checked: robots meta none; html built 2026-08-31; licence statement explicit; listed (licence stated)

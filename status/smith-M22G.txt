@@ -3,7 +3,7 @@
 entry: smith-M22G
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://michael-f-pahlow.github.io/Math-22-GRC/
 html-built: 2026-08-21
 html-pages-read: 86
@@ -14,7 +14,11 @@ source-commit-date: 2026-08-21
 source-main: source/main.ptx
 document-id: math22guide
 licence-as-read: none stated
+robots-meta: none (https://michael-f-pahlow.github.io/Math-22-GRC/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 credits: Michael Pahlow, editor (title page)
 
 history:
 2026-12-01  added to the catalog from the live book (86 pages) and source at 019a1dd; html built 2026-08-21; status OK
+2026-12-08  checked: robots meta none; html built 2026-08-21; licence statement none; unlisted (no licence stated)

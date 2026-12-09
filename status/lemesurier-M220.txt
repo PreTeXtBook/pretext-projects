@@ -3,14 +3,18 @@
 entry: lemesurier-M220
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://lemesurierb.people.charleston.edu/math220-notes/
 html-built: 2023-12-19
 html-pages-read: 70
 source: none found
 document-id: unknown (no source)
 licence-as-read: CC BY-SA 4.0 (colophon, 1998-2023 Brenton LeMesurier, College of Charleston)
+robots-meta: none (https://lemesurierb.people.charleston.edu/math220-notes/frontmatter-1.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 edition: Spring 2023
 
 history:
 2026-12-01  added to the catalog from the live book (70 pages); html built 2023-12-19; status OK
+2026-12-08  checked: robots meta none; html built 2023-12-19; licence statement explicit; listed (licence stated)

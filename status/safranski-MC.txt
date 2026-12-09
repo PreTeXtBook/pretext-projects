@@ -3,14 +3,18 @@
 entry: safranski-MC
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://runestone.academy/ns/books/published/matrixcalculations/
 html-built: unknown
 html-pages-read: 26
 source: none found
 document-id: unknown (no source)
 licence-as-read: CC BY-SA 4.0 (colophon)
+robots-meta: none (https://runestone.academy/ns/books/published/matrixcalculations/, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 credits: builds on Gregory Hartman's Fundamentals of Matrix Algebra and David Austin's Understanding Linear Algebra (preface)
 
 history:
 2026-12-01  added to the catalog from the live book (26 pages); html built date unknown; status OK
+2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)

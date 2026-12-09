@@ -3,7 +3,7 @@
 entry: regan-M305
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://reganmargaret1.github.io/MTH305/course/
 html-built: 2026-11-12
 html-pages-read: 58
@@ -14,7 +14,11 @@ source-commit-date: 2026-11-19
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://reganmargaret1.github.io/MTH305/course/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 author-note: the title page writes "Dr. Maggie"; the syllabus writes "Prof. Regan" and "Dr./Prof. Maggie"
 
 history:
 2026-12-01  added to the catalog from the live book (58 pages) and source at 7f68e93; html built 2026-11-12; status OK
+2026-12-08  checked: robots meta none; html built 2026-11-12; licence statement none; unlisted (no licence stated)

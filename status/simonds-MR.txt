@@ -3,14 +3,18 @@
 entry: simonds-MR
 kind: book
 status: Archived
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://web.archive.org/web/20260911184033/https://spot.pcc.edu/slc/mathresources/output/html/
 html-built: 2021-04-26
 html-pages-read: front matter only
 source: none listed
 document-id: unknown (no source)
 licence: CC BY 4.0
+robots-meta: none (https://web.archive.org/web/20260911184033/https://spot.pcc.edu/slc/mathresources/output/html/, 2026-12-08)
+licence-statement: explicit (CC BY 4.0)
+listing: listed (licence stated)
 features-note: features not evaluated in pull request #76 (the archived copy was read after it)
 
 history:
 2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2021-04-26; status Archived
+2026-12-08  checked: robots meta none; html built 2021-04-26; licence statement explicit; listed (licence stated)

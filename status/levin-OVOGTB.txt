@@ -3,13 +3,17 @@
 entry: levin-OVOGTB
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://math.oscarlevin.com/math795-fall20/
 html-built: 2020-12-09
 html-pages-read: 33
 source: none found
 document-id: unknown (no source)
 licence-as-read: CC BY-SA 4.0 (colophon, 2020 Oscar Levin)
+robots-meta: none (https://math.oscarlevin.com/math795-fall20/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (33 pages); html built 2020-12-09; status OK
+2026-12-08  checked: robots meta none; html built 2020-12-09; licence statement explicit; listed (licence stated)

@@ -3,13 +3,17 @@
 entry: keller-LA
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: http://math.mitchkeller.phd/linear-algebra/
 html-built: 2024-07-17
 html-pages-read: 36
 source: none found
 document-id: unknown (no source)
 licence-as-read: CC BY-SA 4.0 (colophon, 2022- Mitchel T. Keller and Nicholas Long)
+robots-meta: none (http://math.mitchkeller.phd/linear-algebra/meta_frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (36 pages); html built 2024-07-17; status OK
+2026-12-08  checked: robots meta none; html built 2024-07-17; licence statement explicit; listed (licence stated)

@@ -3,14 +3,18 @@
 entry: wakefield-CC
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://mathbooks.unl.edu/Calculus/
 html-built: 2024-10-18
 html-pages-read: 86
 source: none found
 document-id: unknown (no source)
 licence-as-read: CC BY-SA 4.0 (colophon)
+robots-meta: none (https://mathbooks.unl.edu/Calculus/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 credits: based upon Active Calculus by Matthew Boelkins (founding author), with David Austin and Steven Schlicker as contributing authors
 
 history:
 2026-12-01  added to the catalog from the live book (86 pages); html built 2024-10-18; status OK
+2026-12-08  checked: robots meta none; html built 2024-10-18; licence statement explicit; listed (licence stated)

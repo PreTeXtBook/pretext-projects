@@ -3,9 +3,9 @@
 entry: wells-CAL
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://wellsc.github.io/201course/course/
-html-built: 2026-12-01
+html-built: 2026-12-07
 html-pages-read: 91
 source: https://github.com/wellsc/201course
 source-branch: main
@@ -14,6 +14,10 @@ source-commit-date: 2026-12-01
 source-main: source/course.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://wellsc.github.io/201course/course/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (91 pages) and source at 453bbad; html built 2026-12-01; status OK
+2026-12-08  checked: robots meta none; html built 2026-12-07; licence statement none; unlisted (no licence stated)

@@ -3,14 +3,18 @@
 entry: miller-UERA
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://guide.runestone.academy/
 html-built: 2026-09-19
 html-pages-read: 54
 source: none found
 document-id: unknown (no source)
 licence-as-read: none stated (the GFDL is mentioned only in the history of the project)
+robots-meta: none (https://guide.runestone.academy/InstructorGuide.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 name-note: the title page writes "Brad Miller, PhD. Professor Emeritus Luther College"; entered as Bradley N. Miller, as in his other entries
 
 history:
 2026-12-02  added to the catalog from the live book (54 pages); html built 2026-09-19; status OK
+2026-12-08  checked: robots meta none; html built 2026-09-19; licence statement none; unlisted (no licence stated)

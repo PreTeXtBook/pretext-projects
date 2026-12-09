@@ -3,7 +3,7 @@
 entry: hardin-MA201
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://jasonahardin.github.io/MA-201-CalculusII-Summer2026/course/
 html-built: 2026-05-15
 html-pages-read: 5
@@ -14,6 +14,10 @@ source-commit-date: 2026-05-15
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://jasonahardin.github.io/MA-201-CalculusII-Summer2026/course/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (5 pages) and source at ec0459b; html built 2026-05-15; status OK
+2026-12-08  checked: robots meta none; html built 2026-05-15; licence statement none; unlisted (no licence stated)

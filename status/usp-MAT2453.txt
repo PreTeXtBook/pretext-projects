@@ -3,15 +3,19 @@
 entry: usp-MAT2453
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://users.ime.usp.br/~lymber/teaching/2453-gabaritos/
 html-built: 2024-04-25
 html-pages-read: 19
 source: none found
 document-id: unknown (no source)
 licence-as-read: CC BY-NC-SA 4.0 (ficha técnica, 2023 Alexandre Lymberopoulos)
+robots-meta: none (https://users.ime.usp.br/~lymber/teaching/2453-gabaritos/meta_frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA 4.0)
+listing: listed (licence stated)
 credits: compiled by Alexandre Lymberopoulos (ficha técnica)
 author-note: the title page names the course's teaching teams
 
 history:
 2026-12-01  added to the catalog from the live book (19 pages); html built 2024-04-25; status OK
+2026-12-08  checked: robots meta none; html built 2024-04-25; licence statement explicit; listed (licence stated)

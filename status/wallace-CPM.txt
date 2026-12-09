@@ -3,7 +3,7 @@
 entry: wallace-CPM
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://utrgv-smss.github.io/collegeprepmath/
 html-built: 2025-09-05
 html-pages-read: 91
@@ -14,8 +14,12 @@ source-commit-date: 2025-09-05
 source-main: source/main.ptx
 document-id: College Preparatory Mathematics for Texas HB5
 licence-as-read: CC BY-SA 4.0 (colophon, 2020-2023 Andras Balogh; repository created 2023, so no year: decision 86)
+robots-meta: none (https://utrgv-smss.github.io/collegeprepmath/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 credits: the HTML version is edited by Andras Balogh (title page)
 author-note: the source lists the PDF link as an author; left out
 
 history:
 2026-12-01  added to the catalog from the live book (91 pages) and source at 73aa448; html built 2025-09-05; status OK
+2026-12-08  checked: robots meta none; html built 2025-09-05; licence statement explicit; listed (licence stated)

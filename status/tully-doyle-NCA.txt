@@ -3,7 +3,7 @@
 entry: tully-doyle-NCA
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://rtullydo.github.io/complex-analysis-411-notes/
 html-built: 2023-05-30
 html-pages-read: 21
@@ -14,7 +14,11 @@ source-commit-date: 2023-05-30
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://rtullydo.github.io/complex-analysis-411-notes/frontmatter-1.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 course-note: the address names a course (complex-analysis-411); no page does (decision 55)
 
 history:
 2026-12-01  added to the catalog from the live book (21 pages) and source at c2ca06b; html built 2023-05-30; status OK
+2026-12-08  checked: robots meta none; html built 2023-05-30; licence statement none; unlisted (no licence stated)

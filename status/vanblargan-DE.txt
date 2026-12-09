@@ -3,7 +3,7 @@
 entry: vanblargan-DE
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://cgvanblargan.github.io/math250/
 html-built: 2026-10-02
 html-pages-read: 146
@@ -14,6 +14,10 @@ source-commit-date: 2026-10-02
 source-main: source/main.ptx
 document-id: vanblargan-de-math250
 licence-as-read: none stated (colophon, 2026 Caroline VanBlargan)
+robots-meta: none (https://cgvanblargan.github.io/math250/frontmatter.html, 2026-12-08)
+licence-statement: none (copyright line only)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (146 pages) and source at 7f35a8a; html built 2026-10-02; status OK
+2026-12-08  checked: robots meta none; html built 2026-10-02; licence statement none; unlisted (no licence stated)

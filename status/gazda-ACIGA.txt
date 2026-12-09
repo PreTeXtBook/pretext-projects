@@ -3,9 +3,9 @@
 entry: gazda-ACIGA
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://quentingazda.github.io/Algebre-commutative/
-html-built: 2026-12-01
+html-built: 2026-12-08
 html-pages-read: 17
 source: https://github.com/quentingazda/Algebre-commutative
 source-branch: main
@@ -14,7 +14,11 @@ source-commit-date: 2026-12-01
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://quentingazda.github.io/Algebre-commutative/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 credits: the course is Jean-François Dat's (preface)
 
 history:
 2026-12-01  added to the catalog from the live book (17 pages) and source at a9fade0; html built 2026-12-01; status OK
+2026-12-08  checked: robots meta none; html built 2026-12-08; licence statement none; unlisted (no licence stated)

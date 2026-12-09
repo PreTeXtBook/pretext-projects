@@ -3,9 +3,9 @@
 entry: parker-M122
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://dbparker47.github.io/math-122/course/
-html-built: 2026-11-02
+html-built: 2026-12-05
 html-pages-read: 115
 source: https://github.com/dbparker47/math-122
 source-branch: main
@@ -14,7 +14,11 @@ source-commit-date: 2026-11-02
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://dbparker47.github.io/math-122/course/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 author-note: the title page writes "Instructor: Darren Parker"
 
 history:
 2026-12-01  added to the catalog from the live book (115 pages) and source at 2896b17; html built 2026-11-02; status OK
+2026-12-08  checked: robots meta none; html built 2026-12-05; licence statement none; unlisted (no licence stated)

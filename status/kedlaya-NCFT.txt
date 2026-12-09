@@ -3,13 +3,17 @@
 entry: kedlaya-NCFT
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://kskedlaya.org/cft/
 html-built: 2025-12-18
 html-pages-read: 48
 source: none found
 document-id: unknown (no source)
 licence-as-read: none stated on any page
+robots-meta: none (https://kskedlaya.org/cft/root-1-2-2.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (48 pages); html built 2025-12-18; status OK
+2026-12-08  checked: robots meta none; html built 2025-12-18; licence statement none; unlisted (no licence stated)

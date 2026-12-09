@@ -3,7 +3,7 @@
 entry: msoe-CPW
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://bryhtan.github.io/MSOE-Calculus/
 html-built: 2025-02-25
 html-pages-read: 84
@@ -14,9 +14,13 @@ source-commit-date: 2025-02-25
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://bryhtan.github.io/MSOE-Calculus/jumpstart.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the source's licence text is commented out)
+listing: unlisted (no licence stated)
 title-note: the title page spells it "Preperation"; corrected
 phase-note: the first chapter is a "Testing Space"
 author-note: the title page names the school and no person
 
 history:
 2026-12-02  added to the catalog from the live book (84 pages) and source at 2d3e852; html built 2025-02-25; status OK
+2026-12-08  checked: robots meta none; html built 2025-02-25; licence statement none; unlisted (no licence stated)

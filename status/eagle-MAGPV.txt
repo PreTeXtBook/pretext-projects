@@ -3,13 +3,17 @@
 entry: eagle-MAGPV
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://web.uvic.ca/~eaglec/Math110/
-html-built: 2022-09-21
+html-built: 2024-09-02
 html-pages-read: 34
 source: none found
 document-id: unknown (no source)
 licence-as-read: the colophon says Creative Commons BY-SA-NC with no version and no link; entered as BY-NC-SA with no version
+robots-meta: none (https://web.uvic.ca/~eaglec/Math110/frontmatter-1.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA)
+listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (34 pages); html built 2022-09-21; status OK
+2026-12-08  checked: robots meta none; html built 2024-09-02; licence statement explicit; listed (licence stated)

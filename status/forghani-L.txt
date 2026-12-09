@@ -3,7 +3,7 @@
 entry: forghani-L
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://entropy-rw.github.io/MATH103-Logic/
 html-built: 2026-03-25
 html-pages-read: 8
@@ -14,7 +14,11 @@ source-commit-date: 2026-03-25
 source-main: source/main.ptx
 document-id: authorslastnamelowercase-ShortTitleCamelCase
 licence-as-read: none stated
+robots-meta: none (https://entropy-rw.github.io/MATH103-Logic/math103-logic-3.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 author-note: named in the source; the built title page names nobody
 
 history:
 2026-12-01  added to the catalog from the live book (8 pages) and source at 9e5f077; html built 2026-03-25; status OK
+2026-12-08  checked: robots meta none; html built 2026-03-25; licence statement none; unlisted (no licence stated)

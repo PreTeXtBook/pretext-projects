@@ -3,7 +3,7 @@
 entry: nierintz-CPSY975
 kind: course materials
 status: OK
-checked: 2026-12-03
+checked: 2026-12-08
 html: https://jnierintz.github.io/Practicum-Syllabus/course/
 html-built: 2026-04-21
 html-pages-read: 10
@@ -14,8 +14,12 @@ source-commit-date: 2026-04-21
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://jnierintz.github.io/Practicum-Syllabus/course/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 author-note: the title page reads "Jodie Nierintz, LMFT"
 title-note: the title page's title is "Framingham State University Department of Graduate and Continuing Education", the subtitle "CPSY.975.C01 - Mental Health Counseling Practicum Fall 2026"; the course is the entry's title
 
 history:
 2026-12-03  added to the catalog from the live book (10 pages) and source at 1bfd2e7; html built 2026-04-21; status OK
+2026-12-08  checked: robots meta none; html built 2026-04-21; licence statement none; unlisted (no licence stated)

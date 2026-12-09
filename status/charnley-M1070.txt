@@ -3,9 +3,9 @@
 entry: charnley-M1070
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://mpcharnley.github.io/MAT1070-F26-CourseBook/blank/
-html-built: 2026-12-01
+html-built: 2026-12-07
 html-pages-read: 36
 source: https://github.com/mpcharnley/MAT1070-F26-CourseBook
 source-branch: main
@@ -14,6 +14,10 @@ source-commit-date: 2026-12-01
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://mpcharnley.github.io/MAT1070-F26-CourseBook/blank/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (36 pages) and source at 63ad645; html built 2026-12-01; status OK
+2026-12-08  checked: robots meta none; html built 2026-12-07; licence statement none; unlisted (no licence stated)

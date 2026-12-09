@@ -3,15 +3,19 @@
 entry: runestone-WCS
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://runestone.academy/ns/books/published/welcomecs2/
 html-built: unknown
 html-pages-read: 336
 source: none found
 document-id: unknown (no source)
 licence-as-read: none stated (the Creative Commons links are credits for material from other books)
+robots-meta: none (https://runestone.academy/ns/books/published/welcomecs2/, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 author-note: no author named on the pages or in the source; entered without one (Rob, 2026-12-02)
 name-note: named for Runestone Academy, which publishes it
 
 history:
 2026-12-02  added to the catalog from the live book (336 pages); html built date unknown; status OK
+2026-12-08  checked: robots meta none; html built unknown; licence statement none; unlisted (no licence stated)

@@ -3,13 +3,17 @@
 entry: wheeler-MA40203
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://www.mileshwheeler.com/ma40203/
 html-built: 2025-05-09
 html-pages-read: 73
 source: none found
 document-id: unknown (no source)
 licence-as-read: none stated
+robots-meta: none (https://www.mileshwheeler.com/ma40203/notes.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (73 pages); html built 2025-05-09; status OK
+2026-12-08  checked: robots meta none; html built 2025-05-09; licence statement none; unlisted (no licence stated)

@@ -3,7 +3,7 @@
 entry: maccombs-C1
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://maccomb1.github.io/MSU-MTH132/
 html-built: 2026-02-20
 html-pages-read: 50
@@ -14,8 +14,12 @@ source-commit-date: 2026-02-24
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://maccomb1.github.io/MSU-MTH132/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the source's licence text is commented out; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 document-id-note: the source has the template's placeholder changeme
 credits: Peter Magyar, contributing author (title page)
 
 history:
 2026-12-01  added to the catalog from the live book (50 pages) and source at 9d5ed6e; html built 2026-02-20; status OK
+2026-12-08  checked: robots meta none; html built 2026-02-20; licence statement none; unlisted (no licence stated)

@@ -3,16 +3,20 @@
 entry: jungic-IRT
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://opentext.uleth.ca/Ramsey/
 html-built: 2020-08-25
 html-pages-read: 42
 source: none found
 document-id: unknown (no source)
 licence-as-read: CC BY-NC-SA 4.0 (colophon)
+robots-meta: none (https://opentext.uleth.ca/Ramsey/frontmatter-1.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA 4.0)
+listing: listed (licence stated)
 edition: Second Edition
 name-note: Veselin Jungić, as the home page https://www.sfu.ca/~vjungic/ and the Small Number guide (jungic-ASNCR) write it
 
 history:
 2026-12-01  added to the catalog from the live book (42 pages); html built 2020-08-25; status OK
 2026-12-02  Veselin Jungić's name written with its accent, as on the home page
+2026-12-08  checked: robots meta none; html built 2020-08-25; licence statement explicit; listed (licence stated)

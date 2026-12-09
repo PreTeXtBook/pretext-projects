@@ -3,7 +3,7 @@
 entry: braun-MA261
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://braunmath.github.io/MA261/
 html-built: 2026-05-02
 html-pages-read: 43
@@ -14,7 +14,11 @@ source-commit-date: 2026-05-02
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://braunmath.github.io/MA261/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 document-id-note: the source has the template's placeholder changeme
 
 history:
 2026-12-01  added to the catalog from the live book (43 pages) and source at dc7b294; html built 2026-05-02; status OK
+2026-12-08  checked: robots meta none; html built 2026-05-02; licence statement none; unlisted (no licence stated)

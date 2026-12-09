@@ -3,7 +3,7 @@
 entry: geisler-LAN
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://camerongeisler.github.io/linear-algebra/output/html/
 html-built: 2023-02-04
 html-pages-read: 42
@@ -14,8 +14,12 @@ source-commit-date: 2023-03-01
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://camerongeisler.github.io/linear-algebra/output/html/book.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 author-note: no author on the pages; the notes are on camerongeisler.github.io, the account of his entries geisler-C and geisler-AP, so entered under him
 phase-note: a chapter titled Misc, last built 2023-02-04
 
 history:
 2026-12-02  added to the catalog from the live book (42 pages) and source at 9c5a3a9; html built 2023-02-04; status OK
+2026-12-08  checked: robots meta none; html built 2023-02-04; licence statement none; unlisted (no licence stated)

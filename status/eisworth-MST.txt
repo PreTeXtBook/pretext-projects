@@ -3,7 +3,7 @@
 entry: eisworth-MST
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://toddeisworth.github.io/Forcing-Notes/
 html-built: 2024-01-13
 html-pages-read: 13
@@ -14,8 +14,12 @@ source-commit-date: 2024-02-09
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon; copyright line left as the template's 2020-2023 You, so no year recorded)
+robots-meta: none (https://toddeisworth.github.io/Forcing-Notes/frontmatter.html, 2026-12-08)
+licence-statement: none (only the template's CC BY-SA 4.0, its copyright holder left as "You")
+listing: unlisted (template licence, holder not filled in)
 document-id-note: the source has the template's placeholder changeme
 phase-note: two chapters and seven sections, last built 2024-01
 
 history:
 2026-12-01  added to the catalog from the live book (13 pages) and source at ba44a20; html built 2024-01-13; status OK
+2026-12-08  checked: robots meta none; html built 2024-01-13; licence statement none; unlisted (template licence, holder not filled in)

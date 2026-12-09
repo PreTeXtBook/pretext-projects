@@ -3,14 +3,18 @@
 entry: oldroyd-ALLN
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://j-oldroyd.github.io/wvwc-applied-linear-algebra/output/html/
 html-built: 2024-04-17
 html-pages-read: 38
 source: none found
 document-id: unknown (no source)
 licence-as-read: GFDL 1.2 or any later version (colophon, 2017-2022 Jesse Oldroyd)
+robots-meta: none (https://j-oldroyd.github.io/wvwc-applied-linear-algebra/output/html/wvwc-applied-linear-algebra.html, 2026-12-08)
+licence-statement: explicit (GFDL 1.2)
+listing: listed (licence stated)
 note: the colophon's edition and website are those of the author's Advanced Engineering Mathematics notes, not entered
 
 history:
 2026-12-01  added to the catalog from the live book (38 pages); html built 2024-04-17; status OK
+2026-12-08  checked: robots meta none; html built 2024-04-17; licence statement explicit; listed (licence stated)

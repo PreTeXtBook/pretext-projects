@@ -3,15 +3,19 @@
 entry: runestone-PSADSC
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html-built: unknown
 html-pages-read: 179
 source: https://github.com/RunestoneInteractive/cppds
 document-id: unknown (no source)
-licence-as-read: none stated
+licence-as-read: CC BY-NC-SA 4.0 (the repository's LICENSE.txt and README; read 2026-12-08)
+robots-meta: not read (no html address)
+licence-statement: explicit (CC BY-NC-SA 4.0: the repository's LICENSE.txt and README)
+listing: listed (licence stated)
 author-note: no author named on the pages or in the source; entered without one (Rob, 2026-12-02)
 name-note: named for Runestone Academy, which publishes it; the C++ edition of the book whose Java, Kotlin and Python editions are miller-PSADSJ, -PSADSK and -PSADSP
 source-note: RunestoneInteractive/cppds, found by name
 
 history:
 2026-12-02  added to the catalog from the live book (179 pages); html built date unknown; status OK
+2026-12-08  checked: robots meta not read; html built unknown; licence statement explicit; listed (licence stated); licence now CC BY-NC-SA 4.0 (the repository's LICENSE.txt and README)

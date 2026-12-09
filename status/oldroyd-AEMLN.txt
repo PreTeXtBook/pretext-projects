@@ -3,14 +3,18 @@
 entry: oldroyd-AEMLN
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://j-oldroyd.github.io/wvwc-advanced-engineering-math/output/html/
 html-built: 2023-01-24
 html-pages-read: 39
 source: none found
 document-id: unknown (no source)
 licence-as-read: GFDL 1.2 or any later version (colophon, 2017-2022 Jesse Oldroyd)
+robots-meta: none (https://j-oldroyd.github.io/wvwc-advanced-engineering-math/output/html/wvwc-advanced-engineering-math.html, 2026-12-08)
+licence-statement: explicit (GFDL 1.2)
+listing: listed (licence stated)
 edition: Annual Edition 2022
 
 history:
 2026-12-01  added to the catalog from the live book (39 pages); html built 2023-01-24; status OK
+2026-12-08  checked: robots meta none; html built 2023-01-24; licence statement explicit; listed (licence stated)

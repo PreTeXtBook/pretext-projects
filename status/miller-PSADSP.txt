@@ -3,14 +3,18 @@
 entry: miller-PSADSP
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://runestone.academy/ns/books/published/pswadsup/
 html-built: unknown
 html-pages-read: 147
 source: none found
 document-id: unknown (no source)
 licence-as-read: none stated: the colophon gives only ©2023 Franklin Beedle & Associates
+robots-meta: none (https://runestone.academy/ns/books/published/pswadsup/, 2026-12-08)
+licence-statement: none (copyright line only)
+listing: unlisted (no licence stated)
 source-note: yasinovskyy/pythonds3 holds no PreTeXt source
 
 history:
 2026-12-01  added to the catalog from the live book (147 pages); html built date unknown; status OK
+2026-12-08  checked: robots meta none; html built unknown; licence statement none; unlisted (no licence stated)

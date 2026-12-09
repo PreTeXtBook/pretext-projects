@@ -3,13 +3,17 @@
 entry: giol-CA
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://juliengiol.github.io/ca/
 html-built: 2021-02-25
 html-pages-read: 40
 source: none found
 document-id: unknown (no source)
 licence-as-read: none stated on any page
+robots-meta: none (https://juliengiol.github.io/ca/accueil.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (40 pages); html built 2021-02-25; status OK
+2026-12-08  checked: robots meta none; html built 2021-02-25; licence statement none; unlisted (no licence stated)

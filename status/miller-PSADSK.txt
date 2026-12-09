@@ -3,7 +3,7 @@
 entry: miller-PSADSK
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://runestone.academy/ns/books/published/kotlinds/
 html-built: unknown
 html-pages-read: 180
@@ -14,6 +14,10 @@ source-commit-date: 2026-09-22
 source-main: source/main.ptx
 document-id: kotlinds
 licence-as-read: CC BY-NC-SA 4.0 (colophon)
+robots-meta: none (https://runestone.academy/ns/books/published/kotlinds/, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA 4.0)
+listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (180 pages) and source at d505558; html built date unknown; status OK
+2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)

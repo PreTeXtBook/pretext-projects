@@ -3,7 +3,7 @@
 entry: clontz-WMD
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://openmathbooks.org/what-do-mathematicians-do/
 html-built: 2025-06-23
 html-pages-read: 30
@@ -14,9 +14,13 @@ source-commit-date: 2025-07-23
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon)
+robots-meta: none (https://openmathbooks.org/what-do-mathematicians-do/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 document-id-note: the source has the template's placeholder changeme
 source-note: found by name: openmathbooks/what-do-mathematicians-do; its document-id is the template's changeme, accepted because its title, authors and copyright line match
 credits: grew from John Estes's Onboarding to Mathematics (https://johnestesmath.github.io/onboard/, 2024), whose chapters it shares
 
 history:
 2026-12-01  added to the catalog from the live book (30 pages) and source at 9d7755b; html built 2025-06-23; status OK
+2026-12-08  checked: robots meta none; html built 2025-06-23; licence statement explicit; listed (licence stated)

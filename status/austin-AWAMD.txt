@@ -3,14 +3,19 @@
 entry: austin-AWAMD
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://githubraw.com/zorkow/pretext/w4a2023/w4a2023/
 html-built: 2023-03-06
 html-pages-read: 10
 source: none found
 document-id: unknown (no source)
 licence-as-read: none stated
+robots-meta: none (https://githubraw.com/zorkow/pretext/w4a2023/w4a2023/frontmatter-1.html, 2026-12-08)
+robots-header: none, none (HTTP header from https://githubraw.com/zorkow/pretext/w4a2023/w4a2023/frontmatter-1.html, 2026-12-08; not acted on)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 host-note: served through githubraw.com from the w4a2023 branch of github.com/zorkow/pretext
 
 history:
 2026-12-02  added to the catalog from the live book (10 pages); html built 2023-03-06; status OK
+2026-12-08  checked: robots meta none; html built 2023-03-06; licence statement none; unlisted (no licence stated)

@@ -3,7 +3,7 @@
 entry: allen-FCIII
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://blue17echo1.github.io/pretext/
 html-built: 2025-06-15
 html-pages-read: 14
@@ -14,7 +14,11 @@ source-commit-date: 2025-06-15
 source-main: source/main.ptx
 document-id: frcccalciii
 licence-as-read: CC BY-SA 4.0 (colophon; the template's 2020-2024 You, so no year)
+robots-meta: none (https://blue17echo1.github.io/pretext/frontmatter.html, 2026-12-08)
+licence-statement: none (only the template's CC BY-SA 4.0, its copyright holder left as "You")
+listing: unlisted (template licence, holder not filled in)
 author-note: the title page misspells Community
 
 history:
 2026-12-01  added to the catalog from the live book (14 pages) and source at 196d45b; html built 2025-06-15; status OK
+2026-12-08  checked: robots meta none; html built 2025-06-15; licence statement none; unlisted (template licence, holder not filled in)

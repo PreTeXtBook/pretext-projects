@@ -3,14 +3,18 @@
 entry: levin-PFI
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://pfi.mathtech.org/tutorial/
 html-built: 2026-08-06
 html-pages-read: 51
 source: none found
 document-id: unknown (no source)
 licence-as-read: CC BY-SA 4.0 (back matter link)
+robots-meta: none (https://pfi.mathtech.org/tutorial/meta-frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 phase-note: three sections read "Coming soon."
 
 history:
 2026-12-02  added to the catalog from the live book (51 pages); html built 2026-08-06; status OK
+2026-12-08  checked: robots meta none; html built 2026-08-06; licence statement explicit; listed (licence stated)

@@ -3,16 +3,20 @@
 entry: judson-CDE
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://mathbooks.unl.edu/DifferentialEquations/
 html-built: 2024-09-10
 html-pages-read: 74
 source: none found
 document-id: unknown (no source)
 licence-as-read: GFDL 1.2 or any later version (colophon, 2019-2022 Thomas W. Judson)
+robots-meta: none (https://mathbooks.unl.edu/DifferentialEquations/frontmatter.html, 2026-12-08)
+licence-statement: explicit (GFDL 1.2)
+listing: listed (licence stated)
 edition: Preliminary Edition
 source-note: the source found, twjudson/odeproject-public, is the original book's; this adaptation's source was not found
 credits: adapted from Thomas W. Judson's The Ordinary Differential Equations Project (preface)
 
 history:
 2026-12-01  added to the catalog from the live book (74 pages); html built 2024-09-10; status OK
+2026-12-08  checked: robots meta none; html built 2024-09-10; licence statement explicit; listed (licence stated)

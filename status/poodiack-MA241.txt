@@ -3,14 +3,18 @@
 entry: poodiack-MA241
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://poodiack.github.io/mathmodelingNU/
 html-built: 2026-04-15
 html-pages-read: 56
 source: none found
 document-id: unknown (no source)
 licence-as-read: none stated
+robots-meta: none (https://poodiack.github.io/mathmodelingNU/MA241LabBookFront.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 source-note: the repository https://github.com/poodiack/mathmodelingNU holds no PreTeXt source on the branch read
 
 history:
 2026-12-01  added to the catalog from the live book (56 pages); html built 2026-04-15; status OK
+2026-12-08  checked: robots meta none; html built 2026-04-15; licence statement none; unlisted (no licence stated)

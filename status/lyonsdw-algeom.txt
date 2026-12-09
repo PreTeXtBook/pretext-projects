@@ -3,13 +3,17 @@
 entry: lyonsdw-algeom
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://mathvista.org/algeom_text_files/frontmatter.html
 html-built: unknown
 html-pages-read: 30
 source: none listed
 document-id: unknown (no source)
 licence: CC BY-NC-SA 4.0
+robots-meta: none (https://mathvista.org/algeom_text_files/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA 4.0)
+listing: listed (licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the live book (pull request #76); html built unknown; status OK
+2026-12-08  checked: robots meta none; html built unknown; licence statement explicit; listed (licence stated)

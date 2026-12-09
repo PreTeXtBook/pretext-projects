@@ -3,9 +3,9 @@
 entry: dayantsolmon-MIV
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://dayan2781.github.io/Math1/
-html-built: 2026-12-01
+html-built: 2026-12-08
 html-pages-read: 151
 source: https://github.com/dayan2781/Math1
 source-branch: main
@@ -14,6 +14,10 @@ source-commit-date: 2026-11-26
 source-main: source/main.ptx
 document-id: math-anal-1
 licence-as-read: none stated
+robots-meta: none (https://dayan2781.github.io/Math1/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the source has only the template's licence for "You", which the book does not show)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (151 pages) and source at d25296e; html built 2026-12-01; status OK
+2026-12-08  checked: robots meta none; html built 2026-12-08; licence statement none; unlisted (no licence stated)

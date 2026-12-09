@@ -3,7 +3,7 @@
 entry: clontz-MOR
 kind: course materials
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://stevenclontz.github.io/stem-ed-flc-2023/
 html-built: 2023-11-09
 html-pages-read: 9
@@ -13,8 +13,12 @@ source-commit: ba44f8bbf1c3ee3f955457d37c1e9a9a52c2f164
 source-commit-date: 2023-11-09
 source-main: source/main.ptx
 document-id: none in the source
-licence-as-read: none stated
+licence-as-read: CC BY-NC-SA 4.0 (the repository's LICENSE.md, for all but software; read 2026-12-08)
+robots-meta: none (https://stevenclontz.github.io/stem-ed-flc-2023/math-outcomes.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA 4.0: the repository's LICENSE.md, for all but software)
+listing: listed (licence stated)
 author-note: no author on the pages; the account that publishes it, stevenclontz, is Steven Clontz's, as Steven Clontz's other entries show
 
 history:
 2026-12-02  added to the catalog from the live book (9 pages) and source at ba44f8b; html built 2023-11-09; status OK
+2026-12-08  checked: robots meta none; html built 2023-11-09; licence statement explicit; listed (licence stated); licence now CC BY-NC-SA 4.0 (the repository's LICENSE.md, for all but software)

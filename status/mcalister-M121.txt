@@ -3,7 +3,7 @@
 entry: mcalister-M121
 kind: course materials
 status: OK
-checked: 2026-12-03
+checked: 2026-12-08
 html: https://eamcalister.github.io/FLCMath121Fall/
 html-built: 2026-11-02
 html-pages-read: 23
@@ -14,8 +14,12 @@ source-commit-date: 2026-11-02
 source-main: source/syllabus.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://eamcalister.github.io/FLCMath121Fall/, 2026-12-08)
+licence-statement: none (nothing stated in the book; the repository's LICENSE is the course template's MIT licence, Oscar Levin)
+listing: unlisted (no licence stated)
 site-note: a site of three parts (syllabus, notes, worksheets) under the PreTeXt CLI's front page; entered at the front page with the syllabus's title and instructors (decision 139)
 author-note: the title pages name the Mathematics Department; the syllabus names Erich McAlister (sections 1 and 3) and Dana Hunter (section 2)
 
 history:
 2026-12-03  added to the catalog from the live book (23 pages) and source at 2e40a3f; html built 2026-11-02; status OK
+2026-12-08  checked: robots meta none; html built 2026-11-02; licence statement none; unlisted (no licence stated)

@@ -3,13 +3,17 @@
 entry: shemanske-LAR
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://math.dartmouth.edu/~trs/PreTeXtProjects/linear-algebra-refresher-CLI/output/web/
 html-built: 2025-01-19
 html-pages-read: 30
 source: none found
 document-id: unknown (no source)
 licence-as-read: GFDL 1.2 or any later version (colophon)
+robots-meta: none (https://math.dartmouth.edu/~trs/PreTeXtProjects/linear-algebra-refresher-CLI/output/web/lar.html, 2026-12-08)
+licence-statement: explicit (GFDL 1.2)
+listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (30 pages); html built 2025-01-19; status OK
+2026-12-08  checked: robots meta none; html built 2025-01-19; licence statement explicit; listed (licence stated)

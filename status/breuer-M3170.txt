@@ -3,7 +3,7 @@
 entry: breuer-M3170
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://florianbreuer.github.io/MATH3170/
 html-built: 2026-08-18
 html-pages-read: 57
@@ -14,8 +14,12 @@ source-commit-date: 2026-08-18
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://florianbreuer.github.io/MATH3170/MATH3170-Course-Notes.html, 2026-12-08)
+licence-statement: explicit (the repository's LICENSE file: GNU GPL 3.0 (the README: GPL version 2 or 3))
+listing: listed (licence stated)
 credits: Chloe Wilkins, typeset in PreTeXt (introduction)
 author-note: the introduction: originally written by Michael Coons, updated by Florian Breuer; the title page names nobody
 
 history:
 2026-12-01  added to the catalog from the live book (57 pages) and source at 4faf07c; html built 2026-08-18; status OK
+2026-12-08  checked: robots meta none; html built 2026-08-18; licence statement explicit; listed (licence stated)

@@ -3,7 +3,7 @@
 entry: mathceo-MCCF
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://mathceo-uci.github.io/crt-framework/
 html-built: 2026-10-03
 html-pages-read: 16
@@ -14,8 +14,12 @@ source-commit-date: 2026-10-03
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://mathceo-uci.github.io/crt-framework/math-ceo-crt-framework-3.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 document-id-note: the source has the template's placeholder authorslastnamelowercase-ShortTitleCamelCase
 author-note: the title page names UCI Math CEO; the source's bibinfo names Alessandra Pantano and Andrés Forero
 
 history:
 2026-12-01  added to the catalog from the live book (16 pages) and source at e3a8829; html built 2026-10-03; status OK
+2026-12-08  checked: robots meta none; html built 2026-10-03; licence statement none; unlisted (no licence stated)

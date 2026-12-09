@@ -3,7 +3,7 @@
 entry: macias-EA
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://josue-ma1.github.io/estructuras-algebra/
 html-built: 2026-11-22
 html-pages-read: 15
@@ -14,7 +14,11 @@ source-commit-date: 2026-11-21
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (colophon, 2020-2024 Josue Macias)
+robots-meta: none (https://josue-ma1.github.io/estructuras-algebra/my-great-book.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 phase-note: two chapters so far, built 2026-11
 
 history:
 2026-12-01  added to the catalog from the live book (15 pages) and source at 58671be; html built 2026-11-22; status OK
+2026-12-08  checked: robots meta none; html built 2026-11-22; licence statement explicit; listed (licence stated)

@@ -3,7 +3,7 @@
 entry: idems-SIDS
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://pretextbooks.github.io/ModernDive_book/
 html-built: 2026-11-12
 html-pages-read: 115
@@ -15,7 +15,11 @@ source-main: pretext/source/main.ptx
 document-id: tidy-text-mining
 document-id-clash: clements-IWD
 licence-as-read: CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0)
+robots-meta: none (https://pretextbooks.github.io/ModernDive_book/meta-front.html, 2026-12-08)
+licence-statement: explicit (CC BY-NC-SA 4.0)
+listing: listed (licence stated)
 credits: converted to PreTeXt by the PreTeXtBooks project of IDEMS International (pretextbooks.github.io)
 
 history:
 2026-12-02  added to the catalog from the live book (115 pages) and source at 8521bdb; html built 2026-11-12; status OK
+2026-12-08  checked: robots meta none; html built 2026-11-12; licence statement explicit; listed (licence stated)

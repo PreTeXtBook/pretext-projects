@@ -3,14 +3,18 @@
 entry: clisby-ST
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://clisby.net/SeriesAndTransforms/
 html-built: 2024-06-17
 html-pages-read: 36
 source: none found
 document-id: unknown (no source)
 licence-as-read: CC BY-SA 4.0 (colophon, 2024 Nathan Clisby)
+robots-meta: none (https://clisby.net/SeriesAndTransforms/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 credits: inspired by a previous version due to Sergey Suslov, Federico Frascoli and Stephen Bedding (acknowledgements)
 
 history:
 2026-12-01  added to the catalog from the live book (36 pages); html built 2024-06-17; status OK
+2026-12-08  checked: robots meta none; html built 2024-06-17; licence statement explicit; listed (licence stated)

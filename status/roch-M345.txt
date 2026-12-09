@@ -3,7 +3,7 @@
 entry: roch-M345
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://sebroc.github.io/Demo110926v1630/
 html-built: 2026-11-09
 html-pages-read: 16
@@ -14,7 +14,11 @@ source-commit-date: 2026-11-09
 source-main: PreTeXt/source/main.ptx
 document-id: none in the source
 licence-as-read: none stated
+robots-meta: none (https://sebroc.github.io/Demo110926v1630/lecture-notes.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 note: the repository is named as a demonstration (Demo110926v1630); its notes are real
 
 history:
 2026-12-01  added to the catalog from the live book (16 pages) and source at b1b2b93; html built 2026-11-09; status OK
+2026-12-08  checked: robots meta none; html built 2026-11-09; licence statement none; unlisted (no licence stated)

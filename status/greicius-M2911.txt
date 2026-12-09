@@ -3,7 +3,7 @@
 entry: greicius-M2911
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://agreicius.github.io/291-1/
 html-built: 2026-11-23
 html-pages-read: 49
@@ -15,6 +15,10 @@ source-main: source/main.ptx
 document-id: NUlinearalgfirstcourse
 document-id-clash: greicius-RVS
 licence-as-read: CC BY-SA 4.0 (colophon, 2020-2024 Aaron Greicius)
+robots-meta: none (https://agreicius.github.io/291-1/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (49 pages) and source at a4186fe; html built 2026-11-23; status OK
+2026-12-08  checked: robots meta none; html built 2026-11-23; licence statement explicit; listed (licence stated)

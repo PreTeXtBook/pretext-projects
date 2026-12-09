@@ -3,15 +3,19 @@
 entry: uco-KID
 kind: course materials
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://ucomath.github.io/ucomo/
 html-built: 2024-06-25
 html-pages-read: 12
 source: none found
 document-id: unknown (no source)
 licence-as-read: none stated
+robots-meta: none (https://ucomath.github.io/ucomo/summermodules.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 source-note: the repository https://github.com/ucomath/ucomo holds no PreTeXt source on the branch read
 author-note: no author on the pages; entry named for the University of Central Oklahoma, whose program it is ("UCO’s KidsGetMath program")
 
 history:
 2026-12-02  added to the catalog from the live book (12 pages); html built 2024-06-25; status OK
+2026-12-08  checked: robots meta none; html built 2024-06-25; licence statement none; unlisted (no licence stated)

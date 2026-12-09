@@ -3,7 +3,7 @@
 entry: keller-AC
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://appliedcombinatorics.org/book/
 html-built: 2026-02-09
 html-pages-read: 175
@@ -14,6 +14,10 @@ source-commit-date: 2026-11-20
 source-main: source/main.ptx
 document-id: appcomb
 licence: CC BY-SA 4.0
+robots-meta: none (https://appliedcombinatorics.org/book/app-comb-2.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2026-02-09; source at b43f664; status OK
+2026-12-08  checked: robots meta none; html built 2026-02-09; licence statement explicit; listed (licence stated)

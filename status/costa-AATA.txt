@@ -3,7 +3,7 @@
 entry: costa-AATA
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://projetorealmat.github.io/aata/
 html-built: 2026-10-16
 html-pages-read: 173
@@ -15,7 +15,11 @@ source-main: src/aata.xml
 document-id: AATA
 document-id-clash: judson-AATA
 licence-as-read: GFDL 1.3 or any later version (colophon)
+robots-meta: none (https://projetorealmat.github.io/aata/aata.html, 2026-12-08)
+licence-statement: explicit (GFDL 1.3)
+listing: listed (licence stated)
 translation-note: Brazilian edition (2026) by the REALMat project; the source names Carlos André Duarte Costa as "Autor da tradução e adaptação"; authors as in judson-AATA
 
 history:
 2026-12-02  added to the catalog from the live book (173 pages) and source at 8310fe4; html built 2026-10-16; status OK
+2026-12-08  checked: robots meta none; html built 2026-10-16; licence statement explicit; listed (licence stated)

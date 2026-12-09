@@ -3,9 +3,9 @@
 entry: fitch-MTL
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://mafitch.github.io/tech_math/
-html-built: 2026-11-11
+html-built: 2026-12-03
 html-pages-read: 64
 source: https://github.com/mafitch/tech_math
 source-branch: master
@@ -14,7 +14,11 @@ source-commit-date: 2026-11-11
 source-main: source/techmath.ptx
 document-id: none in the source
 licence-as-read: GFDL 1.2 or any later version (colophon)
+robots-meta: none (https://mafitch.github.io/tech_math/technical-mathematics-2.html, 2026-12-08)
+licence-statement: explicit (GFDL 1.2)
+listing: listed (licence stated)
 edition: Fall 2025
 
 history:
 2026-12-01  added to the catalog from the live book (64 pages) and source at 94d8182; html built 2026-11-11; status OK
+2026-12-08  checked: robots meta none; html built 2026-12-03; licence statement explicit; listed (licence stated)

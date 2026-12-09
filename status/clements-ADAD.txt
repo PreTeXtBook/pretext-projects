@@ -3,7 +3,7 @@
 entry: clements-ADAD
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://pretextbooks.github.io/ai-for-development/
 html-built: 2026-12-01
 html-pages-read: 129
@@ -14,6 +14,10 @@ source-commit-date: 2026-12-01
 source-main: pretext/source/main.ptx
 document-id: applications-of-data-and-ai-for-development
 licence-as-read: none stated
+robots-meta: none (https://pretextbooks.github.io/ai-for-development/meta-front.html, 2026-12-08)
+licence-statement: none (nothing stated in the book)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-02  added to the catalog from the live book (129 pages) and source at 5fcc26e; html built 2026-12-01; status OK
+2026-12-08  checked: robots meta none; html built 2026-12-01; licence statement none; unlisted (no licence stated)

@@ -3,7 +3,7 @@
 entry: blumenthal-GTIA
 kind: book
 status: OK
-checked: 2026-12-02
+checked: 2026-12-08
 html: https://amblumenthal.github.io/GameTheoryDiscoveryApproach/
 html-built: 2026-02-05
 html-pages-read: 19
@@ -14,7 +14,11 @@ source-commit-date: 2026-01-14
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0)
+robots-meta: none (https://amblumenthal.github.io/GameTheoryDiscoveryApproach/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 relation-note: a book of its own beside nordstrom-IGT (Jennifer Firkins Nordstrom's Introduction to Game Theory, still built in 2026): different co-author, structure and subtitle
 
 history:
 2026-12-02  added to the catalog from the live book (19 pages) and source at 99dee3a; html built 2026-02-05; status OK
+2026-12-08  checked: robots meta none; html built 2026-02-05; licence statement explicit; listed (licence stated)

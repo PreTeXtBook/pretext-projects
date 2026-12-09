@@ -3,7 +3,7 @@
 entry: geisler-AP
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://camerongeisler.github.io/algebra-precalculus/frontmatter.html
 html-built: unknown
 html-pages-read: 86
@@ -14,7 +14,11 @@ source-commit-date: 2026-02-19
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: none stated (the source's colophon has only the template's My Website)
+robots-meta: none (https://camerongeisler.github.io/algebra-precalculus/frontmatter.html, 2026-12-08)
+licence-statement: none (nothing stated in the book; the source's licence text is commented out)
+listing: unlisted (no licence stated)
 address-note: the book's own address serves a download, not a page; entered at frontmatter.html
 
 history:
 2026-12-01  added to the catalog from the live book (86 pages) and source at fcb541d; html built date unknown; status OK
+2026-12-08  checked: robots meta none; html built unknown; licence statement none; unlisted (no licence stated)

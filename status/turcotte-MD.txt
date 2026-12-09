@@ -3,9 +3,9 @@
 entry: turcotte-MD
 kind: book
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://jeansebastienturcotte.github.io/MADIR/
-html-built: 2026-11-30
+html-built: 2026-12-03
 html-pages-read: 51
 source: https://github.com/jeansebastienturcotte/MADIR
 source-branch: master
@@ -14,8 +14,12 @@ source-commit-date: 2026-11-16
 source-main: source/main.ptx
 document-id: none in the source
 licence-as-read: CC BY-SA 4.0 (the header of the source's main file; the live book states none)
+robots-meta: none (https://jeansebastienturcotte.github.io/MADIR/madir.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 phase-note: the subtitle is Version préliminaire
 author-note: the live book has no title page; the author is named in the header of the source's main file, which also names the book Mathématiques discrètes : Intuition et rigueur
 
 history:
 2026-12-01  added to the catalog from the live book (51 pages) and source at cad4ea7; html built 2026-11-30; status OK
+2026-12-08  checked: robots meta none; html built 2026-12-03; licence statement explicit; listed (licence stated)

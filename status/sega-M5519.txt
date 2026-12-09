@@ -3,7 +3,7 @@
 entry: sega-M5519
 kind: course materials
 status: OK
-checked: 2026-12-01
+checked: 2026-12-08
 html: https://slianam-debug.github.io/Algebra-II/
 html-built: 2026-05-06
 html-pages-read: 21
@@ -15,6 +15,10 @@ source-main: source/main.ptx
 document-id: MATH 5509
 document-id-clash: sega-M5509
 licence-as-read: CC BY-SA 4.0 (source; the template's 2020-2024 You, so no year; the live pages show no colophon)
+robots-meta: none (https://slianam-debug.github.io/Algebra-II/frontmatter.html, 2026-12-08)
+licence-statement: explicit (CC BY-SA 4.0)
+listing: listed (licence stated)
 
 history:
 2026-12-01  added to the catalog from the live book (21 pages) and source at c6d5d05; html built 2026-05-06; status OK
+2026-12-08  checked: robots meta none; html built 2026-05-06; licence statement explicit; listed (licence stated)
