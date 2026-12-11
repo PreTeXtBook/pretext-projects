@@ -12,10 +12,11 @@ document-id: unknown (no source)
 licence: all-rights (the book states no licence; entry left as it was)
 robots-meta: none (https://buzzard.pugetsound.edu/papers/2014-extended-echelon-form/html/index.html, 2026-12-08)
 licence-statement: none (nothing stated in the book)
-css: CSS of MathBook XML, does not load: answers 404 (http://aimath.org/mathbook/stylesheets/mathbook-3.css, 2026-12-09)
-listing: unlisted (no licence stated; CSS does not load)
+css: CSS of MathBook XML, loads: aimath.org redirects to pretextbook.org/legacy (http://aimath.org/mathbook/stylesheets/mathbook-3.css, 2026-12-11)
+listing: unlisted (no licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the live book (pull request #76); html built 2015-03-08; status OK
 2026-12-08  checked: robots meta none; html built 2015-03-08; licence statement none; unlisted (no licence stated)
 2026-12-09  CSS checked: CSS of MathBook XML, does not load: answers 404; unlisted (no licence stated; CSS does not load)
+2026-12-11  CSS checked again: CSS of MathBook XML, loads (aimath.org redirects to pretextbook.org/legacy); unlisted (no licence stated)

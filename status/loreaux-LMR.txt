@@ -13,8 +13,8 @@ licence-as-read: none stated
 robots-meta: none (https://www.siue.edu/~jloreau/courses/math-223/notes/intro-proofs-book.html, 2026-12-08)
 robots-header: noindex, nofollow, noarchive (HTTP header from https://www.siue.edu/~jloreau/courses/math-223/notes/intro-proofs-book.html, 2026-12-08; not acted on)
 licence-statement: none (nothing stated in the book)
-css: CSS of MathBook XML, does not load: answers 404 (https://aimath.org/mathbook/stylesheets/mathbook-3.css, 2026-12-09)
-listing: unlisted (no licence stated; CSS does not load)
+css: CSS of MathBook XML, loads: aimath.org redirects to pretextbook.org/legacy (https://aimath.org/mathbook/stylesheets/mathbook-3.css, 2026-12-11)
+listing: unlisted (no licence stated)
 read-note: read in Chrome on 2026-12-02: the server refuses automated reading (HTTP 403) but serves the book's pages when addressed directly
 author-note: no author on the pages (the front matter is empty); the notes are on Jireh Loreaux's university pages, under the course MATH 223
 
@@ -22,3 +22,4 @@ history:
 2026-12-02  added to the catalog from the live book (42 pages, read in Chrome); html built 2018-04-24; status OK
 2026-12-08  checked: robots meta none; html built 2018-04-24; licence statement none; unlisted (no licence stated)
 2026-12-09  CSS checked: CSS of MathBook XML, does not load: answers 404; unlisted (no licence stated; CSS does not load)
+2026-12-11  CSS checked again: CSS of MathBook XML, loads (aimath.org redirects to pretextbook.org/legacy); unlisted (no licence stated)
