@@ -16,8 +16,8 @@ document-id: none in the source
 licence-as-read: none stated in the live book or the PreTeXt source
 robots-meta: none (https://osj1961.github.io/giam/mbx/html/, 2026-12-08)
 licence-statement: none (nothing stated in the book)
-css: CSS of MathBook XML, does not load: answers 404 (https://aimath.org/mathbook/stylesheets/mathbook-3.css, 2026-12-09)
-listing: unlisted (no licence stated; CSS does not load)
+css: CSS of MathBook XML, loads: aimath.org redirects to pretextbook.org/legacy (https://aimath.org/mathbook/stylesheets/mathbook-3.css, 2026-12-11)
+listing: unlisted (no licence stated)
 edition: version 4.0
 title-note: the source's title carries a LaTeX version macro
 affiliation-note: affiliation as in the same author's Discrete Math for Computer Science (fields-DMCS)
@@ -27,3 +27,4 @@ history:
 2026-12-01  added to the catalog from the live book (67 pages) and source at 167696e; html built 2017-05-24; status OK
 2026-12-08  checked: robots meta none; html built 2017-05-24; licence statement none; unlisted (no licence stated)
 2026-12-09  CSS checked: CSS of MathBook XML, does not load: answers 404; unlisted (no licence stated; CSS does not load)
+2026-12-11  CSS checked again: CSS of MathBook XML, loads (aimath.org redirects to pretextbook.org/legacy); unlisted (no licence stated)

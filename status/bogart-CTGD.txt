@@ -16,10 +16,11 @@ document-id: none in the source
 licence: GFDL 1.3
 robots-meta: none (https://bogart.openmathbooks.org/ctgd/ctgd.html, 2026-12-08)
 licence-statement: explicit (GFDL 1.3)
-css: CSS of MathBook XML, does not load: answers 404 (https://aimath.org/mathbook/stylesheets/mathbook-4.css, 2026-12-09)
-listing: unlisted (CSS does not load)
+css: CSS of MathBook XML, loads: aimath.org redirects to pretextbook.org/legacy (https://aimath.org/mathbook/stylesheets/mathbook-4.css, 2026-12-11)
+listing: listed (licence stated)
 
 history:
 2026-12-01  licence, features and phase checked against the source and live book (pull request #76); html built 2018-08-13; source at 227b52c; status OK
 2026-12-08  checked: robots meta none; html built 2018-08-13; licence statement explicit; listed (licence stated)
 2026-12-09  CSS checked: CSS of MathBook XML, does not load: answers 404; unlisted (CSS does not load)
+2026-12-11  CSS checked again: CSS of MathBook XML, loads (aimath.org redirects to pretextbook.org/legacy); listed (licence stated)

@@ -12,11 +12,12 @@ document-id: unknown (no source)
 licence-as-read: none stated
 robots-meta: none (https://tengely.github.io/, 2026-12-08)
 licence-statement: none (nothing stated in the book)
-css: CSS of MathBook XML, does not load: answers 404 (https://aimath.org/mathbook/stylesheets/mathbook-6.css, 2026-12-09)
-listing: unlisted (no licence stated; CSS does not load)
+css: CSS of MathBook XML, loads: aimath.org redirects to pretextbook.org/legacy (https://aimath.org/mathbook/stylesheets/mathbook-6.css, 2026-12-11)
+listing: unlisted (no licence stated)
 source-note: the repository https://github.com/tengely/tengely.github.io holds no PreTeXt source on its default branch
 
 history:
 2026-12-01  added to the catalog from the live book (37 pages); html built 2018-10-10; status OK
 2026-12-08  checked: robots meta none; html built 2018-10-10; licence statement none; unlisted (no licence stated)
 2026-12-09  CSS checked: CSS of MathBook XML, does not load: answers 404; unlisted (no licence stated; CSS does not load)
+2026-12-11  CSS checked again: CSS of MathBook XML, loads (aimath.org redirects to pretextbook.org/legacy); unlisted (no licence stated)

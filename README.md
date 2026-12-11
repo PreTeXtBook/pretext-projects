@@ -72,8 +72,8 @@ listed on the pages.
   in the source, or the template's licence with its copyright holder still
   "You") is not listed.
 * Without that element, a project is also not listed when its pages cannot
-  load their CSS: the stylesheet the pages link to is no longer found, as
-  with the stylesheets of MathBook XML once served from aimath.org.
+  load their CSS: the stylesheet the pages link to is not found, as when
+  the files of `_static/pretext/css` were not copied to the web server.
   Rebuilding the project with a current version of PreTeXt fixes the CSS.
 
 Unlisted entries are kept in `src/unlisted.xml` and checked with all the
