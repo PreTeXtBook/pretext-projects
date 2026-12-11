@@ -4,8 +4,9 @@ PreTeXt Projects
 This repository is the catalog of projects authored and distributed with
 [PreTeXt](https://pretextbook.org): textbooks and other books, and course
 materials such as course notes and lab manuals.  It is used for:
-* the [Gallery and Catalog](https://pretextbook.org/gallery.html) of books,
-  and a page of course materials;
+* the [Gallery](https://pretextbook.org/gallery.html) of exemplary
+  textbooks, the [Catalog](https://pretextbook.org/catalog.html) of books,
+  and the [Course Materials](https://pretextbook.org/materials.html) page;
 * statistics about the use of PreTeXt;
 * recording each project's `document-id`, and checking that no two
   projects share one (below).
@@ -40,9 +41,10 @@ How the Catalog Is Organized
 * `src/` holds one file per project, written in the format of the annotated
   template `doc/model-project-entry.xml`, which **is** the documentation.
   Entry files carry no comments; their history is in `git`.
-* `src/projects.xml` lists the books and `src/materials.xml` the course
-  materials; each page is built from its list.  `src/unlisted.xml` holds the
-  entries that are not listed on the pages (below).
+* `src/projects.xml` lists the books, for the Gallery and Catalog pages, and
+  `src/materials.xml` the course materials, for the Course Materials page.
+  `src/unlisted.xml` holds the entries that are not listed on the pages
+  (below).
 * `status/` holds one plain-text file per project: where the book and its
   source were last found, the source's commit and the build date seen at the
   last check, the project's `document-id`, and a line for every check.
@@ -50,6 +52,7 @@ How the Catalog Is Organized
 * `xsl/` holds the stylesheets for the pages:
   ```
   xsltproc -o gallery.html --xinclude xsl/gallery-catalog-html.xsl src/projects.xml
+  xsltproc -o catalog.html --xinclude xsl/catalog-html.xsl src/projects.xml
   xsltproc -o materials.html --xinclude xsl/materials-html.xsl src/materials.xml
   ```
 

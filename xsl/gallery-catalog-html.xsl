@@ -9,7 +9,12 @@ or new project files, you agree to transfer your copyright
 interest to the individuals named above.
 ***********************************************************-->
 
-<!-- Produce a single page with Gallery and Catalog sections.      -->
+<!-- Produce the Gallery page, and hold the templates that the     -->
+<!-- Catalog page (catalog-html.xsl) and the Course Materials page  -->
+<!-- (materials-html.xsl) share: each of those two stylesheets      -->
+<!-- imports this one.  Each page names the other two near its top  -->
+<!-- (the Gallery: below its books), so a reader who finds one page -->
+<!-- finds all three.                                               -->
 <!-- Output is an HTML file with Pelican metadata in the head,     -->
 <!-- so Pelican's HTMLReader wraps it with the site theme template. -->
 
@@ -23,9 +28,10 @@ interest to the individuals named above.
 <!-- ######################## -->
 
 <!-- Subjects and levels, in the order the Course Materials page     -->
-<!-- presents them and the filter menus of both pages list them.     -->
-<!-- (The Catalog's sections below are written out in their own      -->
-<!-- order.)  A new subject or level is added here as well.          -->
+<!-- presents them and the filter menus of the Catalog and Course    -->
+<!-- Materials pages list them.  (The Catalog's sections, in          -->
+<!-- catalog-html.xsl, are written out in their own order.)  A new    -->
+<!-- subject or level is added here as well.                          -->
 <xsl:variable name="subjects-rtf">
     <subject code="math" name="Mathematics"/>
     <subject code="statistics" name="Statistics"/>
@@ -122,7 +128,7 @@ interest to the individuals named above.
     <xsl:apply-templates/>
 </xsl:template>
 
-<!-- Main construction: combined Gallery and Catalog page        -->
+<!-- Main construction: the Gallery page                         -->
 <!-- Pelican's HTMLReader extracts the body content and wraps it  -->
 <!-- with the site theme template (header, nav, footer, CSS/JS). -->
 <!-- The site's base template already loads jQuery, knowl.js,    -->
@@ -132,18 +138,14 @@ interest to the individuals named above.
     <xsl:variable name="register" select="."/>
     <html>
         <head>
-            <title>Gallery and Catalog of PreTeXt Projects</title>
+            <title>Gallery of PreTeXt Projects</title>
             <meta name="save_as" content="gallery.html" />
             <meta name="url" content="" />
             <meta name="slug" content="gallery" />
         </head>
         <body>
-
-            <!-- ======= -->
-            <!-- Gallery  -->
-            <!-- ======= -->
             <h3>Gallery</h3>
-            <p>Ten exemplary textbooks authored with PreTeXt.</p>
+            <p>Ten exemplary textbooks authored with PreTeXt.  Together they show the range of PreTeXt's features and the diversity of subjects.</p>
 
             <div class="gallery">
                 <div class="posters">
@@ -164,115 +166,10 @@ interest to the individuals named above.
                 </div>
             </div>
 
-            <!-- ======= -->
-            <!-- Catalog  -->
-            <!-- ======= -->
-            <h3 id="catalog">Catalog</h3>
-            <p>Many books authored in PreTeXt.  Course notes, lab manuals and other materials written for particular courses are in <a href="materials.html">Course Materials</a>.</p>
-
-            <xsl:apply-templates select="." mode="filters"/>
-
-            <div class="catalog">
-                <div class="projects">
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Mathematics, Primary'"/>
-                        <xsl:with-param name="subject" select="'math'"/>
-                        <xsl:with-param name="level"   select="'primary'"/>
-                    </xsl:apply-templates>
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Mathematics, Secondary'"/>
-                        <xsl:with-param name="subject" select="'math'"/>
-                        <xsl:with-param name="level"   select="'secondary'"/>
-                    </xsl:apply-templates>
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Mathematics, Lower Division'"/>
-                        <xsl:with-param name="subject" select="'math'"/>
-                        <xsl:with-param name="level"   select="'ugld'"/>
-                    </xsl:apply-templates>
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Mathematics, Upper Division'"/>
-                        <xsl:with-param name="subject" select="'math'"/>
-                        <xsl:with-param name="level"   select="'ugud'"/>
-                    </xsl:apply-templates>
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Mathematics, Graduate'"/>
-                        <xsl:with-param name="subject" select="'math'"/>
-                        <xsl:with-param name="level"   select="'grad'"/>
-                    </xsl:apply-templates>
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Statistics'"/>
-                        <xsl:with-param name="subject" select="'statistics'"/>
-                    </xsl:apply-templates>
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Computer Science'"/>
-                        <xsl:with-param name="subject" select="'cs'"/>
-                    </xsl:apply-templates>
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Engineering'"/>
-                        <xsl:with-param name="subject" select="'engr'"/>
-                    </xsl:apply-templates>
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Physics'"/>
-                        <xsl:with-param name="subject" select="'physics'"/>
-                    </xsl:apply-templates>
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Chemistry'"/>
-                        <xsl:with-param name="subject" select="'chemistry'"/>
-                    </xsl:apply-templates>
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Biology'"/>
-                        <xsl:with-param name="subject" select="'biology'"/>
-                    </xsl:apply-templates>
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Earth and Atmospheric Science'"/>
-                        <xsl:with-param name="subject" select="'earth'"/>
-                    </xsl:apply-templates>
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Science'"/>
-                        <xsl:with-param name="subject" select="'science'"/>
-                    </xsl:apply-templates>
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Expository'"/>
-                        <xsl:with-param name="subject" select="'expository'"/>
-                    </xsl:apply-templates>
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Documentation'"/>
-                        <xsl:with-param name="subject" select="'doc'"/>
-                    </xsl:apply-templates>
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Miscellaneous'"/>
-                        <xsl:with-param name="subject" select="'misc'"/>
-                    </xsl:apply-templates>
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Music'"/>
-                        <xsl:with-param name="subject" select="'music'"/>
-                    </xsl:apply-templates>
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Writing'"/>
-                        <xsl:with-param name="subject" select="'writing'"/>
-                    </xsl:apply-templates>
-                    <xsl:apply-templates select="." mode="subject-level">
-                        <xsl:with-param name="heading" select="'Languages'"/>
-                        <xsl:with-param name="subject" select="'language'"/>
-                    </xsl:apply-templates>
-                    <!-- Anything no section above takes, so no entry can vanish -->
-                    <xsl:apply-templates select="." mode="unplaced"/>
-                    <!-- All texts being converted, lumped together -->
-                     <xsl:apply-templates select="." mode="phase">
-                        <xsl:with-param name="heading" select="'Mature, Converting to PreTeXt'"/>
-                        <xsl:with-param name="phase" select="'converting'"/>
-                    </xsl:apply-templates>
-                    <!-- All texts under development, lumped together -->
-                     <xsl:apply-templates select="." mode="phase">
-                        <xsl:with-param name="heading" select="'In Development'"/>
-                        <xsl:with-param name="phase" select="'develop'"/>
-                    </xsl:apply-templates>
-                 </div>
-                <xsl:apply-templates select="." mode="summary-stats"/>
-            </div>
-
-            <xsl:call-template name="filter-script"/>
-
+            <!-- The Catalog was once below the Gallery on this page: the -->
+            <!-- id keeps old links to "gallery.html#catalog" working.     -->
+            <h3 id="catalog">Catalog and Course Materials</h3>
+            <p>The <a href="catalog.html">Catalog</a> lists many more books and other projects authored with PreTeXt, grouped by subject and level.  <a href="materials.html">Course Materials</a> lists course notes, lab manuals and other materials written for particular courses, also grouped by subject and level.</p>
         </body>
     </html>
 </xsl:template>

@@ -8,8 +8,9 @@ Robert A. Beezer, David W. Farmer, Alex Jordan
 <!-- Course Materials page: course notes, lab manuals and other     -->
 <!-- materials written for particular courses.  Grouped by subject, -->
 <!-- then by level.  Each entry is displayed exactly as on the      -->
-<!-- Gallery and Catalog page, whose stylesheet is imported.        -->
-<!-- Build it like the Gallery and Catalog page: xsltproc with its  -->
+<!-- Catalog page; the templates are in the Gallery page's          -->
+<!-- stylesheet, which is imported.                                 -->
+<!-- Build it like the Gallery and Catalog pages: xsltproc with its -->
 <!-- xinclude option, this stylesheet, and src/materials.xml.        -->
 
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0"
@@ -33,7 +34,8 @@ Robert A. Beezer, David W. Farmer, Alex Jordan
         </head>
         <body>
             <h3 id="materials">Course Materials</h3>
-            <p>Course notes, lab manuals and other materials written for particular courses, authored with PreTeXt.  Textbooks are in the <a href="gallery.html">Gallery and Catalog</a>.</p>
+            <p>Course notes, lab manuals and other materials written for particular courses, authored with PreTeXt, grouped by subject and level.  Each title links to the material's own pages.</p>
+            <p>Books are in the <a href="catalog.html">Catalog</a>, and the <a href="gallery.html">Gallery</a> shows ten exemplary textbooks.</p>
 
             <xsl:apply-templates select="." mode="filters"/>
 
